@@ -1,0 +1,126 @@
+# Boletim Setorial — Básico · Semana 48 — encerrada em 26/11/2026
+_Rascunho gerado por `ferramentas/boletim_semanal.py`. Números conferidos; textos marcados com TODO são do analista._
+
+## Resumo Executivo (números para o texto)
+
+- Setor Básico na semana: **+4,70%** · Ibovespa +7,28% (atrás 2,58 p.p.) · CDI ≈ +0,15%
+- No mês: **+3,63%** · Ibovespa +6,81% · CDI ≈ +0,82%
+- No ano: **+6,02%** · Ibovespa +10,13% (atrás 4,11 p.p.) · CDI ≈ +12,66%
+- Altas/quedas na semana: **18 altas e 2 quedas** em 20 papéis; 10 de 20 positivos no ano
+- Sem BRKM5 (−25,43%), a média do setor na semana seria +6,28%
+- Subsetor líder na semana: Saneamento; mais fraco: Papel & Celulose (só subsetores com 2+ papéis)
+- Atenção: a semana teve 3 pregões (feriado) — registrar no texto e nas notas
+
+> TODO: escrever o Resumo Executivo (5–7 frases): resultado do setor x Ibovespa x CDI, amplitude (altas/quedas), subsetores, posição entre os 6 setores do Monitor (abas ENERGIA, FINANCEIRO, TRANSPTEL, IMOBILIARIO, CONSUMO) e qualquer ressalva de dados.
+
+## 1. Retornos (foco no ano)
+
+Posição entre os setores: TODO (preencher com a média simples de cada aba do Monitor).
+
+| Posição | Setor | Semana | Mês | Ano |
+|---|---|---:|---:|---:|
+| TODO | Básico | +4,70% | +3,63% | +6,02% |
+| — | Ibovespa | +7,28% | +6,81% | +10,13% |
+| — | CDI (estimado) | ≈ +0,15% | ≈ +0,82% | ≈ +12,66% |
+
+**Retornos por empresa, ordenados pelo retorno no ano**
+
+| Empresa | Ativo | Preço (R$) | Semana | Mês | Ano |
+|---|---|---:|---:|---:|---:|
+| Ultrapar | UGPA3 | 32,92 | +4,28% | +5,95% | +56,99% |
+| Petrobras ON | PETR3 | 49,09 | +4,40% | −15,10% | +51,98% |
+| PRIO | PRIO3 | 62,45 | +7,27% | −8,27% | +49,55% |
+| Copasa | CSMG3 | 63,41 | +11,87% | +34,17% | +45,87% |
+| Petrobras PN | PETR4 | 43,19 | +4,58% | −14,83% | +40,64% |
+| Vibra | VBBR3 | 35,20 | +14,73% | +20,88% | +36,65% |
+| Gerdau Metalúrgica | GOAU4 | 11,94 | +4,55% | +6,04% | +34,01% |
+| Gerdau | GGBR4 | 26,50 | +4,58% | +3,96% | +29,21% |
+| Sabesp | SBSP3 | 30,35 | +9,57% | +25,05% | +14,23% |
+| Suzano | SUZB3 | 54,87 | −0,58% | +7,21% | +5,78% |
+| PetroReconcavo | RECV3 | 10,58 | +7,52% | −1,67% | −3,91% |
+| CSN Mineração | CMIN3 | 5,07 | +2,63% | +9,98% | −4,34% |
+| Klabin | KLBN11 | 16,95 | +2,67% | −2,47% | −11,21% |
+| Usiminas | USIM5 | 5,15 | +1,98% | 0,00% | −13,88% |
+| Bradespar | BRAP4 | 16,88 | +2,30% | −6,59% | −15,94% |
+| Vale | VALE3 | 58,73 | +0,55% | −2,52% | −18,86% |
+| Brava Energia | BRAV3 | 13,24 | +6,69% | −24,90% | −20,58% |
+| Cosan | CSAN3 | 3,84 | +22,29% | +69,16% | −26,86% |
+| CSN | CSNA3 | 3,74 | +7,47% | −4,59% | −57,01% |
+| Braskem | BRKM5 | 2,17 | −25,43% | −28,85% | −72,00% |
+
+**Subsetores (média simples)**
+
+| Subsetor | Papéis | Semana | Mês | Ano |
+|---|---:|---:|---:|---:|
+| Distribuição de Combustíveis | 2 | +9,51% | +13,41% | +46,82% |
+| Saneamento | 2 | +10,72% | +29,61% | +30,05% |
+| Petróleo & Gás | 5 | +6,09% | −12,95% | +23,54% |
+| Papel & Celulose | 2 | +1,04% | +2,37% | −2,71% |
+| Mineração & Siderurgia | 7 | +3,44% | +0,90% | −6,69% |
+| Holding | 1 | +22,29% | +69,16% | −26,86% |
+| Química | 1 | −25,43% | −28,85% | −72,00% |
+
+Líderes no ano: UGPA3 (+56,99%), PETR3 (+51,98%), PRIO3 (+49,55%). Lanternas: BRKM5 (−72,00%), CSNA3 (−57,01%).
+
+## 2. Volume da semana
+
+O volume médio por pregão subiu em 12 das 20 empresas e caiu em 8. Volume em **quantidade de ações** (o Monitor não traz R$).
+
+| Empresa | Ativo | Média atual (mi) | Média anterior (mi) | Var. volume | Var. preço | Leitura |
+|---|---|---:|---:|---:|---:|---:|
+| Petrobras PN | PETR4 | 60,9 | 35,0 | +74,08% | +4,58% | alta com volume (força compradora) |
+| Braskem | BRKM5 | 12,2 | 7,3 | +66,36% | −25,43% | queda com volume (pressão vendedora) |
+| Vale | VALE3 | 29,8 | 20,7 | +44,17% | +0,55% | alta com volume (força compradora) |
+| Sabesp | SBSP3 | 29,0 | 22,0 | +31,87% | +9,57% | alta com volume (força compradora) |
+| Petrobras ON | PETR3 | 13,3 | 10,7 | +24,67% | +4,40% | alta com volume (força compradora) |
+| Suzano | SUZB3 | 8,8 | 7,5 | +16,30% | −0,58% | queda com volume (pressão vendedora) |
+| Vibra | VBBR3 | 12,5 | 10,8 | +15,56% | +14,73% | alta com volume (força compradora) |
+| CSN | CSNA3 | 30,9 | 27,8 | +11,16% | +7,47% | alta com volume (força compradora) |
+| Copasa | CSMG3 | 5,9 | 5,3 | +10,86% | +11,87% | alta com volume (força compradora) |
+| Usiminas | USIM5 | 18,0 | 17,3 | +4,02% | +1,98% | estável |
+| Brava Energia | BRAV3 | 5,2 | 5,0 | +3,13% | +6,69% | estável |
+| Gerdau Metalúrgica | GOAU4 | 12,0 | 11,7 | +2,52% | +4,55% | estável |
+| PetroReconcavo | RECV3 | 1,6 | 1,6 | −0,62% | +7,52% | estável |
+| Cosan | CSAN3 | 38,2 | 38,9 | −1,89% | +22,29% | estável |
+| PRIO | PRIO3 | 7,8 | 8,4 | −7,16% | +7,27% | estável |
+| Gerdau | GGBR4 | 10,5 | 11,6 | −9,18% | +4,58% | estável |
+| Ultrapar | UGPA3 | 10,9 | 12,4 | −12,28% | +4,28% | alta sem volume |
+| Bradespar | BRAP4 | 3,5 | 4,0 | −12,49% | +2,30% | alta sem volume |
+| CSN Mineração | CMIN3 | 6,3 | 7,3 | −13,08% | +2,63% | alta sem volume |
+| Klabin | KLBN11 | 6,0 | 7,7 | −21,05% | +2,67% | alta sem volume |
+
+Altas com volume maior (10): GOAU4, USIM5, CSNA3, CSMG3, PETR3, PETR4, BRAV3, VALE3, VBBR3, SBSP3. Quedas com volume maior (2): BRKM5, SUZB3.
+
+## 3. Notícias da semana — empresas em destaque
+
+Regra: as 2 maiores altas, as 2 maiores quedas e o maior aumento de volume. Buscar notícias dos últimos 7 dias (fonte + data); sem notícia, escrever "Sem notícia específica localizada nos últimos 7 dias".
+
+**Cosan (CSAN3)** — entre as maiores altas da semana: +22,29%  
+TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+
+**Vibra (VBBR3)** — entre as maiores altas da semana: +14,73%  
+TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+
+**Braskem (BRKM5)** — entre as maiores quedas da semana: −25,43%  
+TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+
+**Suzano (SUZB3)** — entre as maiores quedas da semana: −0,58%  
+TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+
+**Petrobras PN (PETR4)** — maior aumento de volume da semana: +74,08%; preço +4,58%  
+TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+
+Notícias registradas no Monitor (aba BASICO, "Análise Fundamentalista - Notícias"): conferir e aproveitar.
+
+## 4. Carteira do setor x Ibovespa x CDI
+
+Carteira de pesos iguais desde 31/12/2025: setor +6,02%, Ibovespa +10,13%, CDI ≈ +12,66%. TODO: trajetória (marcos dos boletins anteriores) e leitura.
+
+## Notas e fontes
+
+- Base: Monitor 2026 (aba BASICO), fechamento de 26/11/2026; carteira desde 31/12/2025.
+- Setor = média simples dos papéis; Ibovespa da linha do Monitor.
+- CDI estimado: confira o oficial no Banco Central antes de divulgar.
+- Volume em quantidade de ações.
+
+_Material didático do projeto de extensão Sala de Ações (UFPB). Os dados vêm do Monitor Setorial e de fontes públicas e podem conter imprecisões; não constitui recomendação de investimento._

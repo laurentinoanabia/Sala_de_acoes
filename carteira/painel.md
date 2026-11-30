@@ -1,0 +1,32 @@
+# Painel do Setor Básico
+
+Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · `revisão` (líder) · `enviado` (coordenador) · `publicado`.
+
+| Ticker | Empresa | Subsetor | Analista | Último resultado | Próximo resultado | Boletim executivo | Status | Observações |
+|---|---|---|---|---|---|---|---|---|
+| VALE3 | [Vale](../empresas/VALE3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| BRAP4 | [Bradespar](../empresas/BRAP4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| CMIN3 | [CSN Mineração](../empresas/CMIN3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| CSNA3 | [CSN](../empresas/CSNA3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| GGBR4 | [Gerdau](../empresas/GGBR4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| GOAU4 | [Gerdau Metalúrgica](../empresas/GOAU4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| USIM5 | [Usiminas](../empresas/USIM5/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| PETR3 | [Petrobras ON](../empresas/PETR3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
+| PETR4 | [Petrobras PN](../empresas/PETR4/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
+| PRIO3 | [PRIO](../empresas/PRIO3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
+| BRAV3 | [Brava Energia](../empresas/BRAV3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
+| RECV3 | [PetroReconcavo](../empresas/RECV3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
+| UGPA3 | [Ultrapar](../empresas/UGPA3/README.md) | Distribuição de Combustíveis |  | 3T26 |  | — | — |  |
+| VBBR3 | [Vibra](../empresas/VBBR3/README.md) | Distribuição de Combustíveis |  | 3T26 |  | — | — |  |
+| CSAN3 | [Cosan](../empresas/CSAN3/README.md) | Holding |  | 3T26 |  | — | — |  |
+| BRKM5 | [Braskem](../empresas/BRKM5/README.md) | Química |  | 3T26 |  | — | — | reestruturação com credores (S48) |
+| SUZB3 | [Suzano](../empresas/SUZB3/README.md) | Papel & Celulose |  | 3T26 |  | — | — |  |
+| KLBN11 | [Klabin](../empresas/KLBN11/README.md) | Papel & Celulose |  | 3T26 |  | — | — | apresentação 2025/3T26 pronta |
+| SBSP3 | [Sabesp](../empresas/SBSP3/README.md) | Saneamento |  | 3T26 |  | [2T26](../boletins/executivo/dados/SBSP3_2T26.yaml) | pronto (modelo) | 3T26 pendente |
+| CSMG3 | [Copasa](../empresas/CSMG3/README.md) | Saneamento |  | 3T26 |  | — | — |  |
+
+## Agenda
+
+| Data | Empresa | Evento | Responsável |
+|---|---|---|---|
+| | | | |

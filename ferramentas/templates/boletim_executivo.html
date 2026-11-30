@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>{{ b.ticker }} — {{ b.subtitulo }}</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  {% if b.rascunho %}<div class="rascunho">RASCUNHO — não divulgar</div>{% endif %}
+  <header class="topo">
+    <div>{% if b.logo_empresa %}<img src="{{ b.logo_empresa }}" alt="{{ b.empresa }}">{% endif %}</div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">{{ b.subtitulo }}</div>
+    </div>
+    <div class="logo-dir">{% if b.logo_sala %}<img src="{{ b.logo_sala }}" alt="Sala de Ações">{% endif %}</div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">{{ b.empresa }} ({{ b.ticker }})</div>
+      <div class="cot">Cotação de referência: R$ {{ b.cotacao.preco }} (fechamento de {{ b.cotacao.data }})</div>
+    </div>
+    <div class="dir">
+      <div class="emp">{{ b.setor }}</div>
+      <div class="data">{{ b.data_publicacao }}</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>{{ b.visao_geral.titulo }}</h2>
+      {% for p in b.texto.esquerda %}<p>{{ p | md }}</p>{% endfor %}
+      {% if b.dados_financeiros %}{% set t = b.dados_financeiros %}
+      <table>
+        <thead><tr><th>{{ t.titulo }}</th>{% for c in t.colunas %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+        <tbody>
+        {% for l in t.linhas %}<tr>{% for v in l %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}
+        </tbody>
+      </table>
+      {% if t.nota %}<div class="nota">{{ t.nota | md }}</div>{% endif %}
+      {% endif %}
+    </section>
+
+    <section class="col" id="col-dir">
+      {% for p in b.texto.direita %}<p>{{ p | md }}</p>{% endfor %}
+      {% if grafico_svg %}
+      <figure>
+        {{ grafico_svg }}
+        <figcaption>{{ b.grafico.titulo }}</figcaption>
+        {% if b.grafico.nota %}<div class="nota">{{ b.grafico.nota | md }}</div>{% endif %}
+      </figure>
+      {% endif %}
+      {% if b.dados_acao %}{% set t = b.dados_acao %}
+      <table>
+        <thead><tr><th>{{ t.titulo }}</th>{% for c in t.colunas %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+        <tbody>
+        {% for l in t.linhas %}<tr>{% for v in l %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}
+        </tbody>
+      </table>
+      {% if t.nota %}<div class="nota">{{ t.nota | md }}</div>{% endif %}
+      {% endif %}
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>{{ b.indicacao | md }}</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: {{ b.analistas | join(" e ") }}</div>
+    <div>Coordenador: {{ b.coordenador }}</div>
+  </footer>
+</div>
+</body>
+</html>

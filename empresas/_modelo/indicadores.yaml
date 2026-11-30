@@ -1,0 +1,26 @@
+# Dados para ferramentas/indicadores.py — copie para empresas/<TICKER>/indicadores.yaml
+# Tudo em R$ mil (como na DFP/ITR); ações em mil; preço em R$.
+# Fonte preferida: DFP (anual) e ITR (trimestral) na CVM (rad.cvm.gov.br) ou no site de RI.
+ticker: TICKER
+unidade: R$ mil (ações em mil; preço em R$)
+fonte: DFP 2025 (CVM); preço médio do ano (Monitor / B3)
+exercicios:
+  2025:
+    # Balanço Patrimonial
+    ativo_circulante:
+    estoques:
+    disponibilidades:        # caixa e equivalentes (+ aplicações de curto prazo, se for o critério do grupo)
+    realizavel_lp:           # ativo realizável a longo prazo
+    ativo_permanente:        # investimentos + imobilizado + intangível (+ direito de uso, se usar)
+    ativo_total:
+    passivo_circulante:
+    exigivel_lp:             # passivo não circulante
+    patrimonio_liquido:      # total (ou só o dos controladores — registre o critério)
+    # DRE
+    vendas_liquidas:         # receita líquida
+    lucro_liquido:
+    # Ações e mercado
+    acoes_on:                # ON + PN são somadas automaticamente
+    acoes_pn:
+    dividendos_jcp:          # declarados no exercício
+    preco:                   # preço de referência (médio do ano ou fechamento — registre o critério)

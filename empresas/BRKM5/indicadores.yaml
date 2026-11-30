@@ -1,0 +1,27 @@
+# Braskem — exemplo do Guia de Estudos de Índices de Mercado (materiais/estudos/).
+# Só traz os dados de mercado; complete o balanço (AC, PC, ELP, AT...) a partir da DFP.
+ticker: BRKM5
+unidade: R$ mil (ações em mil; preço em R$)
+fonte: Guia de Estudos — Índices de Mercado (Sala de Ações), DFPs 2023–2025
+exercicios:
+  2023:
+    patrimonio_liquido: 3279000
+    lucro_liquido: -4890000
+    vendas_liquidas: 70569000
+    acoes: 797207
+    dividendos_jcp: 12000
+    preco: 21.76          # preço médio do ano
+  2024:
+    patrimonio_liquido: -4278000
+    lucro_liquido: -12052000
+    vendas_liquidas: 77411000
+    acoes: 797207
+    dividendos_jcp: 0
+    preco: 11.82
+  2025:
+    patrimonio_liquido: -16502000
+    lucro_liquido: -10961000
+    vendas_liquidas: 70717000
+    acoes: 797207
+    dividendos_jcp: 0
+    preco: 7.94

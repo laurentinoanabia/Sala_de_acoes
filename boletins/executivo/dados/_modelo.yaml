@@ -1,0 +1,83 @@
+# Boletim Executivo — {{TICKER}} {{PERIODO}} ({{TIPO}})
+# Regras de redação: docs/boletim-executivo.md   |   Exemplo pronto: SBSP3_2T26.yaml
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/{{TICKER}}_{{PERIODO}}.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/{{TICKER}}_{{PERIODO}}.yaml --pdf
+
+tipo: {{TIPO}}
+empresa: {{EMPRESA}}
+ticker: {{TICKER}}
+setor: {{SETOR}}                      # ex.: "Utilidade Pública / Água e Saneamento"
+subtitulo: Boletim de Orientação Acadêmico — {{PERIODO}}
+cotacao: {preco: "TODO", data: TODO}  # preço do dia seguinte à divulgação, ex.: {preco: "24,36", data: 13/08/2026}
+data_publicacao: TODO                 # ex.: 26 de outubro de 2026
+# logo_empresa: ../../../materiais/logos/{{TICKER}}.png
+# logo_sala: ../../../materiais/logos/sala_de_acoes.png
+
+visao_geral:
+  titulo: Visão Geral — TODO          # trimestral: "o 3º trimestre de 2026"; anual: "2026 até o 3º trimestre"
+
+texto:
+  esquerda:
+    # 1) Contexto + receita e volume (o que mudou e por quê)
+    - >-
+      TODO
+    # 2) Custos, EBITDA e margem (comparar com o mesmo trimestre do ano anterior e com o anterior)
+    - >-
+      TODO
+    # 3) Abaixo do EBITDA: depreciação, resultado financeiro, lucro ajustado x reportado, reação da ação
+    - >-
+      TODO
+  direita:
+    # 4) Capex, dívida líquida, alavancagem (DL/EBITDA), caixa
+    - >-
+      TODO
+    # 5) Operação / metas regulatórias / tema específico do setor
+    - >-
+      TODO
+    # 6) Orientação: guidance formal (ou ausência dele), estimativas de analistas, eventos após o período, próximos marcos
+    - >-
+      **Orientação.** TODO
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [TODO, TODO]               # ex.: [2T26, 3T26]  ou  [1T26, 2T26, 3T26, 9M26*]
+  linhas:
+    - [Receita líquida, "TODO", "TODO"]
+    - [EBITDA ajustado, "TODO", "TODO"]
+    - [Margem EBITDA, "TODO", "TODO"]
+    - [Lucro líquido, "TODO", "TODO"]
+    - [Capex, "TODO", "TODO"]
+    - [Dívida líquida, "TODO", "TODO"]
+    - [Dívida líquida / EBITDA, "TODO", "TODO"]
+    - [Lucro por ação (R$), "TODO", "TODO"]
+  nota: >-
+    Fontes: TODO (ITR/DFP na CVM, release de resultados, teleconferência, relatórios de análise).
+    Divergências: TODO.
+
+grafico:                              # opcional: apague o bloco se não houver gráfico
+  titulo: TODO
+  categorias: [TODO, TODO, TODO]
+  barras: {nome: "TODO (R$ bi)", valores: [0, 0, 0], prefixo: "R$ ", sufixo: " bi", casas: 1}
+  linha: {nome: "TODO (x)", valores: [0, 0, 0], sufixo: "x", casas: 1}   # opcional
+  nota: >-
+    TODO (fonte de cada ponto)
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "TODO", "TODO*"]
+    - [P/L, "TODO", "TODO"]
+    - [P/VP, "TODO", "TODO"]
+    - [Dividend Yield, "TODO", "TODO"]
+    - [Lucro por ação R$, "TODO", "TODO"]
+  nota: >-
+    *Fechamento de TODO. P/L, P/VP e LPA calculados com TODO (lucro 12 meses, PL e nº de ações);
+    DY: TODO. Calcule com: python ferramentas/indicadores.py
+
+indicacao: >-
+  TODO (3 a 5 frases: o que o período mostrou, se a tese mudou, o que acompanhar).
+  Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [TODO]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

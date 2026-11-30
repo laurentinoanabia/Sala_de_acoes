@@ -1,0 +1,21 @@
+ticker,empresa,subsetor,segmento,preco_entrada_31dez25,cnpj,site_ri
+VALE3,Vale,Mineração & Siderurgia,Minerais metálicos,72.38,,https://vale.com/pt/investidores
+BRAP4,Bradespar,Mineração & Siderurgia,Holding (participação na Vale),20.08,,
+CMIN3,CSN Mineração,Mineração & Siderurgia,Minerais metálicos,5.30,,https://ri.csnmineracao.com.br
+CSNA3,CSN,Mineração & Siderurgia,Siderurgia,8.70,,https://ri.csn.com.br
+GGBR4,Gerdau,Mineração & Siderurgia,Siderurgia,20.51,,https://ri.gerdau.com
+GOAU4,Gerdau Metalúrgica,Mineração & Siderurgia,Siderurgia (holding da Gerdau),8.91,,https://ri.gerdau.com
+USIM5,Usiminas,Mineração & Siderurgia,Siderurgia,5.98,,https://ri.usiminas.com
+PETR3,Petrobras ON,Petróleo & Gás,Exploração e refino,32.30,,https://www.investidorpetrobras.com.br
+PETR4,Petrobras PN,Petróleo & Gás,Exploração e refino,30.71,,https://www.investidorpetrobras.com.br
+PRIO3,PRIO,Petróleo & Gás,Exploração e produção,41.76,,https://ri.prio3.com.br
+BRAV3,Brava Energia,Petróleo & Gás,Exploração e produção,16.67,,
+RECV3,PetroReconcavo,Petróleo & Gás,Exploração e produção (onshore),11.01,,https://ri.petroreconcavo.com.br
+UGPA3,Ultrapar,Distribuição de Combustíveis,Distribuição (Ipiranga) e logística,20.97,,https://ri.ultra.com.br
+VBBR3,Vibra,Distribuição de Combustíveis,Distribuição,25.76,,https://ri.vibraenergia.com.br
+CSAN3,Cosan,Holding,Holding (Rumo/Compass/Moove/Raízen),5.25,,https://ri.cosan.com.br
+BRKM5,Braskem,Química,Petroquímica,7.75,,https://www.braskem-ri.com.br
+SUZB3,Suzano,Papel & Celulose,Celulose e papel,51.87,,https://ri.suzano.com.br
+KLBN11,Klabin,Papel & Celulose,Papel e embalagens,19.09,,https://ri.klabin.com.br
+SBSP3,Sabesp,Saneamento,Água e saneamento,26.57,,https://ri.sabesp.com.br
+CSMG3,Copasa,Saneamento,Água e saneamento,43.47,,https://ri.copasa.com.br

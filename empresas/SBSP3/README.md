@@ -1,0 +1,44 @@
+# Sabesp (SBSP3)
+
+| Campo | Valor |
+|---|---|
+| Subsetor (Monitor) | Saneamento |
+| Segmento | Água e saneamento |
+| Entrada na carteira (31/12/2025) | R$ 26,57 |
+| Último fechamento registrado | R$ 30,35 (26/11/2026) · 14,23% no ano |
+| Relações com Investidores | [https://ri.sabesp.com.br](https://ri.sabesp.com.br) |
+| Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
+| Analista responsável | TODO |
+| Próximo resultado | TODO (data do release/ITR) |
+
+## Tese em uma frase
+TODO — o que precisa dar certo (ou errado) para a ação andar.
+
+## Modelo de negócio
+TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, CEO.
+
+## KPIs para acompanhar a cada trimestre (Saneamento)
+- [ ] Reajuste e revisão tarifária (agência reguladora: ARSESP/ARSAE-MG)
+- [ ] Volume faturado (m³) e tarifa média
+- [ ] Capex x metas de universalização (Marco do Saneamento, 2033)
+- [ ] Custos (energia, materiais de tratamento, pessoal) e margem EBITDA
+- [ ] Dívida líquida/EBITDA e política de proventos; privatização
+
+## Riscos
+- TODO
+
+## Notas já levantadas
+- Privatização concluída em 22/07/2024 (R$ 67/ação); Equatorial é acionista de referência (15%) e o Estado tem 18,3%. Concessão com a URAE-1 até 2060; desdobramento 1:5 aprovado na AGE de 28/04/2026.
+- Sem guidance numérico formal desde 12/11/2024; gestão trata ~R$ 20 bi de capex em 2026 como alvo.
+- 2T26: receita líquida ajustada R$ 6,01 bi (+6,7%), EBITDA ajustado R$ 3,50 bi (margem 58,3%), lucro ajustado R$ 1,15 bi (−41,2%); dívida líquida R$ 34,2 bi (~2,5x).
+- Pontos de atenção: margem, alavancagem, metodologia da ARSESP, incorporação da EMAE; interesse declarado na Copasa.
+- Boletins: [2T26](../../boletins/executivo/dados/SBSP3_2T26.yaml) · modelos em `materiais/modelos/`.
+
+## Boletins executivos
+| Período | Arquivo | Status |
+|---|---|---|
+| TODO | `boletins/executivo/dados/SBSP3_<período>.yaml` | rascunho / revisado / publicado |
+
+## Notícias relevantes
+- 02/11/2026 — Restrição de água potável após surto de virose muda rotina dos moradores de Itapeva (G1)
+- 26/11/2026 — Falta de água, contaminação e calamidade: a crise da Sabesp após a privatização (ICL Notícias)
