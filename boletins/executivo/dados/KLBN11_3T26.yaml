@@ -1,0 +1,119 @@
+# Boletim Executivo — KLBN11 3T26 (trimestral)
+# Fontes: release 3T26 da Klabin (via apresentação KLBN11 do Sala de Ações e imprensa que o cita),
+# relatórios XP e BTG, InfoMoney, BPMoney, Suno, Monitor 2026. Ver "Fontes" em empresas/KLBN11/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/KLBN11_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/KLBN11_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: KLABIN
+ticker: KLBN11
+setor: Materiais Básicos / Papel, Celulose e Embalagens
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "17,48", data: 28/10/2026}
+data_publicacao: 30 de novembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 28/10/2026, chega no fim do ciclo de expansão da Klabin (Puma II,
+      Figueira e Caetê), quando o plano passa a ser caixa e desalavancagem. A receita
+      líquida somou R$ 5,57 bilhões (+3% a/a e +8% sobre o 2T26), acima dos R$ 5,47 bilhões
+      esperados pelo consenso LSEG, puxada pelos preços em dólar da celulose de fibra curta (preço
+      líquido de US$ 623/t, +18%) e dos papéis, apesar do dólar médio menor (R$ 5,14, contra R$ 5,45).
+      O volume ficou estável em 1.064 mil t (+5% no trimestre). Por negócio: celulose R$ 1,51 bilhão
+      (+6%; 403 mil t), papéis R$ 1,89 bilhão (+4%; 379 mil t, com papel-cartão exportado +23%) e
+      embalagens R$ 2,01 bilhões (−1%; 283 mil t, −3%).
+    - >-
+      O ponto fraco foram os custos. O custo caixa total subiu para R$ 3.483/t (+9% no trimestre e
+      +12% a/a): a preparação para o El Niño (estoques de madeira e mitigação na colheita) somou
+      R$ 111/t e a pressão de conflitos geopolíticos sobre insumos e fretes, R$ 66/t, segundo o BTG.
+      Na celulose, o custo caixa foi de R$ 1.529/t, contra R$ 1.397/t no 2T26. O EBITDA ajustado caiu
+      12%, para R$ 1,86 bilhão, em linha com o consenso (R$ 1,85 bi), e a margem recuou de 39% para
+      33% (38% no 2T26, que teve R$ 64 milhões de venda de terras).
+    - >-
+      Abaixo do EBITDA, o resultado financeiro melhorou para –R$ 337 milhões (–R$ 670 milhões no
+      3T25), e o lucro líquido foi de R$ 393 milhões (–18%), acima dos R$ 329,5 milhões do consenso
+      IBES. No ano, a Klabin acumula R$ 283 milhões de lucro (–81%), pois o 1T26 teve prejuízo de R$ 497
+      milhões (câmbio, parada geral de Monte Alegre e ativo biológico). O mercado reagiu mal ao custo e
+      ao caixa: a unit caiu 6,37% em 28/10, para R$ 17,48.
+    - >-
+      Aos acionistas, a Klabin paga em 2026 quatro parcelas de R$ 278 milhões de dividendos
+      intercalares (R$ 1,2 bilhão em proventos nos últimos 12 meses) e recomprou 7,24 milhões de units
+      até setembro, 23% do programa de 31,25 milhões aprovado em junho.
+  direita:
+    - >-
+      O capex do trimestre foi de R$ 754 milhões e o de 9M26, de R$ 2,25 bilhões, 68% do guidance de
+      R$ 3,3 bilhões para 2026 (R$ 511 milhões na nova caldeira de Monte Alegre). O caixa recuou R$ 633
+      milhões, para R$ 9,5 bilhões, com dívida bruta de R$ 33,5 bilhões (prazo médio de 82 meses e custo
+      de 5,2% ao ano em dólar). A dívida líquida ficou estável em R$ 24,0 bilhões, mas a alavancagem
+      voltou a subir, de 3,2x para 3,3x o EBITDA em dólar, interrompendo a queda iniciada em 2025 (3,9x
+      no 4T24). O capital de giro consumiu R$ 180 milhões no trimestre (R$ 791 milhões no 1S26), com a
+      formação de estoques de madeira, e o fluxo de caixa livre foi de apenas R$ 73 milhões (XP).
+    - >-
+      **Orientação.** O custo caixa de 9M26 (R$ 3.345/t) está no topo, ou levemente acima, do guidance
+      de R$ 3,2–3,3 mil/t para 2026 (a XP vê parte da alta como conjuntural). Capex de
+      R$ 3,3 bilhões em 2026, R$ 2,8 bilhões em 2027 e R$ 2,5 bilhões em 2028, com caixa livre forte
+      esperado a partir de jan/2027; alavancagem-alvo de 2,5x a 3,5x. Após o
+      trimestre: em 06/11, nova SPE florestal com 37,3 mil ha e R$ 1,2 bilhão de investidor
+      institucional; em 16/11, PPE de até US$ 100 milhões com o BBVA; em 18/11, parada da caldeira de
+      Otacílio Costa após ocorrência, sem prazo de retomada. Próximos: início da caldeira de Monte Alegre
+      (previsto para o fim de 2026), efeito de Otacílio Costa e do El Niño no 4T26 e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [2T26, 3T26, 9M26]
+  linhas:
+    - [Receita líquida, "5,15", "5,57", "15,66"]
+    - [EBITDA ajustado, "1,96", "1,86", "5,49"]
+    - [Margem EBITDA ajustada, "38%", "33%", "35%"]
+    - [Resultado financeiro, "−0,52", "−0,34", "−1,43*"]
+    - [Lucro líquido, "0,39", "0,39", "0,28"]
+    - [Volume vendido (mil t), "1.018", "1.064", "3.100"]
+    - [Custo caixa total (R$/t), "—", "3.483", "3.345"]
+    - [Capex, "—", "0,75", "2,25"]
+    - [Dívida líquida, "~24,0", "24,0", "24,0"]
+    - [Dívida líquida / EBITDA (US$), "3,2x", "3,3x", "3,3x"]
+  nota: >-
+    Fontes: release do 3T26 da Klabin (apresentação KLBN11 do Sala de Ações) e do 2T26, conforme
+    divulgados pela imprensa (InfoMoney, Suno, BB-BI, Safra); custo por driver: BTG; fluxo de caixa: XP.
+    *Soma dos trimestres (1T26: –R$ 0,57 bi). Receita do 2T26: R$ 5,15 bi (BB-BI) ou R$ 5,2 bi (imprensa).
+    O 1T26 teve receita de R$ 4,9 bi, EBITDA de R$ 1,67 bi (34%) e prejuízo de R$ 0,50 bi.
+
+grafico:
+  titulo: EBITDA ajustado e lucro líquido por trimestre
+  categorias: [4T25, 1T26, 2T26, 3T26]
+  barras: {nome: "EBITDA ajustado (R$ bi)", valores: [1.83, 1.67, 1.96, 1.86], prefixo: "", sufixo: "", casas: 2}
+  linha: {nome: "Lucro líquido (R$ bi)", valores: [0.17, -0.50, 0.39, 0.39], sufixo: "", casas: 2}
+  nota: >-
+    Releases do 4T25 ao 3T26, conforme divulgados pela imprensa. O EBITDA oscila pouco (R$ 1,7–2,0 bi);
+    o lucro varia com câmbio, resultado financeiro e ativo biológico.
+
+dados_acao:
+  titulo: Dados da Ação (unit)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "19,09", "17,48*"]
+    - [P/L, "14,1", "48,2"]
+    - [P/VP, "1,65", "2,12"]
+    - [Dividend Yield, "9,2%", "5,5%"]
+    - [Lucro por unit R$, "1,35", "0,36"]
+  nota: >-
+    *Fechamento de 28/10/2026 (R$ 16,95 em 26/11). Estimativa própria, com ~6,2 bi de ações (1 unit = 5
+    ações) implícitas na planilha KLBN3 do Sala de Ações: lucro de R$ 1,678 bi em 2025 e de R$ 0,45 bi em
+    12 meses (4T25 + 9M26); DY com R$ 2,2 bi de dividendos em 2025 e R$ 1,2 bi em 12 meses. P/VP 2025:
+    planilha KLBN3; atual: Investidor10 (nov/26), já que o PL de set/26 não foi conferido.
+
+indicacao: >-
+  O 3T26 mostrou receita melhor, puxada por preço, mas custos em alta (El Niño, fretes e insumos) e
+  real mais forte tiraram 6 p.p. de margem, e a desalavancagem parou em 3,3x com caixa livre quase
+  nulo. A tese de fim do ciclo de investimentos, com capex em queda e caixa a partir de 2027, não se
+  alterou, mas ficou mais dependente do custo voltar ao guidance, do impacto da parada em Otacílio
+  Costa e do uso dos R$ 1,2 bilhão da nova SPE. A Klabin segue como ativo para acompanhamento, com
+  atenção ao custo caixa, à alavancagem e ao lucro, que sustenta um P/L elevado. Exercício
+  acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

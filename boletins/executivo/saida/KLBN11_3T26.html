@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>KLBN11 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">KLABIN (KLBN11)</div>
+      <div class="cot">Cotação de referência: R$ 17,48 (fechamento de 28/10/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Papel, Celulose e Embalagens</div>
+      <div class="data">30 de novembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 28/10/2026, chega no fim do ciclo de expansão da Klabin (Puma II, Figueira e Caetê), quando o plano passa a ser caixa e desalavancagem. A receita líquida somou R$ 5,57 bilhões (+3% a/a e +8% sobre o 2T26), acima dos R$ 5,47 bilhões esperados pelo consenso LSEG, puxada pelos preços em dólar da celulose de fibra curta (preço líquido de US$ 623/t, +18%) e dos papéis, apesar do dólar médio menor (R$ 5,14, contra R$ 5,45). O volume ficou estável em 1.064 mil t (+5% no trimestre). Por negócio: celulose R$ 1,51 bilhão (+6%; 403 mil t), papéis R$ 1,89 bilhão (+4%; 379 mil t, com papel-cartão exportado +23%) e embalagens R$ 2,01 bilhões (−1%; 283 mil t, −3%).</p><p>O ponto fraco foram os custos. O custo caixa total subiu para R$ 3.483/t (+9% no trimestre e +12% a/a): a preparação para o El Niño (estoques de madeira e mitigação na colheita) somou R$ 111/t e a pressão de conflitos geopolíticos sobre insumos e fretes, R$ 66/t, segundo o BTG. Na celulose, o custo caixa foi de R$ 1.529/t, contra R$ 1.397/t no 2T26. O EBITDA ajustado caiu 12%, para R$ 1,86 bilhão, em linha com o consenso (R$ 1,85 bi), e a margem recuou de 39% para 33% (38% no 2T26, que teve R$ 64 milhões de venda de terras).</p><p>Abaixo do EBITDA, o resultado financeiro melhorou para –R$ 337 milhões (–R$ 670 milhões no 3T25), e o lucro líquido foi de R$ 393 milhões (–18%), acima dos R$ 329,5 milhões do consenso IBES. No ano, a Klabin acumula R$ 283 milhões de lucro (–81%), pois o 1T26 teve prejuízo de R$ 497 milhões (câmbio, parada geral de Monte Alegre e ativo biológico). O mercado reagiu mal ao custo e ao caixa: a unit caiu 6,37% em 28/10, para R$ 17,48.</p><p>Aos acionistas, a Klabin paga em 2026 quatro parcelas de R$ 278 milhões de dividendos intercalares (R$ 1,2 bilhão em proventos nos últimos 12 meses) e recomprou 7,24 milhões de units até setembro, 23% do programa de 31,25 milhões aprovado em junho.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>2T26</th><th>3T26</th><th>9M26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>5,15</td><td>5,57</td><td>15,66</td></tr><tr><td>EBITDA ajustado</td><td>1,96</td><td>1,86</td><td>5,49</td></tr><tr><td>Margem EBITDA ajustada</td><td>38%</td><td>33%</td><td>35%</td></tr><tr><td>Resultado financeiro</td><td>−0,52</td><td>−0,34</td><td>−1,43*</td></tr><tr><td>Lucro líquido</td><td>0,39</td><td>0,39</td><td>0,28</td></tr><tr><td>Volume vendido (mil t)</td><td>1.018</td><td>1.064</td><td>3.100</td></tr><tr><td>Custo caixa total (R$/t)</td><td>—</td><td>3.483</td><td>3.345</td></tr><tr><td>Capex</td><td>—</td><td>0,75</td><td>2,25</td></tr><tr><td>Dívida líquida</td><td>~24,0</td><td>24,0</td><td>24,0</td></tr><tr><td>Dívida líquida / EBITDA (US$)</td><td>3,2x</td><td>3,3x</td><td>3,3x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 da Klabin (apresentação KLBN11 do Sala de Ações) e do 2T26, conforme divulgados pela imprensa (InfoMoney, Suno, BB-BI, Safra); custo por driver: BTG; fluxo de caixa: XP. *Soma dos trimestres (1T26: –R$ 0,57 bi). Receita do 2T26: R$ 5,15 bi (BB-BI) ou R$ 5,2 bi (imprensa). O 1T26 teve receita de R$ 4,9 bi, EBITDA de R$ 1,67 bi (34%) e prejuízo de R$ 0,50 bi.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex do trimestre foi de R$ 754 milhões e o de 9M26, de R$ 2,25 bilhões, 68% do guidance de R$ 3,3 bilhões para 2026 (R$ 511 milhões na nova caldeira de Monte Alegre). O caixa recuou R$ 633 milhões, para R$ 9,5 bilhões, com dívida bruta de R$ 33,5 bilhões (prazo médio de 82 meses e custo de 5,2% ao ano em dólar). A dívida líquida ficou estável em R$ 24,0 bilhões, mas a alavancagem voltou a subir, de 3,2x para 3,3x o EBITDA em dólar, interrompendo a queda iniciada em 2025 (3,9x no 4T24). O capital de giro consumiu R$ 180 milhões no trimestre (R$ 791 milhões no 1S26), com a formação de estoques de madeira, e o fluxo de caixa livre foi de apenas R$ 73 milhões (XP).</p><p><strong>Orientação.</strong> O custo caixa de 9M26 (R$ 3.345/t) está no topo, ou levemente acima, do guidance de R$ 3,2–3,3 mil/t para 2026 (a XP vê parte da alta como conjuntural). Capex de R$ 3,3 bilhões em 2026, R$ 2,8 bilhões em 2027 e R$ 2,5 bilhões em 2028, com caixa livre forte esperado a partir de jan/2027; alavancagem-alvo de 2,5x a 3,5x. Após o trimestre: em 06/11, nova SPE florestal com 37,3 mil ha e R$ 1,2 bilhão de investidor institucional; em 16/11, PPE de até US$ 100 milhões com o BBVA; em 18/11, parada da caldeira de Otacílio Costa após ocorrência, sem prazo de retomada. Próximos: início da caldeira de Monte Alegre (previsto para o fim de 2026), efeito de Otacílio Costa e do El Niño no 4T26 e DFP de 2026.</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">0,0</text><line x1="34" x2="326" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">0,6</text><line x1="34" x2="326" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">1,1</text><line x1="34" x2="326" y1="34.8" y2="34.8" stroke="#e3e8ef"/><text x="31" y="36.8" text-anchor="end" fill="#444">1,7</text><line x1="34" x2="326" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">2,3</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">EBITDA ajustado (R$ bi)</text><rect x="50.4" y="28.6" width="40.2" height="80.4" fill="#8fb0dd"/><text x="70.5" y="105.0" text-anchor="middle" fill="#fff">1,83</text><text x="70.5" y="120" text-anchor="middle" fill="#222">4T25</text><rect x="123.4" y="35.7" width="40.2" height="73.3" fill="#8fb0dd"/><text x="143.5" y="105.0" text-anchor="middle" fill="#fff">1,67</text><text x="143.5" y="120" text-anchor="middle" fill="#222">1T26</text><rect x="196.4" y="22.9" width="40.2" height="86.1" fill="#8fb0dd"/><text x="216.5" y="105.0" text-anchor="middle" fill="#fff">1,96</text><text x="216.5" y="120" text-anchor="middle" fill="#222">2T26</text><rect x="269.4" y="27.3" width="40.2" height="81.7" fill="#1f4e9c"/><text x="289.5" y="105.0" text-anchor="middle" fill="#fff">1,86</text><text x="289.5" y="120" text-anchor="middle" fill="#222">3T26</text><text x="329" y="111.0" fill="#444">-1,0</text><text x="329" y="86.2" fill="#444">-0,5</text><text x="329" y="61.5" fill="#444">-0,1</text><text x="329" y="36.8" fill="#444">0,4</text><text x="329" y="12.0" fill="#444">0,9</text><text transform="translate(354,59.5) rotate(90)" text-anchor="middle" fill="#333">Lucro líquido (R$ bi)</text><polyline fill="none" stroke="#1a1a1a" stroke-width="1.6" points="70.5,48.1 143.5,82.0 216.5,37.0 289.5,37.0"/><circle cx="70.5" cy="48.1" r="2.6" fill="#1a1a1a"/><text x="70.5" y="43.1" text-anchor="middle" font-weight="bold" fill="#1a1a1a">0,17</text><circle cx="143.5" cy="82.0" r="2.6" fill="#1a1a1a"/><text x="143.5" y="77.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">-0,50</text><circle cx="216.5" cy="37.0" r="2.6" fill="#1a1a1a"/><text x="216.5" y="32.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">0,39</text><circle cx="289.5" cy="37.0" r="2.6" fill="#1a1a1a"/><text x="289.5" y="32.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">0,39</text><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#888"/></svg>
+        <figcaption>EBITDA ajustado e lucro líquido por trimestre</figcaption>
+        <div class="nota">Releases do 4T25 ao 3T26, conforme divulgados pela imprensa. O EBITDA oscila pouco (R$ 1,7–2,0 bi); o lucro varia com câmbio, resultado financeiro e ativo biológico.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação (unit)</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>19,09</td><td>17,48*</td></tr><tr><td>P/L</td><td>14,1</td><td>48,2</td></tr><tr><td>P/VP</td><td>1,65</td><td>2,12</td></tr><tr><td>Dividend Yield</td><td>9,2%</td><td>5,5%</td></tr><tr><td>Lucro por unit R$</td><td>1,35</td><td>0,36</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 28/10/2026 (R$ 16,95 em 26/11). Estimativa própria, com ~6,2 bi de ações (1 unit = 5 ações) implícitas na planilha KLBN3 do Sala de Ações: lucro de R$ 1,678 bi em 2025 e de R$ 0,45 bi em 12 meses (4T25 + 9M26); DY com R$ 2,2 bi de dividendos em 2025 e R$ 1,2 bi em 12 meses. P/VP 2025: planilha KLBN3; atual: Investidor10 (nov/26), já que o PL de set/26 não foi conferido.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou receita melhor, puxada por preço, mas custos em alta (El Niño, fretes e insumos) e real mais forte tiraram 6 p.p. de margem, e a desalavancagem parou em 3,3x com caixa livre quase nulo. A tese de fim do ciclo de investimentos, com capex em queda e caixa a partir de 2027, não se alterou, mas ficou mais dependente do custo voltar ao guidance, do impacto da parada em Otacílio Costa e do uso dos R$ 1,2 bilhão da nova SPE. A Klabin segue como ativo para acompanhamento, com atenção ao custo caixa, à alavancagem e ao lucro, que sustenta um P/L elevado. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>
