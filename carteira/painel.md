@@ -20,7 +20,7 @@ Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · 
 | VBBR3 | [Vibra](../empresas/VBBR3/README.md) | Distribuição de Combustíveis |  | 3T26 |  | — | — |  |
 | CSAN3 | [Cosan](../empresas/CSAN3/README.md) | Holding |  | 3T26 |  | — | — |  |
 | BRKM5 | [Braskem](../empresas/BRKM5/README.md) | Química |  | 3T26 |  | — | — | reestruturação com credores (S48) |
-| SUZB3 | [Suzano](../empresas/SUZB3/README.md) | Papel & Celulose |  | 3T26 |  | — | — |  |
+| SUZB3 | [Suzano](../empresas/SUZB3/README.md) | Papel & Celulose | Ana Beatriz Laurentino (provisório) | 3T26 (05/11) |  | [3T26](../boletins/executivo/dados/SUZB3_3T26.yaml) | revisão | Arbex consolidada desde 01/07; alavancagem 3,7x; conferir no release: receita 2T26, capex, lucro ajustado |
 | KLBN11 | [Klabin](../empresas/KLBN11/README.md) | Papel & Celulose | Ana Beatriz Laurentino | 3T26 (28/10) |  | [3T26](../boletins/executivo/dados/KLBN11_3T26.yaml) | revisão | PDF regenerado em 01/12; conferir no release: nº de ações, PL, EBITDA e lucro reportado x ajustado |
 | SBSP3 | [Sabesp](../empresas/SBSP3/README.md) | Saneamento |  | 3T26 |  | [2T26](../boletins/executivo/dados/SBSP3_2T26.yaml) | pronto (modelo) | 3T26 pendente |
 | CSMG3 | [Copasa](../empresas/CSMG3/README.md) | Saneamento |  | 3T26 |  | — | — |  |
