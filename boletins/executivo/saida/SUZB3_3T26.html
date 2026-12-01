@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>SUZB3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">SUZANO (SUZB3)</div>
+      <div class="cot">Cotação de referência: R$ 53,40 (fechamento de 06/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Papel e Celulose</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 05/11/2026 após o pregão, é o primeiro trimestre com a Arbex, a joint venture global de papéis para consumo (tissue) com a Kimberly-Clark, da qual a Suzano tem 51% e consolida 100% desde 01/07/2026 (desembolso de US$ 1,3 bilhão e US$ 900 milhões de dívida líquida trazida). A receita líquida foi recorde, de R$ 16,52 bilhões (+36% a/a), um pouco abaixo dos R$ 16,8 bilhões esperados pelos analistas. A celulose vendeu 3,19 milhões de t (+8% no trimestre e −1% a/a), com receita de R$ 9,6 bilhões (+4% a/a) e preço líquido de exportação de US$ 591/t (+13% a/a e −2% no trimestre). Papel e embalagens venderam 374 mil t (estável), e o novo segmento de bens de consumo, 299 mil t (64 mil t no 3T25).</p><p>O EBITDA ajustado subiu 9% a/a, para R$ 5,67 bilhões (R$ 4,70 bilhões no 2T26), cerca de 2% a 3% abaixo do consenso, mas a margem caiu de 43% para 34%, pela entrada da Arbex, de margem menor, e por papel fraco (EBITDA de R$ 277 milhões, −48% a/a, com problemas em Pine Bluff). A celulose gerou R$ 4,8 bilhões (+12% no trimestre). O custo caixa sem paradas foi de R$ 825/t, contra R$ 843/t no 2T26 e R$ 801/t no 3T25, acima do guidance de R$ 800/t. A Arbex somou R$ 694 milhões de EBITDA ajustado; a Genial atribui a diferença para o consenso à eliminação temporária de R$ 210 milhões de celulose vendida à Arbex e ainda não revendida.</p><p>O resultado financeiro foi positivo em R$ 1,1 bilhão (+9% a/a), com ganho de R$ 2,5 bilhões em derivativos, quase todo marcação a mercado. Assim, o lucro líquido reportado foi de R$ 2,08 bilhões (+6% a/a e +15% sobre o 2T26), cerca do dobro do consenso segundo a Genial; as fontes usadas não trazem lucro ajustado. A ação fechou o pregão de 06/11 a R$ 53,40 (+2,1% sobre os R$ 52,29 de 05/11), 0,7 p.p. acima do Ibovespa.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>12,15</td><td>—</td><td>16,52</td></tr><tr><td>EBITDA ajustado</td><td>5,20</td><td>4,70</td><td>5,67</td></tr><tr><td>Margem EBITDA ajustada</td><td>43%</td><td>—</td><td>34%</td></tr><tr><td>Resultado financeiro</td><td>1,05</td><td>—</td><td>1,1</td></tr><tr><td>Lucro líquido reportado</td><td>1,96</td><td>1,81</td><td>2,08</td></tr><tr><td>Vendas de celulose (mi t)</td><td>3,2</td><td>3,0</td><td>3,19</td></tr><tr><td>Custo caixa celulose s/ paradas (R$/t)</td><td>801</td><td>843</td><td>825</td></tr><tr><td>Capex (sem Arbex)</td><td>—</td><td>—</td><td>2,9*</td></tr><tr><td>Dívida líquida</td><td>—</td><td>66,1</td><td>76,3</td></tr><tr><td>Dívida líquida / EBITDA (US$)</td><td>3,3x</td><td>3,3x</td><td>3,7x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 4T25 (3T25); fato relevante do 3T26 via Atlas Público e BPMoney; BB Investimentos (resultado financeiro, dívida, capex); Genial, XP e Safra. *Capex total de R$ 7,3 bi com a Arbex (BB); a XP cita R$ 2,9 bi com ~R$ 0,2 bi da Arbex. Divergências: preço da celulose US$ 591/t (BPMoney) x US$ 588/t (Genial, Safra); alavancagem do 2T26 de 3,3x (XP) ou 3,4x (BB); FCL de R$ 2,6 bi (release) x ~R$ 1,7 bi (XP, ajustado pela Arbex). Receita e margem do 2T26 não conferidas. Lucro ajustado não informado nas fontes usadas.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex do trimestre foi de R$ 7,3 bilhões, dos quais R$ 4,6 bilhões na Arbex; sem ela, R$ 2,9 bilhões (−20% a/a). A geração de caixa operacional (EBITDA menos capex de manutenção) foi de R$ 3,84 bilhões (+12% a/a), e o fluxo de caixa livre ajustado, de R$ 2,6 bilhões (R$ 3,3 bilhões no 2T26). Com a aquisição, a dívida líquida subiu 15% no trimestre, para R$ 76,3 bilhões (US$ 14,7 bilhões, contra US$ 12,8 bilhões), com dívida bruta de R$ 97,8 bilhões e caixa de R$ 21,6 bilhões. A alavancagem em dólar foi a 3,7x o EBITDA, de 3,3x no 2T26; com 12 meses de EBITDA pro forma da Arbex (US$ 531 milhões), seria de 3,4x.</p><p><strong>Orientação.</strong> A Suzano elevou o guidance de custo caixa de celulose sem paradas de 2026 de R$ 800/t para cerca de R$ 825/t, com dólar médio de R$ 5,20 (antes R$ 5,07) e Brent de US$ 94 (antes US$ 84). Para o fim de 2026, prevê dívida líquida abaixo de US$ 14 bilhões (dólar de R$ 5,40) e mantém as metas de US$ 11 bilhões e alavancagem abaixo de 2,5x em 2027–2028, sem a Arbex. Para 2027, indica custo caixa de R$ 787/t com paradas (Brent de US$ 70). A gestão espera um 4T26 mais forte, com preço da celulose (alta de US$ 50/t na Europa, para US$ 1.410/t, em novembro), sazonalidade e câmbio. O plano de eficiência da Arbex começa no 4T26. Após o trimestre, a ação subiu com o dólar (R$ 56,14 em 24/11) e devolveu parte com a queda da moeda (R$ 54,87 em 26/11). Próximos: integração da Arbex, preço da celulose e DFP de 2026.</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">0,0</text><line x1="34" x2="326" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">1,6</text><line x1="34" x2="326" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">3,3</text><line x1="34" x2="326" y1="34.8" y2="34.8" stroke="#e3e8ef"/><text x="31" y="36.8" text-anchor="end" fill="#444">4,9</text><line x1="34" x2="326" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">6,5</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">EBITDA ajustado (R$ bi)</text><rect x="47.1" y="30.0" width="32.1" height="79.0" fill="#8fb0dd"/><text x="63.2" y="105.0" text-anchor="middle" fill="#fff">5,2</text><text x="63.2" y="120" text-anchor="middle" fill="#222">3T25</text><rect x="105.5" y="24.3" width="32.1" height="84.7" fill="#8fb0dd"/><text x="121.6" y="105.0" text-anchor="middle" fill="#fff">5,6</text><text x="121.6" y="120" text-anchor="middle" fill="#222">4T25</text><rect x="163.9" y="39.2" width="32.1" height="69.8" fill="#8fb0dd"/><text x="180.0" y="105.0" text-anchor="middle" fill="#fff">4,6</text><text x="180.0" y="120" text-anchor="middle" fill="#222">1T26</text><rect x="222.3" y="37.6" width="32.1" height="71.4" fill="#8fb0dd"/><text x="238.4" y="105.0" text-anchor="middle" fill="#fff">4,7</text><text x="238.4" y="120" text-anchor="middle" fill="#222">2T26</text><rect x="280.7" y="22.9" width="32.1" height="86.1" fill="#1f4e9c"/><text x="296.8" y="105.0" text-anchor="middle" fill="#fff">5,7</text><text x="296.8" y="120" text-anchor="middle" fill="#222">3T26</text><text x="329" y="111.0" fill="#444">-2,4</text><text x="329" y="86.2" fill="#444">-0,1</text><text x="329" y="61.5" fill="#444">2,2</text><text x="329" y="36.7" fill="#444">4,5</text><text x="329" y="12.0" fill="#444">6,8</text><text transform="translate(354,59.5) rotate(90)" text-anchor="middle" fill="#333">Lucro líquido (R$ bi)</text><polyline fill="none" stroke="#1a1a1a" stroke-width="1.6" points="63.2,62.2 121.6,82.0 180.0,37.0 238.4,63.8 296.8,60.9"/><circle cx="63.2" cy="62.2" r="2.6" fill="#1a1a1a"/><text x="63.2" y="57.2" text-anchor="middle" font-weight="bold" fill="#1a1a1a">2,0</text><circle cx="121.6" cy="82.0" r="2.6" fill="#1a1a1a"/><text x="121.6" y="77.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">0,1</text><circle cx="180.0" cy="37.0" r="2.6" fill="#1a1a1a"/><text x="180.0" y="32.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">4,3</text><circle cx="238.4" cy="63.8" r="2.6" fill="#1a1a1a"/><text x="238.4" y="58.8" text-anchor="middle" font-weight="bold" fill="#1a1a1a">1,8</text><circle cx="296.8" cy="60.9" r="2.6" fill="#1a1a1a"/><text x="296.8" y="55.9" text-anchor="middle" font-weight="bold" fill="#1a1a1a">2,1</text><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#888"/></svg>
+        <figcaption>EBITDA ajustado e lucro líquido por trimestre</figcaption>
+        <div class="nota">3T25 e 4T25: release do 4T25. 1T26: Visno Invest e Finance News (EBITDA de R$ 4,6 bi e lucro de R$ 4,3 bi). 2T26 e 3T26: Atlas Público e Melhor Investimento. O lucro oscila com câmbio e derivativos.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>51,87</td><td>53,40*</td></tr><tr><td>P/L</td><td>4,7</td><td>7,9</td></tr><tr><td>P/VP</td><td>—</td><td>1,27</td></tr><tr><td>Dividend Yield</td><td>2,2%</td><td>2,1%</td></tr><tr><td>Lucro por ação R$</td><td>10,93</td><td>6,76</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 06/11/2026 (Genial; R$ 54,87 em 26/11, Monitor). Estimativa própria com 1,23 bi de ações (stockanalysis.com): lucro de R$ 13,44 bi em 2025 (release) e de R$ 8,32 bi em 12 meses (4T25 + 9M26). VPA de R$ 41,92 e dividendos de R$ 1,12/ação em 12 meses: stockanalysis.com (27/11). DY 2025 com R$ 1,38 bi declarados. 2025: preço do Monitor (R$ 51,45 no estudo de balanços); PL de dez/25 não conferido.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 trouxe receita recorde e EBITDA maior com a entrada da Arbex, mas margem menor, custo da celulose acima do guidance e lucro sustentado por derivativos, não pela operação. A aquisição levou a alavancagem a 3,7x, e a tese passa a depender da integração da Arbex e da volta à desalavancagem prometida para 2027–2028. A Suzano segue como ativo para acompanhamento, com atenção ao custo caixa, ao preço da celulose, ao câmbio e à dívida. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

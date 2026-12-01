@@ -1,0 +1,116 @@
+# Boletim Executivo — USIM5 3T26 (trimestral)
+# Fontes: XP, BPMoney, Melhor Investimento, Investir e Coçar, Click Petróleo e Gás (citando o release
+# de 30/10/2026), stockanalysis.com, Monitor 2026. Ver empresas/USIM5/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/USIM5_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/USIM5_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: USIMINAS
+ticker: USIM5
+setor: Materiais Básicos / Siderurgia
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "5,15", data: 30/10/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 30/10/2026 antes do pregão, mostrou a Usiminas pressionada por aço
+      importado e custos. A receita líquida foi de R$ 6,20 bilhões, alta de 1% sobre o 2T26 e queda
+      de 6% a/a. As vendas de aço subiram 5% no trimestre, para 1,03 milhão de t (1,10 milhão no
+      3T25), com o setor automotivo chegando a 38,2% das vendas internas (33,1% um ano antes), mas o
+      preço médio ficou estável (−0,3%). Na mineração, as vendas caíram 18%, para 2,01 milhões de t,
+      com preço realizado 7% menor, frete mais alto e uma planta parada temporariamente. As
+      importações de aço no Brasil subiram 34,6% a/a em setembro (Aço Brasil).
+    - >-
+      O custo do produto vendido por tonelada de aço subiu 2,4% no trimestre, para R$ 4.849/t
+      (+3,3% segundo BPMoney e Melhor Investimento), com placas, coque, câmbio, energia e frete. O
+      EBITDA ajustado caiu 27% no trimestre, para R$ 558 milhões (R$ 761 milhões no 2T26), abaixo dos
+      R$ 659 milhões do consenso, mas ficou 29% acima do 3T25 (R$ 434 milhões). A margem foi de 9%
+      (12% no 2T26 e 7% no 3T25). A siderurgia gerou R$ 538 milhões (margem de 9,6%, −3,2 p.p.; o
+      2T26 teve cerca de R$ 70 milhões não recorrentes), e a mineração, só R$ 19 milhões (R$ 71
+      milhões no 2T26).
+    - >-
+      O resultado financeiro foi negativo em R$ 22 milhões (−51% a/a). O lucro líquido reportado foi
+      de R$ 243 milhões, 43% menor que no 2T26 (R$ 428 milhões) e abaixo dos R$ 300 milhões do consenso
+      IBES. Contra o 3T25 houve reversão: naquele trimestre, o prejuízo foi de R$ 3,50 bilhões, com
+      impairment de R$ 2,2 bilhões e R$ 1,4 bilhão de imposto, quase todo diferido. Não há lucro
+      ajustado nas fontes usadas. A ação chegou a cair 8,6% em 30/10 (R$ 5,00) e fechou o pregão a
+      R$ 5,15 (−5,8%, Monitor).
+  direita:
+    - >-
+      A Usiminas segue com caixa líquido, de R$ 471 milhões no fim de setembro (R$ 499 milhões em
+      junho): sem alavancagem, o risco está na margem, não na dívida. O fluxo de caixa operacional foi
+      de R$ 250 milhões no trimestre. As fontes usadas não trazem capex, dívida bruta nem fluxo de
+      caixa livre do trimestre. Não houve dividendos nem JCP no trimestre.
+    - >-
+      Comércio exterior: a empresa citou importações do Vietnã, da Coreia do Sul e do Egito e o uso
+      de peças importadas em carros montados no Brasil, que reduz a demanda local por aço, e defendeu
+      a manutenção das medidas de defesa comercial. No acumulado de janeiro a setembro, as importações
+      caíram 15,4%, para 4,3 milhões de t, mas voltaram a subir no fim do trimestre.
+    - >-
+      **Orientação.** A Usiminas não divulga guidance numérico. Para o 4T26, espera resultado
+      operacional um pouco menor na siderurgia: exportações maiores para compensar a sazonalidade
+      interna, com mix pior e receita por tonelada menor, e custos de matéria-prima e energia ainda
+      altos; na mineração, volumes menores. A XP viu um trimestre fraco e é cautelosa para 2027 com os
+      juros altos. Casas: Bradesco BBI, Itaú BBA e Morgan Stanley neutros (R$ 8,00 a R$ 8,80);
+      JPMorgan com visão positiva (R$ 10,50). Próximos: preço do aço, importações, decisões
+      antidumping e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "6,60", "6,13", "6,20"]
+    - [EBITDA ajustado, "0,43", "0,76", "0,56"]
+    - [Margem EBITDA ajustada, "7%", "12%", "9%"]
+    - [EBITDA siderurgia, "—", "~0,69", "0,54"]
+    - [EBITDA mineração, "—", "0,07", "0,02"]
+    - [Lucro (prejuízo) líquido, "−3,50", "0,43", "0,24"]
+    - [Vendas de aço (mil t), "1.100", "989", "1.030"]
+    - [Vendas de minério (mi t), "2,50", "2,47", "2,01"]
+    - [CPV aço (R$/t), "—", "~4.735", "4.849"]
+    - [Caixa líquido, "—", "0,50", "0,47"]
+  nota: >-
+    Fontes: release do 3T26 (30/10/2026) conforme Investir e Coçar, Melhor Investimento, BPMoney,
+    Click Petróleo e Gás e XP; o release não foi lido. "~": cálculo próprio pelas variações
+    informadas. Divergências: CPV/t +2,4% (XP, Click) x +3,3% (BPMoney, Melhor); preço realizado do
+    minério −7,0% (XP) x −7,3% (BPMoney, Melhor).
+
+grafico:
+  titulo: EBITDA ajustado e margem
+  categorias: [3T25, 2T26, 3T26]
+  barras: {nome: "EBITDA ajustado (R$ bi)", valores: [0.43, 0.76, 0.56], prefixo: "", sufixo: "", casas: 2}
+  linha: {nome: "Margem EBITDA (%)", valores: [7, 12, 9], sufixo: "%", casas: 0}
+  nota: >-
+    Release do 3T26 via Investir e Coçar (os três pontos). O 3T25 tinha base fraca; a melhora a/a
+    some quando se compara com o 2T26.
+
+dados_acao:
+  titulo: Dados da Ação (PNA)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "5,98", "5,15*"]
+    - [P/L, "—", "4,4"]
+    - [P/VP, "—", "0,31"]
+    - [Dividend Yield, "—", "0,0%"]
+    - [Lucro por ação R$, "—", "1,16"]
+  nota: >-
+    *Fechamento de 30/10/2026 (Monitor, último pregão de outubro); a Click Petróleo e Gás cita R$ 5,00
+    (−8,59%), provavelmente intradiário. Estimativa própria com 1,23 bi de ações: lucro de 12 meses de
+    ~R$ 1,43 bi (prejuízo de R$ 2,32 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26).
+    P/VP com VPA de R$ 16,86 (stockanalysis.com, 11/09/2026). Sem proventos em 12 meses.
+    2025: preço do Monitor.
+
+indicacao: >-
+  O 3T26 mostrou a Usiminas sem dívida, mas com margem apertada por aço importado, placas e coque
+  caros e minério mais barato, e a empresa espera um 4T26 um pouco pior. A tese depende de defesa
+  comercial efetiva e de custo menor de matérias-primas, não de balanço. A Usiminas segue como
+  ativo para acompanhamento, com atenção às importações, ao CPV por tonelada e à mineração.
+  Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

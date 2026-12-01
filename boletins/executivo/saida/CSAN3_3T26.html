@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CSAN3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">COSAN (CSAN3)</div>
+      <div class="cot">Cotação de referência: R$ 3,84 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Holding (Energia e Logística)</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>A Cosan é uma holding com participações em Rumo (ferrovias), Compass (gás), Moove (lubrificantes), Radar (terras agrícolas) e Raízen (açúcar, etanol e combustíveis). O 3T26, divulgado na noite de 13/11/2026, veio com a troca de comando: Marcelo Martins deixa a presidência em 04/01/2027, após cerca de 20 anos, e segue nos conselhos; Guilherme Penin assume como CEO interino. Nas investidas, a Rumo lucrou R$ 439 milhões (+6%), com EBITDA ajustado de R$ 2,22 bilhões (−4%) e volume de 23,9 bilhões de TKU (+2%); a Compass lucrou R$ 591 milhões (+37%), com EBITDA de R$ 1,64 bilhão (+22%); a Moove teve EBITDA de R$ 435 milhões (+21%) e a Radar, de R$ 117 milhões (+11%).</p><p>O EBITDA ajustado consolidado foi de R$ 4,36 bilhões (R$ 4,41 bilhões no critério &quot;sob gestão&quot; do Safra, 6% acima da estimativa da casa), e o EBITDA sem ajustes, de R$ 4,20 bilhões (+55% a/a). A Raízen, em reestruturação, não teve equivalência patrimonial reconhecida no trimestre, o que é um efeito contábil, não melhora operacional (Suno). A Raízen fez acordo tributário que reduz cerca de R$ 3,2 bilhões em contingências federais, com custo de caixa de ~R$ 200 milhões.</p><p>O resultado financeiro consolidado foi negativo em R$ 1,89 bilhão (13% melhor a/a), e o da holding, em R$ 479 milhões (R$ 379 milhões melhor). Com isso, a Cosan teve lucro atribuído de R$ 190 milhões, contra prejuízo de R$ 1,19 bilhão no 3T25: a equivalência patrimonial passou de cerca de −R$ 966 milhões para +R$ 69 milhões. A ação fechou a R$ 3,10 em 13/11 e caía 1,6% no pregão seguinte (R$ 3,05, às 10h47); depois subiu para R$ 3,84 em 26/11 (Monitor).</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>EBITDA ajustado consolidado</td><td>—</td><td>—</td><td>4,36</td></tr><tr><td>EBITDA consolidado sem ajustes</td><td>~2,71</td><td>—</td><td>4,20</td></tr><tr><td>Equivalência patrimonial</td><td>~−0,97</td><td>—</td><td>0,07</td></tr><tr><td>Resultado financeiro consolidado</td><td>~−2,17</td><td>—</td><td>−1,89</td></tr><tr><td>Resultado financeiro da holding</td><td>−0,86</td><td>—</td><td>−0,48</td></tr><tr><td>Lucro (prejuízo) atribuído</td><td>−1,19</td><td>—</td><td>0,19</td></tr><tr><td>Lucro Rumo</td><td>~0,41</td><td>—</td><td>0,44</td></tr><tr><td>Lucro Compass</td><td>~0,43</td><td>—</td><td>0,59</td></tr><tr><td>Capex consolidado</td><td>~2,10</td><td>—</td><td>1,87</td></tr><tr><td>Dívida líquida expandida (holding)</td><td>18,19</td><td>~9,2</td><td>9,5</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme BPMoney, Ativo Virtual e Suno; equivalência patrimonial: TradeMap via Investir e Coçar. O release não foi lido (Money Times e XP não carregaram). &quot;~&quot;: cálculo próprio pelas variações informadas. Divergência: EBITDA ajustado de R$ 4,36 bi (empresa) x R$ 4,41 bi (&quot;sob gestão&quot;, Safra). Dados do 2T26 e de 9M26 não encontrados.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>A dívida líquida expandida da holding caiu 48% em 12 meses, para R$ 9,5 bilhões (R$ 18,2 bilhões em setembro de 2025), após a capitalização de 2025, mas subiu 3% no trimestre (R$ 9,2 bilhões no 2T26), pela dinâmica dos juros e sem dividendos relevantes das investidas. O capex consolidado foi de R$ 1,87 bilhão (−11%). Não houve proventos com o resultado. A dívida equivale a cerca de R$ 2,40 por ação (Investir e Coçar).</p><p>A ação viveu forte volatilidade: fechou a R$ 5,20 em 23/10, chegou a R$ 2,25 em 29/10 e fechou outubro a R$ 2,27; o Investir e Coçar relata queda de 46,7% em um único pregão após o 2º turno das eleições (não confirmada em outra fonte). Em novembro, recuperou 69% até 26/11 (Monitor).</p><p><strong>Orientação.</strong> A Cosan não divulga guidance consolidado. Após o trimestre, a Radar anunciou a venda de propriedades agrícolas por R$ 808 milhões, recurso que pode reduzir a dívida. Analistas: Bradesco BBI com visão positiva (preço-alvo de R$ 4), Goldman Sachs neutro, lembrando que o desconto em relação ao valor dos ativos tem de ser pesado contra o risco financeiro; o Safra alerta que o cenário macro pode atrasar a desalavancagem. Próximos: CEO definitivo, venda de ativos e dividendos das investidas, e situação da Raízen.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>5,25</td><td>3,84*</td></tr><tr><td>P/L</td><td>—</td><td>n.a. ‡</td></tr><tr><td>P/VP</td><td>—</td><td>0,47</td></tr><tr><td>Dividend Yield</td><td>—</td><td>11,7%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>−1,91 ‡</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor). Estimativa própria com 3,94 bi de ações: prejuízo de 12 meses de ~R$ 7,52 bi (prejuízo de R$ 8,89 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro negativo: P/L não se aplica. P/VP com PL de R$ 31,9 bi e DY com R$ 0,45/ação em 12 meses (stockanalysis.com, 25/10/2026; o VPA de R$ 1,26 da página não bate com o PL). 2025: Monitor.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 tirou a Cosan do prejuízo mais pela ausência da Raízen na equivalência do que por melhora operacional, embora Rumo e Compass tenham ido bem. A tese de holding desalavancada ficou mais crível, com dívida quase pela metade, mas a ação segue muito volátil e há troca de CEO. A Cosan segue como ativo para acompanhamento, com atenção à dívida da holding, aos dividendos das investidas e à Raízen. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

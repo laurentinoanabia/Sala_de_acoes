@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 54,87 (26/11/2026) · 5,78% no ano |
 | Relações com Investidores | [https://ri.suzano.com.br](https://ri.suzano.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,22 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/SUZB3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`SUZB3_3T26.yaml`](../../boletins/executivo/dados/SUZB3_3T26.yaml) → [PDF](../../boletins/executivo/saida/SUZB3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release do 3T26 não foi lido diretamente; os números vêm do release do 4T25 (série 3T25 e 2025) e de
+relatórios e matérias que citam o fato relevante de 05/11/2026. Conferir no release antes de enviar.
+- Release 4T25 (3T25, 2025): https://s201.q4cdn.com/761980458/files/doc_news/2026/02/Release/Release-de-Resultados_4T25_PT.pdf
+- BB Investimentos (resultado financeiro, dívida, caixa, capex): https://investalk.bb.com.br/noticias/mercado/SUZB3-bb-analisa-o-resultado-do-3T26
+- Genial, resultado e revisão (preço de 05/11 e 06/11, derivativos): https://analisa.genialinvestimentos.com.br/acoes/suzb3/Suzano-SUZB3--Resultado-do-3T26-Em-Linha-O-Arbex-Compensa-o-Custo-Maior/ · https://analisa.genialinvestimentos.com.br/acoes/SUZB3/Suzano-SUZB3--Revisao-3T26-Em-Linha-Preco-Firme-Custo-E-o-Teste/
+- XP: https://conteudos.xpi.com.br/acoes/relatorios/suzano-suzb3-todas-as-atencoes-voltadas-para-a-integracao-da-arbex-seguida-pela-desalavancagem-revisao-do-3t26/
+- Safra: https://oespecialista.safra.com.br/analise/suzano-resultados-terceiro-trimestre-2026-geracao-caixa/
+- BPMoney (segmentos, Arbex, guidance): https://bpmoney.com.br/negocios/empresas-na-bolsa/suzano-suzb3-lucro-2-08-bilhoes-3t26-custo-celulose/
+- Atlas Público (2T26 e 3T25 comparativos): https://atlaspublico.com.br/cvm/noticias/suzano-reporta-ebitda-ajustado-de-rs-5-7-bi-no-3t26-com-99558
+- Indicadores de mercado (ações, VPA, DPA): https://stockanalysis.com/quote/bvmf/SUZB3/statistics/
+
+Pontos a conferir no release: receita e margem do 2T26, lucro ajustado, capex total (R$ 7,3 bi BB x R$ 2,9 bi XP),
+nº de ações e PL de 30/09/2026, preço líquido da celulose (US$ 591 x US$ 588/t).

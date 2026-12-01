@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CSNA3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">CSN (CSNA3)</div>
+      <div class="cot">Cotação de referência: R$ 3,72 (fechamento de 13/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Siderurgia</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado na noite de 12/11/2026, chega no meio do plano de desalavancagem da CSN, com venda de ativos e troca de CEO (Fabio Schwartzman, há cerca de dois meses no cargo). A receita líquida consolidada caiu 11% a/a, para R$ 10,49 bilhões. Na siderurgia, as vendas recuaram 4% no trimestre (exportações −15%; mercado interno estável), com preço interno médio de R$ 4.965/t, estável, e importações de aço 35% maiores a/a. Na mineração (CMIN3), o minério mais barato e o frete mais caro derrubaram a receita em 47% a/a; o cimento vendeu 10% mais no trimestre.</p><p>O EBITDA ajustado caiu 44% a/a e 32% no trimestre, para R$ 1,88 bilhão, com margem de 17,9% (23,4% no 2T26), 2,4% abaixo da mediana Bloomberg (Genial). Por segmento: siderurgia R$ 576 milhões (margem de 10,0%), mineração R$ 381 milhões (−59% no trimestre), logística R$ 534 milhões (44%) e cimento R$ 386 milhões (26,6%). O aço inclui R$ 211 milhões de custos fixos da linha de decapagem parada, reclassificados: sem eles, o EBITDA do aço seria de R$ 365 milhões (6,3%) e o consolidado, R$ 1,67 bilhão (15,9%, InfoMoney); a Genial lê o item como custo fora do EBITDA.</p><p>O resultado financeiro foi negativo em R$ 1,36 bilhão (−R$ 1,8 bilhão no 2T26), 73% do EBITDA, com juros, inflação, câmbio e derivativos. Com cerca de R$ 1,2 bilhão em outras despesas operacionais não recorrentes, como a provisão de arbitragem da CSN Mineração, o prejuízo reportado foi de R$ 1,25 bilhão (lucro de R$ 76 milhões no 3T25), já com R$ 686 milhões de crédito de imposto diferido. Em 9M26, o prejuízo soma R$ 2,58 bilhões. Não há lucro ajustado divulgado. A ação caiu 12,06% em 13/11, para R$ 3,72, e acumula queda de mais de 50% no ano.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~11,8</td><td>—</td><td>10,49</td></tr><tr><td>EBITDA ajustado</td><td>~3,3</td><td>~2,8</td><td>1,88</td></tr><tr><td>Margem EBITDA ajustada</td><td>~28%</td><td>23,4%</td><td>17,9%</td></tr><tr><td>Resultado financeiro</td><td>~−1,44</td><td>−1,8</td><td>−1,36</td></tr><tr><td>Lucro (prejuízo) líquido</td><td>0,08</td><td>−0,77</td><td>−1,25</td></tr><tr><td>Capex</td><td>—</td><td>~1,4</td><td>1,4</td></tr><tr><td>Caixa</td><td>—</td><td>~15,9</td><td>12,2</td></tr><tr><td>Dívida líquida</td><td>—</td><td>~42,1</td><td>44,9</td></tr><tr><td>Dívida líquida / EBITDA</td><td>—</td><td>3,49x</td><td>4,23x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: BB Investimentos e Genial (13/11/2026), InfoMoney e Melhor Investimento, que citam o release; o release não foi lido. Valores com &quot;~&quot;: cálculo próprio a partir das variações informadas. Divergências: EBITDA de R$ 1,88 bi (Melhor) x R$ 1,9 bi (BB) x R$ 1,67 bi sem os R$ 211 mi (InfoMoney); margem de 17,0% (BB) x 17,9% (cálculo); prejuízo de R$ 1,25 bi (release) x ~R$ 1,1 bi atribuído (Genial); dívida líquida de R$ 44,9 bi (BB, Genial) x R$ 42,2 bi (InfoMoney); FCL de −R$ 3,5 bi (BB) x −R$ 0,9 bi (InfoMoney).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex foi de R$ 1,4 bilhão (−2% no trimestre). O fluxo de caixa livre foi negativo em R$ 3,5 bilhões (BB), com amortização de cerca de R$ 1,4 bilhão em pré-pagamentos de minério (+R$ 808 milhões no 2T26). O caixa caiu 23%, para R$ 12,2 bilhões, e a dívida líquida subiu R$ 2,8 bilhões, para R$ 44,9 bilhões. A alavancagem foi a 4,23x o EBITDA, de 3,49x no 2T26. A S&amp;P rebaixou o rating para B− em outubro, e outras agências puseram a CSN em perspectiva negativa. Não houve dividendos.</p><p>Venda de ativos: a CSN vendeu a CSN Cimentos à Huaxin por valor da firma de R$ 12,7 bilhões (cerca de R$ 9 bilhões de valor do capital para a CSN, com conclusão e caixa em 2027) e assinou a venda da SWT, de aços longos na Alemanha (valor da firma de € 550 milhões, segundo o BB; R$ 3,4 bilhões, segundo a InfoMoney), com fechamento previsto para 2026. O desinvestimento em infraestrutura, esperado para o 3T26, segue sem estrutura definida.</p><p><strong>Orientação.</strong> A CSN mantém a meta de alavancagem de cerca de 3,0x no fim de 2026; a Genial estima 3,7x pro forma com a venda da CSN Cimentos. O CEO disse que novos anúncios virão em breve, possivelmente mais vendas de ativos. Analistas: BB com visão de venda, Genial e consenso neutros a negativos, e Morgan Stanley mantém venda (preços-alvo de R$ 7 a R$ 11). Próximos: conclusão da SWT, solução para a infraestrutura e DFP de 2026.</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="350" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">-1,4</text><line x1="34" x2="350" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">-1,0</text><line x1="34" x2="350" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">-0,6</text><line x1="34" x2="350" y1="34.7" y2="34.7" stroke="#e3e8ef"/><text x="31" y="36.7" text-anchor="end" fill="#444">-0,3</text><line x1="34" x2="350" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">0,1</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">Lucro líquido (R$ bi)</text><rect x="48.2" y="10.8" width="34.8" height="5.4" fill="#8fb0dd"/><text x="65.6" y="7.8" text-anchor="middle" fill="#222">0,08</text><text x="65.6" y="120" text-anchor="middle" fill="#222">3T25</text><rect x="111.4" y="16.2" width="34.8" height="92.8" fill="#8fb0dd"/><text x="128.8" y="105.0" text-anchor="middle" fill="#fff">-1,38</text><text x="128.8" y="120" text-anchor="middle" fill="#222">4T25</text><rect x="174.6" y="16.2" width="34.8" height="37.7" fill="#8fb0dd"/><text x="192.0" y="49.9" text-anchor="middle" fill="#fff">-0,56</text><text x="192.0" y="120" text-anchor="middle" fill="#222">1T26</text><rect x="237.8" y="16.2" width="34.8" height="51.8" fill="#8fb0dd"/><text x="255.2" y="64.0" text-anchor="middle" fill="#fff">-0,77</text><text x="255.2" y="120" text-anchor="middle" fill="#222">2T26</text><rect x="301.0" y="16.2" width="34.8" height="84.1" fill="#1f4e9c"/><text x="318.4" y="96.3" text-anchor="middle" fill="#fff">-1,25</text><text x="318.4" y="120" text-anchor="middle" fill="#222">3T26</text><line x1="34" x2="350" y1="16.2" y2="16.2" stroke="#888"/></svg>
+        <figcaption>Lucro (prejuízo) líquido por trimestre</figcaption>
+        <div class="nota">1T26 a 3T26 e 3T25: Melhor Investimento. 4T25: estimativa própria, pelo prejuízo de 12 meses de R$ 2,63 bi da stockanalysis.com (29/09/2026), menos os outros três trimestres.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>8,70</td><td>3,72*</td></tr><tr><td>P/L</td><td>—</td><td>n.a. ‡</td></tr><tr><td>P/VP</td><td>—</td><td>0,41</td></tr><tr><td>Dividend Yield</td><td>—</td><td>0,0%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>−2,97 ‡</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 13/11/2026 (InfoMoney). Estimativa própria com 1,33 bi de ações: prejuízo de 12 meses de ~R$ 3,95 bi (prejuízo de R$ 2,63 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro negativo: P/L não se aplica (Guia Consolidado). P/VP com VPA de R$ 9,17 de 29/09/2026, antes do prejuízo do 3T26. Sem dividendos em 12 meses. 2025: preço do Monitor.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 juntou operação fraca em todos os negócios, resultado financeiro pesado e uma provisão na mineração, e a alavancagem subiu para 4,2x, longe da meta de 3,0x. A tese passou a depender quase só da execução da venda de ativos (CSN Cimentos, SWT e infraestrutura) para reduzir a dívida. A CSN segue como ativo para acompanhamento, com atenção à alavancagem, ao caixa, ao rating e ao cronograma das vendas. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

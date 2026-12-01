@@ -1,0 +1,113 @@
+# Boletim Executivo — GGBR4 3T26 (trimestral)
+# Fontes: release do 3T26 (26/10/2026) conforme Análise de Ações, O Petróleo, Ativo Virtual (XP),
+# brapi, BPMoney e Investidor10; stockanalysis.com; Monitor 2026. Ver empresas/GGBR4/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/GGBR4_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/GGBR4_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: GERDAU
+ticker: GGBR4
+setor: Materiais Básicos / Siderurgia
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "24,75", data: 27/10/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 26/10/2026 após o pregão, confirmou a Gerdau como uma siderúrgica
+      cada vez mais americana. A receita líquida foi de R$ 18,69 bilhões (+3% a 4% a/a, conforme a
+      fonte), mesmo com vendas de aço 5,6% menores, de 2,91 milhões de t, e dólar 5,7% mais fraco. A
+      América do Norte faturou R$ 10,51 bilhões, com preço do aço cerca de US$ 70/t maior no
+      trimestre, protegida pelas tarifas sobre aço importado nos EUA. O Brasil faturou R$ 6,95 bilhões
+      (−10% a/a), com menos exportação e concorrência do aço importado, e a América do Sul, R$ 1,44
+      bilhão.
+    - >-
+      O EBITDA ajustado subiu 38% a/a, para R$ 3,77 bilhões, com margem de 20,2% (+5,0 p.p. a/a e +1,0
+      p.p. no trimestre), cerca de 3% acima do esperado pela XP. A América do Norte respondeu por 76%
+      do total: R$ 2,91 bilhões (+60% a/a), com margem de 27,7%, a melhor em quatro anos. No Brasil, o
+      EBITDA foi de R$ 741 milhões (−3% a/a e +5% no trimestre), com margem de 10,7% (9,9% no 3T25):
+      preço médio maior compensou custo de produção mais alto. A América do Sul teve margem de 11,1%.
+    - >-
+      O lucro líquido ajustado foi de R$ 1,52 bilhão (+39,7% a/a e +3,9% no trimestre), abaixo dos
+      R$ 1,77 bilhão do consenso LSEG e 9% abaixo da estimativa da XP. As fontes usadas não trazem o
+      lucro reportado separado do ajustado, o que o ajuste exclui nem o resultado financeiro. A ação
+      caiu 2,75% em 27/10, para R$ 24,75, apesar do EBITDA acima do esperado; em 26/11 fechou a
+      R$ 26,50, alta de 29% no ano (Monitor).
+  direita:
+    - >-
+      O capex do trimestre foi de R$ 955 milhões, e o fluxo de caixa livre, de R$ 1,44 bilhão, acima do
+      esperado pela XP. A dívida líquida caiu para R$ 7,69 bilhões (−12% a/a; −5% segundo uma legenda
+      do Investidor10), com alavancagem de 0,58x o EBITDA, e o caixa era de cerca de R$ 6 bilhões. Aos
+      acionistas, a Gerdau aprovou R$ 667 milhões em dividendos (R$ 0,34 por ação), antecipação do
+      mínimo obrigatório de 2026, com data-com em 10/11 e pagamento a partir de 15/12/2026.
+    - >-
+      Operação: a parada de manutenção em Midlothian (EUA) afeta o 4T26; a plataforma de mineração de
+      Miguel Burnier deve começar a operar no 4T26, e o processamento de sucata em Pindamonhangaba já
+      começou. No Brasil, os altos-fornos de Divinópolis foram parados, o que reduz a produção a partir
+      de minério e aumenta o peso do aço feito com sucata.
+    - >-
+      **Orientação.** Em 30/11/2026, a Gerdau cortou o capex de 2026 de R$ 4,7 bilhões para R$ 4,4
+      bilhões e aprovou R$ 4,2 bilhões para 2027: R$ 3,0 bilhões em manutenção (+25%) e R$ 1,2 bilhão
+      em competitividade (−40%). A XP espera margem menor no Brasil no 4T26 e rentabilidade estável na
+      América do Norte, mesmo com Midlothian, e tem visão positiva (preço-alvo de R$ 30). Próximos:
+      tarifas nos EUA, importações e defesa comercial no Brasil e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "~18,0", "—", "18,69"]
+    - [EBITDA ajustado, "~2,74", "—", "3,77"]
+    - [Margem EBITDA ajustada, "~15,2%", "~19,2%", "20,2%"]
+    - [EBITDA América do Norte, "~1,82", "—", "2,91"]
+    - [EBITDA Brasil, "~0,76", "~0,71", "0,74"]
+    - [Lucro líquido ajustado, "~1,09", "~1,47", "1,52"]
+    - [Vendas de aço (mi t), "~3,09", "~2,91", "2,91"]
+    - [Capex, "—", "—", "0,96"]
+    - [Dívida líquida, "~8,8", "—", "7,69"]
+    - [Dívida líquida / EBITDA, "—", "—", "0,58x"]
+  nota: >-
+    Fontes: release do 3T26 conforme Análise de Ações e O Petróleo; XP via Ativo Virtual; dividendos:
+    BPMoney e brapi; capex 2026–2027: brapi (01/12/2026, citando o Valor). "~": cálculo próprio pelas
+    variações informadas. Divergências: receita +2,9% (Análise de Ações) x +3,9% (O Petróleo) x +4%
+    (Ativo Virtual); dívida líquida −12,4% a/a (O Petróleo) x −5,3% (Investidor10). Lucro reportado,
+    resultado financeiro e volumes por unidade não encontrados.
+
+grafico:
+  titulo: EBITDA ajustado por unidade no 3T26 (R$ bi)
+  categorias: [América do Norte, Brasil, Consolidado]
+  barras: {nome: "EBITDA ajustado (R$ bi)", valores: [2.91, 0.74, 3.77], prefixo: "", sufixo: "", casas: 2}
+  linha: {nome: "Margem EBITDA (%)", valores: [27.7, 10.7, 20.2], sufixo: "%", casas: 1}
+  nota: >-
+    Release do 3T26 via O Petróleo e Análise de Ações. Unidades antes das eliminações; a América do
+    Sul (margem de 11,1%) não tem EBITDA informado nas fontes.
+
+dados_acao:
+  titulo: Dados da Ação (PN)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "20,51", "24,75*"]
+    - [P/L, "—", "21,9"]
+    - [P/VP, "—", "0,91"]
+    - [Dividend Yield, "—", "2,5%"]
+    - [Lucro por ação R$, "—", "1,13"]
+  nota: >-
+    *Fechamento de 27/10/2026 (brapi, citando InfoMoney). P/L, P/VP e DY com LPA de 12 meses de
+    R$ 1,13, VPA de R$ 27,27 e dividendos de R$ 0,62/ação da stockanalysis.com (04/10/2026, antes do
+    3T26 e dos R$ 0,34 anunciados); 1,96 bi de ações. LPA reportado, não ajustado. 2025: preço do
+    Monitor; lucro e PL de 2025 não conferidos.
+
+indicacao: >-
+  O 3T26 mostrou a Gerdau sustentada pelos EUA, que geraram três quartos do EBITDA com margem de
+  27,7%, enquanto o Brasil segue espremido por importações e custo. A tese não se alterou: balanço
+  folgado (0,58x), caixa livre positivo e capex em queda, mas com risco concentrado nas tarifas
+  americanas. A Gerdau segue como ativo para acompanhamento, com atenção à margem no Brasil, à
+  política comercial dos EUA e ao capex de 2027. Exercício acadêmico, sem recomendação de
+  investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

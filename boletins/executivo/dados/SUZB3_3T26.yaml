@@ -1,0 +1,120 @@
+# Boletim Executivo — SUZB3 3T26 (trimestral)
+# Fontes: release 4T25 da Suzano (série 3T25/2025), BB Investimentos, Genial, XP, Safra, BPMoney,
+# Atlas Público (fato relevante na CVM), stockanalysis.com, Monitor 2026. Ver empresas/SUZB3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/SUZB3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/SUZB3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: SUZANO
+ticker: SUZB3
+setor: Materiais Básicos / Papel e Celulose
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "53,40", data: 06/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 05/11/2026 após o pregão, é o primeiro trimestre com a Arbex, a joint
+      venture global de papéis para consumo (tissue) com a Kimberly-Clark, da qual a Suzano tem 51% e
+      consolida 100% desde 01/07/2026 (desembolso de US$ 1,3 bilhão e US$ 900 milhões de dívida
+      líquida trazida). A receita líquida foi recorde, de R$ 16,52 bilhões (+36% a/a), um pouco abaixo
+      dos R$ 16,8 bilhões esperados pelos analistas. A celulose vendeu 3,19 milhões de t (+8% no
+      trimestre e −1% a/a), com receita de R$ 9,6 bilhões (+4% a/a) e preço líquido de exportação de
+      US$ 591/t (+13% a/a e −2% no trimestre). Papel e embalagens venderam 374 mil t (estável), e o
+      novo segmento de bens de consumo, 299 mil t (64 mil t no 3T25).
+    - >-
+      O EBITDA ajustado subiu 9% a/a, para R$ 5,67 bilhões (R$ 4,70 bilhões no 2T26), cerca de 2% a 3%
+      abaixo do consenso, mas a margem caiu de 43% para 34%, pela entrada da Arbex, de margem menor, e
+      por papel fraco (EBITDA de R$ 277 milhões, −48% a/a, com problemas em Pine Bluff). A celulose
+      gerou R$ 4,8 bilhões (+12% no trimestre). O custo caixa sem paradas foi de R$ 825/t, contra
+      R$ 843/t no 2T26 e R$ 801/t no 3T25, acima do guidance de R$ 800/t. A Arbex somou R$ 694 milhões
+      de EBITDA ajustado; a Genial atribui a diferença para o consenso à eliminação temporária de
+      R$ 210 milhões de celulose vendida à Arbex e ainda não revendida.
+    - >-
+      O resultado financeiro foi positivo em R$ 1,1 bilhão (+9% a/a), com ganho de R$ 2,5 bilhões em
+      derivativos, quase todo marcação a mercado. Assim, o lucro líquido reportado foi de R$ 2,08
+      bilhões (+6% a/a e +15% sobre o 2T26), cerca do dobro do consenso segundo a Genial; as fontes
+      usadas não trazem lucro ajustado. A ação fechou o pregão de 06/11 a R$ 53,40 (+2,1% sobre os
+      R$ 52,29 de 05/11), 0,7 p.p. acima do Ibovespa.
+  direita:
+    - >-
+      O capex do trimestre foi de R$ 7,3 bilhões, dos quais R$ 4,6 bilhões na Arbex; sem ela, R$ 2,9
+      bilhões (−20% a/a). A geração de caixa operacional (EBITDA menos capex de manutenção) foi de
+      R$ 3,84 bilhões (+12% a/a), e o fluxo de caixa livre ajustado, de R$ 2,6 bilhões (R$ 3,3 bilhões
+      no 2T26). Com a aquisição, a dívida líquida subiu 15% no trimestre, para R$ 76,3 bilhões
+      (US$ 14,7 bilhões, contra US$ 12,8 bilhões), com dívida bruta de R$ 97,8 bilhões e caixa de
+      R$ 21,6 bilhões. A alavancagem em dólar foi a 3,7x o EBITDA, de 3,3x no 2T26; com 12 meses
+      de EBITDA pro forma da Arbex (US$ 531 milhões), seria de 3,4x.
+    - >-
+      **Orientação.** A Suzano elevou o guidance de custo caixa de celulose sem paradas de 2026 de
+      R$ 800/t para cerca de R$ 825/t, com dólar médio de R$ 5,20 (antes R$ 5,07) e Brent de US$ 94
+      (antes US$ 84). Para o fim de 2026, prevê dívida líquida abaixo de US$ 14 bilhões (dólar de
+      R$ 5,40) e mantém as metas de US$ 11 bilhões e alavancagem abaixo de 2,5x em 2027–2028, sem a
+      Arbex. Para 2027, indica custo caixa de R$ 787/t com paradas (Brent de US$ 70). A gestão espera
+      um 4T26 mais forte, com preço da celulose (alta de US$ 50/t na Europa, para US$ 1.410/t, em
+      novembro), sazonalidade e câmbio. O plano de eficiência da Arbex começa no 4T26. Após o
+      trimestre, a ação subiu com o dólar (R$ 56,14 em 24/11) e devolveu parte com a queda da moeda
+      (R$ 54,87 em 26/11). Próximos: integração da Arbex, preço da celulose e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "12,15", "—", "16,52"]
+    - [EBITDA ajustado, "5,20", "4,70", "5,67"]
+    - [Margem EBITDA ajustada, "43%", "—", "34%"]
+    - [Resultado financeiro, "1,05", "—", "1,1"]
+    - [Lucro líquido reportado, "1,96", "1,81", "2,08"]
+    - [Vendas de celulose (mi t), "3,2", "3,0", "3,19"]
+    - [Custo caixa celulose s/ paradas (R$/t), "801", "843", "825"]
+    - [Capex (sem Arbex), "—", "—", "2,9*"]
+    - [Dívida líquida, "—", "66,1", "76,3"]
+    - [Dívida líquida / EBITDA (US$), "3,3x", "3,3x", "3,7x"]
+  nota: >-
+    Fontes: release do 4T25 (3T25); fato relevante do 3T26 via Atlas Público e BPMoney; BB
+    Investimentos (resultado financeiro, dívida, capex); Genial, XP e Safra. *Capex total de R$ 7,3 bi
+    com a Arbex (BB); a XP cita R$ 2,9 bi com ~R$ 0,2 bi da Arbex. Divergências: preço da celulose
+    US$ 591/t (BPMoney) x US$ 588/t (Genial, Safra); alavancagem do 2T26 de 3,3x (XP) ou 3,4x (BB);
+    FCL de R$ 2,6 bi (release) x ~R$ 1,7 bi (XP, ajustado pela Arbex). Receita e margem do 2T26 não
+    conferidas. Lucro ajustado não informado nas fontes usadas.
+
+grafico:
+  titulo: EBITDA ajustado e lucro líquido por trimestre
+  categorias: [3T25, 4T25, 1T26, 2T26, 3T26]
+  barras: {nome: "EBITDA ajustado (R$ bi)", valores: [5.20, 5.58, 4.6, 4.70, 5.67], prefixo: "", sufixo: "", casas: 1}
+  linha: {nome: "Lucro líquido (R$ bi)", valores: [1.96, 0.12, 4.31, 1.81, 2.08], sufixo: "", casas: 1}
+  nota: >-
+    3T25 e 4T25: release do 4T25. 1T26: Visno Invest e Finance News (EBITDA de R$ 4,6 bi e lucro de
+    R$ 4,3 bi). 2T26 e 3T26: Atlas Público e Melhor Investimento. O lucro oscila com câmbio e
+    derivativos.
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "51,87", "53,40*"]
+    - [P/L, "4,7", "7,9"]
+    - [P/VP, "—", "1,27"]
+    - [Dividend Yield, "2,2%", "2,1%"]
+    - [Lucro por ação R$, "10,93", "6,76"]
+  nota: >-
+    *Fechamento de 06/11/2026 (Genial; R$ 54,87 em 26/11, Monitor). Estimativa própria com 1,23 bi
+    de ações (stockanalysis.com): lucro de R$ 13,44 bi em 2025 (release) e de R$ 8,32 bi em 12 meses
+    (4T25 + 9M26). VPA de R$ 41,92 e dividendos de R$ 1,12/ação em 12 meses: stockanalysis.com
+    (27/11). DY 2025 com R$ 1,38 bi declarados. 2025: preço do Monitor (R$ 51,45 no estudo de
+    balanços); PL de dez/25 não conferido.
+
+indicacao: >-
+  O 3T26 trouxe receita recorde e EBITDA maior com a entrada da Arbex, mas margem menor, custo da
+  celulose acima do guidance e lucro sustentado por derivativos, não pela operação. A aquisição
+  levou a alavancagem a 3,7x, e a tese passa a depender da integração da Arbex e da volta à
+  desalavancagem prometida para 2027–2028. A Suzano segue como ativo para acompanhamento, com
+  atenção ao custo caixa, ao preço da celulose, ao câmbio e à dívida. Exercício acadêmico, sem
+  recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

@@ -1,0 +1,113 @@
+# Boletim Executivo — CMIN3 3T26 (trimestral)
+# Fontes: release do 3T26 da CSN Mineração (12/11/2026), XP, Monte Bravo, InfoMoney, Ativo Virtual,
+# stockanalysis.com, Monitor 2026. Ver empresas/CMIN3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/CMIN3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/CMIN3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: CSN MINERAÇÃO
+ticker: CMIN3
+setor: Materiais Básicos / Mineração
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "4,64", data: 13/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado na noite de 12/11/2026, foi o mais fraco do ano para a CSN Mineração,
+      controlada pela CSN (CSNA3). A receita líquida ajustada caiu 47% a/a, para R$ 2,34 bilhões
+      (−18% sobre o 2T26). O preço e o frete explicam a maior parte: o índice do minério (IODEX)
+      teve média de US$ 96,9/t (US$ 102,0/t no 3T25), o frete Tubarão–Qingdao subiu para US$ 36,8/t
+      (US$ 23,4/t) e a receita líquida por tonelada caiu 39% a/a, para US$ 40,1/t. O volume também
+      recuou: a produção, com compras de terceiros, foi de 9,97 Mt (−16% a/a), com chuvas e o corte
+      temporário de minério de baixo teor na planta a seco de Pires, e as vendas, de 11,65 Mt (−6%).
+    - >-
+      Com menos volume para diluir custos fixos, o custo C1 subiu para US$ 26,0/t, contra US$ 24,0/t
+      no 2T26 e US$ 21,1/t no 3T25. O EBITDA ajustado caiu 59% no trimestre e cerca de 79% a/a, para
+      R$ 414 milhões, com margem de 17,7% (35,5% no 2T26 e 45,3% no 3T25), 2% a 3% abaixo do consenso
+      (XP; InfoMoney). O lucro bruto foi de apenas R$ 126 milhões (margem de 5,4%).
+    - >-
+      O resultado financeiro foi negativo em R$ 126 milhões (−R$ 492 milhões no 2T26), com o câmbio
+      sobre o caixa em dólar, e a equivalência da MRS somou R$ 92 milhões. Ainda assim, a empresa teve
+      prejuízo de R$ 356 milhões, contra lucro de R$ 219 milhões no 2T26 e de R$ 669 milhões no 3T25,
+      por causa de uma provisão ligada a uma arbitragem sobre contratos de fornecimento de minério
+      (R$ 777 milhões segundo a XP; o release não quantifica), em parte compensada pelo hedge de
+      minério. Não há lucro ajustado divulgado. A ação caiu 3,73% em 13/11, para R$ 4,64.
+  direita:
+    - >-
+      O capex foi de R$ 639 milhões (+6% a/a), com a expansão do projeto P15 em andamento. O fluxo de
+      caixa livre ajustado foi de R$ 37 milhões, com liberação de capital de giro. O caixa caiu 20% no
+      trimestre, para R$ 6,3 bilhões, com amortização de cerca de R$ 1,4 bilhão em pré-pagamentos sem
+      rolagem e recompras: 34,9 milhões de ações por R$ 200 milhões no trimestre (64,5 milhões por
+      R$ 324 milhões desde 20/05; limite ampliado para 100 milhões em 27/07). A dívida líquida chegou
+      a R$ 2,9 bilhões e a alavancagem subiu para 0,63x o EBITDA de 12 meses, de 0,23x no 2T26.
+    - >-
+      **Orientação.** O release lido não traz seção de guidance. Segundo a Monte Bravo, a empresa
+      reduziu o guidance de volume e elevou o de custo, com C1 de US$ 25–26/t para 2026 (revisto em
+      setembro), e o capex do P15 sobe para cerca de R$ 2,7 bilhões em 2027 (estimativa da casa). A XP
+      mantém visão neutra: os hedges de minério deixam de ajudar, o frete segue alto e a entrada de
+      Simandou pressiona o preço. A Monte Bravo espera dividendos menores com o lucro mais baixo. Na
+      controladora, a CSN vendeu a CSN Cimentos e busca desalavancar, o que pode influenciar a política
+      de caixa da controlada. Próximos: volume de Pires, frete, preço do minério e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida ajustada, "4,41", "2,87", "2,34"]
+    - [EBITDA ajustado, "~2,0", "1,02", "0,41"]
+    - [Margem EBITDA ajustada, "45,3%", "35,5%", "17,7%"]
+    - [Resultado financeiro, "−0,57", "−0,49", "−0,13"]
+    - [Lucro (prejuízo) líquido, "0,67", "0,22", "−0,36"]
+    - [Vendas de minério (Mt), "12,39", "11,85", "11,65"]
+    - [Receita líquida unitária (US$/t), "65,7", "49,1", "40,1"]
+    - [Custo C1 (US$/t), "21,1", "24,0", "26,0"]
+    - [Capex, "0,60", "0,69", "0,64"]
+    - [Dívida líquida / EBITDA, "—", "0,23x", "0,63x"]
+  nota: >-
+    Fontes: release do 3T26 da CSN Mineração (12/11/2026). Os valores do 3T25 e do 2T26 sem C1, lucro
+    e alavancagem são cálculo próprio a partir das variações informadas no release (aproximados).
+    Divergências: lucro do 3T25 de R$ 669 mi (release) x R$ 696 mi (Ativo Virtual); FCL de +R$ 37 mi
+    (release, ajustado) x −R$ 212 mi (InfoMoney); EBITDA de R$ 414 mi (release) x R$ 381 mi (BB, no
+    segmento de mineração da CSN).
+
+grafico:
+  titulo: Receita por tonelada x custo C1 (US$/t)
+  categorias: [3T25, 2T26, 3T26]
+  barras: {nome: "Receita líquida unitária (US$/t)", valores: [65.7, 49.1, 40.1], prefixo: "", sufixo: "", casas: 1}
+  linha: {nome: "Custo C1 (US$/t)", valores: [21.1, 24.0, 26.0], sufixo: "", casas: 1}
+  nota: >-
+    Release do 3T26: C1 dos três trimestres e receita unitária do 3T26; receita unitária do 3T25 e do
+    2T26 calculada pelas variações do release. A distância entre as duas séries caiu de US$ 44,6/t
+    para US$ 14,1/t em um ano.
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "5,30", "4,64*"]
+    - [P/L, "—", "19,3"]
+    - [P/VP, "—", "3,41"]
+    - [Dividend Yield, "—", "13,6%"]
+    - [Lucro por ação R$, "—", "0,24"]
+  nota: >-
+    *Fechamento de 13/11/2026 (InfoMoney). Estimativa própria com 5,43 bi de ações (release): lucro de
+    12 meses de ~R$ 1,30 bi, obtido do LPA de 12 meses da stockanalysis.com em 18/09/2026 (R$ 0,43)
+    trocando o 3T25 pelo 3T26. P/VP e DY com VPA de R$ 1,36 e dividendos de R$ 0,63/ação em 12 meses
+    (stockanalysis.com, 18/09/2026, antes do resultado). 2025: preço do Monitor; lucro, PL e
+    dividendos de 2025 não conferidos.
+
+indicacao: >-
+  O 3T26 mostrou a margem da CSN Mineração espremida por minério mais barato, frete mais caro e
+  custo unitário em alta, e o prejuízo veio de uma provisão de arbitragem ainda pouco detalhada. A
+  tese de caixa forte e dividendos altos ficou mais fraca, com alavancagem subindo e o P15 exigindo
+  capex. A CSN Mineração segue como ativo para acompanhamento, com atenção ao preço do minério, ao
+  frete, ao custo C1 e ao valor final da arbitragem. Exercício acadêmico, sem recomendação de
+  investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

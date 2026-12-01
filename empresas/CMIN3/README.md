@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 5,07 (26/11/2026) · -4,34% no ano |
 | Relações com Investidores | [https://ri.csnmineracao.com.br](https://ri.csnmineracao.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,17 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/CMIN3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`CMIN3_3T26.yaml`](../../boletins/executivo/dados/CMIN3_3T26.yaml) → [PDF](../../boletins/executivo/saida/CMIN3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+- Release do 3T26 (12/11/2026): https://filemanager-cdn.mziq.com/published/9e56a180-7ba5-412d-ab60-44ca855d1d3d/a2d0d95f-8012-49d1-9e50-034a1dd9d540
+- XP (provisão de arbitragem de R$ 777 mi, consenso): https://conteudos.xpi.com.br/acoes/relatorios/csn-mineracao-cmin3-desempenho-operacional-ainda-aguarda-um-ambiente-mais-favoravel-revisao-do-3t26/
+- InfoMoney (reação em 13/11): https://www.infomoney.com.br/mercados/csn-e-csn-mineracao-caem-forte-apos-resultados-do-3t26-ficarem-abaixo-do-esperado/
+- Monte Bravo (guidance de C1, capex do P15): https://www.montebravo.com.br/blog/institucional/resultado-csn-e-csn-mineracao-3t26/
+- Indicadores de mercado (18/09/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/CMIN3/statistics/
+
+Pontos a conferir: valor da provisão de arbitragem no ITR, guidance de 2026 (só citado pela Monte Bravo),
+comparativos do 3T25/2T26 (calculados pelas variações), lucro de 12 meses e PL para P/L e P/VP próprios.

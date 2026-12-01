@@ -1,0 +1,103 @@
+# Boletim Executivo — CSAN3 3T26 (trimestral)
+# Fontes: Suno, BPMoney, Ativo Virtual, Investir e Coçar (citando o release de 13/11/2026),
+# stockanalysis.com, Monitor 2026. Ver empresas/CSAN3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/CSAN3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/CSAN3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: COSAN
+ticker: CSAN3
+setor: Materiais Básicos / Holding (Energia e Logística)
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "3,84", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      A Cosan é uma holding com participações em Rumo (ferrovias), Compass (gás), Moove
+      (lubrificantes), Radar (terras agrícolas) e Raízen (açúcar, etanol e combustíveis). O 3T26,
+      divulgado na noite de 13/11/2026, veio com a troca de comando: Marcelo Martins deixa a
+      presidência em 04/01/2027, após cerca de 20 anos, e segue nos conselhos; Guilherme Penin assume
+      como CEO interino. Nas investidas, a Rumo lucrou R$ 439 milhões (+6%), com EBITDA ajustado de
+      R$ 2,22 bilhões (−4%) e volume de 23,9 bilhões de TKU (+2%); a Compass lucrou R$ 591 milhões
+      (+37%), com EBITDA de R$ 1,64 bilhão (+22%); a Moove teve EBITDA de R$ 435 milhões (+21%) e a
+      Radar, de R$ 117 milhões (+11%).
+    - >-
+      O EBITDA ajustado consolidado foi de R$ 4,36 bilhões (R$ 4,41 bilhões no critério "sob gestão"
+      do Safra, 6% acima da estimativa da casa), e o EBITDA sem ajustes, de R$ 4,20 bilhões (+55%
+      a/a). A Raízen, em reestruturação, não teve equivalência patrimonial reconhecida no trimestre, o
+      que é um efeito contábil, não melhora operacional (Suno). A Raízen fez acordo tributário que
+      reduz cerca de R$ 3,2 bilhões em contingências federais, com custo de caixa de ~R$ 200 milhões.
+    - >-
+      O resultado financeiro consolidado foi negativo em R$ 1,89 bilhão (13% melhor a/a), e o da
+      holding, em R$ 479 milhões (R$ 379 milhões melhor). Com isso, a Cosan teve lucro atribuído de
+      R$ 190 milhões, contra prejuízo de R$ 1,19 bilhão no 3T25: a equivalência patrimonial passou de
+      cerca de −R$ 966 milhões para +R$ 69 milhões. A ação fechou a R$ 3,10 em 13/11 e caía 1,6% no
+      pregão seguinte (R$ 3,05, às 10h47); depois subiu para R$ 3,84 em 26/11 (Monitor).
+  direita:
+    - >-
+      A dívida líquida expandida da holding caiu 48% em 12 meses, para R$ 9,5 bilhões (R$ 18,2 bilhões
+      em setembro de 2025), após a capitalização de 2025, mas subiu 3% no trimestre (R$ 9,2 bilhões no
+      2T26), pela dinâmica dos juros e sem dividendos relevantes das investidas. O capex consolidado
+      foi de R$ 1,87 bilhão (−11%). Não houve proventos com o resultado. A dívida equivale a cerca de
+      R$ 2,40 por ação (Investir e Coçar).
+    - >-
+      A ação viveu forte volatilidade: fechou a R$ 5,20 em 23/10, chegou a R$ 2,25 em 29/10 e fechou
+      outubro a R$ 2,27; o Investir e Coçar relata queda de 46,7% em um único pregão após o 2º turno
+      das eleições (não confirmada em outra fonte). Em novembro, recuperou 69% até 26/11 (Monitor).
+    - >-
+      **Orientação.** A Cosan não divulga guidance consolidado. Após o trimestre, a Radar anunciou a
+      venda de propriedades agrícolas por R$ 808 milhões, recurso que pode reduzir a dívida. Analistas:
+      Bradesco BBI com visão positiva (preço-alvo de R$ 4), Goldman Sachs neutro, lembrando que o
+      desconto em relação ao valor dos ativos tem de ser pesado contra o risco financeiro; o Safra
+      alerta que o cenário macro pode atrasar a desalavancagem. Próximos: CEO definitivo, venda de
+      ativos e dividendos das investidas, e situação da Raízen.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [EBITDA ajustado consolidado, "—", "—", "4,36"]
+    - [EBITDA consolidado sem ajustes, "~2,71", "—", "4,20"]
+    - [Equivalência patrimonial, "~−0,97", "—", "0,07"]
+    - [Resultado financeiro consolidado, "~−2,17", "—", "−1,89"]
+    - [Resultado financeiro da holding, "−0,86", "—", "−0,48"]
+    - [Lucro (prejuízo) atribuído, "−1,19", "—", "0,19"]
+    - [Lucro Rumo, "~0,41", "—", "0,44"]
+    - [Lucro Compass, "~0,43", "—", "0,59"]
+    - [Capex consolidado, "~2,10", "—", "1,87"]
+    - [Dívida líquida expandida (holding), "18,19", "~9,2", "9,5"]
+  nota: >-
+    Fontes: release do 3T26 conforme BPMoney, Ativo Virtual e Suno; equivalência patrimonial:
+    TradeMap via Investir e Coçar. O release não foi lido (Money Times e XP não carregaram). "~":
+    cálculo próprio pelas variações informadas. Divergência: EBITDA ajustado de R$ 4,36 bi (empresa)
+    x R$ 4,41 bi ("sob gestão", Safra). Dados do 2T26 e de 9M26 não encontrados.
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "5,25", "3,84*"]
+    - [P/L, "—", "n.a. ‡"]
+    - [P/VP, "—", "0,47"]
+    - [Dividend Yield, "—", "11,7%"]
+    - [Lucro por ação R$, "—", "−1,91 ‡"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor). Estimativa própria com 3,94 bi de ações: prejuízo de 12 meses
+    de ~R$ 7,52 bi (prejuízo de R$ 8,89 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo
+    3T26). ‡ Lucro negativo: P/L não se aplica. P/VP com PL de R$ 31,9 bi e DY com R$ 0,45/ação em 12
+    meses (stockanalysis.com, 25/10/2026; o VPA de R$ 1,26 da página não bate com o PL). 2025: Monitor.
+
+indicacao: >-
+  O 3T26 tirou a Cosan do prejuízo mais pela ausência da Raízen na equivalência do que por melhora
+  operacional, embora Rumo e Compass tenham ido bem. A tese de holding desalavancada ficou mais
+  crível, com dívida quase pela metade, mas a ação segue muito volátil e há troca de CEO. A Cosan
+  segue como ativo para acompanhamento, com atenção à dívida da holding, aos dividendos das
+  investidas e à Raízen. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

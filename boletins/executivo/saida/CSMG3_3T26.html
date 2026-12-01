@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CSMG3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">COPASA (CSMG3)</div>
+      <div class="cot">Cotação de referência: R$ 63,41 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Utilidade Pública / Água e Saneamento</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 09/11/2026, foi o segundo trimestre da Copasa após a privatização, feita por oferta pública de ações (Genial). A receita líquida de água, esgoto e resíduos foi de R$ 2,03 bilhões (+9,8% a/a e +4,1% no trimestre), com o reajuste médio de 6,56% da 3ª Revisão Tarifária Periódica, em vigor desde 22/01/2026. O volume medido de água subiu 1,1% e o de esgoto, 3,6%; as ligações cresceram 1,5% (água) e 2,5% (esgoto). O índice de perdas de água caiu de 37,3% para 34,9%, e a cobertura de esgoto subiu para 80,5%.</p><p>Os custos, sem depreciação, subiram só 3,1%, para R$ 1,11 bilhão: pessoal +0,9%, energia −7,1% (330 unidades no mercado livre e geração solar), mas serviços de terceiros +13,6%, perdas com crédito +58% (R$ 72,5 milhões) e contingências trabalhistas maiores. O EBITDA ajustado subiu 14% a/a, para R$ 828 milhões, com margem de 40,8% (39,3% no 3T25), 5% acima da estimativa da XP; o ajuste exclui R$ 5,1 milhões de seguro D&amp;O ligado à oferta de ações.</p><p>O resultado financeiro piorou para −R$ 105 milhões (−R$ 32 milhões no 3T25), com juros de uma dívida maior e perda de R$ 36,5 milhões com derivativos e câmbio. Com alíquota efetiva de 25,6% (20,0%), pois o JCP declarado caiu, o lucro ajustado recuou 6%, para R$ 339 milhões, e o reportado, 7%, para R$ 336 milhões. A reação no pregão seguinte não foi encontrada; a ação subiu 34% de 30/10 a 26/11, para R$ 63,41 (Monitor), +46% no ano.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Milhões</th><th>3T25</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida (água, esgoto, resíduos)</td><td>~1.849</td><td>2.030</td></tr><tr><td>Custos sem depreciação</td><td>~1.077</td><td>1.110</td></tr><tr><td>EBITDA ajustado</td><td>~727</td><td>828</td></tr><tr><td>Margem EBITDA ajustada</td><td>39,3%</td><td>40,8%</td></tr><tr><td>Resultado financeiro</td><td>−32</td><td>−105</td></tr><tr><td>Lucro líquido ajustado</td><td>361</td><td>339</td></tr><tr><td>Lucro líquido reportado</td><td>~361</td><td>336</td></tr><tr><td>Dívida líquida</td><td>6.060</td><td>8.450</td></tr><tr><td>Dívida líquida / EBITDA</td><td>2,1x</td><td>2,8x</td></tr><tr><td>Índice de perdas de água</td><td>37,3%</td><td>34,9%</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme Genial e InfoMoney; XP. O release não foi lido (Money Times e ADVFN não carregaram). &quot;~&quot;: cálculo próprio pelas variações informadas. 2T26 não encontrado. Divergência: o capex de 9M26 por natureza (água R$ 1,2 bi, esgoto R$ 645 mi, capitalizações R$ 367 mi) soma R$ 2,21 bi, contra R$ 2,33 bi informados (Genial).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex de 9M26 foi de R$ 2,33 bilhões (+16% a/a), e a Copasa reconheceu R$ 1,5 bilhão de intangível pelo aditivo do contrato de Belo Horizonte. O fluxo de caixa operacional foi de R$ 704 milhões (−1%), com juros pagos de R$ 218 milhões. A dívida líquida subiu para R$ 8,45 bilhões (R$ 6,06 bilhões um ano antes), e a alavancagem, para 2,8x o EBITDA (2,1x). Em outubro, emitiu R$ 1,2 bilhão em debêntures a CDI + 0,34%, por dois anos; cerca de 16% da dívida é em euros, trocada para IPCA.</p><p>Proventos: R$ 96,9 milhões em JCP no 3T26 (cerca de R$ 0,26 por ação; R$ 169,7 milhões no 3T25) e R$ 417 milhões em 9M26. A política de 2026 prevê payout de 50% do lucro ajustado.</p><p><strong>Orientação.</strong> A Copasa não divulga guidance. A XP espera uma virada operacional nos moldes da Sabesp após a privatização, com crescimento de lucro por ação de 26% ao ano entre 2026 e 2030 (estimativa da casa), e mantém visão positiva (preço-alvo de R$ 88,3 para o fim de 2027); a Genial também reiterou visão positiva. Detalhes da privatização (novo controlador, fatia e preço da oferta) não constam das fontes lidas. Próximos: plano de investimentos do novo controle, perdas de água, alavancagem e DFP de 2026.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>43,47</td><td>63,41*</td></tr><tr><td>P/L</td><td>—</td><td>19,0</td></tr><tr><td>P/VP</td><td>—</td><td>2,64</td></tr><tr><td>Dividend Yield</td><td>—</td><td>2,7%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>3,34</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado. Estimativa própria com LPA de 12 meses de R$ 3,34, VPA de R$ 23,98 e dividendos de R$ 1,72/ação (stockanalysis.com, 17/11/2026, já com o 3T26); 379,2 mi de ações. 2025: preço do Monitor.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou a Copasa privatizada com receita e EBITDA em alta e perdas de água em queda, mas lucro menor pela despesa financeira e pelo imposto. A tese de virada operacional pós-privatização ganhou força no preço da ação, que já antecipa parte dela, enquanto a dívida sobe. A Copasa segue como ativo para acompanhamento, com atenção ao plano do novo controlador, à alavancagem e às perdas. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

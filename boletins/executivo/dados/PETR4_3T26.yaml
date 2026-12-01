@@ -1,0 +1,112 @@
+# Boletim Executivo — PETR4 3T26 (trimestral)
+# Fontes: release do 3T26 (10/11/2026) conforme InfoMoney, Suno, BPMoney, Melhor Investimento e
+# O Petróleo; stockanalysis.com; Monitor 2026. Ver empresas/PETR4/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/PETR4_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/PETR4_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: PETROBRAS
+ticker: PETR4
+setor: Materiais Básicos / Petróleo e Gás
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "43,19", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 10/11/2026 após o pregão, combinou petróleo caro e produção recorde. O
+      Brent teve média de US$ 97/barril, 40% acima do 3T25 (US$ 69), mas cerca de 7% abaixo do 2T26.
+      A produção total foi recorde, de 3,51 milhões de boe/dia, e a de óleo e LGN, de 2,83 milhões
+      de barris/dia (+12% a/a e +5% no trimestre), terceiro recorde seguido, com as FPSOs P-78 e P-79
+      em Búzios e Alexandre de Gusmão em Mero. No refino, o fator de utilização foi de 99%, com
+      produção recorde de diesel (769 mil barris/dia) e vendas de derivados 6,4% maiores. A receita
+      líquida foi de R$ 169,4 bilhões (+32% a/a e estável no trimestre), abaixo dos R$ 177,1 bilhões
+      esperados; cerca de 140 mil barris/dia exportados ainda estavam em trânsito.
+    - >-
+      O EBITDA ajustado foi de R$ 85,8 bilhões (+34% a/a e −8,5% no trimestre), com margem de 51%.
+      Sem os eventos exclusivos, que a Petrobras separa do resultado recorrente, o EBITDA foi de
+      R$ 94,5 bilhões (+45% a/a e −6% no trimestre), pouco acima dos R$ 94,0 bilhões do consenso
+      LSEG para o EBITDA ajustado. As fontes usadas não detalham o custo de extração.
+    - >-
+      O lucro líquido reportado foi de R$ 39,75 bilhões (+21,5% a/a e −24% no trimestre), abaixo dos
+      R$ 47,0 bilhões do consenso LSEG. Sem os eventos exclusivos, foi de R$ 47,9 bilhões (+68% a/a e
+      −14%). A diferença, de cerca de R$ 8,2 bilhões, vem de baixas e alienações de ativos (obrigação
+      ligada ao contrato de venda da TAG e revisão tarifária), contingências judiciais e menor ganho
+      cambial. O resultado financeiro não foi informado nas fontes usadas. Em 10/11, a PETR4 caiu
+      0,38%; o pregão seguinte não foi encontrado, e o ADR caiu 2,6% no after-market.
+  direita:
+    - >-
+      O fluxo de caixa operacional foi de R$ 61,8 bilhões (+15% a/a) e o fluxo de caixa livre, de
+      R$ 34,0 bilhões (+26%). O capex do trimestre foi de R$ 33,0 bilhões, dos quais R$ 27,5 bilhões em
+      exploração e produção. A dívida líquida caiu 4,2% no trimestre, para US$ 57,8 bilhões; as fontes
+      não trazem a alavancagem. Aos acionistas, a Petrobras aprovou R$ 15,3 bilhões (R$ 1,19 por ação
+      ON e PN), cerca de 45% do caixa livre, como manda a política; data-com em 21/12/2026 e pagamento
+      em duas parcelas, em 22/02 e 22/03/2027 (R$ 12,2 bilhões e R$ 0,94 por ação no 3T25).
+    - >-
+      **Orientação.** A Petrobras elevou o guidance de 2026: produção total de 3,3–3,4 milhões de
+      boe/dia (antes 3,1), óleo e LGN de 2,7–2,8 milhões de barris/dia (antes 2,5) e fluxo de caixa
+      operacional de US$ 45–50 bilhões (antes US$ 35 bilhões). O capex do portfólio em execução subiu
+      para US$ 24–25,5 bilhões em 2026 (antes US$ 19,4 bilhões), o que limita o caixa livre e os
+      dividendos. O BTG alerta que a empresa pode ainda precisar reajustar o diesel para cumprir sua
+      política de preços. Depois do trimestre, a PETR4 caiu de R$ 50,71 (30/10) para R$ 43,19 (26/11),
+      −15% no mês (Monitor). Próximos: novo plano estratégico, política de preços e definição entre
+      dividendos e JCP (até 10/12).
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "~127,9", "~169,5", "169,4"]
+    - [EBITDA ajustado, "~63,9", "~93,8", "85,8"]
+    - [EBITDA sem eventos exclusivos, "~65,1", "~100,6", "94,5"]
+    - [Margem EBITDA ajustada, "~50%", "~55%", "51%"]
+    - [Lucro líquido reportado, "~32,7", "~52,4", "39,75"]
+    - [Lucro sem eventos exclusivos, "~28,5", "~55,7", "47,9"]
+    - [Óleo e LGN (mi barris/dia), "~2,53", "~2,70", "2,83"]
+    - [Fluxo de caixa livre, "~27,0", "—", "34,0"]
+    - [Capex, "—", "—", "33,0"]
+    - [Dívida líquida (US$ bi), "—", "~60,3", "57,8"]
+  nota: >-
+    Fontes: release do 3T26 conforme InfoMoney, Suno, BPMoney, Melhor Investimento e O Petróleo; o
+    release não foi lido. "~": cálculo próprio pelas variações informadas. Divergências: o EBITDA de
+    R$ 85,8 bi é chamado de "ajustado" (InfoMoney) ou "EBITDA" (Suno, BPMoney, que chamam os R$ 94,5
+    bi de ajustado); lucro de R$ 39,7/39,75/39,8 bi; receita de R$ 169,3 bi (Suno) x R$ 169,4 bi;
+    produção total de 3,10 (prévia operacional) x 3,51 milhões de boe/dia (resultado).
+
+grafico:
+  titulo: Lucro reportado e sem eventos exclusivos
+  categorias: [3T25, 2T26, 3T26]
+  barras: {nome: "Lucro sem eventos exclusivos (R$ bi)", valores: [28.5, 55.7, 47.9], prefixo: "", sufixo: "", casas: 1}
+  linha: {nome: "Lucro reportado (R$ bi)", valores: [32.7, 52.4, 39.75], sufixo: "", casas: 1}
+  nota: >-
+    3T26: release via Suno e InfoMoney. 3T25 e 2T26: cálculo próprio pelas variações a/a e no
+    trimestre informadas no release.
+
+dados_acao:
+  titulo: Dados da Ação (PN)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "30,71", "43,19*"]
+    - [P/L, "—", "4,0"]
+    - [P/VP, "—", "1,10"]
+    - [Dividend Yield, "—", "7,4%"]
+    - [Lucro por ação R$, "—", "10,89"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    Estimativa própria com LPA de 12 meses de R$ 10,89, VPA de R$ 39,16 e dividendos de R$ 3,20/ação
+    (stockanalysis.com, 27/11/2026); 12,89 bi de ações. O DY não inclui os R$ 1,19 aprovados no 3T26.
+    2025: preço do Monitor; lucro e PL de 2025 não conferidos.
+
+indicacao: >-
+  O 3T26 trouxe produção recorde, refino a 99% e caixa livre de R$ 34 bilhões, mas lucro e EBITDA
+  abaixo do consenso, com Brent menor no trimestre e eventos exclusivos. A tese de geradora de caixa
+  com dividendos não mudou, mas o capex maior em 2026 reduz o espaço para distribuição. A Petrobras
+  segue como ativo para acompanhamento, com atenção ao Brent, à política de preços dos combustíveis,
+  ao capex e ao novo plano estratégico. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

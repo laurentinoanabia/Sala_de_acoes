@@ -1,0 +1,102 @@
+# Boletim Executivo — BRAV3 3T26 (trimestral)
+# Fontes: XP, Análise de Ações, O Petróleo (citando o release de 09/11/2026), stockanalysis.com,
+# Monitor 2026. Ver empresas/BRAV3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/BRAV3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/BRAV3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: BRAVA ENERGIA
+ticker: BRAV3
+setor: Materiais Básicos / Petróleo e Gás
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "13,24", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 09/11/2026 após o pregão, mostrou operação melhor e lucro pior. A receita
+      líquida foi de R$ 3,39 bilhões (+11% a/a e −6% no trimestre), 6% acima do esperado pela XP,
+      com o petróleo vendido a US$ 93/barril em média (5,9 milhões de barris). A produção caiu 10% a/a,
+      para 82,4 mil boe/dia; o terrestre cresceu cerca de 5% no trimestre, Atlanta produziu mais e as
+      vendas de Papa-Terra caíram. O preço realizado passou de um desconto de US$ 5,5/barril ao Brent
+      no 2T26 para um prêmio de US$ 1,5/barril.
+    - >-
+      O custo de extração, sem arrendamentos, caiu 18% no trimestre, para US$ 13,4/boe (+1% a/a): no
+      mar, US$ 10,8/boe (−23%), e em terra, US$ 18,2/boe. O EBITDA ajustado subiu 22% a/a, para R$ 1,58
+      bilhão (US$ 308 milhões; −11% no trimestre), 9% acima da XP, com margem de 46,8% (+4 p.p. a/a).
+      O EBITDA reportado foi de R$ 1,64 bilhão (+5% a/a).
+    - >-
+      Abaixo do EBITDA, o hedge pesou: a marcação a mercado das proteções de preço custou R$ 1,20
+      bilhão no resultado financeiro, que ficou negativo em R$ 1,41 bilhão (+R$ 131 milhões no 2T26 e
+      −R$ 1,33 bilhão no 3T25); a liquidação em caixa dos hedges foi de R$ 403 milhões. O prejuízo
+      líquido foi de R$ 156 milhões, contra lucro de R$ 121 milhões no 3T25 e consenso LSEG de lucro
+      de R$ 132 milhões (a XP esperava prejuízo de R$ 217 milhões). Não há lucro ajustado divulgado.
+      A reação no pregão seguinte não foi encontrada.
+  direita:
+    - >-
+      O capex foi de R$ 695 milhões, com a campanha de perfuração. O fluxo de caixa livre para o
+      acionista, sem capital de giro, foi negativo em cerca de R$ 578 milhões (−8% do valor de mercado,
+      XP), com R$ 403 milhões de liquidação de hedge, R$ 162 milhões de earn-out de Parque das Conchas e
+      R$ 485 milhões de despesa financeira; o capital de giro liberou R$ 470 milhões. A dívida líquida,
+      com earn-outs, ficou em US$ 1,64 bilhão (R$ 8,49 bilhões; +US$ 13 milhões no trimestre), com
+      alavancagem estável em cerca de 2,0x o EBITDA, e o caixa era de R$ 4,8 bilhões. Sem dividendos.
+    - >-
+      Após o trimestre: a produção preliminar de outubro foi de cerca de 80,7 mil boe/dia, com falha
+      de bomba que parou dois poços de Atlanta e cerca de 10 dias de manutenção no FPSO, e recuperação
+      no Potiguar. Em 11/11, a Brava anunciou dois novos poços em Atlanta, com primeiro óleo previsto
+      para o 1S27, e em 20/11 assumiu o Polo Pescada, após comprar os 65% da Petrobras (manchetes).
+    - >-
+      **Orientação.** As fontes lidas não trazem guidance numérico. A XP destaca EBITDA acima do
+      esperado, mas caixa livre negativo; a atenção está na alavancagem e no fluxo de caixa. A ação
+      caiu de R$ 17,63 (30/10) para R$ 13,24 (26/11), −25% no mês e −21% no ano (Monitor). Próximos:
+      volta dos poços de Atlanta, novos poços, vencimento dos hedges e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "~3,05", "~3,61", "3,39"]
+    - [EBITDA ajustado, "~1,30", "~1,78", "1,58"]
+    - [Margem EBITDA ajustada, "~42,8%", "~49%", "46,8%"]
+    - [Resultado financeiro, "−1,33", "0,13", "−1,41"]
+    - [Lucro (prejuízo) líquido, "0,12", "0,87", "−0,16"]
+    - [Produção (mil boe/dia), "~91,6", "—", "82,4"]
+    - [Lifting cost (US$/boe), "~13,3", "~16,3", "13,4"]
+    - [Capex, "—", "—", "0,70"]
+    - [Dívida líquida (US$ bi), "—", "~1,63", "1,64"]
+    - [Dívida líquida / EBITDA, "—", "~2,0x", "~2,0x"]
+  nota: >-
+    Fontes: release do 3T26 conforme Análise de Ações e O Petróleo; XP (FCL, segmentos, dívida). O
+    release não foi lido. "~": cálculo próprio pelas variações informadas. Lucro do 2T26: manchete da
+    Análise de Ações (R$ 871 mi), não conferido. Divergência: dívida líquida de US$ 1,64 bi (empresa,
+    com earn-outs) x R$ 14,4 bi (stockanalysis.com, dívida bruta menos caixa, setembro).
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "16,67", "13,24*"]
+    - [P/L, "—", "n.a. ‡"]
+    - [P/VP, "—", "0,50"]
+    - [Dividend Yield, "—", "0,9%"]
+    - [Lucro por ação R$, "—", "−0,48 ‡"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    Estimativa própria com 464,5 mi de ações: prejuízo de 12 meses de ~R$ 222 mi (lucro de R$ 54 mi
+    até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro negativo: P/L não se aplica
+    (Guia Consolidado). VPA de R$ 26,44 e dividendos de R$ 0,12/ação (stockanalysis.com, 26/09/2026).
+    2025: preço do Monitor.
+
+indicacao: >-
+  O 3T26 mostrou a Brava com custo por barril menor e EBITDA acima do esperado, mas com produção em
+  queda, hedge consumindo o lucro e caixa livre negativo, e outubro começou com problemas em Atlanta.
+  A tese depende de estabilizar a produção e converter EBITDA em caixa para reduzir a alavancagem de
+  2,0x. A Brava segue como ativo para acompanhamento, com atenção à produção de Atlanta, aos hedges e
+  ao fluxo de caixa. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>GGBR4 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">GERDAU (GGBR4)</div>
+      <div class="cot">Cotação de referência: R$ 24,75 (fechamento de 27/10/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Siderurgia</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 26/10/2026 após o pregão, confirmou a Gerdau como uma siderúrgica cada vez mais americana. A receita líquida foi de R$ 18,69 bilhões (+3% a 4% a/a, conforme a fonte), mesmo com vendas de aço 5,6% menores, de 2,91 milhões de t, e dólar 5,7% mais fraco. A América do Norte faturou R$ 10,51 bilhões, com preço do aço cerca de US$ 70/t maior no trimestre, protegida pelas tarifas sobre aço importado nos EUA. O Brasil faturou R$ 6,95 bilhões (−10% a/a), com menos exportação e concorrência do aço importado, e a América do Sul, R$ 1,44 bilhão.</p><p>O EBITDA ajustado subiu 38% a/a, para R$ 3,77 bilhões, com margem de 20,2% (+5,0 p.p. a/a e +1,0 p.p. no trimestre), cerca de 3% acima do esperado pela XP. A América do Norte respondeu por 76% do total: R$ 2,91 bilhões (+60% a/a), com margem de 27,7%, a melhor em quatro anos. No Brasil, o EBITDA foi de R$ 741 milhões (−3% a/a e +5% no trimestre), com margem de 10,7% (9,9% no 3T25): preço médio maior compensou custo de produção mais alto. A América do Sul teve margem de 11,1%.</p><p>O lucro líquido ajustado foi de R$ 1,52 bilhão (+39,7% a/a e +3,9% no trimestre), abaixo dos R$ 1,77 bilhão do consenso LSEG e 9% abaixo da estimativa da XP. As fontes usadas não trazem o lucro reportado separado do ajustado, o que o ajuste exclui nem o resultado financeiro. A ação caiu 2,75% em 27/10, para R$ 24,75, apesar do EBITDA acima do esperado; em 26/11 fechou a R$ 26,50, alta de 29% no ano (Monitor).</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~18,0</td><td>—</td><td>18,69</td></tr><tr><td>EBITDA ajustado</td><td>~2,74</td><td>—</td><td>3,77</td></tr><tr><td>Margem EBITDA ajustada</td><td>~15,2%</td><td>~19,2%</td><td>20,2%</td></tr><tr><td>EBITDA América do Norte</td><td>~1,82</td><td>—</td><td>2,91</td></tr><tr><td>EBITDA Brasil</td><td>~0,76</td><td>~0,71</td><td>0,74</td></tr><tr><td>Lucro líquido ajustado</td><td>~1,09</td><td>~1,47</td><td>1,52</td></tr><tr><td>Vendas de aço (mi t)</td><td>~3,09</td><td>~2,91</td><td>2,91</td></tr><tr><td>Capex</td><td>—</td><td>—</td><td>0,96</td></tr><tr><td>Dívida líquida</td><td>~8,8</td><td>—</td><td>7,69</td></tr><tr><td>Dívida líquida / EBITDA</td><td>—</td><td>—</td><td>0,58x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme Análise de Ações e O Petróleo; XP via Ativo Virtual; dividendos: BPMoney e brapi; capex 2026–2027: brapi (01/12/2026, citando o Valor). &quot;~&quot;: cálculo próprio pelas variações informadas. Divergências: receita +2,9% (Análise de Ações) x +3,9% (O Petróleo) x +4% (Ativo Virtual); dívida líquida −12,4% a/a (O Petróleo) x −5,3% (Investidor10). Lucro reportado, resultado financeiro e volumes por unidade não encontrados.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex do trimestre foi de R$ 955 milhões, e o fluxo de caixa livre, de R$ 1,44 bilhão, acima do esperado pela XP. A dívida líquida caiu para R$ 7,69 bilhões (−12% a/a; −5% segundo uma legenda do Investidor10), com alavancagem de 0,58x o EBITDA, e o caixa era de cerca de R$ 6 bilhões. Aos acionistas, a Gerdau aprovou R$ 667 milhões em dividendos (R$ 0,34 por ação), antecipação do mínimo obrigatório de 2026, com data-com em 10/11 e pagamento a partir de 15/12/2026.</p><p>Operação: a parada de manutenção em Midlothian (EUA) afeta o 4T26; a plataforma de mineração de Miguel Burnier deve começar a operar no 4T26, e o processamento de sucata em Pindamonhangaba já começou. No Brasil, os altos-fornos de Divinópolis foram parados, o que reduz a produção a partir de minério e aumenta o peso do aço feito com sucata.</p><p><strong>Orientação.</strong> Em 30/11/2026, a Gerdau cortou o capex de 2026 de R$ 4,7 bilhões para R$ 4,4 bilhões e aprovou R$ 4,2 bilhões para 2027: R$ 3,0 bilhões em manutenção (+25%) e R$ 1,2 bilhão em competitividade (−40%). A XP espera margem menor no Brasil no 4T26 e rentabilidade estável na América do Norte, mesmo com Midlothian, e tem visão positiva (preço-alvo de R$ 30). Próximos: tarifas nos EUA, importações e defesa comercial no Brasil e DFP de 2026.</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">0,0</text><line x1="34" x2="326" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">1,1</text><line x1="34" x2="326" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">2,2</text><line x1="34" x2="326" y1="34.8" y2="34.8" stroke="#e3e8ef"/><text x="31" y="36.8" text-anchor="end" fill="#444">3,3</text><line x1="34" x2="326" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">4,3</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">EBITDA ajustado (R$ bi)</text><rect x="55.9" y="42.6" width="53.5" height="66.4" fill="#8fb0dd"/><text x="82.7" y="105.0" text-anchor="middle" fill="#fff">2,91</text><text x="82.7" y="120" text-anchor="middle" fill="#222">América do Norte</text><rect x="153.2" y="92.1" width="53.5" height="16.9" fill="#8fb0dd"/><text x="180.0" y="105.0" text-anchor="middle" fill="#fff">0,74</text><text x="180.0" y="120" text-anchor="middle" fill="#222">Brasil</text><rect x="250.6" y="22.9" width="53.5" height="86.1" fill="#1f4e9c"/><text x="277.3" y="105.0" text-anchor="middle" fill="#fff">3,77</text><text x="277.3" y="120" text-anchor="middle" fill="#222">Consolidado</text><text x="329" y="111.0" fill="#444">0,5</text><text x="329" y="86.2" fill="#444">9,8</text><text x="329" y="61.5" fill="#444">19,2</text><text x="329" y="36.8" fill="#444">28,5</text><text x="329" y="12.0" fill="#444">37,9</text><text transform="translate(354,59.5) rotate(90)" text-anchor="middle" fill="#333">Margem EBITDA (%)</text><polyline fill="none" stroke="#1a1a1a" stroke-width="1.6" points="82.7,37.0 180.0,82.0 277.3,56.9"/><circle cx="82.7" cy="37.0" r="2.6" fill="#1a1a1a"/><text x="82.7" y="32.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">27,7%</text><circle cx="180.0" cy="82.0" r="2.6" fill="#1a1a1a"/><text x="180.0" y="77.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">10,7%</text><circle cx="277.3" cy="56.9" r="2.6" fill="#1a1a1a"/><text x="277.3" y="51.9" text-anchor="middle" font-weight="bold" fill="#1a1a1a">20,2%</text><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#888"/></svg>
+        <figcaption>EBITDA ajustado por unidade no 3T26 (R$ bi)</figcaption>
+        <div class="nota">Release do 3T26 via O Petróleo e Análise de Ações. Unidades antes das eliminações; a América do Sul (margem de 11,1%) não tem EBITDA informado nas fontes.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação (PN)</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>20,51</td><td>24,75*</td></tr><tr><td>P/L</td><td>—</td><td>21,9</td></tr><tr><td>P/VP</td><td>—</td><td>0,91</td></tr><tr><td>Dividend Yield</td><td>—</td><td>2,5%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>1,13</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 27/10/2026 (brapi, citando InfoMoney). P/L, P/VP e DY com LPA de 12 meses de R$ 1,13, VPA de R$ 27,27 e dividendos de R$ 0,62/ação da stockanalysis.com (04/10/2026, antes do 3T26 e dos R$ 0,34 anunciados); 1,96 bi de ações. LPA reportado, não ajustado. 2025: preço do Monitor; lucro e PL de 2025 não conferidos.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou a Gerdau sustentada pelos EUA, que geraram três quartos do EBITDA com margem de 27,7%, enquanto o Brasil segue espremido por importações e custo. A tese não se alterou: balanço folgado (0,58x), caixa livre positivo e capex em queda, mas com risco concentrado nas tarifas americanas. A Gerdau segue como ativo para acompanhamento, com atenção à margem no Brasil, à política comercial dos EUA e ao capex de 2027. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>BRKM5 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">BRASKEM (BRKM5)</div>
+      <div class="cot">Cotação de referência: R$ 2,17 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Química (Petroquímica)</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado na noite de 12/11/2026, chega no meio da negociação da Braskem com credores. A receita líquida foi de R$ 19,58 bilhões (+13% a/a). Depois de um 2T26 excepcional, com margens infladas pelo conflito no Oriente Médio, os spreads voltaram a cair no trimestre: resinas no Brasil e na América do Sul −42%, principais químicos −13%, polipropileno nos EUA e na Europa −14% e polietileno no México −35%. Os volumes ajudaram: vendas de resinas no Brasil +12% no trimestre, exportações de resinas +37% e de químicos +11%, e polietileno no México +28%.</p><p>O EBITDA recorrente foi de R$ 1,96 bilhão, 140% acima do 3T25, mas 63% abaixo do 2T26 (acima de R$ 5 bilhões). Por segmento: Brasil e América do Sul cerca de R$ 1,4 bilhão, EUA e Europa R$ 78 milhões e Braskem Idesa (México) R$ 11 milhões; a soma (~R$ 1,49 bilhão) não fecha com o consolidado nas fontes lidas, e a diferença (~R$ 0,47 bilhão) não é explicada.</p><p>O resultado financeiro foi negativo em R$ 1,61 bilhão (−R$ 905 milhões no 3T25), com juros altos e cerca de R$ 100 milhões de efeito cambial. O prejuízo atribuído aos acionistas foi de R$ 1,07 bilhão, contra lucro de R$ 3,33 bilhões no 2T26 e prejuízo de R$ 26 milhões no 3T25 (R$ 1,20 bilhão com minoritários). As fontes não trazem lucro ajustado nem a reação no pregão seguinte. A ação caiu de R$ 3,05 (30/10) para R$ 2,17 em 26/11, −25% na semana e −72% no ano (Monitor).</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~17,3</td><td>—</td><td>19,58</td></tr><tr><td>EBITDA recorrente</td><td>~0,82</td><td>&gt;5,0</td><td>1,96</td></tr><tr><td>Resultado financeiro</td><td>−0,91</td><td>—</td><td>−1,61</td></tr><tr><td>Lucro (prejuízo) atribuído</td><td>−0,03</td><td>3,33</td><td>−1,07</td></tr><tr><td>Geração operacional de caixa</td><td>—</td><td>—</td><td>2,2</td></tr><tr><td>Dívida líquida ajustada (US$ bi)</td><td>—</td><td>~9,4</td><td>9,9</td></tr><tr><td>Dívida líquida / EBITDA recorrente</td><td>—</td><td>—</td><td>6,36x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme Ativo Virtual e Gazeta Mercantil (13/11/2026); o release não foi lido (XP e EBC não carregaram). &quot;~&quot;: cálculo próprio pelas variações informadas. Divergências: os segmentos somam ~R$ 1,49 bi contra R$ 1,96 bi consolidados; dívida em bases diferentes (líquida ajustada x bruta corporativa). Utilização das plantas e capex do trimestre não encontrados.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>A geração operacional de caixa foi de R$ 2,2 bilhões, ou cerca de R$ 2 bilhões antes da dívida após os desembolsos de Alagoas. O capital de giro ajudou em ~R$ 1 bilhão, incluindo ~R$ 1,6 bilhão de linha comercial usada para comprar matéria-prima da Petrobras e R$ 475 milhões de estoques, efeito que pode não se repetir. A dívida líquida ajustada subiu 5% no trimestre, para US$ 9,9 bilhões (dívida bruta corporativa de US$ 10,9 bilhões), em parte pela reclassificação de US$ 424 milhões de cartas de crédito de fornecedores para empréstimos. A alavancagem chegou a 6,36x o EBITDA recorrente de 12 meses. O patrimônio líquido é negativo. Sem dividendos.</p><p>Reestruturação: a Braskem troca informações e propostas não vinculantes com credores e tinha até o &quot;dia 23&quot; (provavelmente 23/11) para apresentar um plano de recuperação extrajudicial com apoio de mais da metade dos credores; se não houvesse acordo, avaliaria outras medidas. O desfecho não foi encontrado nas fontes lidas, e a queda de 25% da ação na semana de 23/11 sugere que o tema segue aberto (a conferir).</p><p><strong>Orientação.</strong> A Braskem revisou o capex corporativo de 2026 para cerca de R$ 2,7 bilhões (sem Braskem Idesa e investimentos ligados ao REIQ) e mantém o programa &quot;Excelência Operacional 360°&quot;. Não há guidance de resultado. Próximos: plano com credores, spreads petroquímicos, Alagoas e papel da Petrobras como fornecedora e financiadora.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação (PNA)</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>7,75</td><td>2,17*</td></tr><tr><td>P/L</td><td>—</td><td>n.a. ‡</td></tr><tr><td>P/VP</td><td>—</td><td>n.a. ‡</td></tr><tr><td>Dividend Yield</td><td>—</td><td>0,0%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>−8,26 ‡</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado. Estimativa própria com 797 mi de ações: prejuízo de 12 meses de ~R$ 6,58 bi (prejuízo de R$ 5,54 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro e patrimônio líquido negativos (PL de −R$ 13,1 bi): P/L e P/VP não se aplicam (Guia Consolidado). Sem dividendos.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou que o 2T26 foi exceção: com spreads normalizados, o EBITDA caiu 63% no trimestre e os juros levaram a Braskem de volta ao prejuízo, com alavancagem de 6,4x e patrimônio negativo. A tese depende hoje da reestruturação da dívida com os credores, não da operação. A Braskem segue como ativo para acompanhamento, com atenção ao plano com credores, aos spreads e a Alagoas. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

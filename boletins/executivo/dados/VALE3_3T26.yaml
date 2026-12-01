@@ -1,0 +1,118 @@
+# Boletim Executivo — VALE3 3T26 (trimestral)
+# Fontes: release do 3T26 da Vale (29/10/2026), InfoMoney, Genial, Bloomberg Línea (2025),
+# stockanalysis.com, Monitor 2026. Ver empresas/VALE3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/VALE3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/VALE3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: VALE
+ticker: VALE3
+setor: Materiais Básicos / Mineração
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "60,25", data: 30/10/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 29/10/2026 após o pregão, mostrou volume forte e preço fraco. A receita
+      líquida foi de US$ 10,60 bilhões (+2% a/a e +1% sobre o 2T26), acima dos US$ 10,20 bilhões do
+      consenso LSEG. A produção de minério de ferro somou 88,4 Mt (−6% a/a e +5% no trimestre) e as
+      vendas, 86,3 Mt (estáveis a/a e +8% no trimestre), mas o preço realizado dos finos caiu para
+      US$ 85,1/t, contra US$ 94,4/t no 3T25 e US$ 95,0/t no 2T26. Em metais básicos, o cobre vendeu
+      86 mil t (−4% a/a) a US$ 15.314/t (+56% a/a), e o níquel, 50 mil t (+16%) a US$ 16.898/t.
+    - >-
+      Os custos subiram. O custo caixa C1 do minério sem compras de terceiros foi de US$ 23,1/t (+12%
+      a/a; US$ 24,1/t no 2T26), e o custo all-in de finos e pelotas foi a US$ 60,4/t (+21% a/a), com
+      fretes mais caros. O EBITDA proforma, que exclui Brumadinho e itens não recorrentes, caiu 20%
+      a/a, para US$ 3,51 bilhões (US$ 4,07 bilhões no 2T26), com margem de 33% (42% no 3T25). O EBITDA
+      ajustado reportado foi de US$ 3,33 bilhões (−24% a/a), praticamente em linha com o consenso. A
+      Vale Base Metals ajudou: EBITDA de US$ 1,11 bilhão (US$ 687 milhões no 3T25), sendo US$ 1,02
+      bilhão do cobre.
+    - >-
+      O resultado financeiro foi positivo em US$ 138 milhões (−US$ 339 milhões no 3T25), com
+      derivativos. O lucro líquido atribuído aos acionistas foi de US$ 1,26 bilhão (−53% a/a e −9% no
+      trimestre), 23,5% abaixo do consenso segundo a Genial (impairment e provisão de Samarco, de
+      US$ 322 milhões). Não houve itens não recorrentes, e o lucro proforma foi igual ao reportado
+      (US$ 1,57 bilhão no 2T26). A ação caiu 2,2% em 29/10, para R$ 60,05, e fechou outubro a
+      R$ 60,25.
+  direita:
+    - >-
+      O capex foi de US$ 1,25 bilhão (estável a/a; US$ 3,47 bilhões em 9M26). O fluxo de caixa livre
+      somou US$ 2,23 bilhões, dos quais US$ 857 milhões de incentivos fiscais não recorrentes (US$ 1,37
+      bilhão recorrente). A dívida líquida ficou em US$ 13,1 bilhões (US$ 12,5 bilhões no 3T25), e a
+      dívida líquida expandida, que inclui Samarco e Brumadinho, em US$ 16,4 bilhões, dentro da
+      faixa-alvo de US$ 10–20 bilhões. O caixa caiu para US$ 5,0 bilhões, e a alavancagem segue em
+      0,8x o EBITDA de 12 meses. No trimestre, a Vale pagou US$ 1,68 bilhão em dividendos e JCP
+      (US$ 4,42 bilhões em 9M26, com US$ 214 milhões em recompras) e não declarou nova distribuição.
+    - >-
+      **Orientação.** A Vale manteve o guidance de 2026: minério de 335–345 Mt (no piso da faixa),
+      pelotas de 30–34 Mt, cobre de 360–380 mil t e níquel de 185–200 mil t (ambos na metade de
+      cima), e capex de US$ 5,4–5,7 bilhões (no piso). Cerca de 67% do combustível de navios de 2027
+      está protegido a ~US$ 78/barril. No trimestre e logo depois: aprovação do projeto Salobo CPF
+      (início no 1S28), retomada da mina de Fábrica, conclusão das obrigações "a pagar" de Brumadinho e
+      venda do complexo de níquel de Thompson (outubro). Próximos: Vale Day com o
+      guidance de 2027 e eventual nova distribuição.
+
+dados_financeiros:
+  titulo: Dados Financeiros US$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "10,42", "10,50", "10,60"]
+    - [EBITDA proforma, "4,40", "4,07", "3,51"]
+    - [Margem EBITDA proforma, "42%", "39%", "33%"]
+    - [EBITDA ajustado reportado, "4,37", "3,68", "3,33"]
+    - [Resultado financeiro, "−0,34", "−0,47", "0,14"]
+    - [Lucro líquido reportado, "2,69", "1,38", "1,26"]
+    - [Lucro líquido proforma, "2,74", "1,57", "1,26"]
+    - [Minério vendido (Mt), "86,0", "79,7", "86,3"]
+    - [Preço finos (US$/t), "94,4", "95,0", "85,1"]
+    - [C1 sem terceiros (US$/t), "20,7", "24,1", "23,1"]
+    - [Dívida líquida expandida, "16,6", "16,7", "16,4"]
+  nota: >-
+    Fontes: release do 3T26 da Vale (29/10/2026); consenso LSEG via InfoMoney; Genial. Margens:
+    cálculo próprio (EBITDA / receita). Proforma exclui Brumadinho e itens não recorrentes (US$ 0,19 bi
+    no 2T26); a provisão de Samarco não sai do lucro proforma. Dívida líquida / EBITDA de 0,8x nos três
+    trimestres. Divergência: receita de US$ 10,5 bi (InfoMoney) x US$ 10,6 bi (release).
+
+grafico:
+  titulo: EBITDA e lucro proforma por trimestre
+  categorias: [3T25, 4T25, 1T26, 2T26, 3T26]
+  barras: {nome: "EBITDA proforma (US$ bi)", valores: [4.40, 4.8, 3.90, 4.07, 3.51], prefixo: "", sufixo: "", casas: 1}
+  linha: {nome: "Lucro proforma (US$ bi)", valores: [2.74, 1.4, 1.89, 1.57, 1.26], sufixo: "", casas: 1}
+  nota: >-
+    3T25, 2T26 e 3T26: release do 3T26. 4T25: InfoMoney (release do 4T25). 1T26: cálculo próprio
+    (9M26 menos 2T26 e 3T26). No 4T25 o lucro reportado foi prejuízo de US$ 3,8 bi (impairment do
+    níquel no Canadá e baixa de impostos diferidos).
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "72,38", "60,25*"]
+    - [P/L reportado (US$), "—", "66"]
+    - [P/L proforma (US$), "—", "7,8"]
+    - [P/VP, "—", "1,30"]
+    - [Dividend Yield, "—", "9,1%"]
+    - [Lucro por ação reportado US$, "0,54", "0,17"]
+  nota: >-
+    *Fechamento de 30/10/2026 (Monitor, último pregão de outubro; uma manchete da InfoMoney cita alta
+    de 3,28% após o balanço, não conferida). Estimativa própria com 4,26 bi de ações e ADR de
+    US$ 11,18 (29/10, Genial): lucro de 12 meses de US$ 0,72 bi reportado e US$ 6,11 bi proforma
+    (4T25 + 9M26). P/VP e DY com VPA de R$ 46,20 e dividendos de R$ 5,48/ação em 12 meses
+    (stockanalysis.com, 14/10/2026). 2025: lucro atribuído de US$ 2,3 bi (Bloomberg Línea; US$ 2,4 bi
+    no Investidor10); múltiplos de 2025 não calculados por falta de PL e dividendos conferidos.
+
+indicacao: >-
+  O 3T26 confirmou volumes e cobre fortes, mas o minério mais barato e o custo maior tiraram 9 p.p.
+  da margem e derrubaram o lucro pela metade. A tese não se alterou: geração de caixa forte, dívida
+  expandida dentro da meta e metais básicos ganhando peso, mas o espaço para dividendos
+  extraordinários segue limitado. A Vale segue como ativo para acompanhamento, com atenção ao
+  preço do minério, ao custo C1 e ao guidance de 2027. Exercício acadêmico, sem recomendação de
+  investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia
