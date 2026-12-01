@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>RECV3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">PETRORECONCAVO (RECV3)</div>
+      <div class="cot">Cotação de referência: R$ 10,58 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Petróleo e Gás</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 05/11/2026 após o pregão, mostrou a PetroReconcavo, produtora de campos maduros em terra no Rio Grande do Norte (Potiguar) e na Bahia, com produção menor e lucro maior. A produção caiu 10% a/a e 2% no trimestre, para 23,7 mil boe/dia: Potiguar 11,8 mil (−0,6 mil no trimestre, com queda do gás de Sabiá e falhas em poços) e Bahia 11,9 mil (+0,1 mil). No mix, o gás caiu 0,9 mil boe/dia e o óleo subiu 0,5 mil. A receita líquida ficou estável a/a, em R$ 786 milhões (−3% no trimestre), com o Brent 7% menor no trimestre.</p><p>O custo de extração consolidado caiu para US$ 16,5/boe (US$ 16,8 no 2T26), só pelo dólar mais fraco, já que os custos em reais ficaram estáveis (XP): US$ 12,0/boe no Potiguar e US$ 21,0/boe na Bahia. O EBITDA ajustado foi de R$ 379 milhões (+8% a/a e −4% no trimestre), com margem de 48,2% (44,5% no 3T25); o reportado, de R$ 360 milhões (+3% a/a e −9% no trimestre), 3% acima da estimativa da XP.</p><p>O resultado financeiro foi positivo em R$ 78 milhões (R$ 11 milhões no 2T26), com marcação a mercado de swaps e hedges, e o lucro reportado subiu 94% a/a, para R$ 236 milhões (R$ 122 milhões no 3T25; +16% no trimestre), acima dos R$ 172 milhões esperados pela XP. Sem esses efeitos contábeis, o lucro ajustado foi de cerca de R$ 145 milhões. A reação no pregão seguinte não foi encontrada; a ação fechou a R$ 10,58 em 26/11 (Monitor), −4% no ano.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Milhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~786</td><td>~810</td><td>786</td></tr><tr><td>EBITDA ajustado</td><td>~351</td><td>~395</td><td>379</td></tr><tr><td>Margem EBITDA ajustada</td><td>44,5%</td><td>—</td><td>48,2%</td></tr><tr><td>EBITDA reportado</td><td>~349</td><td>~396</td><td>360</td></tr><tr><td>Resultado financeiro</td><td>—</td><td>11</td><td>78</td></tr><tr><td>Lucro líquido reportado</td><td>122</td><td>~203</td><td>236</td></tr><tr><td>Lucro líquido ajustado</td><td>—</td><td>—</td><td>~145</td></tr><tr><td>Produção (mil boe/dia)</td><td>~26,3</td><td>~24,1</td><td>23,7</td></tr><tr><td>Lifting cost (US$/boe)</td><td>—</td><td>16,8</td><td>16,5</td></tr><tr><td>Capex</td><td>309</td><td>~172</td><td>172</td></tr><tr><td>Dívida líquida / EBITDA</td><td>—</td><td>1,01x</td><td>0,90x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme InfoMoney, XP e Melhor Investimento; o release não foi lido. &quot;~&quot;: cálculo próprio pelas variações informadas. Divergências: a causa do ganho financeiro é descrita como swaps da dívida (InfoMoney), swaps cambiais (XP) ou hedge de petróleo (Melhor Investimento); dívida líquida de R$ 1,2 bi (InfoMoney, XP) x R$ 1,56 bi (Investidor10).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex foi de R$ 172 milhões (R$ 309 milhões no 3T25), e o fluxo de caixa livre, de R$ 134 milhões (+81% no trimestre; R$ 288 milhões em 9M26, contra negativo em 9M25). A dívida líquida caiu R$ 144 milhões no trimestre, para cerca de R$ 1,2 bilhão (US$ 236 milhões; −23% desde dezembro), com caixa de R$ 1,7 bilhão, e a alavancagem foi a 0,90x o EBITDA (1,01x no 2T26). Os hedges cobrem cerca de 3,7 milhões de barris até o 2T28, a ~US$ 63/barril. Em 24/11, a empresa anunciou R$ 100 milhões em proventos a pagar em dezembro (Monitor, citando InfoMoney).</p><p>Após o trimestre, a PetroReconcavo parou o fornecimento de gás na Bahia por 25 dias, a partir de 26/10, para manutenção, com perda estimada de 60 mil boe, efeito que cai no 4T26. Também fechou contrato de venda de óleo para a Brava Energia até 2030 e contratou capacidade na UTG Catu de 2028 a 2037, o que permitiu suspender cerca de US$ 60 milhões de investimento em Miranga.</p><p><strong>Orientação.</strong> As fontes lidas não trazem guidance formal. A XP viu um trimestre em linha, com caixa livre sólido, e estima produção de óleo de 14 mil barris/dia em 2027, 43% protegida por hedge. Há troca na diretoria de subsuperfície (Peter Schlicht substitui Troy Finney). Próximos: volta do gás na Bahia, pagamento dos proventos de dezembro e DFP de 2026.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>11,01</td><td>10,58*</td></tr><tr><td>P/L</td><td>—</td><td>5,1</td></tr><tr><td>P/VP</td><td>—</td><td>0,70</td></tr><tr><td>Dividend Yield</td><td>—</td><td>16,4%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>2,09</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado. Estimativa própria com LPA de 12 meses de R$ 2,09 e VPA de R$ 15,07 (Investidor10, fim de nov/26); 293,5 mi de ações. DY do Investidor10; a stockanalysis.com (set/26) informa R$ 1,92 por ação em 12 meses, e o texto do Investidor10, R$ 0,90: valor a conferir. 2025: preço do Monitor.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou produção em queda e custo estável, com o lucro inflado por ganhos contábeis de derivativos; o que melhorou de fato foi o caixa, com dívida e alavancagem menores. A tese de geradora de caixa com dividendos altos segue, mas depende de estabilizar a produção e da volta do gás na Bahia. A PetroReconcavo segue como ativo para acompanhamento, com atenção à produção, ao Brent e aos proventos. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

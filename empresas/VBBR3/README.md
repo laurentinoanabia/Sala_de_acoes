@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 35,2 (26/11/2026) · 36,65% no ano |
 | Relações com Investidores | [https://ri.vibraenergia.com.br](https://ri.vibraenergia.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,17 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/VBBR3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`VBBR3_3T26.yaml`](../../boletins/executivo/dados/VBBR3_3T26.yaml) → [PDF](../../boletins/executivo/saida/VBBR3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release não foi lido; os números vêm de relatórios e matérias que o citam.
+- XP (EBITDA recorrente, R$/m³, Comerc, FCFE): https://conteudos.xpi.com.br/acoes/relatorios/vibra-energia-vbbr3-resultados-do-3t26-pequena-surpresa-positiva-c-7-de-fcfe-yield-recorrente/
+- Investir e Coçar (tabela 3T25/2T26/3T26, Morgan Stanley, JCP): https://investirecocaresocomecar.com.br/vibra-vbbr3-lucro-3t26-margem/
+- BPMoney (receita, consenso, resultado financeiro): https://bpmoney.com.br/mercado/vibra-vbbr3-lucra-r-24-bilhoes-e-supera-projecoes-no-3t26/
+- Cenário Energia (postos, B2B, alavancagem, JCP): https://cenarioenergia.com.br/2026/11/05/vibra-ebitda-3t26-alavancagem-postos-petrobras-divida-liquida/
+- Indicadores (04/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/VBBR3/statistics/
+
+Pontos a conferir: EBITDA ajustado x recorrente, R$/m³ (381 x 427), capex, datas de pagamento dos JCP, fechamento de 05/11.

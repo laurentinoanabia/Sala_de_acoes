@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>UGPA3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">ULTRAPAR (UGPA3)</div>
+      <div class="cot">Cotação de referência: R$ 32,92 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Distribuição de Combustíveis</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 11/11/2026 após o pregão, foi puxado pela Ipiranga, distribuidora de combustíveis que gera a maior parte do resultado da Ultrapar (que também tem Ultragaz, Ultracargo e Hidrovias). A receita líquida subiu 20% a/a e 7% no trimestre, para R$ 44,43 bilhões. A Ipiranga vendeu 6,74 milhões de m³ (+9%: diesel +9% e ciclo Otto +10%) e faturou R$ 40,21 bilhões (+22%). A Ultragaz vendeu 458 mil t de GLP (+3%), a Ultracargo movimentou 16% mais e a Hidrovias transportou 24% menos, pela venda da navegação de cabotagem (−8% nas operações mantidas).</p><p>O EBITDA ajustado recorrente subiu 74% a/a, para R$ 3,10 bilhões (−15% no trimestre), abaixo dos R$ 3,3 bilhões esperados. A Ipiranga gerou R$ 2,28 bilhões (+156% a/a; R$ 2,78 bilhões no 2T26), cerca de R$ 338/m³ (estimativa própria, contra ~R$ 144/m³ no 3T25). Ultragaz somou R$ 467 milhões (+1%), Ultracargo R$ 142 milhões (+6%) e Hidrovias R$ 303 milhões (−16%). Com R$ 1,55 bilhão de créditos fiscais extraordinários da Ipiranga, o EBITDA ajustado total foi de R$ 4,63 bilhões (+138%).</p><p>A despesa financeira líquida caiu para R$ 205 milhões (R$ 401 milhões no 3T25). O lucro líquido reportado foi de R$ 2,70 bilhões (+249% a/a e +61% sobre os R$ 1,68 bilhão do 2T26), acima do consenso de ~R$ 1,5 bilhão, mas inclui os créditos fiscais; sem eles, seria de cerca de R$ 1,15 bilhão (estimativa própria, sem o efeito de imposto). Em 9M26, o lucro soma R$ 5,29 bilhões (+131%). A reação no pregão seguinte não foi encontrada; a ação fechou a R$ 32,92 em 26/11 (Monitor), +57% no ano.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~37,0</td><td>~41,5</td><td>44,43</td></tr><tr><td>EBITDA ajustado recorrente</td><td>~1,78</td><td>~3,65</td><td>3,10</td></tr><tr><td>EBITDA ajustado total</td><td>~1,95</td><td>—</td><td>4,63</td></tr><tr><td>EBITDA recorrente Ipiranga</td><td>0,89</td><td>2,78</td><td>2,28</td></tr><tr><td>Volume Ipiranga (mi m³)</td><td>~6,18</td><td>—</td><td>6,74</td></tr><tr><td>Despesa financeira líquida</td><td>0,40</td><td>—</td><td>0,21</td></tr><tr><td>Lucro líquido reportado</td><td>0,77</td><td>1,68</td><td>2,70</td></tr><tr><td>Capex</td><td>0,76</td><td>—</td><td>0,62</td></tr><tr><td>Dívida líquida</td><td>—</td><td>8,86</td><td>11,00</td></tr><tr><td>Dívida líquida / EBITDA</td><td>1,7x</td><td>0,9x</td><td>1,0x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme Brasil 247 e Cenário Energia; créditos fiscais: Melhor Investimento, citando a XP. O release não foi lido. &quot;~&quot;: cálculo próprio pelas variações informadas. Divergências: datas dos proventos (setembro x dezembro); fluxo de caixa operacional reportado (R$ 0,14 bi) x sem itens (R$ 2,78 bi); EBITDA/m³ da Ipiranga não informado nas fontes.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex foi de R$ 618 milhões (−18% a/a), sendo R$ 367 milhões na Ipiranga. O fluxo de caixa operacional reportado foi de só R$ 140 milhões (R$ 2,13 bilhões no 3T25), por R$ 1,98 bilhão de pagamentos a fornecedores ligados a operações de risco sacado e R$ 661 milhões de subvenção ao diesel importado a receber do governo; sem esses itens, foi de R$ 2,78 bilhões. A dívida líquida subiu de R$ 8,86 bilhões para R$ 11,00 bilhões, com alavancagem de 1,0x o EBITDA (0,9x no 2T26 e 1,7x no 3T25). A Ultrapar recomprou 4,8 milhões de ações.</p><p>Proventos: R$ 1,00 por ação, cerca de R$ 1,1 bilhão, com data-com em 23/11 e pagamento a partir de 03/12/2026 (Melhor Investimento). O Brasil 247 cita R$ 1,086 bilhão já distribuído em setembro e o Cenário Energia, R$ 1,1 bilhão entre dividendos e recompras no trimestre: datas a conferir.</p><p><strong>Orientação.</strong> As fontes lidas não trazem guidance numérico. O CFO, Alexandre Palhares, reforçou a disciplina de capital e a distribuição de dividendos. Na Ultragaz, foi aberto um ponto de biometano em Paulínia. Os pontos de atenção são a margem da Ipiranga, ainda muito acima do histórico, o recebimento da subvenção ao diesel e o capital de giro. Próximos: pagamento dos proventos (03/12), margem do 4T26 e DFP de 2026.</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="350" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">0,0</text><line x1="34" x2="350" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">0,8</text><line x1="34" x2="350" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">1,6</text><line x1="34" x2="350" y1="34.8" y2="34.8" stroke="#e3e8ef"/><text x="31" y="36.8" text-anchor="end" fill="#444">2,4</text><line x1="34" x2="350" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">3,2</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">EBITDA recorrente Ipiranga (R$ bi)</text><rect x="57.7" y="81.4" width="57.9" height="27.6" fill="#8fb0dd"/><text x="86.7" y="105.0" text-anchor="middle" fill="#fff">0,89</text><text x="86.7" y="120" text-anchor="middle" fill="#222">3T25</text><rect x="163.0" y="22.9" width="57.9" height="86.1" fill="#8fb0dd"/><text x="192.0" y="105.0" text-anchor="middle" fill="#fff">2,78</text><text x="192.0" y="120" text-anchor="middle" fill="#222">2T26</text><rect x="268.4" y="38.4" width="57.9" height="70.6" fill="#1f4e9c"/><text x="297.3" y="105.0" text-anchor="middle" fill="#fff">2,28</text><text x="297.3" y="120" text-anchor="middle" fill="#222">3T26</text><line x1="34" x2="350" y1="109.0" y2="109.0" stroke="#888"/></svg>
+        <figcaption>EBITDA recorrente da Ipiranga</figcaption>
+        <div class="nota">Release do 3T26 via Brasil 247 (os três pontos). Os créditos fiscais de R$ 1,55 bi não entram no EBITDA recorrente.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>20,97</td><td>32,92*</td></tr><tr><td>P/L</td><td>—</td><td>6,6</td></tr><tr><td>P/VP</td><td>—</td><td>1,96</td></tr><tr><td>Dividend Yield</td><td>—</td><td>3,9%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>4,98</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte não foi encontrado. Estimativa própria com 1,07 bi de ações: lucro de 12 meses de ~R$ 5,33 bi (LPA de R$ 3,18 até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26; inclui os créditos fiscais). P/VP com VPA de R$ 16,78 e DY com R$ 1,30/ação em 12 meses (stockanalysis.com, 05/10/2026), sem o R$ 1,00 do 3T26.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou a Ipiranga com margem muito acima do histórico e um lucro inflado por R$ 1,55 bilhão de créditos fiscais; o EBITDA recorrente cresceu 74% a/a, mas caiu 15% no trimestre e ficou abaixo do esperado. A tese de distribuidora com caixa e dividendos se fortaleceu, mas parte da margem é conjuntural. A Ultrapar segue como ativo para acompanhamento, com atenção à margem por m³, ao capital de giro e à subvenção do diesel. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

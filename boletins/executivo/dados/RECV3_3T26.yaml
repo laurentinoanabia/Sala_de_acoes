@@ -1,0 +1,102 @@
+# Boletim Executivo — RECV3 3T26 (trimestral)
+# Fontes: InfoMoney, XP, Melhor Investimento (citando o release de 05/11/2026), Investidor10,
+# stockanalysis.com, Monitor 2026. Ver empresas/RECV3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/RECV3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/RECV3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: PETRORECONCAVO
+ticker: RECV3
+setor: Materiais Básicos / Petróleo e Gás
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "10,58", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 05/11/2026 após o pregão, mostrou a PetroReconcavo, produtora de campos
+      maduros em terra no Rio Grande do Norte (Potiguar) e na Bahia, com produção menor e lucro maior.
+      A produção caiu 10% a/a e 2% no trimestre, para 23,7 mil boe/dia: Potiguar 11,8 mil (−0,6 mil no
+      trimestre, com queda do gás de Sabiá e falhas em poços) e Bahia 11,9 mil (+0,1 mil). No mix, o
+      gás caiu 0,9 mil boe/dia e o óleo subiu 0,5 mil. A receita líquida ficou estável a/a, em R$ 786
+      milhões (−3% no trimestre), com o Brent 7% menor no trimestre.
+    - >-
+      O custo de extração consolidado caiu para US$ 16,5/boe (US$ 16,8 no 2T26), só pelo dólar mais
+      fraco, já que os custos em reais ficaram estáveis (XP): US$ 12,0/boe no Potiguar e US$ 21,0/boe
+      na Bahia. O EBITDA ajustado foi de R$ 379 milhões (+8% a/a e −4% no trimestre), com margem de
+      48,2% (44,5% no 3T25); o reportado, de R$ 360 milhões (+3% a/a e −9% no trimestre), 3% acima da
+      estimativa da XP.
+    - >-
+      O resultado financeiro foi positivo em R$ 78 milhões (R$ 11 milhões no 2T26), com marcação a
+      mercado de swaps e hedges, e o lucro reportado subiu 94% a/a, para R$ 236 milhões (R$ 122
+      milhões no 3T25; +16% no trimestre), acima dos R$ 172 milhões esperados pela XP. Sem esses
+      efeitos contábeis, o lucro ajustado foi de cerca de R$ 145 milhões. A reação no pregão seguinte
+      não foi encontrada; a ação fechou a R$ 10,58 em 26/11 (Monitor), −4% no ano.
+  direita:
+    - >-
+      O capex foi de R$ 172 milhões (R$ 309 milhões no 3T25), e o fluxo de caixa livre, de R$ 134
+      milhões (+81% no trimestre; R$ 288 milhões em 9M26, contra negativo em 9M25). A dívida líquida
+      caiu R$ 144 milhões no trimestre, para cerca de R$ 1,2 bilhão (US$ 236 milhões; −23% desde
+      dezembro), com caixa de R$ 1,7 bilhão, e a alavancagem foi a 0,90x o EBITDA (1,01x no 2T26).
+      Os hedges cobrem cerca de 3,7 milhões de barris até o 2T28, a ~US$ 63/barril. Em 24/11, a
+      empresa anunciou R$ 100 milhões em proventos a pagar em dezembro (Monitor, citando InfoMoney).
+    - >-
+      Após o trimestre, a PetroReconcavo parou o fornecimento de gás na Bahia por 25 dias, a partir de
+      26/10, para manutenção, com perda estimada de 60 mil boe, efeito que cai no 4T26. Também fechou
+      contrato de venda de óleo para a Brava Energia até 2030 e contratou capacidade na UTG Catu de
+      2028 a 2037, o que permitiu suspender cerca de US$ 60 milhões de investimento em Miranga.
+    - >-
+      **Orientação.** As fontes lidas não trazem guidance formal. A XP viu um trimestre em linha, com
+      caixa livre sólido, e estima produção de óleo de 14 mil barris/dia em 2027, 43% protegida por
+      hedge. Há troca na diretoria de subsuperfície (Peter Schlicht substitui Troy Finney). Próximos:
+      volta do gás na Bahia, pagamento dos proventos de dezembro e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Milhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "~786", "~810", "786"]
+    - [EBITDA ajustado, "~351", "~395", "379"]
+    - [Margem EBITDA ajustada, "44,5%", "—", "48,2%"]
+    - [EBITDA reportado, "~349", "~396", "360"]
+    - [Resultado financeiro, "—", "11", "78"]
+    - [Lucro líquido reportado, "122", "~203", "236"]
+    - [Lucro líquido ajustado, "—", "—", "~145"]
+    - [Produção (mil boe/dia), "~26,3", "~24,1", "23,7"]
+    - [Lifting cost (US$/boe), "—", "16,8", "16,5"]
+    - [Capex, "309", "~172", "172"]
+    - [Dívida líquida / EBITDA, "—", "1,01x", "0,90x"]
+  nota: >-
+    Fontes: release do 3T26 conforme InfoMoney, XP e Melhor Investimento; o release não foi lido.
+    "~": cálculo próprio pelas variações informadas. Divergências: a causa do ganho financeiro é
+    descrita como swaps da dívida (InfoMoney), swaps cambiais (XP) ou hedge de petróleo (Melhor
+    Investimento); dívida líquida de R$ 1,2 bi (InfoMoney, XP) x R$ 1,56 bi (Investidor10).
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "11,01", "10,58*"]
+    - [P/L, "—", "5,1"]
+    - [P/VP, "—", "0,70"]
+    - [Dividend Yield, "—", "16,4%"]
+    - [Lucro por ação R$, "—", "2,09"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    Estimativa própria com LPA de 12 meses de R$ 2,09 e VPA de R$ 15,07 (Investidor10, fim de nov/26);
+    293,5 mi de ações. DY do Investidor10; a stockanalysis.com (set/26) informa R$ 1,92 por ação em 12
+    meses, e o texto do Investidor10, R$ 0,90: valor a conferir. 2025: preço do Monitor.
+
+indicacao: >-
+  O 3T26 mostrou produção em queda e custo estável, com o lucro inflado por ganhos contábeis de
+  derivativos; o que melhorou de fato foi o caixa, com dívida e alavancagem menores. A tese de
+  geradora de caixa com dividendos altos segue, mas depende de estabilizar a produção e da volta do
+  gás na Bahia. A PetroReconcavo segue como ativo para acompanhamento, com atenção à produção, ao
+  Brent e aos proventos. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

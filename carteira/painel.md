@@ -15,9 +15,9 @@ Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · 
 | PETR4 | [Petrobras PN](../empresas/PETR4/README.md) | Petróleo & Gás | Ana Beatriz Laurentino (provisório) | 3T26 (10/11) |  | [3T26](../boletins/executivo/dados/PETR4_3T26.yaml) | revisão | lucro R$ 39,75 bi (abaixo do consenso); R$ 15,3 bi em dividendos; guidance elevado |
 | PRIO3 | [PRIO](../empresas/PRIO3/README.md) | Petróleo & Gás | Ana Beatriz Laurentino (provisório) | 3T26 (04/11) |  | [3T26](../boletins/executivo/dados/PRIO3_3T26.yaml) | revisão | produção 191,6 mil boe/d (+117%); lifting US$ 7,9; DL/EBITDA 1,1x; conferir lucro e capex |
 | BRAV3 | [Brava Energia](../empresas/BRAV3/README.md) | Petróleo & Gás | Ana Beatriz Laurentino (provisório) | 3T26 (09/11) |  | [3T26](../boletins/executivo/dados/BRAV3_3T26.yaml) | revisão | prejuízo de R$ 156 mi (hedge); FCL negativo; falha em Atlanta em outubro |
-| RECV3 | [PetroReconcavo](../empresas/RECV3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
-| UGPA3 | [Ultrapar](../empresas/UGPA3/README.md) | Distribuição de Combustíveis |  | 3T26 |  | — | — |  |
-| VBBR3 | [Vibra](../empresas/VBBR3/README.md) | Distribuição de Combustíveis |  | 3T26 |  | — | — |  |
+| RECV3 | [PetroReconcavo](../empresas/RECV3/README.md) | Petróleo & Gás | Ana Beatriz Laurentino (provisório) | 3T26 (05/11) |  | [3T26](../boletins/executivo/dados/RECV3_3T26.yaml) | revisão | lucro +94% por derivativos; produção −10% a/a; R$ 100 mi em proventos em dezembro |
+| UGPA3 | [Ultrapar](../empresas/UGPA3/README.md) | Distribuição de Combustíveis | Ana Beatriz Laurentino (provisório) | 3T26 (11/11) |  | [3T26](../boletins/executivo/dados/UGPA3_3T26.yaml) | revisão | lucro R$ 2,7 bi com R$ 1,55 bi de créditos fiscais; R$ 1,00/ação em 03/12 |
+| VBBR3 | [Vibra](../empresas/VBBR3/README.md) | Distribuição de Combustíveis | Ana Beatriz Laurentino (provisório) | 3T26 (04/11) |  | [3T26](../boletins/executivo/dados/VBBR3_3T26.yaml) | revisão | margem R$ 381/m³ (conjuntural); lucro R$ 2,46 bi; DL/EBITDA 1,0x |
 | CSAN3 | [Cosan](../empresas/CSAN3/README.md) | Holding |  | 3T26 |  | — | — |  |
 | BRKM5 | [Braskem](../empresas/BRKM5/README.md) | Química |  | 3T26 |  | — | — | reestruturação com credores (S48) |
 | SUZB3 | [Suzano](../empresas/SUZB3/README.md) | Papel & Celulose | Ana Beatriz Laurentino (provisório) | 3T26 (05/11) |  | [3T26](../boletins/executivo/dados/SUZB3_3T26.yaml) | revisão | Arbex consolidada desde 01/07; alavancagem 3,7x; conferir no release: receita 2T26, capex, lucro ajustado |

@@ -1,0 +1,110 @@
+# Boletim Executivo — VBBR3 3T26 (trimestral)
+# Fontes: XP, BPMoney, Cenário Energia, Investir e Coçar (citando o release de 04/11/2026),
+# stockanalysis.com, Monitor 2026. Ver empresas/VBBR3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/VBBR3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/VBBR3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: VIBRA
+ticker: VBBR3
+setor: Materiais Básicos / Distribuição de Combustíveis
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "35,20", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado em 04/11/2026 após o pregão, repetiu a margem excepcional do 2T26 na Vibra,
+      maior distribuidora de combustíveis do país (Rede Postos Petrobras) e dona da Comerc, de energia.
+      O volume vendido subiu 4% a/a, para 9,61 milhões de m³ (9,05 milhões no 2T26), com o varejo +6%,
+      e a receita líquida ajustada foi de R$ 56,9 bilhões (+17% a/a), abaixo dos R$ 57,9 bilhões do
+      consenso LSEG. A rede ganhou 210 postos no trimestre (595 no ano, contra 404 em todo 2025),
+      chegando a 7.686, e fechou 99 contratos B2B.
+    - >-
+      A margem explica o trimestre: o EBITDA da distribuição foi de R$ 381/m³, contra R$ 159/m³ no
+      3T25 e R$ 456/m³ no 2T26 (−16%). O presidente do conselho chamou os ganhos de "conjunturais", e a
+      Morgan Stanley os liga ao conflito no Oriente Médio e à Petrobras vendendo abaixo da paridade de
+      importação. O EBITDA ajustado foi de R$ 4,29 bilhões (R$ 1,81 bilhão no 3T25 e R$ 4,50 bilhões no
+      2T26), acima dos R$ 3,8 bilhões do consenso; no critério recorrente da XP, R$ 3,84 bilhões, com
+      R$ 184 milhões da Comerc (+8% a/a, com ressarcimento por restrição de geração eólica).
+    - >-
+      O resultado financeiro foi negativo em R$ 359 milhões (−45%). O lucro líquido reportado foi de
+      R$ 2,46 bilhões, contra R$ 407 milhões no 3T25 (+504%) e R$ 2,35 bilhões no 2T26, acima dos
+      R$ 1,8 bilhão do consenso; o ajustado foi de R$ 2,4 bilhões (+345%). Em 9M26, o lucro soma
+      R$ 6,43 bilhões. A ação fechou a R$ 29,25 no dia da divulgação; o pregão seguinte não foi
+      encontrado, e a VBBR3 subiu para R$ 35,20 em 26/11 (Monitor), +37% no ano.
+  direita:
+    - >-
+      O fluxo de caixa operacional foi de R$ 2,70 bilhões (−29% a/a), com consumo de capital de giro
+      de R$ 664 milhões (XP; cerca de R$ 1 bilhão segundo o Investir e Coçar), e o fluxo de caixa livre
+      recorrente para o acionista, de R$ 2,4 bilhões (yield de 6,9% no trimestre, XP). A dívida líquida
+      foi de R$ 14,4 bilhões com arrendamentos (R$ 13,4 bilhões sem), R$ 4,8 bilhões menor no ano, e a
+      alavancagem caiu para 1,0x o EBITDA (−0,3x no trimestre). A Comerc tem dívida líquida própria de
+      R$ 2,7 bilhões, a 3,4x. O ROIC da distribuição foi de 32,8%.
+    - >-
+      Proventos: a Vibra declarou R$ 499 milhões em JCP no 3T26, cerca de R$ 1,5 bilhão em 2026
+      (R$ 1,21 por ação, segundo o Investir e Coçar, que cita pagamentos em 2027 conforme o ITR; a
+      conferir). Não houve recompra.
+    - >-
+      **Orientação.** A Vibra não divulga guidance numérico. A XP viu "pequena surpresa positiva"
+      (EBITDA 2,5% acima da sua estimativa). A Morgan Stanley rebaixou a ação para neutra (R$ 37,55) e
+      projeta margem de R$ 230–240/m³ nos próximos anos, 37% abaixo da atual, com lucro de R$ 8,1
+      bilhões em 2026 e R$ 5,0 bilhões em 2027 (estimativas da casa). Próximos: margem do 4T26,
+      política de preços da Petrobras, pagamento dos JCP e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida ajustada, "~48,6", "—", "56,9"]
+    - [EBITDA ajustado, "1,81", "4,50", "4,29"]
+    - [EBITDA distribuição (R$/m³), "159", "456", "381"]
+    - [Volume (mi m³), "9,26", "9,05", "9,61"]
+    - [Resultado financeiro, "~−0,65", "—", "−0,36"]
+    - [Lucro líquido reportado, "0,41", "2,35", "2,46"]
+    - [Fluxo de caixa operacional, "3,79", "3,77", "2,70"]
+    - [Dívida líquida (com arrend.), "—", "—", "14,4"]
+    - [Dívida líquida / EBITDA, "—", "~1,3x", "1,0x"]
+  nota: >-
+    Fontes: release do 3T26 conforme Investir e Coçar (tabela), XP, BPMoney e Cenário Energia; o
+    release não foi lido. "~": cálculo próprio pelas variações informadas. Divergências: EBITDA de
+    R$ 4,29 bi (ajustado) x R$ 3,84 bi (recorrente, XP); margem de R$ 381/m³ (XP) x R$ 427/m³
+    (Cenário Energia); capital de giro de R$ 0,66 bi (XP) x ~R$ 1 bi; datas dos JCP. Capex não
+    encontrado.
+
+grafico:
+  titulo: EBITDA da distribuição por m³
+  categorias: [3T25, 2T26, 3T26]
+  barras: {nome: "EBITDA (R$/m³)", valores: [159, 456, 381], prefixo: "", sufixo: "", casas: 0}
+  nota: >-
+    Release do 3T26 via XP e Investir e Coçar. A Morgan Stanley projeta R$ 230–240/m³ nos próximos
+    anos (estimativa da casa).
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "25,76", "35,20*"]
+    - [P/L, "—", "6,0"]
+    - [P/VP, "—", "1,79"]
+    - [Dividend Yield, "—", "4,2%"]
+    - [Lucro por ação R$, "—", "5,88"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); R$ 29,25 em 04/11 (Investir e Coçar). Estimativa própria
+    com 1,20 bi de ações: lucro de 12 meses de ~R$ 7,06 bi (LPA de R$ 4,17 até o 2T26 na
+    stockanalysis.com, trocando o 3T25 pelo 3T26). P/VP com VPA de R$ 19,67 e DY com R$ 1,47/ação em
+    12 meses (stockanalysis.com, 04/10/2026). 2025: preço do Monitor.
+
+indicacao: >-
+  O 3T26 manteve a Vibra com margem por m³ mais que o dobro de um ano antes, lucro seis vezes maior e
+  alavancagem em 1,0x, mas a margem já caiu 16% no trimestre e a própria empresa a chama de
+  conjuntural. A tese de expansão da rede e geração de caixa segue, com o lucro atual acima do
+  recorrente. A Vibra segue como ativo para acompanhamento, com atenção à margem por m³, à política
+  de preços da Petrobras e à Comerc. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia
