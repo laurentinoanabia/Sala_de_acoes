@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 5,15 (26/11/2026) · -13,88% no ano |
 | Relações com Investidores | [https://ri.usiminas.com](https://ri.usiminas.com) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,19 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/USIM5_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`USIM5_3T26.yaml`](../../boletins/executivo/dados/USIM5_3T26.yaml) → [PDF](../../boletins/executivo/saida/USIM5_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release da Usiminas não foi lido; os números vêm de matérias e relatórios que o citam.
+- Investir e Coçar (tabela 3T25/2T26/3T26, caixa líquido, consenso): https://investirecocaresocomecar.com.br/usim5-lucro-3-trimestre-2026/
+- XP (segmentos, CPV/t, perspectiva): https://conteudos.xpi.com.br/acoes/relatorios/usiminas-usim5-trimestre-fraco-com-perspectiva-desafiadora-a-frente-revisao-do-3t26/
+- BPMoney (reação, casas): https://bpmoney.com.br/mercado/acoes/usiminas-usim5-cai-7-balanco-fraco-3t26/
+- Melhor Investimento: https://melhorinvestimento.net/noticias/usiminas-usim5-resultados-terceiro-trimestre-2026
+- Click Petróleo e Gás (importações, queda de 8,59%): https://clickpetroleoegas.com.br/usiminas-cai-8-59-lucro-3t26-aco-importado-phsn84
+- Indicadores (11/09/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/USIM5/statistics/
+
+Pontos a conferir no release: capex, FCL e dívida bruta do trimestre, CPV/t (+2,4% x +3,3%), lucro de 12 meses
+e PL de 30/09 para P/L e P/VP próprios.

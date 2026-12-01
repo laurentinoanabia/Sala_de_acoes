@@ -10,7 +10,7 @@ Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · 
 | CSNA3 | [CSN](../empresas/CSNA3/README.md) | Mineração & Siderurgia | Ana Beatriz Laurentino (provisório) | 3T26 (12/11) |  | [3T26](../boletins/executivo/dados/CSNA3_3T26.yaml) | revisão | prejuízo de R$ 1,25 bi; alavancagem 4,23x; venda da CSN Cimentos e SWT; conferir EBITDA e dívida |
 | GGBR4 | [Gerdau](../empresas/GGBR4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | GOAU4 | [Gerdau Metalúrgica](../empresas/GOAU4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
-| USIM5 | [Usiminas](../empresas/USIM5/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| USIM5 | [Usiminas](../empresas/USIM5/README.md) | Mineração & Siderurgia | Ana Beatriz Laurentino (provisório) | 3T26 (30/10) |  | [3T26](../boletins/executivo/dados/USIM5_3T26.yaml) | revisão | lucro de R$ 243 mi (−43% t/t); caixa líquido; 4T26 mais fraco; conferir capex e FCL |
 | PETR3 | [Petrobras ON](../empresas/PETR3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
 | PETR4 | [Petrobras PN](../empresas/PETR4/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
 | PRIO3 | [PRIO](../empresas/PRIO3/README.md) | Petróleo & Gás |  | 3T26 |  | — | — |  |
