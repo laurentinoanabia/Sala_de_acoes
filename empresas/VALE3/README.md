@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 58,73 (26/11/2026) · -18,86% no ano |
 | Relações com Investidores | [https://vale.com/pt/investidores](https://vale.com/pt/investidores) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,18 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/VALE3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`VALE3_3T26.yaml`](../../boletins/executivo/dados/VALE3_3T26.yaml) → [PDF](../../boletins/executivo/saida/VALE3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+- Release do 3T26 (29/10/2026): https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/d490a890-ba8d-416e-b946-f9d8aa133cb1
+- InfoMoney (consenso LSEG, reação em 29/10): https://www.infomoney.com.br/mercados/vale-vale3-balanco-3t26/
+- Genial: https://analisa.genialinvestimentos.com.br/acoes/VALE3/Vale-VALE3--Resultado-do-3T26-EBITDA-em-Linha-Lucro-Frustra-Caixa-Forte/
+- 4T25 e 2025: https://www.infomoney.com.br/mercados/vale-vale3-resultados-quarto-trimestre-2025/ · https://www.bloomberglinea.com.br/negocios/vale-tem-lucro-de-us-19-bi-em-2025-com-baixa-contabil-de-us-35-bi-no-canada/
+- Indicadores de mercado (14/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/VALE3/statistics/
+
+Pontos a conferir: fechamento de 30/10 (Monitor R$ 60,25 x manchete InfoMoney de alta de 3,28%), lucro
+atribuído de 2025 (US$ 2,3 x 2,4 bi), PL e dividendos por ação para P/VP e DY próprios; a segunda metade do
+release foi lida por resumo (C1 do 2T26/3T25 e números de 9M).
