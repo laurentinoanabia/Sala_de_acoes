@@ -1,0 +1,114 @@
+# Boletim Executivo — CSNA3 3T26 (trimestral)
+# Fontes: BB Investimentos, Genial, InfoMoney, Melhor Investimento, release da CSN Mineração,
+# stockanalysis.com, Monitor 2026. Ver empresas/CSNA3/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/CSNA3_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/CSNA3_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: CSN
+ticker: CSNA3
+setor: Materiais Básicos / Siderurgia
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "3,72", data: 13/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado na noite de 12/11/2026, chega no meio do plano de desalavancagem da CSN, com
+      venda de ativos e troca de CEO (Fabio Schwartzman, há cerca de dois meses no cargo). A receita
+      líquida consolidada caiu 11% a/a, para R$ 10,49 bilhões. Na siderurgia, as vendas recuaram 4% no
+      trimestre (exportações −15%; mercado interno estável), com preço interno médio de R$ 4.965/t,
+      estável, e importações de aço 35% maiores a/a. Na mineração (CMIN3), o minério mais barato e o
+      frete mais caro derrubaram a receita em 47% a/a; o cimento vendeu 10% mais no trimestre.
+    - >-
+      O EBITDA ajustado caiu 44% a/a e 32% no trimestre, para R$ 1,88 bilhão, com margem de 17,9%
+      (23,4% no 2T26), 2,4% abaixo da mediana Bloomberg (Genial). Por segmento: siderurgia R$ 576
+      milhões (margem de 10,0%), mineração R$ 381 milhões (−59% no trimestre), logística R$ 534 milhões
+      (44%) e cimento R$ 386 milhões (26,6%). O aço inclui R$ 211 milhões de custos fixos da linha de
+      decapagem parada, reclassificados: sem eles, o EBITDA do aço seria de R$ 365 milhões (6,3%) e o
+      consolidado, R$ 1,67 bilhão (15,9%, InfoMoney); a Genial lê o item como custo fora do EBITDA.
+    - >-
+      O resultado financeiro foi negativo em R$ 1,36 bilhão (−R$ 1,8 bilhão no 2T26), 73% do EBITDA,
+      com juros, inflação, câmbio e derivativos. Com cerca de R$ 1,2 bilhão em outras despesas
+      operacionais não recorrentes, como a provisão de arbitragem da CSN Mineração, o prejuízo
+      reportado foi de R$ 1,25 bilhão (lucro de R$ 76 milhões no 3T25), já com R$ 686 milhões de
+      crédito de imposto diferido. Em 9M26, o prejuízo soma R$ 2,58 bilhões. Não há lucro ajustado
+      divulgado. A ação caiu 12,06% em 13/11, para R$ 3,72, e acumula queda de mais de 50% no ano.
+  direita:
+    - >-
+      O capex foi de R$ 1,4 bilhão (−2% no trimestre). O fluxo de caixa livre foi negativo em R$ 3,5
+      bilhões (BB), com amortização de cerca de R$ 1,4 bilhão em pré-pagamentos de minério (+R$ 808
+      milhões no 2T26). O caixa caiu 23%, para R$ 12,2 bilhões, e a dívida líquida subiu R$ 2,8
+      bilhões, para R$ 44,9 bilhões. A alavancagem foi a 4,23x o EBITDA, de 3,49x no 2T26. A S&P
+      rebaixou o rating para B− em outubro, e outras agências puseram a CSN em perspectiva negativa.
+      Não houve dividendos.
+    - >-
+      Venda de ativos: a CSN vendeu a CSN Cimentos à Huaxin por valor da firma de R$ 12,7 bilhões
+      (cerca de R$ 9 bilhões de valor do capital para a CSN, com conclusão e caixa em 2027) e assinou a
+      venda da SWT, de aços longos na Alemanha (valor da firma de € 550 milhões, segundo o BB; R$ 3,4
+      bilhões, segundo a InfoMoney), com fechamento previsto para 2026. O desinvestimento em
+      infraestrutura, esperado para o 3T26, segue sem estrutura definida.
+    - >-
+      **Orientação.** A CSN mantém a meta de alavancagem de cerca de 3,0x no fim de 2026; a Genial
+      estima 3,7x pro forma com a venda da CSN Cimentos. O CEO disse que novos anúncios virão em
+      breve, possivelmente mais vendas de ativos. Analistas: BB com visão de venda, Genial e consenso
+      neutros a negativos, e Morgan Stanley mantém venda (preços-alvo de R$ 7 a R$ 11). Próximos:
+      conclusão da SWT, solução para a infraestrutura e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "~11,8", "—", "10,49"]
+    - [EBITDA ajustado, "~3,3", "~2,8", "1,88"]
+    - [Margem EBITDA ajustada, "~28%", "23,4%", "17,9%"]
+    - [Resultado financeiro, "~−1,44", "−1,8", "−1,36"]
+    - [Lucro (prejuízo) líquido, "0,08", "−0,77", "−1,25"]
+    - [Capex, "—", "~1,4", "1,4"]
+    - [Caixa, "—", "~15,9", "12,2"]
+    - [Dívida líquida, "—", "~42,1", "44,9"]
+    - [Dívida líquida / EBITDA, "—", "3,49x", "4,23x"]
+  nota: >-
+    Fontes: BB Investimentos e Genial (13/11/2026), InfoMoney e Melhor Investimento, que citam o
+    release; o release não foi lido. Valores com "~": cálculo próprio a partir das variações
+    informadas. Divergências: EBITDA de R$ 1,88 bi (Melhor) x R$ 1,9 bi (BB) x R$ 1,67 bi sem os
+    R$ 211 mi (InfoMoney); margem de 17,0% (BB) x 17,9% (cálculo); prejuízo de R$ 1,25 bi (release)
+    x ~R$ 1,1 bi atribuído (Genial); dívida líquida de R$ 44,9 bi (BB, Genial) x R$ 42,2 bi
+    (InfoMoney); FCL de −R$ 3,5 bi (BB) x −R$ 0,9 bi (InfoMoney).
+
+grafico:
+  titulo: Lucro (prejuízo) líquido por trimestre
+  categorias: [3T25, 4T25, 1T26, 2T26, 3T26]
+  barras: {nome: "Lucro líquido (R$ bi)", valores: [0.08, -1.38, -0.56, -0.77, -1.25], prefixo: "", sufixo: "", casas: 2}
+  nota: >-
+    1T26 a 3T26 e 3T25: Melhor Investimento. 4T25: estimativa própria, pelo prejuízo de 12 meses de
+    R$ 2,63 bi da stockanalysis.com (29/09/2026), menos os outros três trimestres.
+
+dados_acao:
+  titulo: Dados da Ação
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "8,70", "3,72*"]
+    - [P/L, "—", "n.a. ‡"]
+    - [P/VP, "—", "0,41"]
+    - [Dividend Yield, "—", "0,0%"]
+    - [Lucro por ação R$, "—", "−2,97 ‡"]
+  nota: >-
+    *Fechamento de 13/11/2026 (InfoMoney). Estimativa própria com 1,33 bi de ações: prejuízo de 12
+    meses de ~R$ 3,95 bi (prejuízo de R$ 2,63 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo
+    3T26). ‡ Lucro negativo: P/L não se aplica (Guia Consolidado). P/VP com VPA de R$ 9,17 de
+    29/09/2026, antes do prejuízo do 3T26. Sem dividendos em 12 meses. 2025: preço do Monitor.
+
+indicacao: >-
+  O 3T26 juntou operação fraca em todos os negócios, resultado financeiro pesado e uma provisão na
+  mineração, e a alavancagem subiu para 4,2x, longe da meta de 3,0x. A tese passou a depender quase
+  só da execução da venda de ativos (CSN Cimentos, SWT e infraestrutura) para reduzir a dívida. A
+  CSN segue como ativo para acompanhamento, com atenção à alavancagem, ao caixa, ao rating e ao
+  cronograma das vendas. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

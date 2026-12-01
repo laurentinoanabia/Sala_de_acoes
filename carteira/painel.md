@@ -7,7 +7,7 @@ Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · 
 | VALE3 | [Vale](../empresas/VALE3/README.md) | Mineração & Siderurgia | Ana Beatriz Laurentino (provisório) | 3T26 (29/10) |  | [3T26](../boletins/executivo/dados/VALE3_3T26.yaml) | revisão | lucro −53% a/a; minério US$ 85/t; conferir fechamento de 30/10 e lucro 2025 |
 | BRAP4 | [Bradespar](../empresas/BRAP4/README.md) | Mineração & Siderurgia | Ana Beatriz Laurentino (provisório) | 3T26 (12/11) |  | [3T26](../boletins/executivo/dados/BRAP4_3T26.yaml) | revisão | lucro −61% a/a; R$ 321 mi em proventos (pagos em 23/11); conferir 2T26 e fato relevante de 30/11 |
 | CMIN3 | [CSN Mineração](../empresas/CMIN3/README.md) | Mineração & Siderurgia | Ana Beatriz Laurentino (provisório) | 3T26 (12/11) |  | [3T26](../boletins/executivo/dados/CMIN3_3T26.yaml) | revisão | prejuízo de R$ 356 mi (arbitragem); C1 US$ 26/t; conferir provisão e guidance |
-| CSNA3 | [CSN](../empresas/CSNA3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| CSNA3 | [CSN](../empresas/CSNA3/README.md) | Mineração & Siderurgia | Ana Beatriz Laurentino (provisório) | 3T26 (12/11) |  | [3T26](../boletins/executivo/dados/CSNA3_3T26.yaml) | revisão | prejuízo de R$ 1,25 bi; alavancagem 4,23x; venda da CSN Cimentos e SWT; conferir EBITDA e dívida |
 | GGBR4 | [Gerdau](../empresas/GGBR4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | GOAU4 | [Gerdau Metalúrgica](../empresas/GOAU4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | USIM5 | [Usiminas](../empresas/USIM5/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |

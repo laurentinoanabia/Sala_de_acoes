@@ -115,7 +115,11 @@ def grafico_svg(g: dict) -> Markup | None:
         p.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{bw:.1f}" height="{h:.1f}" fill="{cor}"/>')
         rot = f'{bar.get("prefixo","")}{num_br(v, casas_b)}{bar.get("sufixo","")}'
         dentro = h > 14
-        p.append(f'<text x="{x+bw/2:.1f}" y="{(esc(0)-4) if dentro else (y-3):.1f}" text-anchor="middle" '
+        if v < 0:  # barra negativa: rótulo perto da base da barra (ou abaixo dela, se for curta)
+            y_rot = (esc(v) - 4) if dentro else (esc(v) + 9)
+        else:
+            y_rot = (esc(0) - 4) if dentro else (y - 3)
+        p.append(f'<text x="{x+bw/2:.1f}" y="{y_rot:.1f}" text-anchor="middle" '
                  f'fill="{"#fff" if dentro else "#222"}">{html.escape(rot)}</text>')
         p.append(f'<text x="{ml+slot*i+slot/2:.1f}" y="{H-mb+11}" text-anchor="middle" fill="#222">{html.escape(str(cats[i]))}</text>')
     if lin:
