@@ -1,0 +1,100 @@
+# Boletim Executivo — BRAP4 3T26 (trimestral)
+# Fontes: ITR do 3T26 via TradeMap e ad-hoc-news (citando Valor Econômico), Investidor10,
+# release do 3T26 da Vale, Monitor 2026. Ver empresas/BRAP4/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/BRAP4_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/BRAP4_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: BRADESPAR
+ticker: BRAP4
+setor: Materiais Básicos / Holding (Mineração)
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "16,88", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      A Bradespar é uma holding cujo principal ativo é a participação na Vale (VALE3). Por isso, seu
+      resultado é quase todo equivalência patrimonial: a fatia que lhe cabe do lucro da Vale. O ITR
+      do 3T26 foi entregue à CVM e noticiado em 12/11/2026. A Bradespar não tem receita operacional
+      relevante; o que muda o resultado é o lucro da Vale, que caiu 53% a/a no 3T26 (US$ 1,26
+      bilhão, contra US$ 2,69 bilhões), com minério mais barato (US$ 85,1/t, −10%) e custo maior.
+    - >-
+      A equivalência patrimonial somou R$ 250,5 milhões, queda de 54% a/a (cerca de R$ 545 milhões no
+      3T25, cálculo próprio), em linha com a queda do lucro da Vale. Os custos da holding são pequenos,
+      mas subiram: despesas gerais e administrativas de R$ 4,1 milhões (+184% a/a) e despesas com
+      pessoal de R$ 8,9 milhões (+30%). O resultado financeiro foi positivo em R$ 13,5 milhões
+      (R$ 15,4 milhões no 3T25), com rendimento do caixa, e o imposto de renda e a contribuição social
+      somaram R$ 53,6 milhões (R$ 68,2 milhões).
+    - >-
+      O lucro líquido foi de R$ 173,1 milhões, queda de 61,4% a/a (R$ 448 milhões no 3T25). No 1T26, a
+      holding havia lucrado R$ 553,5 milhões (+73,9% a/a). As fontes usadas não trazem o lucro do 2T26
+      nem de 9M26, nem lucro ajustado (a holding não divulga). A reação da ação no pregão seguinte não
+      foi encontrada; a BRAP4 fechou outubro a R$ 18,07 e caiu para R$ 16,50 em 23/11 e R$ 16,88 em
+      26/11 (Monitor), queda de 16% no ano, contra 19% da Vale.
+  direita:
+    - >-
+      A estrutura de capital é simples: a Bradespar não tem dívida bruta e tinha R$ 515 milhões em
+      caixa (Investidor10), com patrimônio líquido de R$ 8,23 bilhões, quase todo a participação na
+      Vale. O fluxo de caixa da holding vem dos dividendos e JCP que a Vale paga, e quase tudo é
+      repassado aos acionistas. Por isso, a Vale ter pago US$ 1,68 bilhão em proventos no 3T26 e não
+      ter anunciado nova distribuição é o dado mais importante para a Bradespar no curto prazo.
+    - >-
+      Proventos: em 10/11/2026, o conselho aprovou R$ 321 milhões, sendo R$ 76 milhões em dividendos e
+      R$ 245 milhões em JCP, cerca de R$ 0,84 bruto por ação (R$ 0,20 de dividendos e R$ 0,64 de JCP),
+      com data-com em 11/11 e pagamento em 23/11/2026. Em 12 meses, a Bradespar pagou cerca de
+      R$ 2,60 por ação, acima do lucro (payout de 293%, segundo o Investidor10).
+    - >-
+      **Orientação.** A Bradespar não divulga guidance. Sua trajetória depende da Vale, que manteve o
+      guidance de 2026 (minério de 335–345 Mt, no piso; capex de US$ 5,4–5,7 bilhões, no piso) e
+      não anunciou dividendos extraordinários, com dívida líquida expandida de US$ 16,4 bilhões, dentro
+      da faixa-alvo de US$ 10–20 bilhões. Após o trimestre, a Bradespar publicou fato relevante em
+      30/11/2026 e comunicado do conselho em 19/11 (conteúdos não conferidos). Próximos: Vale Day, com o
+      guidance de 2027, proventos da Vale referentes ao 2S26 e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Milhões
+  colunas: [3T25, 3T26]
+  linhas:
+    - [Equivalência patrimonial (Vale), "~545", "250,5"]
+    - [Despesas gerais e administrativas, "~1,4", "4,1"]
+    - [Despesas com pessoal, "~6,8", "8,9"]
+    - [Resultado financeiro, "15,4", "13,5"]
+    - [IR e CSLL, "68,2", "53,6"]
+    - [Lucro líquido, "448", "173,1"]
+    - [Lucro líquido da Vale (US$ mi), "2.685", "1.255"]
+    - [Proventos aprovados, "—", "321"]
+  nota: >-
+    Fontes: ITR do 3T26 conforme TradeMap (12/11/2026) e ad-hoc-news, que cita o Valor Econômico
+    (despesas e proventos); Vale: release do 3T26. 3T25 com "~": cálculo próprio a partir das
+    variações informadas. 2T26 e 9M26 não encontrados. Divergência: resultado financeiro −12,2%
+    (ad-hoc-news) x −12,3% (cálculo com os valores da TradeMap).
+
+dados_acao:
+  titulo: Dados da Ação (PN)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "20,08", "16,88*"]
+    - [P/L, "—", "21,4"]
+    - [P/VP, "—", "0,81"]
+    - [Dividend Yield, "—", "15,4%"]
+    - [Lucro por ação R$, "—", "0,79"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    Estimativa própria com LPA de 12 meses de R$ 0,79, VPA de R$ 20,95, 393,1 mi de ações e
+    proventos de R$ 2,60/ação em 12 meses (Investidor10, meados de nov/26; pode não incluir o 3T26).
+    O Investidor10 informa DY de 14,32%. 2025: preço do Monitor; lucro e PL de 2025 não conferidos.
+
+indicacao: >-
+  O 3T26 da Bradespar repetiu o da Vale: lucro 61% menor, por equivalência patrimonial 54% menor,
+  com minério mais barato. A tese de holding sem dívida que repassa os proventos da Vale não mudou,
+  mas o dividendo depende de a Vale manter distribuições altas, o que ficou menos provável. A
+  Bradespar segue como ativo para acompanhamento, com atenção aos proventos da Vale, ao preço do
+  minério e ao desconto da holding. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

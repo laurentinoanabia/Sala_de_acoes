@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>BRAP4 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">BRADESPAR (BRAP4)</div>
+      <div class="cot">Cotação de referência: R$ 16,88 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Holding (Mineração)</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>A Bradespar é uma holding cujo principal ativo é a participação na Vale (VALE3). Por isso, seu resultado é quase todo equivalência patrimonial: a fatia que lhe cabe do lucro da Vale. O ITR do 3T26 foi entregue à CVM e noticiado em 12/11/2026. A Bradespar não tem receita operacional relevante; o que muda o resultado é o lucro da Vale, que caiu 53% a/a no 3T26 (US$ 1,26 bilhão, contra US$ 2,69 bilhões), com minério mais barato (US$ 85,1/t, −10%) e custo maior.</p><p>A equivalência patrimonial somou R$ 250,5 milhões, queda de 54% a/a (cerca de R$ 545 milhões no 3T25, cálculo próprio), em linha com a queda do lucro da Vale. Os custos da holding são pequenos, mas subiram: despesas gerais e administrativas de R$ 4,1 milhões (+184% a/a) e despesas com pessoal de R$ 8,9 milhões (+30%). O resultado financeiro foi positivo em R$ 13,5 milhões (R$ 15,4 milhões no 3T25), com rendimento do caixa, e o imposto de renda e a contribuição social somaram R$ 53,6 milhões (R$ 68,2 milhões).</p><p>O lucro líquido foi de R$ 173,1 milhões, queda de 61,4% a/a (R$ 448 milhões no 3T25). No 1T26, a holding havia lucrado R$ 553,5 milhões (+73,9% a/a). As fontes usadas não trazem o lucro do 2T26 nem de 9M26, nem lucro ajustado (a holding não divulga). A reação da ação no pregão seguinte não foi encontrada; a BRAP4 fechou outubro a R$ 18,07 e caiu para R$ 16,50 em 23/11 e R$ 16,88 em 26/11 (Monitor), queda de 16% no ano, contra 19% da Vale.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Milhões</th><th>3T25</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Equivalência patrimonial (Vale)</td><td>~545</td><td>250,5</td></tr><tr><td>Despesas gerais e administrativas</td><td>~1,4</td><td>4,1</td></tr><tr><td>Despesas com pessoal</td><td>~6,8</td><td>8,9</td></tr><tr><td>Resultado financeiro</td><td>15,4</td><td>13,5</td></tr><tr><td>IR e CSLL</td><td>68,2</td><td>53,6</td></tr><tr><td>Lucro líquido</td><td>448</td><td>173,1</td></tr><tr><td>Lucro líquido da Vale (US$ mi)</td><td>2.685</td><td>1.255</td></tr><tr><td>Proventos aprovados</td><td>—</td><td>321</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: ITR do 3T26 conforme TradeMap (12/11/2026) e ad-hoc-news, que cita o Valor Econômico (despesas e proventos); Vale: release do 3T26. 3T25 com &quot;~&quot;: cálculo próprio a partir das variações informadas. 2T26 e 9M26 não encontrados. Divergência: resultado financeiro −12,2% (ad-hoc-news) x −12,3% (cálculo com os valores da TradeMap).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>A estrutura de capital é simples: a Bradespar não tem dívida bruta e tinha R$ 515 milhões em caixa (Investidor10), com patrimônio líquido de R$ 8,23 bilhões, quase todo a participação na Vale. O fluxo de caixa da holding vem dos dividendos e JCP que a Vale paga, e quase tudo é repassado aos acionistas. Por isso, a Vale ter pago US$ 1,68 bilhão em proventos no 3T26 e não ter anunciado nova distribuição é o dado mais importante para a Bradespar no curto prazo.</p><p>Proventos: em 10/11/2026, o conselho aprovou R$ 321 milhões, sendo R$ 76 milhões em dividendos e R$ 245 milhões em JCP, cerca de R$ 0,84 bruto por ação (R$ 0,20 de dividendos e R$ 0,64 de JCP), com data-com em 11/11 e pagamento em 23/11/2026. Em 12 meses, a Bradespar pagou cerca de R$ 2,60 por ação, acima do lucro (payout de 293%, segundo o Investidor10).</p><p><strong>Orientação.</strong> A Bradespar não divulga guidance. Sua trajetória depende da Vale, que manteve o guidance de 2026 (minério de 335–345 Mt, no piso; capex de US$ 5,4–5,7 bilhões, no piso) e não anunciou dividendos extraordinários, com dívida líquida expandida de US$ 16,4 bilhões, dentro da faixa-alvo de US$ 10–20 bilhões. Após o trimestre, a Bradespar publicou fato relevante em 30/11/2026 e comunicado do conselho em 19/11 (conteúdos não conferidos). Próximos: Vale Day, com o guidance de 2027, proventos da Vale referentes ao 2S26 e DFP de 2026.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação (PN)</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>20,08</td><td>16,88*</td></tr><tr><td>P/L</td><td>—</td><td>21,4</td></tr><tr><td>P/VP</td><td>—</td><td>0,81</td></tr><tr><td>Dividend Yield</td><td>—</td><td>15,4%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>0,79</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado. Estimativa própria com LPA de 12 meses de R$ 0,79, VPA de R$ 20,95, 393,1 mi de ações e proventos de R$ 2,60/ação em 12 meses (Investidor10, meados de nov/26; pode não incluir o 3T26). O Investidor10 informa DY de 14,32%. 2025: preço do Monitor; lucro e PL de 2025 não conferidos.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 da Bradespar repetiu o da Vale: lucro 61% menor, por equivalência patrimonial 54% menor, com minério mais barato. A tese de holding sem dívida que repassa os proventos da Vale não mudou, mas o dividendo depende de a Vale manter distribuições altas, o que ficou menos provável. A Bradespar segue como ativo para acompanhamento, com atenção aos proventos da Vale, ao preço do minério e ao desconto da holding. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>
