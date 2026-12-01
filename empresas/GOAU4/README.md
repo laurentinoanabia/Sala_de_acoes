@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 11,94 (26/11/2026) · 34,01% no ano |
 | Relações com Investidores | [https://ri.gerdau.com](https://ri.gerdau.com) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,17 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/GOAU4_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`GOAU4_3T26.yaml`](../../boletins/executivo/dados/GOAU4_3T26.yaml) → [PDF](../../boletins/executivo/saida/GOAU4_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+Os números da holding não foram encontrados; o boletim usa o resultado da Gerdau (ver empresas/GGBR4/README.md).
+- BPMoney (dividendos GOAU4): https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/
+- O Petróleo (dividendos, pagamento em 16/12): https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/
+- Visno Invest (manchete "lucro ajustado de R$ 1,5 bi", página não carregou): https://visnoinvest.com.br/news/15908/metalurgica-gerdau-goau4-registra-lucro-ajustado-de-r-15-bi-no-3t26
+- Indicadores (24/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/GOAU4/statistics/
+
+Pontos a conferir no ITR da Metalúrgica: lucro atribuído aos controladores, dívida da holding, participação na
+Gerdau (para o desconto de holding), fechamento de 27/10.

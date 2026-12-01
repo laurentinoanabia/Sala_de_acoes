@@ -1,0 +1,100 @@
+# Boletim Executivo — GOAU4 3T26 (trimestral)
+# Fontes: resultados da Gerdau (ver GGBR4_3T26.yaml), BPMoney e O Petróleo (dividendos da
+# Metalúrgica), Visno Invest (manchete), stockanalysis.com, Monitor 2026. Ver empresas/GOAU4/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/GOAU4_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/GOAU4_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: METALÚRGICA GERDAU
+ticker: GOAU4
+setor: Materiais Básicos / Siderurgia (holding)
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "11,94", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      A Metalúrgica Gerdau é a holding que controla a Gerdau (GGBR4). Ela consolida os números da
+      controlada, mas o lucro que fica com seus acionistas é a sua fatia no lucro da Gerdau, menos
+      as despesas e a dívida da própria holding. Os resultados das duas foram aprovados em 26/10/2026.
+      Por isso, a leitura começa pela Gerdau: receita de R$ 18,69 bilhões (+3% a 4% a/a), vendas de
+      aço de 2,91 milhões de t (−5,6%) e preço maior na América do Norte, protegida por tarifas nos
+      EUA, enquanto o Brasil faturou 10% menos, com concorrência do aço importado.
+    - >-
+      O EBITDA ajustado consolidado subiu 38% a/a, para R$ 3,77 bilhões, com margem de 20,2% (+5,0
+      p.p.). A América do Norte gerou R$ 2,91 bilhões (76% do total; margem de 27,7%) e o Brasil,
+      R$ 741 milhões (margem de 10,7%). O lucro líquido ajustado consolidado foi de cerca de R$ 1,5
+      bilhão (manchete do Visno Invest; a Gerdau lucrou R$ 1,52 bilhão ajustado, +39,7% a/a). As fontes
+      lidas não trazem o lucro atribuído aos acionistas da Metalúrgica, o lucro reportado nem a dívida
+      da holding: esses são os números a conferir no ITR.
+    - >-
+      A reação da GOAU4 no pregão seguinte não foi encontrada; a GGBR4 caiu 2,75% em 27/10. Desde
+      então, a GOAU4 fechou outubro a R$ 11,26 e chegou a R$ 11,94 em 26/11 (Monitor), alta de 34% no
+      ano, acima dos 29% da GGBR4.
+  direita:
+    - >-
+      Na controlada, o capex foi de R$ 955 milhões, o fluxo de caixa livre de R$ 1,44 bilhão e a
+      dívida líquida de R$ 7,69 bilhões (0,58x o EBITDA). A Gerdau aprovou R$ 667 milhões em
+      dividendos (R$ 0,34 por ação), parte dos quais vai para a Metalúrgica como acionista.
+    - >-
+      Proventos da holding: a Metalúrgica propôs R$ 0,16 por ação (ON e PN), cerca de R$ 211,6
+      milhões no total, com data-com em 10/11/2026 e pagamento a partir de 16/12/2026 (BPMoney e O
+      Petróleo; outras fontes citam 15/12 para o pagamento conjunto). Em 12 meses até outubro, a GOAU4
+      pagou R$ 0,31 por ação (stockanalysis.com).
+    - >-
+      Operação da controlada: parada de manutenção em Midlothian (EUA) no 4T26, início da plataforma
+      de mineração de Miguel Burnier no 4T26 e altos-fornos de Divinópolis parados, com mais peso do
+      aço feito com sucata.
+    - >-
+      **Orientação.** A holding não divulga guidance. Na Gerdau, em 30/11/2026, o capex de 2026 foi
+      cortado de R$ 4,7 bilhões para R$ 4,4 bilhões, e o de 2027 foi aprovado em R$ 4,2 bilhões (R$ 3,0
+      bilhões em manutenção e R$ 1,2 bilhão em competitividade). A XP espera margem menor no Brasil no
+      4T26 e estabilidade na América do Norte. Próximos: dividendos da Gerdau, tarifas nos EUA,
+      importações no Brasil e DFP de 2026.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões (consolidado)
+  colunas: [3T25, 3T26]
+  linhas:
+    - [Receita líquida (Gerdau), "~18,0", "18,69"]
+    - [EBITDA ajustado (Gerdau), "~2,74", "3,77"]
+    - [Margem EBITDA ajustada, "~15,2%", "20,2%"]
+    - [Lucro líquido ajustado (Gerdau), "~1,09", "1,52"]
+    - [Lucro ajustado consolidado (Metalúrgica), "—", "~1,5"]
+    - [Dívida líquida (Gerdau), "~8,8", "7,69"]
+    - [Dívida líquida / EBITDA (Gerdau), "—", "0,58x"]
+    - [Dividendo por ação GOAU4 (R$), "—", "0,16"]
+  nota: >-
+    Fontes: release do 3T26 da Gerdau (ver GGBR4); dividendos: BPMoney (27/10/2026) e O Petróleo;
+    lucro da Metalúrgica: manchete do Visno Invest (página não carregou). "~": cálculo próprio pelas
+    variações informadas. Faltam o lucro atribuído aos controladores, a dívida da holding e a
+    participação na Gerdau. Divergência: pagamento em 16/12 (BPMoney, O Petróleo) x 15/12 (outras).
+
+dados_acao:
+  titulo: Dados da Ação (PN)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "8,91", "11,94*"]
+    - [P/L, "—", "19,9"]
+    - [P/VP, "—", "0,82"]
+    - [Dividend Yield, "—", "2,6%"]
+    - [Lucro por ação R$, "—", "0,60"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    Estimativa própria com LPA de 12 meses de R$ 0,60, VPA de R$ 14,54 e dividendos de R$ 0,31/ação
+    (stockanalysis.com, 24/10/2026, antes do 3T26); 1,32 bi de ações. O P/VP da própria
+    stockanalysis.com (0,27) não bate com o VPA informado. 2025: preço do Monitor.
+
+indicacao: >-
+  O 3T26 da Metalúrgica Gerdau repete o da Gerdau: EBITDA 38% maior, puxado pelos EUA, e Brasil
+  pressionado por importações. A tese de holding que replica a Gerdau com desconto não mudou, mas
+  faltam o lucro atribuído e a dívida da holding para medir esse desconto. A Metalúrgica Gerdau segue
+  como ativo para acompanhamento, com atenção aos dividendos da controlada e ao desconto em relação à
+  GGBR4. Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia
