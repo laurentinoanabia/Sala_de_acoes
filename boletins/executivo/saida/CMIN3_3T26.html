@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CMIN3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">CSN MINERAÇÃO (CMIN3)</div>
+      <div class="cot">Cotação de referência: R$ 4,64 (fechamento de 13/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Mineração</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado na noite de 12/11/2026, foi o mais fraco do ano para a CSN Mineração, controlada pela CSN (CSNA3). A receita líquida ajustada caiu 47% a/a, para R$ 2,34 bilhões (−18% sobre o 2T26). O preço e o frete explicam a maior parte: o índice do minério (IODEX) teve média de US$ 96,9/t (US$ 102,0/t no 3T25), o frete Tubarão–Qingdao subiu para US$ 36,8/t (US$ 23,4/t) e a receita líquida por tonelada caiu 39% a/a, para US$ 40,1/t. O volume também recuou: a produção, com compras de terceiros, foi de 9,97 Mt (−16% a/a), com chuvas e o corte temporário de minério de baixo teor na planta a seco de Pires, e as vendas, de 11,65 Mt (−6%).</p><p>Com menos volume para diluir custos fixos, o custo C1 subiu para US$ 26,0/t, contra US$ 24,0/t no 2T26 e US$ 21,1/t no 3T25. O EBITDA ajustado caiu 59% no trimestre e cerca de 79% a/a, para R$ 414 milhões, com margem de 17,7% (35,5% no 2T26 e 45,3% no 3T25), 2% a 3% abaixo do consenso (XP; InfoMoney). O lucro bruto foi de apenas R$ 126 milhões (margem de 5,4%).</p><p>O resultado financeiro foi negativo em R$ 126 milhões (−R$ 492 milhões no 2T26), com o câmbio sobre o caixa em dólar, e a equivalência da MRS somou R$ 92 milhões. Ainda assim, a empresa teve prejuízo de R$ 356 milhões, contra lucro de R$ 219 milhões no 2T26 e de R$ 669 milhões no 3T25, por causa de uma provisão ligada a uma arbitragem sobre contratos de fornecimento de minério (R$ 777 milhões segundo a XP; o release não quantifica), em parte compensada pelo hedge de minério. Não há lucro ajustado divulgado. A ação caiu 3,73% em 13/11, para R$ 4,64.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida ajustada</td><td>4,41</td><td>2,87</td><td>2,34</td></tr><tr><td>EBITDA ajustado</td><td>~2,0</td><td>1,02</td><td>0,41</td></tr><tr><td>Margem EBITDA ajustada</td><td>45,3%</td><td>35,5%</td><td>17,7%</td></tr><tr><td>Resultado financeiro</td><td>−0,57</td><td>−0,49</td><td>−0,13</td></tr><tr><td>Lucro (prejuízo) líquido</td><td>0,67</td><td>0,22</td><td>−0,36</td></tr><tr><td>Vendas de minério (Mt)</td><td>12,39</td><td>11,85</td><td>11,65</td></tr><tr><td>Receita líquida unitária (US$/t)</td><td>65,7</td><td>49,1</td><td>40,1</td></tr><tr><td>Custo C1 (US$/t)</td><td>21,1</td><td>24,0</td><td>26,0</td></tr><tr><td>Capex</td><td>0,60</td><td>0,69</td><td>0,64</td></tr><tr><td>Dívida líquida / EBITDA</td><td>—</td><td>0,23x</td><td>0,63x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 da CSN Mineração (12/11/2026). Os valores do 3T25 e do 2T26 sem C1, lucro e alavancagem são cálculo próprio a partir das variações informadas no release (aproximados). Divergências: lucro do 3T25 de R$ 669 mi (release) x R$ 696 mi (Ativo Virtual); FCL de +R$ 37 mi (release, ajustado) x −R$ 212 mi (InfoMoney); EBITDA de R$ 414 mi (release) x R$ 381 mi (BB, no segmento de mineração da CSN).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex foi de R$ 639 milhões (+6% a/a), com a expansão do projeto P15 em andamento. O fluxo de caixa livre ajustado foi de R$ 37 milhões, com liberação de capital de giro. O caixa caiu 20% no trimestre, para R$ 6,3 bilhões, com amortização de cerca de R$ 1,4 bilhão em pré-pagamentos sem rolagem e recompras: 34,9 milhões de ações por R$ 200 milhões no trimestre (64,5 milhões por R$ 324 milhões desde 20/05; limite ampliado para 100 milhões em 27/07). A dívida líquida chegou a R$ 2,9 bilhões e a alavancagem subiu para 0,63x o EBITDA de 12 meses, de 0,23x no 2T26.</p><p><strong>Orientação.</strong> O release lido não traz seção de guidance. Segundo a Monte Bravo, a empresa reduziu o guidance de volume e elevou o de custo, com C1 de US$ 25–26/t para 2026 (revisto em setembro), e o capex do P15 sobe para cerca de R$ 2,7 bilhões em 2027 (estimativa da casa). A XP mantém visão neutra: os hedges de minério deixam de ajudar, o frete segue alto e a entrada de Simandou pressiona o preço. A Monte Bravo espera dividendos menores com o lucro mais baixo. Na controladora, a CSN vendeu a CSN Cimentos e busca desalavancar, o que pode influenciar a política de caixa da controlada. Próximos: volume de Pires, frete, preço do minério e DFP de 2026.</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">0</text><line x1="34" x2="326" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">19</text><line x1="34" x2="326" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">38</text><line x1="34" x2="326" y1="34.8" y2="34.8" stroke="#e3e8ef"/><text x="31" y="36.8" text-anchor="end" fill="#444">57</text><line x1="34" x2="326" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">76</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">Receita líquida unitária (US$/t)</text><rect x="55.9" y="22.9" width="53.5" height="86.1" fill="#8fb0dd"/><text x="82.7" y="105.0" text-anchor="middle" fill="#fff">65,7</text><text x="82.7" y="120" text-anchor="middle" fill="#222">3T25</text><rect x="153.2" y="44.7" width="53.5" height="64.3" fill="#8fb0dd"/><text x="180.0" y="105.0" text-anchor="middle" fill="#fff">49,1</text><text x="180.0" y="120" text-anchor="middle" fill="#222">2T26</text><rect x="250.6" y="56.5" width="53.5" height="52.5" fill="#1f4e9c"/><text x="277.3" y="105.0" text-anchor="middle" fill="#fff">40,1</text><text x="277.3" y="120" text-anchor="middle" fill="#222">3T26</text><text x="329" y="111.0" fill="#444">18,2</text><text x="329" y="86.2" fill="#444">20,9</text><text x="329" y="61.5" fill="#444">23,6</text><text x="329" y="36.8" fill="#444">26,2</text><text x="329" y="12.0" fill="#444">28,9</text><text transform="translate(354,59.5) rotate(90)" text-anchor="middle" fill="#333">Custo C1 (US$/t)</text><polyline fill="none" stroke="#1a1a1a" stroke-width="1.6" points="82.7,82.0 180.0,55.4 277.3,37.0"/><circle cx="82.7" cy="82.0" r="2.6" fill="#1a1a1a"/><text x="82.7" y="77.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">21,1</text><circle cx="180.0" cy="55.4" r="2.6" fill="#1a1a1a"/><text x="180.0" y="50.4" text-anchor="middle" font-weight="bold" fill="#1a1a1a">24,0</text><circle cx="277.3" cy="37.0" r="2.6" fill="#1a1a1a"/><text x="277.3" y="32.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">26,0</text><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#888"/></svg>
+        <figcaption>Receita por tonelada x custo C1 (US$/t)</figcaption>
+        <div class="nota">Release do 3T26: C1 dos três trimestres e receita unitária do 3T26; receita unitária do 3T25 e do 2T26 calculada pelas variações do release. A distância entre as duas séries caiu de US$ 44,6/t para US$ 14,1/t em um ano.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>5,30</td><td>4,64*</td></tr><tr><td>P/L</td><td>—</td><td>19,3</td></tr><tr><td>P/VP</td><td>—</td><td>3,41</td></tr><tr><td>Dividend Yield</td><td>—</td><td>13,6%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>0,24</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 13/11/2026 (InfoMoney). Estimativa própria com 5,43 bi de ações (release): lucro de 12 meses de ~R$ 1,30 bi, obtido do LPA de 12 meses da stockanalysis.com em 18/09/2026 (R$ 0,43) trocando o 3T25 pelo 3T26. P/VP e DY com VPA de R$ 1,36 e dividendos de R$ 0,63/ação em 12 meses (stockanalysis.com, 18/09/2026, antes do resultado). 2025: preço do Monitor; lucro, PL e dividendos de 2025 não conferidos.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou a margem da CSN Mineração espremida por minério mais barato, frete mais caro e custo unitário em alta, e o prejuízo veio de uma provisão de arbitragem ainda pouco detalhada. A tese de caixa forte e dividendos altos ficou mais fraca, com alavancagem subindo e o P15 exigindo capex. A CSN Mineração segue como ativo para acompanhamento, com atenção ao preço do minério, ao frete, ao custo C1 e ao valor final da arbitragem. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>
