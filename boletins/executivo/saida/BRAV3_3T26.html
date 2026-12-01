@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>BRAV3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">BRAVA ENERGIA (BRAV3)</div>
+      <div class="cot">Cotação de referência: R$ 13,24 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Petróleo e Gás</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 09/11/2026 após o pregão, mostrou operação melhor e lucro pior. A receita líquida foi de R$ 3,39 bilhões (+11% a/a e −6% no trimestre), 6% acima do esperado pela XP, com o petróleo vendido a US$ 93/barril em média (5,9 milhões de barris). A produção caiu 10% a/a, para 82,4 mil boe/dia; o terrestre cresceu cerca de 5% no trimestre, Atlanta produziu mais e as vendas de Papa-Terra caíram. O preço realizado passou de um desconto de US$ 5,5/barril ao Brent no 2T26 para um prêmio de US$ 1,5/barril.</p><p>O custo de extração, sem arrendamentos, caiu 18% no trimestre, para US$ 13,4/boe (+1% a/a): no mar, US$ 10,8/boe (−23%), e em terra, US$ 18,2/boe. O EBITDA ajustado subiu 22% a/a, para R$ 1,58 bilhão (US$ 308 milhões; −11% no trimestre), 9% acima da XP, com margem de 46,8% (+4 p.p. a/a). O EBITDA reportado foi de R$ 1,64 bilhão (+5% a/a).</p><p>Abaixo do EBITDA, o hedge pesou: a marcação a mercado das proteções de preço custou R$ 1,20 bilhão no resultado financeiro, que ficou negativo em R$ 1,41 bilhão (+R$ 131 milhões no 2T26 e −R$ 1,33 bilhão no 3T25); a liquidação em caixa dos hedges foi de R$ 403 milhões. O prejuízo líquido foi de R$ 156 milhões, contra lucro de R$ 121 milhões no 3T25 e consenso LSEG de lucro de R$ 132 milhões (a XP esperava prejuízo de R$ 217 milhões). Não há lucro ajustado divulgado. A reação no pregão seguinte não foi encontrada.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~3,05</td><td>~3,61</td><td>3,39</td></tr><tr><td>EBITDA ajustado</td><td>~1,30</td><td>~1,78</td><td>1,58</td></tr><tr><td>Margem EBITDA ajustada</td><td>~42,8%</td><td>~49%</td><td>46,8%</td></tr><tr><td>Resultado financeiro</td><td>−1,33</td><td>0,13</td><td>−1,41</td></tr><tr><td>Lucro (prejuízo) líquido</td><td>0,12</td><td>0,87</td><td>−0,16</td></tr><tr><td>Produção (mil boe/dia)</td><td>~91,6</td><td>—</td><td>82,4</td></tr><tr><td>Lifting cost (US$/boe)</td><td>~13,3</td><td>~16,3</td><td>13,4</td></tr><tr><td>Capex</td><td>—</td><td>—</td><td>0,70</td></tr><tr><td>Dívida líquida (US$ bi)</td><td>—</td><td>~1,63</td><td>1,64</td></tr><tr><td>Dívida líquida / EBITDA</td><td>—</td><td>~2,0x</td><td>~2,0x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme Análise de Ações e O Petróleo; XP (FCL, segmentos, dívida). O release não foi lido. &quot;~&quot;: cálculo próprio pelas variações informadas. Lucro do 2T26: manchete da Análise de Ações (R$ 871 mi), não conferido. Divergência: dívida líquida de US$ 1,64 bi (empresa, com earn-outs) x R$ 14,4 bi (stockanalysis.com, dívida bruta menos caixa, setembro).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O capex foi de R$ 695 milhões, com a campanha de perfuração. O fluxo de caixa livre para o acionista, sem capital de giro, foi negativo em cerca de R$ 578 milhões (−8% do valor de mercado, XP), com R$ 403 milhões de liquidação de hedge, R$ 162 milhões de earn-out de Parque das Conchas e R$ 485 milhões de despesa financeira; o capital de giro liberou R$ 470 milhões. A dívida líquida, com earn-outs, ficou em US$ 1,64 bilhão (R$ 8,49 bilhões; +US$ 13 milhões no trimestre), com alavancagem estável em cerca de 2,0x o EBITDA, e o caixa era de R$ 4,8 bilhões. Sem dividendos.</p><p>Após o trimestre: a produção preliminar de outubro foi de cerca de 80,7 mil boe/dia, com falha de bomba que parou dois poços de Atlanta e cerca de 10 dias de manutenção no FPSO, e recuperação no Potiguar. Em 11/11, a Brava anunciou dois novos poços em Atlanta, com primeiro óleo previsto para o 1S27, e em 20/11 assumiu o Polo Pescada, após comprar os 65% da Petrobras (manchetes).</p><p><strong>Orientação.</strong> As fontes lidas não trazem guidance numérico. A XP destaca EBITDA acima do esperado, mas caixa livre negativo; a atenção está na alavancagem e no fluxo de caixa. A ação caiu de R$ 17,63 (30/10) para R$ 13,24 (26/11), −25% no mês e −21% no ano (Monitor). Próximos: volta dos poços de Atlanta, novos poços, vencimento dos hedges e DFP de 2026.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>16,67</td><td>13,24*</td></tr><tr><td>P/L</td><td>—</td><td>n.a. ‡</td></tr><tr><td>P/VP</td><td>—</td><td>0,50</td></tr><tr><td>Dividend Yield</td><td>—</td><td>0,9%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>−0,48 ‡</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado. Estimativa própria com 464,5 mi de ações: prejuízo de 12 meses de ~R$ 222 mi (lucro de R$ 54 mi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro negativo: P/L não se aplica (Guia Consolidado). VPA de R$ 26,44 e dividendos de R$ 0,12/ação (stockanalysis.com, 26/09/2026). 2025: preço do Monitor.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou a Brava com custo por barril menor e EBITDA acima do esperado, mas com produção em queda, hedge consumindo o lucro e caixa livre negativo, e outubro começou com problemas em Atlanta. A tese depende de estabilizar a produção e converter EBITDA em caixa para reduzir a alavancagem de 2,0x. A Brava segue como ativo para acompanhamento, com atenção à produção de Atlanta, aos hedges e ao fluxo de caixa. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

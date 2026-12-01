@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>PRIO3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">PRIO (PRIO3)</div>
+      <div class="cot">Cotação de referência: R$ 62,45 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Petróleo e Gás</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 04/11/2026 após o pregão, teve Wahoo com quatro poços produzindo o trimestre inteiro e os 40% adicionais de Peregrino consolidados. A produção mais que dobrou, para 191,6 mil boe/dia (+117% a/a e +11% no trimestre): Peregrino 80,6 mil (+451% a/a), cluster Valente, com Frade e Wahoo, 73,4 mil (+123%), Albacora Leste 24,3 mil e Bravo 13,3 mil. A PRIO vendeu 17,2 milhões de barris (+94% a/a). O Brent ponderado foi de US$ 94,2/barril (+34% a/a), mas o desconto subiu para US$ 7,45/barril (US$ 6,91 no 2T26), com frete. A receita líquida foi de US$ 1,37 bilhão (+146% a/a e +12% no trimestre), já descontado o imposto de exportação de 12% sobre o petróleo cobrado desde março de 2026 (R$ 612 milhões de deduções).</p><p>Com mais escala e a troca de diesel por gás em Peregrino, após o reparo do gasoduto de importação, o custo de extração (lifting cost) caiu 55% a/a, para US$ 7,9/barril (−11% no trimestre). O EBITDA ajustado subiu 235% a/a, para US$ 1,07 bilhão (US$ 1,09 bilhão segundo a Análise de Ações), e o EBITDA sem ajustes, para US$ 1,14 bilhão (+268%), ambos sem efeitos do IFRS 16. A Genial chamou o resultado de &quot;hat-trick&quot;: produção, custo e caixa acima do esperado.</p><p>O resultado financeiro foi negativo em R$ 535 milhões (−R$ 759 milhões no 3T25). O lucro líquido foi de US$ 521 milhões, alta de 468% sobre os US$ 91,6 milhões do 3T25 (a Análise de Ações cita US$ 516,6 milhões e +707%, que não batem com essa base). As fontes não trazem lucro ajustado. A reação no pregão seguinte não foi encontrada; a ação fechou outubro a R$ 68,08 e caiu para R$ 62,45 em 26/11 (Monitor), ainda +50% no ano.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros US$ Milhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~557</td><td>~1.223</td><td>1.370</td></tr><tr><td>EBITDA ajustado</td><td>~319</td><td>—</td><td>1.070</td></tr><tr><td>Margem EBITDA ajustada</td><td>~57%</td><td>—</td><td>78%</td></tr><tr><td>Lucro líquido</td><td>91,6</td><td>—</td><td>521</td></tr><tr><td>Resultado financeiro (R$ mi)</td><td>−759</td><td>—</td><td>−535</td></tr><tr><td>Produção (mil boe/dia)</td><td>~88</td><td>~173</td><td>191,6</td></tr><tr><td>Barris vendidos (mi)</td><td>~8,9</td><td>~15,2</td><td>17,2</td></tr><tr><td>Lifting cost (US$/barril)</td><td>~17,6</td><td>~8,9</td><td>7,9</td></tr><tr><td>Desconto ao Brent (US$/barril)</td><td>—</td><td>6,91</td><td>7,45</td></tr><tr><td>Dívida líquida</td><td>—</td><td>4.040</td><td>3.460</td></tr><tr><td>Dívida líquida / EBITDA</td><td>—</td><td>1,5x</td><td>1,1x</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme Genial, Melhor Investimento e Ativo Virtual; o release não foi lido (a XP não carregou). &quot;~&quot;: cálculo próprio pelas variações informadas; margens: cálculo próprio. Divergências: lucro de US$ 521 mi (+468%) x US$ 516,6 mi (+707%, Análise de Ações); EBITDA de US$ 1,07 x 1,09 bi; dívida financeira de ~R$ 17,9 bi no ITR (sem arrendamentos) x US$ 3,46 bi.</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>A dívida líquida caiu de US$ 4,04 bilhões para US$ 3,46 bilhões no trimestre, e a alavancagem, de 1,5x para 1,1x o EBITDA ajustado. A Genial estima geração de caixa recorrente de cerca de R$ 15 bilhões por ano (yield de ~27%). Não houve dividendos; a PRIO recomprou cerca de 2,9 milhões de ações (0,4% do total). As fontes não trazem capex, caixa nem fluxo de caixa livre reportado.</p><p>Portfólio: segue a compra dos 20% restantes de Peregrino da Equinor (contratada em maio de 2025, US$ 1,12 bilhão de valor-base, sujeita a ajustes e aprovações). Em Frade, três poços voltaram após o reparo de uma linha de gas lift, e um novo poço entra no 4T26. Em outubro, a PRIO venceu os blocos Magnetita e Hematita na Oferta Permanente de Partilha da ANP.</p><p><strong>Orientação.</strong> A PRIO não divulgou novo guidance nas fontes lidas. A Genial (visão neutra, preço-alvo de R$ 73) espera uma política de dividendos em 2027 e yield de dividendos de ~20% em 2027, com Brent de US$ 80, 220 mil barris/dia e sem novo imposto de exportação (estimativa da casa). Riscos: preço do petróleo, desconto do frete, imposto de exportação e a conclusão de Peregrino. Próximos: novo poço de Frade, aprovação da compra final de Peregrino e DFP de 2026.</p>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>41,76</td><td>62,45*</td></tr><tr><td>P/L</td><td>—</td><td>13,1</td></tr><tr><td>P/VP</td><td>—</td><td>1,77</td></tr><tr><td>Dividend Yield</td><td>—</td><td>0,0%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>4,77</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado (a Genial cita R$ 66,75 em nov/26). P/L e P/VP com LPA de 12 meses de R$ 4,77 e VPA de R$ 35,35 da stockanalysis.com (21/10/2026, antes do 3T26, que mais que quintuplicou o lucro trimestral); 798 mi de ações. Sem dividendos em 12 meses. 2025: preço do Monitor.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 mostrou o salto de escala da PRIO: produção dobrada, custo por barril 55% menor e alavancagem caindo para 1,1x, com lucro cinco vezes maior. A tese de crescimento com custo baixo se confirmou, e o debate passa para quando e quanto a empresa vai distribuir. A PRIO segue como ativo para acompanhamento, com atenção ao Brent, ao desconto de frete, ao imposto de exportação e à política de dividendos. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

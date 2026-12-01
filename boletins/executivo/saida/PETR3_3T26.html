@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>PETR3 — Boletim de Orientação Acadêmico — 3T26</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root {
+    --azul: #1f4e9c;
+    --azul-escuro: #17396f;
+    --azul-claro: #dbe6f4;
+    --cinza: #555;
+    --linha: #c9d3e0;
+    --zebra: #f3f6fa;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Liberation Sans", Arial, Helvetica, sans-serif;
+    color: #111;
+    font-size: 8.1pt;
+    line-height: 1.25;
+  }
+  .pagina {
+    width: 210mm;
+    height: 297mm;
+    padding: 8mm 12mm 7mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  header.topo {
+    display: grid;
+    grid-template-columns: 30mm 1fr 30mm;
+    align-items: center;
+    min-height: 18mm;
+  }
+  header.topo img { max-height: 20mm; max-width: 30mm; object-fit: contain; }
+  header.topo .logo-dir { justify-self: end; }
+  header.topo .titulo { text-align: center; }
+  header.topo h1 { margin: 0; color: var(--azul); font-size: 17pt; letter-spacing: .3px; }
+  header.topo .sub { color: var(--azul); font-weight: bold; font-size: 9.5pt; margin-top: 2px; }
+  .faixa {
+    border-top: 2px solid var(--azul);
+    margin-top: 3mm;
+    padding-top: 1.5mm;
+    display: flex;
+    justify-content: space-between;
+  }
+  .faixa .emp { color: var(--azul); font-weight: bold; font-size: 9.5pt; }
+  .faixa .cot, .faixa .data { color: var(--azul); font-size: 8.4pt; }
+  .faixa .dir { text-align: right; }
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6mm;
+    grid-template-rows: 100%;
+    margin-top: 3mm;
+    min-height: 0;
+    overflow: hidden;
+  }
+  main > .col { min-height: 0; overflow: hidden; }
+  h2 { color: var(--azul); font-size: 11.5pt; margin: 0 0 2mm 0; }
+  p { margin: 0 0 1.6mm 0; text-align: justify; hyphens: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th { background: var(--azul); color: #fff; text-align: right; padding: 1mm 1.6mm; font-size: 8.2pt; }
+  th:first-child { text-align: left; }
+  td { padding: 0.75mm 1.6mm; text-align: right; border-bottom: 1px solid var(--linha); font-size: 8.2pt; }
+  td:first-child { text-align: left; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  .nota { font-size: 6.8pt; color: #222; line-height: 1.22; margin: 1mm 0 2.5mm 0; text-align: justify; }
+  figure { margin: 0 0 1.5mm 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--azul); font-weight: bold; text-align: center; font-size: 8.4pt; margin-top: 1mm; }
+  .indicacao {
+    background: var(--azul-claro);
+    display: grid;
+    grid-template-columns: 19mm 1fr;
+    padding: 3mm;
+    gap: 2mm;
+    margin-top: 2mm;
+  }
+  .indicacao .rot { color: var(--azul); font-weight: bold; font-size: 10pt; }
+  .indicacao p { margin: 0; }
+  footer.rodape {
+    border-top: 2px solid var(--azul);
+    padding-top: 2mm;
+    text-align: center;
+    color: var(--azul);
+    font-weight: bold;
+    font-size: 8.4pt;
+    line-height: 1.5;
+  }
+  .rascunho {
+    position: absolute; top: 4mm; right: 12mm;
+    color: #b00; font-weight: bold; font-size: 8pt; border: 1px solid #b00; padding: 0 2mm;
+  }
+</style>
+</head>
+<body>
+<div class="pagina" id="pagina">
+  
+  <header class="topo">
+    <div></div>
+    <div class="titulo">
+      <h1>SALA DE AÇÕES – UFPB</h1>
+      <div class="sub">Boletim de Orientação Acadêmico — 3T26</div>
+    </div>
+    <div class="logo-dir"></div>
+  </header>
+
+  <div class="faixa">
+    <div>
+      <div class="emp">PETROBRAS (PETR3)</div>
+      <div class="cot">Cotação de referência: R$ 49,09 (fechamento de 26/11/2026)</div>
+    </div>
+    <div class="dir">
+      <div class="emp">Materiais Básicos / Petróleo e Gás</div>
+      <div class="data">1 de dezembro de 2026</div>
+    </div>
+  </div>
+
+  <main>
+    <section class="col" id="col-esq">
+      <h2>Visão Geral — o 3º trimestre de 2026</h2>
+      <p>O 3T26, divulgado em 10/11/2026 após o pregão, combinou petróleo caro e produção recorde. O Brent teve média de US$ 97/barril, 40% acima do 3T25 (US$ 69), mas cerca de 7% abaixo do 2T26. A produção total foi recorde, de 3,51 milhões de boe/dia, e a de óleo e LGN, de 2,83 milhões de barris/dia (+12% a/a e +5% no trimestre), terceiro recorde seguido, com as FPSOs P-78 e P-79 em Búzios e Alexandre de Gusmão em Mero. No refino, o fator de utilização foi de 99%, com produção recorde de diesel (769 mil barris/dia) e vendas de derivados 6,4% maiores. A receita líquida foi de R$ 169,4 bilhões (+32% a/a e estável no trimestre), abaixo dos R$ 177,1 bilhões esperados; cerca de 140 mil barris/dia exportados ainda estavam em trânsito.</p><p>O EBITDA ajustado foi de R$ 85,8 bilhões (+34% a/a e −8,5% no trimestre), com margem de 51%. Sem os eventos exclusivos, que a Petrobras separa do resultado recorrente, o EBITDA foi de R$ 94,5 bilhões (+45% a/a e −6% no trimestre), pouco acima dos R$ 94,0 bilhões do consenso LSEG para o EBITDA ajustado. As fontes usadas não detalham o custo de extração.</p><p>O lucro líquido reportado foi de R$ 39,75 bilhões (+21,5% a/a e −24% no trimestre), abaixo dos R$ 47,0 bilhões do consenso LSEG. Sem os eventos exclusivos, foi de R$ 47,9 bilhões (+68% a/a e −14%). A diferença, de cerca de R$ 8,2 bilhões, vem de baixas e alienações de ativos (obrigação ligada ao contrato de venda da TAG e revisão tarifária), contingências judiciais e menor ganho cambial. O resultado financeiro não foi informado nas fontes usadas. Em 10/11, a PETR3 caiu 0,06%; o pregão seguinte não foi encontrado, e o ADR caiu 2,6% no after-market.</p>
+      
+      <table>
+        <thead><tr><th>Dados Financeiros R$ Bilhões</th><th>3T25</th><th>2T26</th><th>3T26</th></tr></thead>
+        <tbody>
+        <tr><td>Receita líquida</td><td>~127,9</td><td>~169,5</td><td>169,4</td></tr><tr><td>EBITDA ajustado</td><td>~63,9</td><td>~93,8</td><td>85,8</td></tr><tr><td>EBITDA sem eventos exclusivos</td><td>~65,1</td><td>~100,6</td><td>94,5</td></tr><tr><td>Margem EBITDA ajustada</td><td>~50%</td><td>~55%</td><td>51%</td></tr><tr><td>Lucro líquido reportado</td><td>~32,7</td><td>~52,4</td><td>39,75</td></tr><tr><td>Lucro sem eventos exclusivos</td><td>~28,5</td><td>~55,7</td><td>47,9</td></tr><tr><td>Óleo e LGN (mi barris/dia)</td><td>~2,53</td><td>~2,70</td><td>2,83</td></tr><tr><td>Fluxo de caixa livre</td><td>~27,0</td><td>—</td><td>34,0</td></tr><tr><td>Capex</td><td>—</td><td>—</td><td>33,0</td></tr><tr><td>Dívida líquida (US$ bi)</td><td>—</td><td>~60,3</td><td>57,8</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">Fontes: release do 3T26 conforme InfoMoney, Suno, BPMoney, Melhor Investimento e O Petróleo; o release não foi lido. &quot;~&quot;: cálculo próprio pelas variações informadas. Divergências: o EBITDA de R$ 85,8 bi é chamado de &quot;ajustado&quot; (InfoMoney) ou &quot;EBITDA&quot; (Suno, BPMoney, que chamam os R$ 94,5 bi de ajustado); lucro de R$ 39,7/39,75/39,8 bi; receita de R$ 169,3 bi (Suno) x R$ 169,4 bi; produção total de 3,10 (prévia operacional) x 3,51 milhões de boe/dia (resultado).</div>
+      
+    </section>
+
+    <section class="col" id="col-dir">
+      <p>O fluxo de caixa operacional foi de R$ 61,8 bilhões (+15% a/a) e o fluxo de caixa livre, de R$ 34,0 bilhões (+26%). O capex do trimestre foi de R$ 33,0 bilhões, dos quais R$ 27,5 bilhões em exploração e produção. A dívida líquida caiu 4,2% no trimestre, para US$ 57,8 bilhões; as fontes não trazem a alavancagem. Aos acionistas, a Petrobras aprovou R$ 15,3 bilhões (R$ 1,19 por ação ON e PN), cerca de 45% do caixa livre, como manda a política; data-com em 21/12/2026 e pagamento em duas parcelas, em 22/02 e 22/03/2027 (R$ 12,2 bilhões e R$ 0,94 por ação no 3T25).</p><p><strong>Orientação.</strong> A Petrobras elevou o guidance de 2026: produção total de 3,3–3,4 milhões de boe/dia (antes 3,1), óleo e LGN de 2,7–2,8 milhões de barris/dia (antes 2,5) e fluxo de caixa operacional de US$ 45–50 bilhões (antes US$ 35 bilhões). O capex do portfólio em execução subiu para US$ 24–25,5 bilhões em 2026 (antes US$ 19,4 bilhões), o que limita o caixa livre e os dividendos. O BTG alerta que a empresa pode ainda precisar reajustar o diesel para cumprir sua política de preços. Depois do trimestre, a PETR3 caiu de R$ 57,82 (30/10) para R$ 49,09 (26/11), −15% no mês (Monitor). Próximos: novo plano estratégico, política de preços e definição entre dividendos e JCP (até 10/12).</p>
+      
+      <figure>
+        <svg viewBox="0 0 360 135" xmlns="http://www.w3.org/2000/svg" font-family="Liberation Sans, Arial, sans-serif" font-size="7"><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#e3e8ef"/><text x="31" y="111.0" text-anchor="end" fill="#444">0</text><line x1="34" x2="326" y1="84.2" y2="84.2" stroke="#e3e8ef"/><text x="31" y="86.2" text-anchor="end" fill="#444">16</text><line x1="34" x2="326" y1="59.5" y2="59.5" stroke="#e3e8ef"/><text x="31" y="61.5" text-anchor="end" fill="#444">32</text><line x1="34" x2="326" y1="34.8" y2="34.8" stroke="#e3e8ef"/><text x="31" y="36.8" text-anchor="end" fill="#444">48</text><line x1="34" x2="326" y1="10.0" y2="10.0" stroke="#e3e8ef"/><text x="31" y="12.0" text-anchor="end" fill="#444">64</text><text transform="translate(9,59.5) rotate(-90)" text-anchor="middle" fill="#333">Lucro sem eventos exclusivos (R$ bi)</text><rect x="55.9" y="65.0" width="53.5" height="44.0" fill="#8fb0dd"/><text x="82.7" y="105.0" text-anchor="middle" fill="#fff">28,5</text><text x="82.7" y="120" text-anchor="middle" fill="#222">3T25</text><rect x="153.2" y="22.9" width="53.5" height="86.1" fill="#8fb0dd"/><text x="180.0" y="105.0" text-anchor="middle" fill="#fff">55,7</text><text x="180.0" y="120" text-anchor="middle" fill="#222">2T26</text><rect x="250.6" y="35.0" width="53.5" height="74.0" fill="#1f4e9c"/><text x="277.3" y="105.0" text-anchor="middle" fill="#fff">47,9</text><text x="277.3" y="120" text-anchor="middle" fill="#222">3T26</text><text x="329" y="111.0" fill="#444">20,9</text><text x="329" y="86.2" fill="#444">31,7</text><text x="329" y="61.5" fill="#444">42,5</text><text x="329" y="36.7" fill="#444">53,4</text><text x="329" y="12.0" fill="#444">64,2</text><text transform="translate(354,59.5) rotate(90)" text-anchor="middle" fill="#333">Lucro reportado (R$ bi)</text><polyline fill="none" stroke="#1a1a1a" stroke-width="1.6" points="82.7,82.0 180.0,37.0 277.3,65.9"/><circle cx="82.7" cy="82.0" r="2.6" fill="#1a1a1a"/><text x="82.7" y="77.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">32,7</text><circle cx="180.0" cy="37.0" r="2.6" fill="#1a1a1a"/><text x="180.0" y="32.0" text-anchor="middle" font-weight="bold" fill="#1a1a1a">52,4</text><circle cx="277.3" cy="65.9" r="2.6" fill="#1a1a1a"/><text x="277.3" y="60.9" text-anchor="middle" font-weight="bold" fill="#1a1a1a">39,8</text><line x1="34" x2="326" y1="109.0" y2="109.0" stroke="#888"/></svg>
+        <figcaption>Lucro reportado e sem eventos exclusivos</figcaption>
+        <div class="nota">3T26: release via Suno e InfoMoney. 3T25 e 2T26: cálculo próprio pelas variações a/a e no trimestre informadas no release.</div>
+      </figure>
+      
+      
+      <table>
+        <thead><tr><th>Dados da Ação (ON)</th><th>2025</th><th>Atual</th></tr></thead>
+        <tbody>
+        <tr><td>Preço de fechamento R$</td><td>32,30</td><td>49,09*</td></tr><tr><td>P/L</td><td>—</td><td>4,5</td></tr><tr><td>P/VP</td><td>—</td><td>1,25</td></tr><tr><td>Dividend Yield</td><td>—</td><td>6,5%</td></tr><tr><td>Lucro por ação R$</td><td>—</td><td>10,89</td></tr>
+        </tbody>
+      </table>
+      <div class="nota">*Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado. Estimativa própria com LPA de 12 meses de R$ 10,89, VPA de R$ 39,16 e dividendos de R$ 3,20/ação (stockanalysis.com, página da PETR4, 27/11/2026; ON e PN têm o mesmo lucro e dividendo por ação; a página da PETR3 está desatualizada). O DY não inclui os R$ 1,19 aprovados no 3T26. 2025: preço do Monitor; lucro e PL de 2025 não conferidos.</div>
+      
+      <div class="indicacao">
+        <div class="rot">Indicação:</div>
+        <p>O 3T26 trouxe produção recorde, refino a 99% e caixa livre de R$ 34 bilhões, mas lucro e EBITDA abaixo do consenso, com Brent menor no trimestre e eventos exclusivos. A tese de geradora de caixa com dividendos não mudou, mas o capex maior em 2026 reduz o espaço para distribuição. A Petrobras segue como ativo para acompanhamento, com atenção ao Brent, à política de preços dos combustíveis, ao capex e ao novo plano estratégico. Exercício acadêmico, sem recomendação de investimento.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>Analistas Acadêmicos: Ana Beatriz Laurentino</div>
+    <div>Coordenador: Prof. Dr. Sinézio Fernandes Maia</div>
+  </footer>
+</div>
+</body>
+</html>

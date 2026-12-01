@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 13,24 (26/11/2026) · -20,58% no ano |
 | Relações com Investidores | TODO |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,17 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/BRAV3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`BRAV3_3T26.yaml`](../../boletins/executivo/dados/BRAV3_3T26.yaml) → [PDF](../../boletins/executivo/saida/BRAV3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release da Brava não foi lido; os números vêm de relatórios e matérias que o citam.
+- XP (FCL, dívida, lifting por ambiente): https://conteudos.xpi.com.br/acoes/relatorios/brava-energia-brav3-resultados-do-3t26-resultados-acima-da-xpe-fcf-fica-negativo/
+- Análise de Ações (receita, EBITDA, resultado financeiro): https://www.analisedeacoes.com/noticias/brava-brav3-registra-prejuizo-de-156-mi-no-3-trimestre-de-2026-apos-despesa-financeira-com-hedge/
+- O Petróleo (consenso, caixa, outubro): https://opetroleo.com.br/brava-energia-brav3-tem-prejuizo-de-r-156-milhoes-mesmo-com-petroleo-valorizado-entenda-o-motivo/
+- Indicadores (26/09/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/BRAV3/statistics/
+
+Pontos a conferir: lucro do 2T26 (manchete de R$ 871 mi), produção mar x terra, fechamento de 10/11, motivo da
+queda de 25% da ação em novembro, compra do Polo Pescada (20/11).

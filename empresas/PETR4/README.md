@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 43,19 (26/11/2026) · 40,64% no ano |
 | Relações com Investidores | [https://www.investidorpetrobras.com.br](https://www.investidorpetrobras.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -31,7 +31,19 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/PETR4_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`PETR4_3T26.yaml`](../../boletins/executivo/dados/PETR4_3T26.yaml) → [PDF](../../boletins/executivo/saida/PETR4_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release da Petrobras não foi lido; os números vêm de matérias que o citam (PETR3 e PETR4 usam a mesma base).
+- InfoMoney (consenso LSEG, guidance, dívida, reação em 10/11): https://www.infomoney.com.br/mercados/petrobras-petr4-balanco-3t26/
+- Suno (eventos exclusivos, variações): https://www.suno.com.br/noticias/petrobras-registra-alta-no-lucro-liquido-de-215-no-3o-trimestre-2026-go/
+- BPMoney (refino, vendas de derivados): https://bpmoney.com.br/economia/petrobras-petr4-lucra-r-397-bilhoes-no-3t26-alta-de-215/
+- Melhor Investimento (Brent, dividendos): https://melhorinvestimento.net/noticias/petrobras-petr4-lucro-terceiro-trimestre-2026-dividendos
+- O Petróleo (capex, parcelas e datas dos dividendos): https://opetroleo.com.br/petr4-petrobras-bate-recordes-de-producao-mas-um-detalhe-preocupa-quem-busca-dividendos/
+- Indicadores (27/11/2026): https://stockanalysis.com/quote/bvmf/PETR4/statistics/
+
+Pontos a conferir no release: resultado financeiro, custo de extração, dívida bruta e alavancagem, itens dos
+eventos exclusivos, produção total (3,10 x 3,51 milhões de boe/dia), fechamento de 11/11.
