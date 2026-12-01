@@ -37,7 +37,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`KLBN11_3T26.yaml`](../../boletins/executivo/dados/KLBN11_3T26.yaml) → [PDF](../../boletins/executivo/saida/KLBN11_3T26.pdf) | revisão (líder) |
+| 3T26 | [`KLBN11_3T26.yaml`](../../boletins/executivo/dados/KLBN11_3T26.yaml) → [PDF](../../boletins/executivo/saida/KLBN11_3T26.pdf) | revisão (líder); PDF regenerado em 01/12/2026 |
 
 ## Notícias relevantes
 - 03/11/2026 — Klabin tem custos pressionados por El Niño, fretes e insumos no 3T (Portal Celulose)
@@ -54,6 +54,10 @@ O release oficial não foi lido diretamente; os números vêm da apresentação 
 - BB-BI 2T26: https://www.bb.com.br/docs/portal/upb/Klabin.pdf · Safra 2T26: https://oespecialista.safra.com.br/analise/klabin-ebitda-caixa-2t26/
 - 1T26 (prejuízo de R$ 497 mi): https://bpmoney.com.br/brasil/klabin-klbn11-reverte-lucro-e-tem-prejuizo-de-r-497-milhoes-no-1t26
 - 4T25 (lucro de R$ 168 mi; R$ 1.678 mi em 2025): https://investidor10.com.br/noticias/klabin-klbn11-lucro-cai-69-no-4t25-para-r-168-milhoes-118567/
+
+Revisão de 01/12/2026: sinal de menos tipográfico, FCL do trimestre (XP) x FCL ajustado 12 meses
+(release) registrados, coluna direita rebalanceada para caber em 1 página. Faltam EBITDA reportado e
+lucro ajustado (só há EBITDA ajustado e lucro reportado nas fontes usadas).
 
 Pontos a conferir no release: nº de ações e PL de 30/09/2026 (para P/L e P/VP próprios), receita do 2T26
 (R$ 5,15 bi x R$ 5,2 bi), custo caixa e capex do 2T26, fluxo de caixa livre ajustado.
