@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 30,35 (26/11/2026) · 14,23% no ano |
 | Relações com Investidores | [https://ri.sabesp.com.br](https://ri.sabesp.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Gabriel Henrique e Ana Beatriz Laurentino (boletim 3T26) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -32,13 +32,23 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - Sem guidance numérico formal desde 12/11/2024; gestão trata ~R$ 20 bi de capex em 2026 como alvo.
 - 2T26: receita líquida ajustada R$ 6,01 bi (+6,7%), EBITDA ajustado R$ 3,50 bi (margem 58,3%), lucro ajustado R$ 1,15 bi (−41,2%); dívida líquida R$ 34,2 bi (~2,5x).
 - Pontos de atenção: margem, alavancagem, metodologia da ARSESP, incorporação da EMAE; interesse declarado na Copasa.
-- Boletins: [2T26](../../boletins/executivo/dados/SBSP3_2T26.yaml) · modelos em `materiais/modelos/`.
+- Boletins: [2T26](../../boletins/executivo/dados/SBSP3_2T26.yaml) · [3T26](../../boletins/executivo/dados/SBSP3_3T26.yaml) · modelos em `materiais/modelos/`.
 
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/SBSP3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`SBSP3_3T26.yaml`](../../boletins/executivo/dados/SBSP3_3T26.yaml) → [PDF](../../boletins/executivo/saida/SBSP3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - 02/11/2026 — Restrição de água potável após surto de virose muda rotina dos moradores de Itapeva (G1)
 - 26/11/2026 — Falta de água, contaminação e calamidade: a crise da Sabesp após a privatização (ICL Notícias)
+
+## Fontes do boletim 3T26
+O release não foi lido; os números vêm de matérias e relatórios que o citam. A coluna 2T26 vem do boletim SBSP3_2T26 (ITR).
+- InfoMoney (receita, EBITDA, lucro ajustado, analistas): https://www.infomoney.com.br/mercados/sabesp-sbsp3-resultados-terceiro-trimestre-2026/
+- BPMoney (lucro reportado, reação da ação): https://bpmoney.com.br/mercado/acoes/sabesp-sbsp3-sobe-balanco-terceiro-trimestre/
+- Investir e Coçar (capex, JCP, meta de investimentos): https://investirecocaresocomecar.com.br/sabesp-sbsp3-sobe-7-capex-4t26/
+- Melhor Investimento (lucro, dívida): https://melhorinvestimento.net/noticias/lucro-da-sabesp-sbsp3-3t26
+- Indicadores (17/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/SBSP3/statistics/
+
+Pontos a conferir: EBITDA ajustado (+13,8% x +15,2%), capex de 2026, datas do JCP de R$ 2,64 bi, alavancagem do 3T26.

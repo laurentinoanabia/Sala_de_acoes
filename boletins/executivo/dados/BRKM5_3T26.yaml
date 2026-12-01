@@ -1,0 +1,99 @@
+# Boletim Executivo — BRKM5 3T26 (trimestral)
+# Fontes: Ativo Virtual e Gazeta Mercantil (citando o release de 12/11/2026), stockanalysis.com,
+# Monitor 2026. Ver empresas/BRKM5/README.md.
+# Revisar:  python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/BRKM5_3T26.yaml
+# Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/BRKM5_3T26.yaml --pdf
+
+tipo: trimestral
+empresa: BRASKEM
+ticker: BRKM5
+setor: Materiais Básicos / Química (Petroquímica)
+subtitulo: Boletim de Orientação Acadêmico — 3T26
+cotacao: {preco: "2,17", data: 26/11/2026}
+data_publicacao: 1 de dezembro de 2026
+
+visao_geral:
+  titulo: Visão Geral — o 3º trimestre de 2026
+
+texto:
+  esquerda:
+    - >-
+      O 3T26, divulgado na noite de 12/11/2026, chega no meio da negociação da Braskem com credores.
+      A receita líquida foi de R$ 19,58 bilhões (+13% a/a). Depois de um 2T26 excepcional, com
+      margens infladas pelo conflito no Oriente Médio, os spreads voltaram a cair no trimestre: resinas
+      no Brasil e na América do Sul −42%, principais químicos −13%, polipropileno nos EUA e na Europa
+      −14% e polietileno no México −35%. Os volumes ajudaram: vendas de resinas no Brasil +12% no
+      trimestre, exportações de resinas +37% e de químicos +11%, e polietileno no México +28%.
+    - >-
+      O EBITDA recorrente foi de R$ 1,96 bilhão, 140% acima do 3T25, mas 63% abaixo do 2T26 (acima de
+      R$ 5 bilhões). Por segmento: Brasil e América do Sul cerca de R$ 1,4 bilhão, EUA e Europa R$ 78
+      milhões e Braskem Idesa (México) R$ 11 milhões; a soma (~R$ 1,49 bilhão) não fecha com o
+      consolidado nas fontes lidas, e a diferença (~R$ 0,47 bilhão) não é explicada.
+    - >-
+      O resultado financeiro foi negativo em R$ 1,61 bilhão (−R$ 905 milhões no 3T25), com juros
+      altos e cerca de R$ 100 milhões de efeito cambial. O prejuízo atribuído aos acionistas foi de
+      R$ 1,07 bilhão, contra lucro de R$ 3,33 bilhões no 2T26 e prejuízo de R$ 26 milhões no 3T25 (R$ 1,20
+      bilhão com minoritários). As fontes não trazem lucro ajustado nem a reação no pregão seguinte.
+      A ação caiu de R$ 3,05 (30/10) para R$ 2,17 em 26/11, −25% na semana e −72% no ano (Monitor).
+  direita:
+    - >-
+      A geração operacional de caixa foi de R$ 2,2 bilhões, ou cerca de R$ 2 bilhões antes da dívida
+      após os desembolsos de Alagoas. O capital de giro ajudou em ~R$ 1 bilhão, incluindo ~R$ 1,6
+      bilhão de linha comercial usada para comprar matéria-prima da Petrobras e R$ 475 milhões de
+      estoques, efeito que pode não se repetir. A dívida líquida ajustada subiu 5% no trimestre, para
+      US$ 9,9 bilhões (dívida bruta corporativa de US$ 10,9 bilhões), em parte pela reclassificação de
+      US$ 424 milhões de cartas de crédito de fornecedores para empréstimos. A alavancagem chegou a
+      6,36x o EBITDA recorrente de 12 meses. O patrimônio líquido é negativo. Sem dividendos.
+    - >-
+      Reestruturação: a Braskem troca informações e propostas não vinculantes com credores e tinha até
+      o "dia 23" (provavelmente 23/11) para apresentar um plano de recuperação extrajudicial com apoio
+      de mais da metade dos credores; se não houvesse acordo, avaliaria outras medidas. O desfecho não
+      foi encontrado nas fontes lidas, e a queda de 25% da ação na semana de 23/11 sugere que o tema
+      segue aberto (a conferir).
+    - >-
+      **Orientação.** A Braskem revisou o capex corporativo de 2026 para cerca de R$ 2,7 bilhões (sem
+      Braskem Idesa e investimentos ligados ao REIQ) e mantém o programa "Excelência Operacional 360°".
+      Não há guidance de resultado. Próximos: plano com credores, spreads petroquímicos, Alagoas e
+      papel da Petrobras como fornecedora e financiadora.
+
+dados_financeiros:
+  titulo: Dados Financeiros R$ Bilhões
+  colunas: [3T25, 2T26, 3T26]
+  linhas:
+    - [Receita líquida, "~17,3", "—", "19,58"]
+    - [EBITDA recorrente, "~0,82", ">5,0", "1,96"]
+    - [Resultado financeiro, "−0,91", "—", "−1,61"]
+    - [Lucro (prejuízo) atribuído, "−0,03", "3,33", "−1,07"]
+    - [Geração operacional de caixa, "—", "—", "2,2"]
+    - [Dívida líquida ajustada (US$ bi), "—", "~9,4", "9,9"]
+    - [Dívida líquida / EBITDA recorrente, "—", "—", "6,36x"]
+  nota: >-
+    Fontes: release do 3T26 conforme Ativo Virtual e Gazeta Mercantil (13/11/2026); o release não foi
+    lido (XP e EBC não carregaram). "~": cálculo próprio pelas variações informadas. Divergências: os
+    segmentos somam ~R$ 1,49 bi contra R$ 1,96 bi consolidados; dívida em bases diferentes (líquida
+    ajustada x bruta corporativa). Utilização das plantas e capex do trimestre não encontrados.
+
+dados_acao:
+  titulo: Dados da Ação (PNA)
+  colunas: ["2025", Atual]
+  linhas:
+    - [Preço de fechamento R$, "7,75", "2,17*"]
+    - [P/L, "—", "n.a. ‡"]
+    - [P/VP, "—", "n.a. ‡"]
+    - [Dividend Yield, "—", "0,0%"]
+    - [Lucro por ação R$, "—", "−8,26 ‡"]
+  nota: >-
+    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    Estimativa própria com 797 mi de ações: prejuízo de 12 meses de ~R$ 6,58 bi (prejuízo de R$ 5,54 bi
+    até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro e patrimônio líquido
+    negativos (PL de −R$ 13,1 bi): P/L e P/VP não se aplicam (Guia Consolidado). Sem dividendos.
+
+indicacao: >-
+  O 3T26 mostrou que o 2T26 foi exceção: com spreads normalizados, o EBITDA caiu 63% no trimestre e
+  os juros levaram a Braskem de volta ao prejuízo, com alavancagem de 6,4x e patrimônio negativo. A
+  tese depende hoje da reestruturação da dívida com os credores, não da operação. A Braskem segue
+  como ativo para acompanhamento, com atenção ao plano com credores, aos spreads e a Alagoas.
+  Exercício acadêmico, sem recomendação de investimento.
+
+analistas: [Ana Beatriz Laurentino]
+coordenador: Prof. Dr. Sinézio Fernandes Maia

@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 3,84 (26/11/2026) · -26,86% no ano |
 | Relações com Investidores | [https://ri.cosan.com.br](https://ri.cosan.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -32,7 +32,17 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/CSAN3_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`CSAN3_3T26.yaml`](../../boletins/executivo/dados/CSAN3_3T26.yaml) → [PDF](../../boletins/executivo/saida/CSAN3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release não foi lido; os números vêm de matérias e relatórios que o citam.
+- Suno (resultado, troca de CEO, visão de analistas): https://www.suno.com.br/noticias/cosan-csan3-lucro-3t26-troca-ceo-analistas/
+- BPMoney (lucro, dívida da holding, CEO): https://bpmoney.com.br/negocios/empresas-na-bolsa/cosan-csan3-lucra-190-milhoes-3t26-reduz-divida-troca-ceo-2027/
+- Ativo Virtual (dívida −48%, Raízen): https://www.ativovirtual.com.br/avnews/artigos/cosan-corta-divida-em-48-o-que-o-lucro-de-r-190-mi-revela
+- Investir e Coçar (tabela por empresa, cotações): https://investirecocaresocomecar.com.br/cosan-csan3-lucro-3t26/
+- Indicadores (antes do resultado): https://stockanalysis.com/quote/bvmf/CSAN3/statistics/
+
+Pontos a conferir: EBITDA consolidado x ajustado, resultado da holding, capex consolidado, dados do 2T26 e dos 9M26 (não encontrados), fechamento de 13/11.

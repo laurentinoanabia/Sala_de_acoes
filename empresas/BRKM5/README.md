@@ -8,7 +8,7 @@
 | Último fechamento registrado | R$ 2,17 (26/11/2026) · -72,00% no ano |
 | Relações com Investidores | [https://www.braskem-ri.com.br](https://www.braskem-ri.com.br) |
 | Documentos oficiais | DFP/ITR/Fatos Relevantes: [CVM — RAD](https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx) |
-| Analista responsável | TODO |
+| Analista responsável | Ana Beatriz Laurentino (líder, provisório) |
 | Próximo resultado | TODO (data do release/ITR) |
 
 ## Tese em uma frase
@@ -34,7 +34,16 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| TODO | `boletins/executivo/dados/BRKM5_<período>.yaml` | rascunho / revisado / publicado |
+| 3T26 | [`BRKM5_3T26.yaml`](../../boletins/executivo/dados/BRKM5_3T26.yaml) → [PDF](../../boletins/executivo/saida/BRKM5_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+
+## Fontes do boletim 3T26
+O release não foi lido; os números vêm de matérias e relatórios que o citam.
+- Ativo Virtual (alavancagem 6,36x, prazo com credores, caixa): https://www.ativovirtual.com.br/avnews/artigos/braskem-alavancagem-de-636x-e-prazo-do-dia-23-no-centro-do-risco
+- Gazeta Mercantil (receita, EBITDA, prejuízo, segmentos): https://gazetamercantil.com/braskem-brkm5-prejuizo-terceiro-trimestre-2026
+- XP e EBC: páginas não carregaram; citadas só pelo título.
+- Indicadores (antes do resultado): https://stockanalysis.com/quote/bvmf/BRKM5/statistics/
+
+Pontos a conferir: desfecho do plano com credores (prazo de 23/11), soma dos segmentos x consolidado, dívida em bases diferentes, capex 2026, cotação após o resultado.

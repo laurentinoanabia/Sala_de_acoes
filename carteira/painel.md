@@ -18,12 +18,12 @@ Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · 
 | RECV3 | [PetroReconcavo](../empresas/RECV3/README.md) | Petróleo & Gás | Ana Beatriz Laurentino (provisório) | 3T26 (05/11) |  | [3T26](../boletins/executivo/dados/RECV3_3T26.yaml) | revisão | lucro +94% por derivativos; produção −10% a/a; R$ 100 mi em proventos em dezembro |
 | UGPA3 | [Ultrapar](../empresas/UGPA3/README.md) | Distribuição de Combustíveis | Ana Beatriz Laurentino (provisório) | 3T26 (11/11) |  | [3T26](../boletins/executivo/dados/UGPA3_3T26.yaml) | revisão | lucro R$ 2,7 bi com R$ 1,55 bi de créditos fiscais; R$ 1,00/ação em 03/12 |
 | VBBR3 | [Vibra](../empresas/VBBR3/README.md) | Distribuição de Combustíveis | Ana Beatriz Laurentino (provisório) | 3T26 (04/11) |  | [3T26](../boletins/executivo/dados/VBBR3_3T26.yaml) | revisão | margem R$ 381/m³ (conjuntural); lucro R$ 2,46 bi; DL/EBITDA 1,0x |
-| CSAN3 | [Cosan](../empresas/CSAN3/README.md) | Holding |  | 3T26 |  | — | — |  |
-| BRKM5 | [Braskem](../empresas/BRKM5/README.md) | Química |  | 3T26 |  | — | — | reestruturação com credores (S48) |
+| CSAN3 | [Cosan](../empresas/CSAN3/README.md) | Holding | Ana Beatriz Laurentino (provisório) | 3T26 (13/11/2026) |  | [3T26](../boletins/executivo/dados/CSAN3_3T26.yaml) | revisão | lucro R$ 190 mi; dívida holding R$ 9,5 bi (−48%); troca de CEO |
+| BRKM5 | [Braskem](../empresas/BRKM5/README.md) | Química | Ana Beatriz Laurentino (provisório) | 3T26 (12/11/2026) |  | [3T26](../boletins/executivo/dados/BRKM5_3T26.yaml) | revisão | prejuízo R$ 1,07 bi; alavancagem 6,36x; plano extrajudicial com credores |
 | SUZB3 | [Suzano](../empresas/SUZB3/README.md) | Papel & Celulose | Ana Beatriz Laurentino (provisório) | 3T26 (05/11) |  | [3T26](../boletins/executivo/dados/SUZB3_3T26.yaml) | revisão | Arbex consolidada desde 01/07; alavancagem 3,7x; conferir no release: receita 2T26, capex, lucro ajustado |
 | KLBN11 | [Klabin](../empresas/KLBN11/README.md) | Papel & Celulose | Ana Beatriz Laurentino | 3T26 (28/10) |  | [3T26](../boletins/executivo/dados/KLBN11_3T26.yaml) | revisão | PDF regenerado em 01/12; conferir no release: nº de ações, PL, EBITDA e lucro reportado x ajustado |
-| SBSP3 | [Sabesp](../empresas/SBSP3/README.md) | Saneamento |  | 3T26 |  | [2T26](../boletins/executivo/dados/SBSP3_2T26.yaml) | pronto (modelo) | 3T26 pendente |
-| CSMG3 | [Copasa](../empresas/CSMG3/README.md) | Saneamento |  | 3T26 |  | — | — |  |
+| SBSP3 | [Sabesp](../empresas/SBSP3/README.md) | Saneamento | Gabriel Henrique e Ana Beatriz Laurentino | 3T26 (05/11/2026) |  | [2T26](../boletins/executivo/dados/SBSP3_2T26.yaml) · [3T26](../boletins/executivo/dados/SBSP3_3T26.yaml) | revisão | lucro ajustado R$ 1,11 bi; JCP R$ 2,64 bi; capex R$ 4,5 bi no tri |
+| CSMG3 | [Copasa](../empresas/CSMG3/README.md) | Saneamento | Ana Beatriz Laurentino (provisório) | 3T26 (09/11/2026) |  | [3T26](../boletins/executivo/dados/CSMG3_3T26.yaml) | revisão | 2º tri pós-privatização; alavancagem 2,8x; detalhes da privatização a conferir |
 
 ## Agenda
 
