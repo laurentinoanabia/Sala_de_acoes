@@ -1,5 +1,5 @@
 # Boletim Setorial — Básico · Semana 48 — encerrada em 26/11/2026
-_Rascunho gerado por `ferramentas/boletim_semanal.py`. Números conferidos; textos marcados com TODO são do analista._
+_Rascunho gerado por `ferramentas/boletim_semanal.py`. Números conferidos. Textos do analista preenchidos a partir do boletim fechado (`materiais/boletins-semanais/2026-S48_Boletim_Setorial_Basico.pdf`)._
 
 ## Resumo Executivo (números para o texto)
 
@@ -11,17 +11,28 @@ _Rascunho gerado por `ferramentas/boletim_semanal.py`. Números conferidos; text
 - Subsetor líder na semana: Saneamento; mais fraco: Papel & Celulose (só subsetores com 2+ papéis)
 - Atenção: a semana teve 3 pregões (feriado) — registrar no texto e nas notas
 
-> TODO: escrever o Resumo Executivo (5–7 frases): resultado do setor x Ibovespa x CDI, amplitude (altas/quedas), subsetores, posição entre os 6 setores do Monitor (abas ENERGIA, FINANCEIRO, TRANSPTEL, IMOBILIARIO, CONSUMO) e qualquer ressalva de dados.
+**Resumo Executivo**
+
+O Setor Básico subiu +4,70% na semana 48 (fechada em 26/11), mas ficou 2,58 p.p. atrás do Ibovespa (+7,28%) e acima do CDI estimado (≈ +0,15%). Foram 18 altas em 20 papéis; só BRKM5 (−25,43%) e SUZB3 (−0,58%) caíram, e sem a Braskem a média do setor teria sido +6,28%. Saneamento (+10,72%) e Petróleo & Gás (+6,09%) lideraram; Papel & Celulose (+1,04%) foi o subsetor mais fraco. No mês, o Básico faz +3,63% contra +6,81% do Ibovespa; no ano, +6,02% contra +10,13%. Segue em 2º entre os 6 setores do Monitor, 0,22 p.p. atrás de Energia, mas perdeu a folga que tinha no fim de outubro (1º lugar, +12,88% no ano).
+
+**Atenção:** a coluna “Semana” do Monitor cobre só 3 pregões, porque 20/11 foi feriado. O CDI é estimativa.
 
 ## 1. Retornos (foco no ano)
 
-Posição entre os setores: TODO (preencher com a média simples de cada aba do Monitor).
+No ano, o Básico acumula +6,02%: é o 2º entre os 6 setores do Monitor, 0,22 p.p. atrás de Energia (+6,24%), mas fica 4,11 p.p. abaixo do Ibovespa (+10,13%) e bem abaixo do CDI estimado (≈ +12,66%). Na semana e no mês, porém, foi o último da fila: +4,70% e +3,63%, contra altas de +7,23% a +12,03% e de +8,52% a +25,77% nos demais.
 
 | Posição | Setor | Semana | Mês | Ano |
 |---|---|---:|---:|---:|
-| TODO | Básico | +4,70% | +3,63% | +6,02% |
+| 1º | Energia | +7,87% | +12,42% | +6,24% |
+| **2º** | **Básico** | **+4,70%** | **+3,63%** | **+6,02%** |
+| 3º | Financeiro | +8,79% | +8,52% | +1,84% |
+| 4º | Transp./Telecom. | +7,23% | +15,81% | −1,64% |
+| 5º | Imobiliário | +12,03% | +20,60% | −7,95% |
+| 6º | Consumo | +10,25% | +25,77% | −8,53% |
 | — | Ibovespa | +7,28% | +6,81% | +10,13% |
 | — | CDI (estimado) | ≈ +0,15% | ≈ +0,82% | ≈ +12,66% |
+
+_Posição pelo retorno no ano. Setor = média simples dos papéis da aba; Financeiro calculado da aba FINANCEIRO; em Transp./Telecom. a base da semana é 19/11. CDI estimado a 13,65% a.a._
 
 **Retornos por empresa, ordenados pelo retorno no ano**
 
@@ -96,31 +107,38 @@ Altas com volume maior (10): GOAU4, USIM5, CSNA3, CSMG3, PETR3, PETR4, BRAV3, VA
 Regra: as 2 maiores altas, as 2 maiores quedas e o maior aumento de volume. Buscar notícias dos últimos 7 dias (fonte + data); sem notícia, escrever "Sem notícia específica localizada nos últimos 7 dias".
 
 **Cosan (CSAN3)** — entre as maiores altas da semana: +22,29%  
-TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+_Cosan (CSAN3) negocia reduzir participação na Rumo, Compass e Moove, dizem fontes_ — Money Times, 25/11/2026. A holding contratou o BTG Pactual para vender fatias minoritárias; as conversas ainda são preliminares e não há garantia de acordo.
 
 **Vibra (VBBR3)** — entre as maiores altas da semana: +14,73%  
-TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+Sem notícia específica localizada nos últimos 7 dias. O papel subiu +8,41% só em 26/11, a R$ 35,20 (Dados de Mercado).
 
 **Braskem (BRKM5)** — entre as maiores quedas da semana: −25,43%  
-TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+_Braskem (BRKM5) vê ações desabarem após acordo bilionário com credores_ — Suno Notícias, 25/11/2026. As ações caíram 14,09% em 24/11, a R$ 2,50, depois de quase 12% de alta na véspera; o plano preliminar prevê oferta de ações de US$ 2,25 bilhões e conversão de até US$ 3,6 bilhões de dívida em participação.
 
 **Suzano (SUZB3)** — entre as maiores quedas da semana: −0,58%  
-TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+Sem notícia específica localizada nos últimos 7 dias.
 
 **Petrobras PN (PETR4)** — maior aumento de volume da semana: +74,08%; preço +4,58%  
-TODO: título — Fonte, DD/MM/AAAA. Uma frase sobre o fato e o efeito no papel.
+Sem notícia específica localizada nos últimos 7 dias.
 
 Notícias registradas no Monitor (aba BASICO, "Análise Fundamentalista - Notícias"): conferir e aproveitar.
 
 ## 4. Carteira do setor x Ibovespa x CDI
 
-Carteira de pesos iguais desde 31/12/2025: setor +6,02%, Ibovespa +10,13%, CDI ≈ +12,66%. TODO: trajetória (marcos dos boletins anteriores) e leitura.
+Carteira de pesos iguais desde 31/12/2025: setor +6,02%, Ibovespa +10,13%, CDI ≈ +12,66%. O setor está 4,11 p.p. atrás do índice e cerca de 6,6 p.p. atrás da renda fixa. A trajetória explica o incômodo: em 29/10 o setor liderava os 6 setores, com +12,88% no ano contra +5,00% do Ibovespa e 11,63% do CDI. Perdeu 8,6 p.p. até 03/11 e chegou a +0,50% em 23/11, o ponto mais baixo dos marcos, antes da alta de 26/11. O Ibovespa fez o caminho inverso no fim: foi de +2,65% para +10,13% em três pregões.
+
+_Marcos recalculados com os preços do Monitor (03/11, 19/11, 23/11, 26/11); 29/10 do boletim da semana 44; 06/11 da síntese de 09/11. CDI estimado a 13,65% a.a._
 
 ## Notas e fontes
 
 - Base: Monitor 2026 (aba BASICO), fechamento de 26/11/2026; carteira desde 31/12/2025.
 - Setor = média simples dos papéis; Ibovespa da linha do Monitor.
-- CDI estimado: confira o oficial no Banco Central antes de divulgar.
-- Volume em quantidade de ações.
+- Semana: base 23/11; como 20/11 foi feriado, são 3 pregões (base 19/11: Básico +4,33%, Ibovespa +6,27%).
+- Mês: usa o fechamento de 03/11 (31/10 é sábado); por isso o Ibovespa no mês (+6,81%) difere da imprensa (+5,29%).
+- Setores: média simples dos papéis de cada aba; Financeiro calculado; Transp./Telecom. usa 19/11 como base.
+- CDI estimado: 11,69% acumulados até outubro e 13,65% a.a. por 17 pregões de novembro. Confira o oficial no Banco Central antes de divulgar.
+- Volume em quantidade de ações (semana atual com 4 pregões); a trajetória traz só marcos, pois o Monitor não guarda série diária.
+- Manutenção: o cabeçalho do Monitor ainda diz “SEM 44 – 26.10.2026 a 01.10.2026”.
+- Fontes: Monitor 2026 · Brasil Indicadores (CDI) · Money Times · Suno · Dados de Mercado (VBBR3).
 
 _Material didático do projeto de extensão Sala de Ações (UFPB). Os dados vêm do Monitor Setorial e de fontes públicas e podem conter imprecisões; não constitui recomendação de investimento._
