@@ -7,7 +7,7 @@ Atualize a cada semana. Status do boletim: `—` não iniciado · `rascunho` · 
 | VALE3 | [Vale](../empresas/VALE3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | BRAP4 | [Bradespar](../empresas/BRAP4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | CMIN3 | [CSN Mineração](../empresas/CMIN3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
-| CSNA3 | [CSN](../empresas/CSNA3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
+| CSNA3 | [CSN](../empresas/CSNA3/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — | dívida/alavancagem 4,23x; −10,80% na S49 |
 | GGBR4 | [Gerdau](../empresas/GGBR4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | GOAU4 | [Gerdau Metalúrgica](../empresas/GOAU4/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
 | USIM5 | [Usiminas](../empresas/USIM5/README.md) | Mineração & Siderurgia |  | 3T26 |  | — | — |  |
