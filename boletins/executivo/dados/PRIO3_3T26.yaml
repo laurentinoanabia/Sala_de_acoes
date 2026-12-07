@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/PRIO3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: PRIO
 ticker: PRIO3
 setor: Materiais Básicos / Petróleo e Gás
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "62,45", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "61,54", data: 05/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -36,8 +37,8 @@ texto:
       O resultado financeiro foi negativo em R$ 535 milhões (−R$ 759 milhões no 3T25). O lucro líquido
       foi de US$ 521 milhões, alta de 468% sobre os US$ 91,6 milhões do 3T25 (a Análise de Ações cita
       US$ 516,6 milhões e +707%, que não batem com essa base). As fontes não trazem lucro ajustado. A
-      reação no pregão seguinte não foi encontrada; a ação fechou outubro a R$ 68,08 e caiu para
-      R$ 62,45 em 26/11 (Monitor), ainda +50% no ano.
+      No pregão seguinte (05/11), a ação caiu 1,0%, para R$ 61,54, depois de R$ 68,08 em 03/11;
+      fechou a R$ 62,45 em 26/11 (Monitor), ainda +50% no ano.
   direita:
     - >-
       A dívida líquida caiu de US$ 4,04 bilhões para US$ 3,46 bilhões no trimestre, e a alavancagem,
@@ -82,13 +83,13 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "41,76", "62,45*"]
-    - [P/L, "—", "13,1"]
-    - [P/VP, "—", "1,77"]
+    - [Preço de fechamento R$, "41,76", "61,54*"]
+    - [P/L, "—", "12,9"]
+    - [P/VP, "—", "1,74"]
     - [Dividend Yield, "—", "0,0%"]
     - [Lucro por ação R$, "—", "4,77"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado (a
+    *Fechamento de 05/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 62,45 em 26/11 (Monitor; a
     Genial cita R$ 66,75 em nov/26). P/L e P/VP com LPA de 12 meses de R$ 4,77 e VPA de R$ 35,35 da
     stockanalysis.com (21/10/2026, antes do 3T26, que mais que quintuplicou o lucro trimestral);
     798 mi de ações. Sem dividendos em 12 meses. 2025: preço do Monitor.

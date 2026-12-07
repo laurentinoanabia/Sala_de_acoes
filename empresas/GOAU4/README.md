@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`GOAU4_3T26.yaml`](../../boletins/executivo/dados/GOAU4_3T26.yaml) → [PDF](../../boletins/executivo/saida/GOAU4_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`GOAU4_3T26.yaml`](../../boletins/executivo/dados/GOAU4_3T26.yaml) → [PDF](../../boletins/3T26/GOAU4_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -44,4 +44,8 @@ Os números da holding não foram encontrados; o boletim usa o resultado da Gerd
 - Indicadores (24/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/GOAU4/statistics/
 
 Pontos a conferir no ITR da Metalúrgica: lucro atribuído aos controladores, dívida da holding, participação na
-Gerdau (para o desconto de holding), fechamento de 27/10.
+Gerdau (para o desconto de holding).
+
+Atualização de 07/12/2026:
+- Nova busca em 07/12/2026: o ITR da Metalúrgica Gerdau segue sem fonte acessível (Visno Invest não carrega; Investidor10 só traz os proventos de R$ 0,16/ação, data-com 10/11 e pagamento em 15/12 x 16/12 no O Petróleo).
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

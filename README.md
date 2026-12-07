@@ -34,7 +34,7 @@ acadêmico; o `gerar` avisa se o texto passou do fim da página. Sem Playwright,
 e imprima em PDF (A4, sem margens, com gráficos de fundo).
 
 Exemplo completo: [`boletins/executivo/dados/SBSP3_2T26.yaml`](boletins/executivo/dados/SBSP3_2T26.yaml)
-→ [`saida/SBSP3_2T26.pdf`](boletins/executivo/saida/SBSP3_2T26.pdf).
+→ [`boletins/2T26/SBSP3_2T26.pdf`](boletins/2T26/SBSP3_2T26.pdf).
 
 ## Outras ferramentas
 
@@ -57,7 +57,8 @@ empresas/<TICKER>/
   README.md             ficha: tese, modelo de negócio, KPIs do subsetor, riscos, notícias, boletins
   indicadores.yaml      dados da DFP/ITR para ferramentas/indicadores.py (modelo em empresas/_modelo/)
 boletins/
-  executivo/dados/      um YAML por boletim (_modelo.yaml é o roteiro)  → saida/ HTML e PDF
+  executivo/dados/      um YAML por boletim (_modelo.yaml é o roteiro)  → saida/ HTML
+  <PERÍODO>/            PDFs finais, um por empresa: 3T26/VALE3_3T26.pdf
   semanal/dados/        CSVs exportados do Monitor                       → saida/ rascunhos .md
 ferramentas/            scripts Python (boletim executivo, semanal, indicadores)
 docs/                   padrões de redação, rotina do líder, guia de indicadores

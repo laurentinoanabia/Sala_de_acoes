@@ -34,7 +34,12 @@ from markupsafe import Markup
 
 RAIZ = Path(__file__).resolve().parent.parent
 DIR_DADOS = RAIZ / "boletins" / "executivo" / "dados"
-DIR_SAIDA = RAIZ / "boletins" / "executivo" / "saida"
+DIR_SAIDA = RAIZ / "boletins" / "executivo" / "saida"   # HTML intermediário
+
+
+def dir_pdf(stem: str) -> Path:
+    """PDF final: boletins/<PERÍODO>/<TICKER>_<PERÍODO>.pdf (ex.: boletins/3T26/VALE3_3T26.pdf)."""
+    return RAIZ / "boletins" / stem.split("_")[-1]
 MODELO_YAML = DIR_DADOS / "_modelo.yaml"
 CARTEIRA = RAIZ / "carteira" / "basico.csv"
 
@@ -186,6 +191,12 @@ def revisar(b: dict) -> tuple[list[str], list[str]]:
         avisos.append("texto parece ter número com ponto decimal (use vírgula: 3,5 e não 3.5)")
     if "TODO" in yaml.safe_dump(b, allow_unicode=True):
         erros.append("ainda há marcações TODO no arquivo")
+    if b.get("revisao"):
+        ficha = RAIZ / "empresas" / str(b.get("ticker", "")) / "README.md"
+        periodo = str(b.get("subtitulo", "")).split("—")[-1].strip()
+        if not ficha.exists() or f"## Fontes do boletim {periodo}" not in ficha.read_text(encoding="utf-8"):
+            avisos.append(f'boletim em revisão: liste os pontos em aberto em "## Fontes do boletim {periodo}" '
+                          f"da ficha empresas/{b.get('ticker')}/README.md")
     return erros, avisos
 
 
@@ -282,7 +293,9 @@ def cmd_gerar(args):
     out.write_text(renderizar(b, caminho.parent), encoding="utf-8")
     print(f"HTML: {out.relative_to(RAIZ)}")
     if args.pdf:
-        pdf = out.with_suffix(".pdf")
+        destino = dir_pdf(caminho.stem)
+        destino.mkdir(parents=True, exist_ok=True)
+        pdf = destino / (caminho.stem + ".pdf")
         if exportar_pdf(out, pdf):
             print(f"PDF:  {pdf.relative_to(RAIZ)}")
         else:

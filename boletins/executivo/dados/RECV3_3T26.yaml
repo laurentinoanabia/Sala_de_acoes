@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/RECV3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: PETRORECONCAVO
 ticker: RECV3
 setor: Materiais Básicos / Petróleo e Gás
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "10,58", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "10,35", data: 06/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -34,8 +35,8 @@ texto:
       O resultado financeiro foi positivo em R$ 78 milhões (R$ 11 milhões no 2T26), com marcação a
       mercado de swaps e hedges, e o lucro reportado subiu 94% a/a, para R$ 236 milhões (R$ 122
       milhões no 3T25; +16% no trimestre), acima dos R$ 172 milhões esperados pela XP. Sem esses
-      efeitos contábeis, o lucro ajustado foi de cerca de R$ 145 milhões. A reação no pregão seguinte
-      não foi encontrada; a ação fechou a R$ 10,58 em 26/11 (Monitor), −4% no ano.
+      efeitos contábeis, o lucro ajustado foi de cerca de R$ 145 milhões. No pregão seguinte (06/11), a
+      ação subiu 1,9%, para R$ 10,35; fechou a R$ 10,58 em 26/11 (Monitor), −4% no ano.
   direita:
     - >-
       O capex foi de R$ 172 milhões (R$ 309 milhões no 3T25), e o fluxo de caixa livre, de R$ 134
@@ -80,13 +81,13 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "11,01", "10,58*"]
-    - [P/L, "—", "5,1"]
-    - [P/VP, "—", "0,70"]
+    - [Preço de fechamento R$, "11,01", "10,35*"]
+    - [P/L, "—", "5,0"]
+    - [P/VP, "—", "0,69"]
     - [Dividend Yield, "—", "16,4%"]
     - [Lucro por ação R$, "—", "2,09"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    *Fechamento de 06/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 10,58 em 26/11 (Monitor).
     Estimativa própria com LPA de 12 meses de R$ 2,09 e VPA de R$ 15,07 (Investidor10, fim de nov/26);
     293,5 mi de ações. DY do Investidor10; a stockanalysis.com (set/26) informa R$ 1,92 por ação em 12
     meses, e o texto do Investidor10, R$ 0,90: valor a conferir. 2025: preço do Monitor.

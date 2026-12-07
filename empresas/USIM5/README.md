@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`USIM5_3T26.yaml`](../../boletins/executivo/dados/USIM5_3T26.yaml) → [PDF](../../boletins/executivo/saida/USIM5_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`USIM5_3T26.yaml`](../../boletins/executivo/dados/USIM5_3T26.yaml) → [PDF](../../boletins/3T26/USIM5_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -47,3 +47,6 @@ O release da Usiminas não foi lido; os números vêm de matérias e relatórios
 
 Pontos a conferir no release: capex, FCL e dívida bruta do trimestre, CPV/t (+2,4% x +3,3%), lucro de 12 meses
 e PL de 30/09 para P/L e P/VP próprios.
+
+Atualização de 07/12/2026:
+- Cotação do dia do resultado (30/10, R$ 5,00): https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026). O "mês anterior" do Monitor (R$ 5,15) é o fechamento de 03/11.

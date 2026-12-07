@@ -19,6 +19,18 @@ python ferramentas/boletim_executivo.py revisar boletins/executivo/dados/KLBN11_
 python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/KLBN11_3T26.yaml --pdf   # 4. HTML + PDF
 ```
 
+O PDF final sai em `boletins/<PERÍODO>/<TICKER>_<PERÍODO>.pdf` (ex.: `boletins/3T26/VALE3_3T26.pdf`);
+o HTML intermediário fica em `boletins/executivo/saida/`.
+
+**Boletim em revisão.** Quando o release de RI não estiver acessível e os números vierem de imprensa ou
+relatórios de corretoras, ponha `revisao: true` no YAML: o PDF ganha o selo *EM REVISÃO* e o `revisar`
+cobra a seção `## Fontes do boletim <PERÍODO>` na ficha da empresa, com as fontes e os pontos em aberto.
+Tire o selo depois de conferir os números no release/ITR. P/L, P/VP e DY são sempre estimativas próprias.
+
+**Preço do pregão seguinte.** O Monitor só guarda preços semanais/mensais, e a coluna "mês anterior"
+foi preenchida com o fechamento do primeiro pregão do mês (ex.: 03/11/2026, não 30/10). Para o pregão
+seguinte ao resultado, use a cotação diária (B3, Yahoo Finance/Investing) e cite a fonte na nota.
+
 O `gerar` avisa se alguma coluna passou do fim da página. Nesse caso, corte texto ou mova um
 parágrafo de uma coluna para a outra (`texto.esquerda` / `texto.direita`).
 

@@ -37,7 +37,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`KLBN11_3T26.yaml`](../../boletins/executivo/dados/KLBN11_3T26.yaml) → [PDF](../../boletins/executivo/saida/KLBN11_3T26.pdf) | revisão (líder); PDF regenerado em 01/12/2026 |
+| 3T26 | [`KLBN11_3T26.yaml`](../../boletins/executivo/dados/KLBN11_3T26.yaml) → [PDF](../../boletins/3T26/KLBN11_3T26.pdf) | revisão (líder); PDF regenerado em 01/12/2026 (selo EM REVISÃO em 07/12/2026) |
 
 ## Notícias relevantes
 - 03/11/2026 — Klabin tem custos pressionados por El Niño, fretes e insumos no 3T (Portal Celulose)

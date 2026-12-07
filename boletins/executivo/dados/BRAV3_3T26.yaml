@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/BRAV3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: BRAVA ENERGIA
 ticker: BRAV3
 setor: Materiais Básicos / Petróleo e Gás
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "13,24", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "14,00", data: 10/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -35,7 +36,7 @@ texto:
       −R$ 1,33 bilhão no 3T25); a liquidação em caixa dos hedges foi de R$ 403 milhões. O prejuízo
       líquido foi de R$ 156 milhões, contra lucro de R$ 121 milhões no 3T25 e consenso LSEG de lucro
       de R$ 132 milhões (a XP esperava prejuízo de R$ 217 milhões). Não há lucro ajustado divulgado.
-      A reação no pregão seguinte não foi encontrada.
+      No pregão seguinte (10/11), a ação caiu 6,4%, para R$ 14,00.
   direita:
     - >-
       O capex foi de R$ 695 milhões, com a campanha de perfuração. O fluxo de caixa livre para o
@@ -52,7 +53,7 @@ texto:
     - >-
       **Orientação.** As fontes lidas não trazem guidance numérico. A XP destaca EBITDA acima do
       esperado, mas caixa livre negativo; a atenção está na alavancagem e no fluxo de caixa. A ação
-      caiu de R$ 17,63 (30/10) para R$ 13,24 (26/11), −25% no mês e −21% no ano (Monitor). Próximos:
+      caiu de R$ 17,63 (03/11) para R$ 13,24 (26/11), −25% no mês e −21% no ano (Monitor). Próximos:
       volta dos poços de Atlanta, novos poços, vencimento dos hedges e DFP de 2026.
 
 dados_financeiros:
@@ -79,13 +80,13 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "16,67", "13,24*"]
+    - [Preço de fechamento R$, "16,67", "14,00*"]
     - [P/L, "—", "n.a. ‡"]
-    - [P/VP, "—", "0,50"]
+    - [P/VP, "—", "0,53"]
     - [Dividend Yield, "—", "0,9%"]
     - [Lucro por ação R$, "—", "−0,48 ‡"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    *Fechamento de 10/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 13,24 em 26/11 (Monitor).
     Estimativa própria com 464,5 mi de ações: prejuízo de 12 meses de ~R$ 222 mi (lucro de R$ 54 mi
     até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro negativo: P/L não se aplica
     (Guia Consolidado). VPA de R$ 26,44 e dividendos de R$ 0,12/ação (stockanalysis.com, 26/09/2026).

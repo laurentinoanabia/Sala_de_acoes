@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`RECV3_3T26.yaml`](../../boletins/executivo/dados/RECV3_3T26.yaml) → [PDF](../../boletins/executivo/saida/RECV3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`RECV3_3T26.yaml`](../../boletins/executivo/dados/RECV3_3T26.yaml) → [PDF](../../boletins/3T26/RECV3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - 03/11/2026 — PetroReconcavo interrompe gás na Bahia por 25 dias e deixa de produzir 60 mil boe (Melhor Investimento)
@@ -45,4 +45,7 @@ O release não foi lido; os números vêm de matérias e relatórios que o citam
 - Investidor10 (indicadores, proventos): https://investidor10.com.br/acoes/recv3/
 - Proventos de dezembro: InfoMoney via Monitor, https://www.infomoney.com.br/mercados/petroreconcavo-recv3-pagara-r-100-milhoes-em-dividendos-em-dezembro/
 
-Pontos a conferir: valor por ação e datas dos R$ 100 mi de dezembro, DPS de 12 meses (R$ 0,90 x 1,92), fechamento de 06/11.
+Pontos a conferir: valor por ação e datas dos R$ 100 mi de dezembro, DPS de 12 meses (R$ 0,90 x 1,92).
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

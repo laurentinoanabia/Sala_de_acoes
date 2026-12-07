@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`BRAV3_3T26.yaml`](../../boletins/executivo/dados/BRAV3_3T26.yaml) → [PDF](../../boletins/executivo/saida/BRAV3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`BRAV3_3T26.yaml`](../../boletins/executivo/dados/BRAV3_3T26.yaml) → [PDF](../../boletins/3T26/BRAV3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -43,5 +43,8 @@ O release da Brava não foi lido; os números vêm de relatórios e matérias qu
 - O Petróleo (consenso, caixa, outubro): https://opetroleo.com.br/brava-energia-brav3-tem-prejuizo-de-r-156-milhoes-mesmo-com-petroleo-valorizado-entenda-o-motivo/
 - Indicadores (26/09/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/BRAV3/statistics/
 
-Pontos a conferir: lucro do 2T26 (manchete de R$ 871 mi), produção mar x terra, fechamento de 10/11, motivo da
+Pontos a conferir: lucro do 2T26 (manchete de R$ 871 mi), produção mar x terra, motivo da
 queda de 25% da ação em novembro, compra do Polo Pescada (20/11).
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`CSMG3_3T26.yaml`](../../boletins/executivo/dados/CSMG3_3T26.yaml) → [PDF](../../boletins/executivo/saida/CSMG3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`CSMG3_3T26.yaml`](../../boletins/executivo/dados/CSMG3_3T26.yaml) → [PDF](../../boletins/3T26/CSMG3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - 05/11/2026 — Com moradores há dias sem água, Copasa fala em investimento de R$ 74 milhões em Patos de Minas (Patos Hoje)
@@ -44,4 +44,9 @@ O release não foi lido; os números vêm de relatórios e matérias que o citam
 - InfoMoney (lucro, dívida, perdas de água): https://www.infomoney.com.br/mercados/copasa-csmg3-resultados-terceiro-trimestre-2026/
 - Indicadores (17/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/CSMG3/statistics/
 
-Pontos a conferir: detalhes da privatização (preço, controlador, acordo de acionistas), coluna 2T26 (não encontrada), capex, cotação após o resultado.
+Pontos a conferir: privatização: fatia da Perfin (15,25% Reuters x 12,76% Diário do Comércio) e acordo de acionistas (não encontrado; só o lock-up da Equatorial até 06/2030 e 12/2033), coluna 2T26 (não encontrada), capex.
+
+Atualização de 07/12/2026:
+- IstoÉ Dinheiro/Reuters (preço de R$ 49,03, R$ 8,4 bi, Estado com 5,03%, 12/06/2026): https://istoedinheiro.com.br/privatizacao-da-copasa-precifica-acao-a-r-49-e-movimenta-r-84-bilhoes
+- Diário do Comércio (Equatorial com 30%, aporte de R$ 5,5 bi, golden share, conclusão em 16/06): https://diariodocomercio.com.br/economia/privatizacao-copasa-equatorial/ · https://diariodocomercio.com.br/negocios/gerais-saneamento-equatorial-controlara-30-copasa/
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
