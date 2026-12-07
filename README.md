@@ -12,6 +12,7 @@ Organização da análise fundamentalista das **20 empresas do Setor Básico** a
 |---|---|
 | **Fazer um Boletim Executivo** (1 página por empresa, trimestral ou anual) | [`docs/boletim-executivo.md`](docs/boletim-executivo.md) |
 | Fazer o Boletim Setorial semanal | [`docs/boletim-semanal.md`](docs/boletim-semanal.md) |
+| Ler o resumo dos boletins de um trimestre | [`boletins/resumos/`](boletins/resumos/) |
 | Ver o andamento das 20 empresas | [`carteira/painel.md`](carteira/painel.md) |
 | Consultar fórmulas e armadilhas dos índices | [`docs/indicadores.md`](docs/indicadores.md) |
 | Organizar a semana e a temporada de resultados | [`docs/rotina-do-lider.md`](docs/rotina-do-lider.md) |
@@ -59,6 +60,7 @@ empresas/<TICKER>/
 boletins/
   executivo/dados/      um YAML por boletim (_modelo.yaml é o roteiro)  → saida/ HTML
   <PERÍODO>/            PDFs finais, um por empresa: 3T26/VALE3_3T26.pdf
+  resumos/              síntese dos boletins de cada período (3T26.md), tabela via ferramentas/resumo_boletins.py
   semanal/dados/        CSVs exportados do Monitor                       → saida/ rascunhos .md
 ferramentas/            scripts Python (boletim executivo, semanal, indicadores)
 docs/                   padrões de redação, rotina do líder, guia de indicadores
