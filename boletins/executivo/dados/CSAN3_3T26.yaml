@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/CSAN3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: COSAN
 ticker: CSAN3
 setor: Materiais Básicos / Holding (Energia e Logística)
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "3,84", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "3,09", data: 16/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -37,7 +38,8 @@ texto:
       holding, em R$ 479 milhões (R$ 379 milhões melhor). Com isso, a Cosan teve lucro atribuído de
       R$ 190 milhões, contra prejuízo de R$ 1,19 bilhão no 3T25: a equivalência patrimonial passou de
       cerca de −R$ 966 milhões para +R$ 69 milhões. A ação fechou a R$ 3,10 em 13/11 e caía 1,6% no
-      pregão seguinte (R$ 3,05, às 10h47); depois subiu para R$ 3,84 em 26/11 (Monitor).
+      pregão seguinte (R$ 3,05, às 10h47), que fechou a R$ 3,09 em 16/11; depois subiu para R$ 3,84 em
+      26/11 (Monitor).
   direita:
     - >-
       A dívida líquida expandida da holding caiu 48% em 12 meses, para R$ 9,5 bilhões (R$ 18,2 bilhões
@@ -46,8 +48,8 @@ texto:
       foi de R$ 1,87 bilhão (−11%). Não houve proventos com o resultado. A dívida equivale a cerca de
       R$ 2,40 por ação (Investir e Coçar).
     - >-
-      A ação viveu forte volatilidade: fechou a R$ 5,20 em 23/10, chegou a R$ 2,25 em 29/10 e fechou
-      outubro a R$ 2,27; o Investir e Coçar relata queda de 46,7% em um único pregão após o 2º turno
+      A ação viveu forte volatilidade: fechou a R$ 5,20 em 23/10, chegou a R$ 2,25 em 29/10 e estava
+      a R$ 2,27 em 03/11; o Investir e Coçar relata queda de 46,7% em um único pregão após o 2º turno
       das eleições (não confirmada em outra fonte). Em novembro, recuperou 69% até 26/11 (Monitor).
     - >-
       **Orientação.** A Cosan não divulga guidance consolidado. Após o trimestre, a Radar anunciou a
@@ -81,13 +83,13 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "5,25", "3,84*"]
+    - [Preço de fechamento R$, "5,25", "3,09*"]
     - [P/L, "—", "n.a. ‡"]
-    - [P/VP, "—", "0,47"]
-    - [Dividend Yield, "—", "11,7%"]
+    - [P/VP, "—", "0,38"]
+    - [Dividend Yield, "—", "14,6%"]
     - [Lucro por ação R$, "—", "−1,91 ‡"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor). Estimativa própria com 3,94 bi de ações: prejuízo de 12 meses
+    *Fechamento de 16/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 3,84 em 26/11 (Monitor). Estimativa própria com 3,94 bi de ações: prejuízo de 12 meses
     de ~R$ 7,52 bi (prejuízo de R$ 8,89 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo
     3T26). ‡ Lucro negativo: P/L não se aplica. P/VP com PL de R$ 31,9 bi e DY com R$ 0,45/ação em 12
     meses (stockanalysis.com, 25/10/2026; o VPA de R$ 1,26 da página não bate com o PL). 2025: Monitor.

@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`PETR4_3T26.yaml`](../../boletins/executivo/dados/PETR4_3T26.yaml) → [PDF](../../boletins/executivo/saida/PETR4_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`PETR4_3T26.yaml`](../../boletins/executivo/dados/PETR4_3T26.yaml) → [PDF](../../boletins/3T26/PETR4_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -46,4 +46,7 @@ O release da Petrobras não foi lido; os números vêm de matérias que o citam 
 - Indicadores (27/11/2026): https://stockanalysis.com/quote/bvmf/PETR4/statistics/
 
 Pontos a conferir no release: resultado financeiro, custo de extração, dívida bruta e alavancagem, itens dos
-eventos exclusivos, produção total (3,10 x 3,51 milhões de boe/dia), fechamento de 11/11.
+eventos exclusivos, produção total (3,10 x 3,51 milhões de boe/dia).
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

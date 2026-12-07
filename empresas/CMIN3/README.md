@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`CMIN3_3T26.yaml`](../../boletins/executivo/dados/CMIN3_3T26.yaml) → [PDF](../../boletins/executivo/saida/CMIN3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`CMIN3_3T26.yaml`](../../boletins/executivo/dados/CMIN3_3T26.yaml) → [PDF](../../boletins/3T26/CMIN3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)

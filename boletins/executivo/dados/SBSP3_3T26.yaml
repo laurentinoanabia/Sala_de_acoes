@@ -5,6 +5,7 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/SBSP3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: SABESP
 ticker: SBSP3
 setor: Utilidade Pública / Água e Saneamento

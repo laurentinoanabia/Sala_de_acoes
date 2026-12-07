@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`VBBR3_3T26.yaml`](../../boletins/executivo/dados/VBBR3_3T26.yaml) → [PDF](../../boletins/executivo/saida/VBBR3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`VBBR3_3T26.yaml`](../../boletins/executivo/dados/VBBR3_3T26.yaml) → [PDF](../../boletins/3T26/VBBR3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -44,4 +44,7 @@ O release não foi lido; os números vêm de relatórios e matérias que o citam
 - Cenário Energia (postos, B2B, alavancagem, JCP): https://cenarioenergia.com.br/2026/11/05/vibra-ebitda-3t26-alavancagem-postos-petrobras-divida-liquida/
 - Indicadores (04/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/VBBR3/statistics/
 
-Pontos a conferir: EBITDA ajustado x recorrente, R$/m³ (381 x 427), capex, datas de pagamento dos JCP, fechamento de 05/11.
+Pontos a conferir: EBITDA ajustado x recorrente, R$/m³ (381 x 427), capex, datas de pagamento dos JCP.
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

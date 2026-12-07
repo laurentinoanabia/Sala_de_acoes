@@ -5,6 +5,7 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/SUZB3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: SUZANO
 ticker: SUZB3
 setor: Materiais Básicos / Papel e Celulose

@@ -30,7 +30,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`BRAP4_3T26.yaml`](../../boletins/executivo/dados/BRAP4_3T26.yaml) → [PDF](../../boletins/executivo/saida/BRAP4_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`BRAP4_3T26.yaml`](../../boletins/executivo/dados/BRAP4_3T26.yaml) → [PDF](../../boletins/3T26/BRAP4_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -43,5 +43,8 @@ O release e o ITR da Bradespar não foram lidos; os números vêm de matérias q
 - Investidor10 (indicadores, proventos, caixa, PL): https://investidor10.com.br/acoes/brap4/
 - Vale 3T26: ver empresas/VALE3/README.md
 
-Pontos a conferir: lucro do 2T26 e 9M26, participação na Vale (% e nº de ações), fechamento do pregão
-seguinte ao ITR, fato relevante de 30/11/2026, LPA/PL próprios.
+Pontos a conferir: lucro do 2T26 (R$ 252,3 mi pela Quartr) e 9M26 no ITR, participação na Vale (% e nº de ações), fato relevante de 30/11/2026, LPA/PL próprios.
+
+Atualização de 07/12/2026:
+- Quartr, resumo do 2T26 (13/08/2026; resumo gerado por IA, conferir no ITR): https://quartr.com/events/bradespar-s-a-brap3-q2-2026_FVL9yZwH
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

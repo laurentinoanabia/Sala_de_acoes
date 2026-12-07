@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/USIM5_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: USIMINAS
 ticker: USIM5
 setor: Materiais Básicos / Siderurgia
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "5,15", data: 30/10/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "5,00", data: 30/10/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -38,8 +39,8 @@ texto:
       de R$ 243 milhões, 43% menor que no 2T26 (R$ 428 milhões) e abaixo dos R$ 300 milhões do consenso
       IBES. Contra o 3T25 houve reversão: naquele trimestre, o prejuízo foi de R$ 3,50 bilhões, com
       impairment de R$ 2,2 bilhões e R$ 1,4 bilhão de imposto, quase todo diferido. Não há lucro
-      ajustado nas fontes usadas. A ação chegou a cair 8,6% em 30/10 (R$ 5,00) e fechou o pregão a
-      R$ 5,15 (−5,8%, Monitor).
+      ajustado nas fontes usadas. A ação caiu 8,6% em 30/10 e fechou o pregão a R$ 5,00
+      (Yahoo Finance); estava a R$ 5,15 em 03/11 (Monitor).
   direita:
     - >-
       A Usiminas segue com caixa líquido, de R$ 471 milhões no fim de setembro (R$ 499 milhões em
@@ -93,14 +94,14 @@ dados_acao:
   titulo: Dados da Ação (PNA)
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "5,98", "5,15*"]
-    - [P/L, "—", "4,4"]
-    - [P/VP, "—", "0,31"]
+    - [Preço de fechamento R$, "5,98", "5,00*"]
+    - [P/L, "—", "4,3"]
+    - [P/VP, "—", "0,30"]
     - [Dividend Yield, "—", "0,0%"]
     - [Lucro por ação R$, "—", "1,16"]
   nota: >-
-    *Fechamento de 30/10/2026 (Monitor, último pregão de outubro); a Click Petróleo e Gás cita R$ 5,00
-    (−8,59%), provavelmente intradiário. Estimativa própria com 1,23 bi de ações: lucro de 12 meses de
+    *Fechamento de 30/10/2026, dia do resultado (Yahoo Finance), igual aos R$ 5,00 (−8,59%) da Click
+    Petróleo e Gás; os R$ 5,15 do Monitor como "mês anterior" são de 03/11. Estimativa própria com 1,23 bi de ações: lucro de 12 meses de
     ~R$ 1,43 bi (prejuízo de R$ 2,32 bi até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26).
     P/VP com VPA de R$ 16,86 (stockanalysis.com, 11/09/2026). Sem proventos em 12 meses.
     2025: preço do Monitor.

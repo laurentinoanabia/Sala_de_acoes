@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`PRIO3_3T26.yaml`](../../boletins/executivo/dados/PRIO3_3T26.yaml) → [PDF](../../boletins/executivo/saida/PRIO3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`PRIO3_3T26.yaml`](../../boletins/executivo/dados/PRIO3_3T26.yaml) → [PDF](../../boletins/3T26/PRIO3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -45,4 +45,7 @@ O release da PRIO não foi lido; os números vêm de relatórios e matérias que
 - XP (não carregou): https://conteudos.xpi.com.br/acoes/relatorios/prio-prio3-resultados-do-3t26-resultados-acima-das-estimativas-e-fcfe-yield-anualizado-acima-de-30/
 - Indicadores (21/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/PRIO3/statistics/
 
-Pontos a conferir no release: lucro (US$ 521 x 516,6 mi), capex, caixa, FCL, lucro em R$, fechamento de 05/11.
+Pontos a conferir no release: lucro (US$ 521 x 516,6 mi), capex, caixa, FCL, lucro em R$.
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

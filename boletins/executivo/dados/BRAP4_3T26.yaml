@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/BRAP4_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: BRADESPAR
 ticker: BRAP4
 setor: Materiais Básicos / Holding (Mineração)
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "16,88", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "18,19", data: 13/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -32,10 +33,10 @@ texto:
       somaram R$ 53,6 milhões (R$ 68,2 milhões).
     - >-
       O lucro líquido foi de R$ 173,1 milhões, queda de 61,4% a/a (R$ 448 milhões no 3T25). No 1T26, a
-      holding havia lucrado R$ 553,5 milhões (+73,9% a/a). As fontes usadas não trazem o lucro do 2T26
-      nem de 9M26, nem lucro ajustado (a holding não divulga). A reação da ação no pregão seguinte não
-      foi encontrada; a BRAP4 fechou outubro a R$ 18,07 e caiu para R$ 16,50 em 23/11 e R$ 16,88 em
-      26/11 (Monitor), queda de 16% no ano, contra 19% da Vale.
+      holding havia lucrado R$ 553,5 milhões (+73,9% a/a) e, no 2T26, R$ 252,3 milhões (resumo da
+      Quartr, a conferir no ITR), o que leva o 9M26 a R$ 978,9 milhões (cálculo próprio). Não há lucro
+      ajustado (a holding não divulga). No pregão seguinte (13/11), a BRAP4 fechou a R$ 18,19 (−0,9%);
+      depois caiu para R$ 16,88 em 26/11 (Monitor), queda de 16% no ano, contra 19% da Vale.
   direita:
     - >-
       A estrutura de capital é simples: a Bradespar não tem dívida bruta e tinha R$ 515 milhões em
@@ -71,20 +72,20 @@ dados_financeiros:
   nota: >-
     Fontes: ITR do 3T26 conforme TradeMap (12/11/2026) e ad-hoc-news, que cita o Valor Econômico
     (despesas e proventos); Vale: release do 3T26. 3T25 com "~": cálculo próprio a partir das
-    variações informadas. 2T26 e 9M26 não encontrados. Divergência: resultado financeiro −12,2%
+    variações informadas. 2T26: lucro de R$ 252,3 mi (resumo da Quartr de 13/08/2026). Divergência: resultado financeiro −12,2%
     (ad-hoc-news) x −12,3% (cálculo com os valores da TradeMap).
 
 dados_acao:
   titulo: Dados da Ação (PN)
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "20,08", "16,88*"]
-    - [P/L, "—", "21,4"]
-    - [P/VP, "—", "0,81"]
-    - [Dividend Yield, "—", "15,4%"]
+    - [Preço de fechamento R$, "20,08", "18,19*"]
+    - [P/L, "—", "23,0"]
+    - [P/VP, "—", "0,87"]
+    - [Dividend Yield, "—", "14,3%"]
     - [Lucro por ação R$, "—", "0,79"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    *Fechamento de 13/11/2026, pregão seguinte ao ITR (Yahoo Finance); R$ 16,88 em 26/11 (Monitor).
     Estimativa própria com LPA de 12 meses de R$ 0,79, VPA de R$ 20,95, 393,1 mi de ações e
     proventos de R$ 2,60/ação em 12 meses (Investidor10, meados de nov/26; pode não incluir o 3T26).
     O Investidor10 informa DY de 14,32%. 2025: preço do Monitor; lucro e PL de 2025 não conferidos.

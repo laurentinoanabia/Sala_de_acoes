@@ -12,6 +12,7 @@ Organização da análise fundamentalista das **20 empresas do Setor Básico** a
 |---|---|
 | **Fazer um Boletim Executivo** (1 página por empresa, trimestral ou anual) | [`docs/boletim-executivo.md`](docs/boletim-executivo.md) |
 | Fazer o Boletim Setorial semanal | [`docs/boletim-semanal.md`](docs/boletim-semanal.md) |
+| Ler o resumo dos boletins de um trimestre | [`boletins/resumos/`](boletins/resumos/) |
 | Ver o andamento das 20 empresas | [`carteira/painel.md`](carteira/painel.md) |
 | Consultar fórmulas e armadilhas dos índices | [`docs/indicadores.md`](docs/indicadores.md) |
 | Organizar a semana e a temporada de resultados | [`docs/rotina-do-lider.md`](docs/rotina-do-lider.md) |
@@ -34,7 +35,7 @@ acadêmico; o `gerar` avisa se o texto passou do fim da página. Sem Playwright,
 e imprima em PDF (A4, sem margens, com gráficos de fundo).
 
 Exemplo completo: [`boletins/executivo/dados/SBSP3_2T26.yaml`](boletins/executivo/dados/SBSP3_2T26.yaml)
-→ [`saida/SBSP3_2T26.pdf`](boletins/executivo/saida/SBSP3_2T26.pdf).
+→ [`boletins/2T26/SBSP3_2T26.pdf`](boletins/2T26/SBSP3_2T26.pdf).
 
 ## Outras ferramentas
 
@@ -57,7 +58,9 @@ empresas/<TICKER>/
   README.md             ficha: tese, modelo de negócio, KPIs do subsetor, riscos, notícias, boletins
   indicadores.yaml      dados da DFP/ITR para ferramentas/indicadores.py (modelo em empresas/_modelo/)
 boletins/
-  executivo/dados/      um YAML por boletim (_modelo.yaml é o roteiro)  → saida/ HTML e PDF
+  executivo/dados/      um YAML por boletim (_modelo.yaml é o roteiro)  → saida/ HTML
+  <PERÍODO>/            PDFs finais, um por empresa: 3T26/VALE3_3T26.pdf
+  resumos/              síntese dos boletins de cada período (3T26.md), tabela via ferramentas/resumo_boletins.py
   semanal/dados/        CSVs exportados do Monitor                       → saida/ rascunhos .md
 ferramentas/            scripts Python (boletim executivo, semanal, indicadores)
 docs/                   padrões de redação, rotina do líder, guia de indicadores

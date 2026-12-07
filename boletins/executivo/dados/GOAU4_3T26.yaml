@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/GOAU4_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: METALÚRGICA GERDAU
 ticker: GOAU4
 setor: Materiais Básicos / Siderurgia (holding)
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "11,94", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "11,00", data: 27/10/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -32,8 +33,8 @@ texto:
       lidas não trazem o lucro atribuído aos acionistas da Metalúrgica, o lucro reportado nem a dívida
       da holding: esses são os números a conferir no ITR.
     - >-
-      A reação da GOAU4 no pregão seguinte não foi encontrada; a GGBR4 caiu 2,75% em 27/10. Desde
-      então, a GOAU4 fechou outubro a R$ 11,26 e chegou a R$ 11,94 em 26/11 (Monitor), alta de 34% no
+      No pregão seguinte (27/10), a GOAU4 caiu 4,5%, para R$ 11,00, e a GGBR4, 2,75%. Desde
+      então, a GOAU4 estava a R$ 11,26 em 03/11 e chegou a R$ 11,94 em 26/11 (Monitor), alta de 34% no
       ano, acima dos 29% da GGBR4.
   direita:
     - >-
@@ -78,13 +79,13 @@ dados_acao:
   titulo: Dados da Ação (PN)
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "8,91", "11,94*"]
-    - [P/L, "—", "19,9"]
-    - [P/VP, "—", "0,82"]
-    - [Dividend Yield, "—", "2,6%"]
+    - [Preço de fechamento R$, "8,91", "11,00*"]
+    - [P/L, "—", "18,3"]
+    - [P/VP, "—", "0,76"]
+    - [Dividend Yield, "—", "2,8%"]
     - [Lucro por ação R$, "—", "0,60"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    *Fechamento de 27/10/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 11,94 em 26/11 (Monitor).
     Estimativa própria com LPA de 12 meses de R$ 0,60, VPA de R$ 14,54 e dividendos de R$ 0,31/ação
     (stockanalysis.com, 24/10/2026, antes do 3T26); 1,32 bi de ações. O P/VP da própria
     stockanalysis.com (0,27) não bate com o VPA informado. 2025: preço do Monitor.

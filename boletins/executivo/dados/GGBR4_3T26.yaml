@@ -5,6 +5,7 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/GGBR4_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: GERDAU
 ticker: GGBR4
 setor: Materiais Básicos / Siderurgia

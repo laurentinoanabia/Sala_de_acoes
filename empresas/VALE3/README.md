@@ -31,7 +31,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`VALE3_3T26.yaml`](../../boletins/executivo/dados/VALE3_3T26.yaml) → [PDF](../../boletins/executivo/saida/VALE3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`VALE3_3T26.yaml`](../../boletins/executivo/dados/VALE3_3T26.yaml) → [PDF](../../boletins/3T26/VALE3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -43,6 +43,9 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - 4T25 e 2025: https://www.infomoney.com.br/mercados/vale-vale3-resultados-quarto-trimestre-2025/ · https://www.bloomberglinea.com.br/negocios/vale-tem-lucro-de-us-19-bi-em-2025-com-baixa-contabil-de-us-35-bi-no-canada/
 - Indicadores de mercado (14/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/VALE3/statistics/
 
-Pontos a conferir: fechamento de 30/10 (Monitor R$ 60,25 x manchete InfoMoney de alta de 3,28%), lucro
+Pontos a conferir: lucro
 atribuído de 2025 (US$ 2,3 x 2,4 bi), PL e dividendos por ação para P/VP e DY próprios; a segunda metade do
 release foi lida por resumo (C1 do 2T26/3T25 e números de 9M).
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

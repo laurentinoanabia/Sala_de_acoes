@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/BRKM5_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: BRASKEM
 ticker: BRKM5
 setor: Materiais Básicos / Química (Petroquímica)
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "2,17", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "3,02", data: 13/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -33,8 +34,8 @@ texto:
       O resultado financeiro foi negativo em R$ 1,61 bilhão (−R$ 905 milhões no 3T25), com juros
       altos e cerca de R$ 100 milhões de efeito cambial. O prejuízo atribuído aos acionistas foi de
       R$ 1,07 bilhão, contra lucro de R$ 3,33 bilhões no 2T26 e prejuízo de R$ 26 milhões no 3T25 (R$ 1,20
-      bilhão com minoritários). As fontes não trazem lucro ajustado nem a reação no pregão seguinte.
-      A ação caiu de R$ 3,05 (30/10) para R$ 2,17 em 26/11, −25% na semana e −72% no ano (Monitor).
+      bilhão com minoritários). As fontes não trazem lucro ajustado. No pregão seguinte (13/11), a ação
+      fechou a R$ 3,02 (−1,6%); depois caiu para R$ 2,17 em 26/11, −72% no ano (Monitor).
   direita:
     - >-
       A geração operacional de caixa foi de R$ 2,2 bilhões, ou cerca de R$ 2 bilhões antes da dívida
@@ -45,11 +46,11 @@ texto:
       US$ 424 milhões de cartas de crédito de fornecedores para empréstimos. A alavancagem chegou a
       6,36x o EBITDA recorrente de 12 meses. O patrimônio líquido é negativo. Sem dividendos.
     - >-
-      Reestruturação: a Braskem troca informações e propostas não vinculantes com credores e tinha até
-      o "dia 23" (provavelmente 23/11) para apresentar um plano de recuperação extrajudicial com apoio
-      de mais da metade dos credores; se não houvesse acordo, avaliaria outras medidas. O desfecho não
-      foi encontrado nas fontes lidas, e a queda de 25% da ação na semana de 23/11 sugere que o tema
-      segue aberto (a conferir).
+      Reestruturação: em 23/11, a Braskem anunciou acordo preliminar com credores que detêm a maioria
+      dos US$ 10,9 bilhões da recuperação extrajudicial: até US$ 3,6 bilhões de dívida convertidos em
+      ações ou com desconto de 30%, aumento de capital de US$ 2,25 bilhões (US$ 1,3 bilhão garantido)
+      e nova dívida garantida a ~10,5% a.a., com amortização a partir de 2031 (Times Brasil, NeoFeed).
+      O preço de conversão ainda será definido; o plano depende de homologação judicial.
     - >-
       **Orientação.** A Braskem revisou o capex corporativo de 2026 para cerca de R$ 2,7 bilhões (sem
       Braskem Idesa e investimentos ligados ao REIQ) e mantém o programa "Excelência Operacional 360°".
@@ -77,13 +78,13 @@ dados_acao:
   titulo: Dados da Ação (PNA)
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "7,75", "2,17*"]
+    - [Preço de fechamento R$, "7,75", "3,02*"]
     - [P/L, "—", "n.a. ‡"]
     - [P/VP, "—", "n.a. ‡"]
     - [Dividend Yield, "—", "0,0%"]
     - [Lucro por ação R$, "—", "−8,26 ‡"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    *Fechamento de 13/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 2,17 em 26/11 (Monitor).
     Estimativa própria com 797 mi de ações: prejuízo de 12 meses de ~R$ 6,58 bi (prejuízo de R$ 5,54 bi
     até o 2T26 na stockanalysis.com, trocando o 3T25 pelo 3T26). ‡ Lucro e patrimônio líquido
     negativos (PL de −R$ 13,1 bi): P/L e P/VP não se aplicam (Guia Consolidado). Sem dividendos.

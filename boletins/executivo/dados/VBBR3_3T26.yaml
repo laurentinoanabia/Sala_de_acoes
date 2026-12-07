@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/VBBR3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: VIBRA
 ticker: VBBR3
 setor: Materiais Básicos / Distribuição de Combustíveis
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "35,20", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "28,60", data: 05/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -35,8 +36,8 @@ texto:
       O resultado financeiro foi negativo em R$ 359 milhões (−45%). O lucro líquido reportado foi de
       R$ 2,46 bilhões, contra R$ 407 milhões no 3T25 (+504%) e R$ 2,35 bilhões no 2T26, acima dos
       R$ 1,8 bilhão do consenso; o ajustado foi de R$ 2,4 bilhões (+345%). Em 9M26, o lucro soma
-      R$ 6,43 bilhões. A ação fechou a R$ 29,25 no dia da divulgação; o pregão seguinte não foi
-      encontrado, e a VBBR3 subiu para R$ 35,20 em 26/11 (Monitor), +37% no ano.
+      R$ 6,43 bilhões. A ação fechou a R$ 29,25 no dia da divulgação; no pregão seguinte (05/11),
+      caiu 2,2%, para R$ 28,60, e depois subiu para R$ 35,20 em 26/11 (Monitor), +37% no ano.
   direita:
     - >-
       O fluxo de caixa operacional foi de R$ 2,70 bilhões (−29% a/a), com consumo de capital de giro
@@ -88,13 +89,14 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "25,76", "35,20*"]
-    - [P/L, "—", "6,0"]
-    - [P/VP, "—", "1,79"]
-    - [Dividend Yield, "—", "4,2%"]
+    - [Preço de fechamento R$, "25,76", "28,60*"]
+    - [P/L, "—", "4,9"]
+    - [P/VP, "—", "1,45"]
+    - [Dividend Yield, "—", "5,1%"]
     - [Lucro por ação R$, "—", "5,88"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); R$ 29,25 em 04/11 (Investir e Coçar). Estimativa própria
+    *Fechamento de 05/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 29,25 em 04/11 (Investir e
+    Coçar) e R$ 35,20 em 26/11 (Monitor). Estimativa própria
     com 1,20 bi de ações: lucro de 12 meses de ~R$ 7,06 bi (LPA de R$ 4,17 até o 2T26 na
     stockanalysis.com, trocando o 3T25 pelo 3T26). P/VP com VPA de R$ 19,67 e DY com R$ 1,47/ação em
     12 meses (stockanalysis.com, 04/10/2026). 2025: preço do Monitor.

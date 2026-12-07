@@ -9,8 +9,8 @@ empresa: VALE
 ticker: VALE3
 setor: Materiais Básicos / Mineração
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "60,25", data: 30/10/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "62,02", data: 30/10/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -37,8 +37,8 @@ texto:
       derivativos. O lucro líquido atribuído aos acionistas foi de US$ 1,26 bilhão (−53% a/a e −9% no
       trimestre), 23,5% abaixo do consenso segundo a Genial (impairment e provisão de Samarco, de
       US$ 322 milhões). Não houve itens não recorrentes, e o lucro proforma foi igual ao reportado
-      (US$ 1,57 bilhão no 2T26). A ação caiu 2,2% em 29/10, para R$ 60,05, e fechou outubro a
-      R$ 60,25.
+      (US$ 1,57 bilhão no 2T26). A ação caiu 2,2% em 29/10, para R$ 60,05, e subiu 3,3% no
+      pregão seguinte (30/10), para R$ 62,02.
   direita:
     - >-
       O capex foi de US$ 1,25 bilhão (estável a/a; US$ 3,47 bilhões em 9M26). O fluxo de caixa livre
@@ -92,15 +92,15 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "72,38", "60,25*"]
+    - [Preço de fechamento R$, "72,38", "62,02*"]
     - [P/L reportado (US$), "—", "66"]
     - [P/L proforma (US$), "—", "7,8"]
-    - [P/VP, "—", "1,30"]
-    - [Dividend Yield, "—", "9,1%"]
+    - [P/VP, "—", "1,34"]
+    - [Dividend Yield, "—", "8,8%"]
     - [Lucro por ação reportado US$, "0,54", "0,17"]
   nota: >-
-    *Fechamento de 30/10/2026 (Monitor, último pregão de outubro; uma manchete da InfoMoney cita alta
-    de 3,28% após o balanço, não conferida). Estimativa própria com 4,26 bi de ações e ADR de
+    *Fechamento de 30/10/2026, pregão seguinte ao resultado (Yahoo Finance; confirma a alta de 3,28% citada
+    pela InfoMoney). Os R$ 60,25 do Monitor como "mês anterior" são o fechamento de 03/11. Estimativa própria com 4,26 bi de ações e ADR de
     US$ 11,18 (29/10, Genial): lucro de 12 meses de US$ 0,72 bi reportado e US$ 6,11 bi proforma
     (4T25 + 9M26). P/VP e DY com VPA de R$ 46,20 e dividendos de R$ 5,48/ação em 12 meses
     (stockanalysis.com, 14/10/2026). 2025: lucro atribuído de US$ 2,3 bi (Bloomberg Línea; US$ 2,4 bi

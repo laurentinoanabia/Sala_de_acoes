@@ -37,7 +37,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`SBSP3_3T26.yaml`](../../boletins/executivo/dados/SBSP3_3T26.yaml) → [PDF](../../boletins/executivo/saida/SBSP3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`SBSP3_3T26.yaml`](../../boletins/executivo/dados/SBSP3_3T26.yaml) → [PDF](../../boletins/3T26/SBSP3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 (selo EM REVISÃO em 07/12/2026) |
 
 ## Notícias relevantes
 - 02/11/2026 — Restrição de água potável após surto de virose muda rotina dos moradores de Itapeva (G1)

@@ -34,7 +34,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`BRKM5_3T26.yaml`](../../boletins/executivo/dados/BRKM5_3T26.yaml) → [PDF](../../boletins/executivo/saida/BRKM5_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`BRKM5_3T26.yaml`](../../boletins/executivo/dados/BRKM5_3T26.yaml) → [PDF](../../boletins/3T26/BRKM5_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -46,4 +46,11 @@ O release não foi lido; os números vêm de matérias e relatórios que o citam
 - XP e EBC: páginas não carregaram; citadas só pelo título.
 - Indicadores (antes do resultado): https://stockanalysis.com/quote/bvmf/BRKM5/statistics/
 
-Pontos a conferir: desfecho do plano com credores (prazo de 23/11), soma dos segmentos x consolidado, dívida em bases diferentes, capex 2026, cotação após o resultado.
+Pontos a conferir: plano com credores: acordo preliminar em 23/11 (maioria dos credores, sem percentual divulgado); faltam preço de conversão, plano atualizado (pedido de mais 20 dias úteis em 24/11) e homologação; linha da Petrobras até 2026 (InvestNews) x até 2031 (Times Brasil), soma dos segmentos x consolidado, dívida em bases diferentes, capex 2026.
+
+Atualização de 07/12/2026:
+- Times Brasil (acordo preliminar de 23/11): https://timesbrasil.com.br/empresas-e-negocios/braskem-acordo-credores-reducao-divida/
+- NeoFeed (termos do acordo, 24/11): https://neofeed.com.br/negocios/a-braskem-ganhou-folego-no-acordo-com-credores-mas-falta-definir-a-que-preco-eles-podem-virar-socios/
+- InvestNews (pedido de RE com 39,6% de adesão, 24/08): https://investnews.com.br/negocios/braskem-adesao-credores-re1/
+- SBT News (deferimento do processamento, 28/08): https://sbtnews.sbt.com.br/noticia/economia/braskem-recebe-aval-da-justica-para-recuperacao-extrajudicial
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

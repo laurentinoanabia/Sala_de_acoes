@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/UGPA3_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: ULTRAPAR
 ticker: UGPA3
 setor: Materiais Básicos / Distribuição de Combustíveis
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "32,92", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "31,72", data: 12/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -37,8 +38,8 @@ texto:
       reportado foi de R$ 2,70 bilhões (+249% a/a e +61% sobre os R$ 1,68 bilhão do 2T26), acima do
       consenso de ~R$ 1,5 bilhão, mas inclui os créditos fiscais; sem eles, seria de cerca de R$ 1,15
       bilhão (estimativa própria, sem o efeito de imposto). Em 9M26, o lucro soma R$ 5,29 bilhões
-      (+131%). A reação no pregão seguinte não foi encontrada; a ação fechou a R$ 32,92 em 26/11
-      (Monitor), +57% no ano.
+      (+131%). No pregão seguinte (12/11), a ação subiu 4,5%, para R$ 31,72; fechou
+      a R$ 32,92 em 26/11 (Monitor), +57% no ano.
   direita:
     - >-
       O capex foi de R$ 618 milhões (−18% a/a), sendo R$ 367 milhões na Ipiranga. O fluxo de caixa
@@ -90,13 +91,13 @@ dados_acao:
   titulo: Dados da Ação
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "20,97", "32,92*"]
-    - [P/L, "—", "6,6"]
-    - [P/VP, "—", "1,96"]
-    - [Dividend Yield, "—", "3,9%"]
+    - [Preço de fechamento R$, "20,97", "31,72*"]
+    - [P/L, "—", "6,4"]
+    - [P/VP, "—", "1,89"]
+    - [Dividend Yield, "—", "4,1%"]
     - [Lucro por ação R$, "—", "4,98"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte não foi encontrado. Estimativa própria
+    *Fechamento de 12/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 32,92 em 26/11 (Monitor). Estimativa própria
     com 1,07 bi de ações: lucro de 12 meses de ~R$ 5,33 bi (LPA de R$ 3,18 até o 2T26 na
     stockanalysis.com, trocando o 3T25 pelo 3T26; inclui os créditos fiscais). P/VP com VPA de
     R$ 16,78 e DY com R$ 1,30/ação em 12 meses (stockanalysis.com, 05/10/2026), sem o R$ 1,00 do 3T26.

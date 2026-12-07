@@ -5,12 +5,13 @@
 # Gerar:    python ferramentas/boletim_executivo.py gerar   boletins/executivo/dados/PETR4_3T26.yaml --pdf
 
 tipo: trimestral
+revisao: true   # release de RI não lido; pontos em aberto na ficha (Fontes do boletim)
 empresa: PETROBRAS
 ticker: PETR4
 setor: Materiais Básicos / Petróleo e Gás
 subtitulo: Boletim de Orientação Acadêmico — 3T26
-cotacao: {preco: "43,19", data: 26/11/2026}
-data_publicacao: 1 de dezembro de 2026
+cotacao: {preco: "43,55", data: 11/11/2026}
+data_publicacao: 7 de dezembro de 2026
 
 visao_geral:
   titulo: Visão Geral — o 3º trimestre de 2026
@@ -37,7 +38,7 @@ texto:
       −14%). A diferença, de cerca de R$ 8,2 bilhões, vem de baixas e alienações de ativos (obrigação
       ligada ao contrato de venda da TAG e revisão tarifária), contingências judiciais e menor ganho
       cambial. O resultado financeiro não foi informado nas fontes usadas. Em 10/11, a PETR4 caiu
-      0,38%; o pregão seguinte não foi encontrado, e o ADR caiu 2,6% no after-market.
+      0,38%; o ADR caiu 2,6% no after-market, e no pregão seguinte (11/11) a ação caiu 3,1%, a R$ 43,55.
   direita:
     - >-
       O fluxo de caixa operacional foi de R$ 61,8 bilhões (+15% a/a) e o fluxo de caixa livre, de
@@ -52,7 +53,7 @@ texto:
       operacional de US$ 45–50 bilhões (antes US$ 35 bilhões). O capex do portfólio em execução subiu
       para US$ 24–25,5 bilhões em 2026 (antes US$ 19,4 bilhões), o que limita o caixa livre e os
       dividendos. O BTG alerta que a empresa pode ainda precisar reajustar o diesel para cumprir sua
-      política de preços. Depois do trimestre, a PETR4 caiu de R$ 50,71 (30/10) para R$ 43,19 (26/11),
+      política de preços. Depois do trimestre, a PETR4 caiu de R$ 50,71 (03/11) para R$ 43,19 (26/11),
       −15% no mês (Monitor). Próximos: novo plano estratégico, política de preços e definição entre
       dividendos e JCP (até 10/12).
 
@@ -90,13 +91,13 @@ dados_acao:
   titulo: Dados da Ação (PN)
   colunas: ["2025", Atual]
   linhas:
-    - [Preço de fechamento R$, "30,71", "43,19*"]
+    - [Preço de fechamento R$, "30,71", "43,55*"]
     - [P/L, "—", "4,0"]
-    - [P/VP, "—", "1,10"]
-    - [Dividend Yield, "—", "7,4%"]
+    - [P/VP, "—", "1,11"]
+    - [Dividend Yield, "—", "7,3%"]
     - [Lucro por ação R$, "—", "10,89"]
   nota: >-
-    *Fechamento de 26/11/2026 (Monitor); o do pregão seguinte ao resultado não foi encontrado.
+    *Fechamento de 11/11/2026, pregão seguinte ao resultado (Yahoo Finance); R$ 43,19 em 26/11 (Monitor).
     Estimativa própria com LPA de 12 meses de R$ 10,89, VPA de R$ 39,16 e dividendos de R$ 3,20/ação
     (stockanalysis.com, 27/11/2026); 12,89 bi de ações. O DY não inclui os R$ 1,19 aprovados no 3T26.
     2025: preço do Monitor; lucro e PL de 2025 não conferidos.

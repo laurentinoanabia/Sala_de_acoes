@@ -32,7 +32,7 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
-| 3T26 | [`CSAN3_3T26.yaml`](../../boletins/executivo/dados/CSAN3_3T26.yaml) → [PDF](../../boletins/executivo/saida/CSAN3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
+| 3T26 | [`CSAN3_3T26.yaml`](../../boletins/executivo/dados/CSAN3_3T26.yaml) → [PDF](../../boletins/3T26/CSAN3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
@@ -45,4 +45,7 @@ O release não foi lido; os números vêm de matérias e relatórios que o citam
 - Investir e Coçar (tabela por empresa, cotações): https://investirecocaresocomecar.com.br/cosan-csan3-lucro-3t26/
 - Indicadores (antes do resultado): https://stockanalysis.com/quote/bvmf/CSAN3/statistics/
 
-Pontos a conferir: EBITDA consolidado x ajustado, resultado da holding, capex consolidado, dados do 2T26 e dos 9M26 (não encontrados), fechamento de 13/11.
+Pontos a conferir: EBITDA consolidado x ajustado, resultado da holding, capex consolidado, dados do 2T26 e dos 9M26 (não encontrados).
+
+Atualização de 07/12/2026:
+- Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).

@@ -21,6 +21,11 @@ a DFP do ano, até 31/03. Muitas empresas divulgam antes.
 4. **Revisão do líder** — checklist do boletim executivo + coerência entre empresas do mesmo subsetor (mesmas métricas, mesma base de comparação).
 5. **Envio ao coordenador** e atualização do painel.
 
+**Checagem semanal automática.** Toda segunda, uma tarefa agendada no Claude procura resultados trimestrais
+novos das 20 empresas (release de RI primeiro; imprensa e corretoras se ele não estiver acessível) e
+avisa no projeto. Próxima temporada: 4T26/DFP 2026, entre fevereiro e março de 2027. Quando sair um
+resultado, o boletim nasce com `novo`, e o PDF vai para `boletins/4T26/` (ou `boletins/2026/`, no anual).
+
 ## Divisão sugerida por subsetor (para distribuir aos analistas)
 | Bloco | Empresas | Métricas comuns |
 |---|---|---|

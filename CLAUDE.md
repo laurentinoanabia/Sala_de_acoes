@@ -9,6 +9,8 @@ O produto principal é o Boletim Executivo (Boletim de Orientação Acadêmico),
 - Para criar: `python ferramentas/boletim_executivo.py novo <TICKER> <PERÍODO>`, preencher o YAML,
   `revisar`, `gerar --pdf`. Confira a imagem do PDF (pdftoppm) antes de entregar; se o script avisar
   que uma coluna estourou, corte texto ou rebalanceie `texto.esquerda`/`texto.direita`.
+- O PDF final vai para `boletins/<PERÍODO>/<TICKER>_<PERÍODO>.pdf`. Sem release de RI (só imprensa/corretoras),
+  use `revisao: true` no YAML e liste os pontos em aberto em "Fontes do boletim <PERÍODO>" na ficha.
 - Nunca invente números. Cada número vem de ITR/DFP, release, teleconferência, relatório de análise
   (nomeado) ou do Monitor, e a fonte vai na nota da tabela. Estimativas próprias são marcadas como tal.
 - Mostre ajustado **e** reportado; registre divergências entre fontes.
