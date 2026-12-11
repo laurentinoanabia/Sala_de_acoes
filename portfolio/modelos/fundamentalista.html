@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Análise Fundamentalista')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Análise Fundamentalista</p>
+  <h1>Boletins executivos do Setor Básico</h1>
+  <p class="lead">{{ n_bol }} boletins de orientação acadêmica sobre as 20 empresas acompanhadas no Monitor 2026. Cada página reúne o boletim em texto, os dados financeiros, o gráfico, os múltiplos, as fontes e o PDF original.</p>
+</header>
+
+<div class="filtros" data-filtro-alvo="#tabela-empresas tbody tr">
+  <label>Subsetor <select data-filtro="subsetor"><option value="">Todos</option>{% for nome, emps in grupos %}<option>{{ nome }}</option>{% endfor %}</select></label>
+  <label>Situação <select data-filtro="status"><option value="">Todas</option><option value="revisao">Em revisão</option><option value="release">Release lido</option></select></label>
+  <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Empresa ou ticker"></label>
+  <p class="filtro-cont" aria-live="polite"></p>
+</div>
+
+<div class="tabela-rolagem">
+<table class="tabela tabela-empresas" id="tabela-empresas">
+  <caption class="vh">Empresas do Setor Básico e último boletim</caption>
+  <thead><tr><th scope="col">Empresa</th><th scope="col">Subsetor</th><th scope="col">Último boletim</th><th scope="col" class="n">Cotação de ref.</th><th scope="col" class="n">Desde 31/12/2025</th><th scope="col" class="n">P/L</th><th scope="col" class="n">P/VP</th><th scope="col" class="n">DY</th><th scope="col">Situação</th></tr></thead>
+  <tbody>
+  {% for nome, emps in grupos %}{% for e in emps %}{% set b = e.boletins[0] if e.boletins else None %}
+  <tr data-subsetor="{{ e.subsetor }}" data-status="{{ 'revisao' if b and b.revisao else 'release' }}" data-texto="{{ e.nome }} {{ e.ticker }}">
+    <th scope="row"><a href="{{ rel }}fundamentalista/{{ e.ticker }}/"><span class="ticker">{{ e.ticker }}</span> {{ e.nome }}</a></th>
+    <td>{{ e.subsetor }}</td>
+    <td>{% if b %}{{ b._periodo }}{% if e.boletins|length > 1 %} <small>(+{{ e.boletins|length - 1 }})</small>{% endif %}{% else %}—{% endif %}</td>
+    <td class="n">{% if e.cotacao %}R$ {{ e.cotacao|num(2) }} <small>{{ e.cotacao_data[:5] }}</small>{% else %}—{% endif %}</td>
+    <td class="n {{ 'pos' if e.var_entrada and e.var_entrada > 0 else 'neg' if e.var_entrada else '' }}">{% if e.var_entrada is not none %}{{ e.var_entrada|num(1, true) }}%{% else %}—{% endif %}</td>
+    <td class="n">{{ e.multiplos.pl if e.multiplos else '—' }}</td>
+    <td class="n">{{ e.multiplos.pvp if e.multiplos else '—' }}</td>
+    <td class="n">{{ e.multiplos.dy if e.multiplos else '—' }}</td>
+    <td>{% if b and b.revisao %}<span class="selo selo-em-revisão">Em revisão</span>{% elif b %}<span class="selo selo-concluída">Release lido</span>{% endif %}</td>
+  </tr>
+  {% endfor %}{% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="nota">Cotação de referência: fechamento do pregão seguinte ao resultado. Variação desde a entrada na carteira (31/12/2025): cálculo próprio. P/L, P/VP e DY: estimativas próprias, com a base descrita na nota de cada boletim. "Em revisão": boletim feito com imprensa e corretoras, sem o release de RI. Exercício acadêmico, sem recomendação de investimento.</p>
+
+<section class="secao">
+  <h2>Estrutura de cada estudo</h2>
+  <ol class="etapas">
+    <li><strong>Apresentação da empresa</strong> — segmento, modelo de negócio, relações com investidores.</li>
+    <li><strong>Análise setorial</strong> — subsetor, métricas que movem o resultado, link para o estudo do setor.</li>
+    <li><strong>Análise financeira</strong> — receita, EBITDA, margens, lucro reportado e ajustado, dívida e caixa.</li>
+    <li><strong>Valuation</strong> — P/L, P/VP, dividend yield e LPA, com premissas.</li>
+    <li><strong>Conclusão</strong> — indicação acadêmica, riscos e o que acompanhar.</li>
+  </ol>
+</section>
+</div>
+{% endblock %}

@@ -28,5 +28,12 @@ Vírgula decimal, ponto de milhar, "−" tipográfico, "p.p.", "2,5x", datas dd/
   CSAN3 = Holding; BRKM5 = Química).
 - Índices: `ferramentas/indicadores.py`, que segue o Guia Consolidado (LL/PL negativos marcados com ‡).
 
+## Portfólio digital (site)
+Gerado por `ferramentas/site.py` a partir do repositório (manual: `docs/portfolio/manutencao.md`).
+Atividade nova = YAML em `portfolio/conteudo/atividades/`; não edite HTML. Rode
+`python ferramentas/site.py --checar` antes do PR. Material de terceiros: `publicar: false` em
+`portfolio/conteudo/documentos.yaml`.
+
 ## Ao terminar uma tarefa
-Atualize a ficha da empresa (`empresas/<TICKER>/README.md`) e `carteira/painel.md`.
+Atualize a ficha da empresa (`empresas/<TICKER>/README.md`) e `carteira/painel.md`. Se a entrega for
+uma atividade nova (apresentação, estudo), cadastre-a no portfólio.

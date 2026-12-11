@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% from "_macros.html" import cartao %}
+{% block conteudo %}
+<section class="capa">
+  <div class="capa-in">
+    <p class="sobretitulo">{{ cfg.perfil.papel }}</p>
+    <h1>Economia, mercado de capitais e pesquisa aplicada.</h1>
+    <p class="capa-lead">{{ cfg.perfil.apresentacao }}</p>
+    <p class="capa-acoes">
+      <a class="botao" href="{{ rel }}setorial/basico/">Ver o estudo do Setor Básico</a>
+      <a class="botao botao-sec" href="{{ rel }}biblioteca/">Abrir a biblioteca</a>
+    </p>
+  </div>
+  <aside class="capa-ficha" aria-label="Resumo">
+    <dl>
+      <div><dt>Formação</dt><dd>{{ cfg.perfil.formacao }}</dd></div>
+      <div><dt>Atuação</dt><dd>{{ cfg.perfil.papel }}</dd></div>
+      <div><dt>Coordenação</dt><dd>{{ cfg.sala_de_acoes.coordenacao }}</dd></div>
+      <div><dt>Interesses</dt><dd>{{ cfg.perfil.interesses|join(' · ') }}</dd></div>
+    </dl>
+  </aside>
+</section>
+
+<section class="faixa numeros" aria-label="Indicadores do portfólio">
+  <div class="largura">
+    <ul class="kpis">
+    {% for n, rotulo, href in numeros %}
+      <li><a href="{{ rel }}{{ href }}"><span class="kpi-n">{{ n }}</span><span class="kpi-r">{{ rotulo }}</span></a></li>
+    {% endfor %}
+    </ul>
+    <p class="nota">Contagem automática dos arquivos do repositório a cada atualização do site.</p>
+  </div>
+</section>
+
+<section class="largura secao">
+  <header class="secao-cab">
+    <p class="sobretitulo">Áreas de atuação</p>
+    <h2>Do macro à empresa, com fonte em cada número</h2>
+  </header>
+  <ol class="areas">
+  {% for a in cfg.areas %}
+    <li><a href="{{ rel }}{% if a.id == 'setorial' %}setorial/basico/{% else %}{{ a.id }}/{% endif %}">
+      <span class="areas-n">{{ '%02d'|format(loop.index) }}</span>
+      <span class="areas-t">{{ a.nome }}</span>
+      <span class="areas-r">{{ a.resumo }}</span>
+    </a></li>
+  {% endfor %}
+  </ol>
+</section>
+
+<section class="largura secao">
+  <header class="secao-cab">
+    <p class="sobretitulo">Trabalhos em destaque</p>
+    <h2>Entregas recentes</h2>
+  </header>
+  <div class="grade-3">
+  {% for c in destaques %}{{ cartao(c, rel, areas_nomes) }}{% endfor %}
+  </div>
+</section>
+
+<section class="faixa faixa-escura">
+  <div class="largura duas-colunas">
+    <div>
+      <p class="sobretitulo">A instituição</p>
+      <h2>{{ cfg.sala_de_acoes.nome }}</h2>
+      <p>{{ cfg.sala_de_acoes.descricao }}</p>
+      <p><a class="link-seta" href="{{ rel }}sobre/">Sobre a Sala de Ações e esta trajetória</a></p>
+    </div>
+    <div>
+      <p class="sobretitulo">Linha do tempo</p>
+      <ol class="tempo tempo-compacto">
+      {% for i in linha|reverse %}
+        <li><time>{{ i.rotulo }}</time>{% if i.link %}<a href="{{ rel }}{{ i.link }}">{{ i.titulo }}</a>{% else %}<span>{{ i.titulo }}</span>{% endif %}</li>
+      {% endfor %}
+      </ol>
+      <p><a class="link-seta" href="{{ rel }}atividades/">Todas as atividades</a></p>
+    </div>
+  </div>
+</section>
+{% endblock %}

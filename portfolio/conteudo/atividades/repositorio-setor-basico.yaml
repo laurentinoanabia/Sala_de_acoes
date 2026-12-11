@@ -1,0 +1,31 @@
+titulo: Estrutura de trabalho do Setor Básico — repositório, padrões e ferramentas
+area: atividades
+tipo: Ferramenta
+data: 2026-11-30
+destaque: false
+status: concluída
+resumo: >-
+  Organização do trabalho de liderança do Setor Básico num repositório versionado: carteira oficial,
+  painel de acompanhamento, ficha por empresa, padrões de redação e scripts em Python que geram os
+  boletins e calculam os índices.
+participacao:
+  modalidade: individual
+  papel: Definição da estrutura, dos padrões editoriais e da rotina semanal e trimestral do setor.
+  equipe: []
+secoes:
+  - titulo: Ferramentas em Python
+    texto: |
+      | Script | O que faz |
+      |---|---|
+      | `ferramentas/boletim_executivo.py` | Cria o roteiro em YAML, revisa (campos, fontes, aviso acadêmico) e gera o boletim de 1 página em HTML/PDF |
+      | `ferramentas/boletim_semanal.py` | Monta o rascunho do boletim semanal a partir do CSV do Monitor |
+      | `ferramentas/indicadores.py` | Índices de balanço e de mercado do Guia Consolidado, com alerta para lucro ou PL negativos |
+      | `ferramentas/resumo_boletins.py` | Tabela-resumo dos boletins de um período, por subsetor |
+      | `ferramentas/formatos.py` | Formatação brasileira (vírgula decimal, "−", p.p., R$) |
+      | `ferramentas/site.py` | Gera este portfólio |
+  - titulo: Rotina
+    texto: Semana (notícias, Monitor, boletim semanal) e temporada de resultados (agenda, cotação de referência, boletim executivo, revisão do líder). Detalhes em [Metodologia › Rotina do líder](../../metodologia/rotina-do-lider/).
+documentos:
+  - carteira/basico.csv
+  - carteira/painel.md
+links: []

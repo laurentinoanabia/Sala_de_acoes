@@ -1,4 +1,5 @@
 PyYAML>=6.0
 Jinja2>=3.1
+Markdown>=3.5       # portfólio (ferramentas/site.py)
 # opcional, para exportar PDF direto do script (senão, imprima o HTML pelo navegador):
 # playwright>=1.40   ->  depois rode: playwright install chromium

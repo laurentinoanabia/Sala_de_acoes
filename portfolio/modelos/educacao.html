@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, participacao, selo_status, doc_linha %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Educação Financeira')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Projeto de extensão</p>
+  <h1>{{ e.titulo }}</h1>
+  <p class="lead">{{ e.subtitulo }}</p>
+  <p class="selos">{{ selo_status(e.status) }}</p>
+</header>
+
+{% set preenchidos = e.blocos|selectattr('texto')|list|length %}
+{% if preenchidos == 0 %}
+<div class="aviso-caixa">
+  <h2>Seção pronta, aguardando o material do projeto</h2>
+  <p>Ainda não há documentos deste projeto no repositório. A estrutura abaixo já está montada; cada bloco é preenchido em <code>portfolio/conteudo/educacao-financeira.yaml</code>, e os arquivos vão para <code>materiais/educacao-financeira/</code>. Nada aqui é preenchido sem fonte.</p>
+  <h3>Para completar esta página</h3>
+  <ol>{% for p in e.pendencias %}<li>{{ p }}</li>{% endfor %}</ol>
+</div>
+{% endif %}
+
+<div class="grade-blocos">
+{% for b in e.blocos %}
+  <section class="bloco-mini{% if not b.texto %} vazio{% endif %}">
+    <h2><span class="num">{{ loop.index }}</span> {{ b.titulo }}</h2>
+    {% if b.texto %}{{ b.texto|md }}{% else %}<p class="pendente">Aguardando material.</p>{% endif %}
+  </section>
+{% endfor %}
+</div>
+
+{{ participacao(e.participacao) }}
+{% if e._docs %}<section class="bloco"><h2>Documentos</h2><ul class="docs">{% for d in e._docs %}{{ doc_linha(d, rel, arq) }}{% endfor %}</ul></section>{% endif %}
+</div>
+{% endblock %}

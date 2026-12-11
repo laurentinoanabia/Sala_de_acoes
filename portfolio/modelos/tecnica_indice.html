@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, cartao %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Análise Técnica')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Análise Gráfica · Análise Técnica</p>
+  <h1>Análises técnicas</h1>
+  <p class="lead">Trabalhos da Mentoria de Análise Técnica. Cada análise separa o que o gráfico mostra (observação), a leitura que se faz dele (hipótese) e o que os números confirmaram (conclusão). Nenhuma projeção é apresentada como certeza.</p>
+</header>
+
+<div class="tabela-rolagem"><table class="tabela">
+  <caption class="vh">Análises por ativo, período e indicador</caption>
+  <thead><tr><th scope="col">Análise</th><th scope="col">Ativos</th><th scope="col">Janela</th><th scope="col">Timeframe</th><th scope="col">Indicadores</th><th scope="col">Data</th></tr></thead>
+  <tbody>
+  {% for a in tecnicas %}
+  <tr><th scope="row"><a href="{{ rel }}analise-tecnica/{{ a.id }}/">{{ a.titulo }}</a></th>
+    <td>{% for at in a.ativos %}<span class="ticker">{{ at.ticker }}</span> {% endfor %}</td>
+    <td>{{ a.janela }}</td><td>{{ a.timeframe }}</td><td>{{ a.indicadores|join(', ') }}</td><td>{{ a.data|data }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+
+{% for a in tecnicas %}
+<section class="secao">
+  <h2>Comparação de estratégias — {{ a.titulo }}</h2>
+  <div class="tabela-rolagem"><table class="tabela tabela-fin">
+    <thead><tr><th scope="col">Ativo</th>{% for e in a.ativos[0].estrategias %}<th scope="col" class="n">{{ e.nome }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for at in a.ativos %}<tr><th scope="row">{{ at.ticker }}</th>{% for e in at.estrategias %}<td class="n {{ 'pos' if e.retorno > 0 else 'neg' }}">{{ e.retorno|num(2, true) }}%</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="nota">Retorno de 1 ação por operação, soma das operações sobre o preço de compra. Janela {{ a.janela }}.</p>
+</section>
+{% endfor %}
+
+{% if ativs %}
+<section class="secao"><h2>Estudos de base</h2><div class="grade-3">
+{% for x in ativs %}{{ cartao({'titulo':x.titulo,'url':'atividades/'~x.id~'/','area':x.area,'tipo':x.tipo,'data':x.data,'resumo':x.resumo,'modalidade':x.participacao.modalidade,'status':x.status}, rel, areas_nomes) }}{% endfor %}
+</div></section>
+{% endif %}
+</div>
+{% endblock %}

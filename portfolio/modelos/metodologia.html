@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, doc_linha %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Metodologia')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Como o trabalho é feito</p>
+  <h1>Metodologia</h1>
+  <p class="lead">Padrões editoriais, rotina de acompanhamento, guias de indicadores e ferramentas que sustentam os boletins e estudos deste portfólio.</p>
+</header>
+<div class="grade-2">
+{% for d in docs %}
+  <article class="cartao"><p class="sobretitulo">Padrão</p><h3><a href="{{ rel }}metodologia/{{ d.id }}/">{{ d.titulo }}</a></h3><p class="cartao-pe"><code>{{ d.caminho }}</code></p></article>
+{% endfor %}
+</div>
+<section class="secao"><h2>Materiais de estudo</h2><ul class="docs">{% for d in estudos %}{{ doc_linha(d, rel, arq) }}{% endfor %}</ul></section>
+<section class="secao"><h2>Ferramentas</h2><p>Os scripts em Python que geram boletins, calculam índices e montam este site estão descritos em <a href="{{ rel }}atividades/repositorio-setor-basico/">Estrutura de trabalho do Setor Básico</a>.</p></section>
+</div>
+{% endblock %}

@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, doc_linha %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('setorial/', 'Setorial'), (None, s.nome)], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Estudo setorial · Monitor 2026</p>
+  <h1>{{ s.nome }}</h1>
+  <p class="lead">{{ s.subtitulo }}</p>
+</header>
+
+<div class="layout-lateral">
+<aside class="lateral">
+  <nav aria-label="Roteiro do estudo">
+    <p class="sobretitulo">Roteiro do estudo · {{ feitos }}/{{ s.roteiro|length }}</p>
+    <ol class="roteiro">
+    {% for r in s.roteiro %}
+      <li class="r-{{ r.status|replace(' ','-') }}">{% if r.onde %}<a href="{{ r.onde }}">{{ r.item }}</a>{% else %}{{ r.item }}{% endif %} <small>{{ {'feito':'feito','parcial':'parcial','a fazer':'a fazer'}[r.status] }}</small></li>
+    {% endfor %}
+    </ol>
+  </nav>
+</aside>
+
+<div class="principal">
+<section class="bloco" id="composicao">
+  <h2>Caracterização do setor</h2>
+  <p>{{ s.apresentacao }}</p>
+  <ul class="kpis kpis-claro">
+    <li><span class="kpi-n">{{ site.empresas|length }}</span><span class="kpi-r">ações acompanhadas</span></li>
+    <li><span class="kpi-n">{{ grupos|length }}</span><span class="kpi-r">subsetores</span></li>
+    {% if media is not none %}<li><span class="kpi-n {{ 'pos' if media > 0 else 'neg' }}">{{ media|num(2, true) }}%</span><span class="kpi-r">retorno médio em 2026 (até {{ s.retornos_data }})</span></li>{% endif %}
+  </ul>
+</section>
+
+<section class="bloco" id="empresas">
+  <h2>Principais empresas por subsetor</h2>
+  <div class="subsetores">
+  {% for nome, emps in grupos %}
+    <div class="subsetor"><h3>{{ nome }} <small>{{ emps|length }}</small></h3>
+      <ul>{% for e in emps %}<li><a href="{{ rel }}fundamentalista/{{ e.ticker }}/"><span class="ticker">{{ e.ticker }}</span> {{ e.nome }}</a><small>{{ e.segmento }}</small></li>{% endfor %}</ul>
+    </div>
+  {% endfor %}
+  </div>
+  <p class="nota">Fonte: <code>carteira/basico.csv</code> (carteira oficial do Setor Básico no Monitor 2026).</p>
+</section>
+
+<section class="bloco" id="kpis">
+  <h2>Indicadores operacionais por subsetor</h2>
+  <div class="tabela-rolagem"><table class="tabela">
+    <thead><tr><th scope="col">Bloco</th><th scope="col">Empresas</th><th scope="col">O que acompanhar a cada trimestre</th></tr></thead>
+    <tbody>{% for k in s.kpis %}<tr><th scope="row">{{ k.bloco }}</th><td>{{ k.empresas }}</td><td>{{ k.metricas }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="nota">Fonte: <code>{{ s.kpis_fonte }}</code>.</p>
+</section>
+
+<section class="bloco" id="multiplos">
+  <h2>Indicadores financeiros e múltiplos (último boletim)</h2>
+  <div class="tabela-rolagem"><table class="tabela tabela-fin">
+    <thead><tr><th scope="col">Empresa</th><th scope="col">Subsetor</th><th scope="col" class="n">Cotação de ref.</th><th scope="col" class="n">Desde a entrada</th><th scope="col" class="n">P/L</th><th scope="col" class="n">P/VP</th><th scope="col" class="n">DY</th></tr></thead>
+    <tbody>{% for nome, emps in grupos %}{% for e in emps %}<tr>
+      <th scope="row"><a href="{{ rel }}fundamentalista/{{ e.ticker }}/">{{ e.ticker }}</a></th><td>{{ nome }}</td>
+      <td class="n">{% if e.cotacao %}R$ {{ e.cotacao|num(2) }}{% else %}—{% endif %}</td>
+      <td class="n {{ 'pos' if e.var_entrada and e.var_entrada > 0 else 'neg' if e.var_entrada else '' }}">{% if e.var_entrada is not none %}{{ e.var_entrada|num(1, true) }}%{% else %}—{% endif %}</td>
+      <td class="n">{{ e.multiplos.pl if e.multiplos else '—' }}</td><td class="n">{{ e.multiplos.pvp if e.multiplos else '—' }}</td><td class="n">{{ e.multiplos.dy if e.multiplos else '—' }}</td>
+    </tr>{% endfor %}{% endfor %}</tbody>
+  </table></div>
+  <p class="nota">Múltiplos: estimativas próprias de cada boletim executivo (base na nota de cada um). Cotação de referência: pregão seguinte ao resultado.</p>
+</section>
+
+{% if ret %}
+<section class="bloco" id="retornos">
+  <h2>Desempenho na bolsa</h2>
+  <figure class="figura"><figcaption>Retorno em 2026 por ação (de 31/12/2025 a {{ s.retornos_data }})</figcaption>{{ graf_ano }}</figure>
+  <figure class="figura"><figcaption>Retorno médio em 2026 por subsetor (média simples)</figcaption>{{ graf_sub }}</figure>
+  <figure class="figura"><figcaption>Retorno na semana encerrada em {{ s.retornos_data }}</figcaption>{{ graf_sem }}</figure>
+  <p class="nota">Fonte: Monitor 2026, aba BASICO (<code>{{ s.retornos }}</code>). A semana de 26/11 tem 3 pregões (base 23/11; 20/11 foi feriado). Médias por subsetor: cálculo próprio.</p>
+</section>
+{% endif %}
+
+{% if resumo_md %}
+<section class="bloco" id="trimestre">
+  <h2>Resultados do 3T26 por subsetor</h2>
+  {{ resumo_md|md }}
+  <p class="nota">Síntese dos 20 boletins executivos do 3T26 (<code>{{ s.resumo_trimestre }}</code>).</p>
+</section>
+{% endif %}
+
+<section class="bloco" id="riscos">
+  <h2>Riscos e pontos em aberto</h2>
+  {{ s.riscos|md }}
+</section>
+
+<section class="bloco">
+  <h2>Boletins setoriais semanais</h2>
+  <ul class="docs">{% for d in semanais %}{{ doc_linha(d, rel, arq) }}{% endfor %}</ul>
+  <p><a class="link-seta" href="{{ rel }}atividades/boletins-setoriais-semanais/">Sobre o boletim semanal</a> · <a class="link-seta" href="{{ rel }}atividades/sinteses-setor-basico/">Sínteses e repertórios de bolso</a></p>
+</section>
+
+<section class="bloco">
+  <h2>Tópicos a desenvolver</h2>
+  <p>O roteiro completo do estudo setorial prevê os tópicos abaixo, ainda sem material no repositório. Eles aparecem aqui como pendência — não como conteúdo.</p>
+  <ul class="pendencias">{% for r in s.roteiro if r.status == 'a fazer' %}<li>{{ r.item }}</li>{% endfor %}</ul>
+</section>
+</div>
+</div>
+</div>
+{% endblock %}

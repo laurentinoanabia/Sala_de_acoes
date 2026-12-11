@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+{% set a = arq(d.caminho) %}
+<div class="largura">
+{{ migalhas([('biblioteca/', 'Biblioteca'), (None, d.titulo|truncate(48))], rel) }}
+<div class="layout-lateral">
+<div class="principal">
+<header class="pagina-cab">
+  <p class="sobretitulo">{{ d.tipo }} · {{ d.formato }}</p>
+  <h1>{{ d.titulo }}</h1>
+  {% if d.descricao %}<p class="lead">{{ d.descricao }}</p>{% endif %}
+  {% if d.revisao %}<p class="selos"><span class="selo selo-em-revisão">Em revisão</span></p>{% endif %}
+</header>
+{% if not a %}
+  <div class="aviso-caixa"><p>Este documento está listado para consulta, mas não é publicado no site{% if d.autoria %} ({{ d.autoria }}){% endif %}. O original está no repositório.</p></div>
+{% elif d.ext == '.pdf' %}
+  <div class="visor visor-alto"><iframe src="{{ a }}#view=FitH" title="{{ d.titulo }} (PDF)"></iframe></div>
+{% elif corpo %}
+  <article class="texto-longo">{{ corpo }}</article>
+{% else %}
+  <div class="aviso-caixa"><p>Arquivos {{ d.formato }} não abrem direto no navegador. Baixe o original para visualizar.</p></div>
+{% endif %}
+</div>
+<aside class="lateral">
+  {% if a %}<p class="acoes-doc"><a class="botao" href="{{ a }}" download>Baixar ({{ (d.tamanho / 1024)|round|int }} KB)</a>{% if d.ext == '.pdf' %} <a class="botao botao-sec" href="{{ a }}" target="_blank" rel="noopener">Abrir em tela cheia</a>{% endif %}</p>{% endif %}
+  <dl class="ficha ficha-col">
+    {% if d.data %}<div><dt>Data</dt><dd>{{ d.data|data }}</dd></div>{% endif %}
+    {% if d.autoria %}<div><dt>Autoria</dt><dd>{{ d.autoria }}{% if d.coletivo %} <span class="selo selo-coletivo">Coletivo</span>{% endif %}</dd></div>{% endif %}
+    <div><dt>Área</dt><dd>{{ areas_nomes.get(d.area, d.area) }}</dd></div>
+    {% if d.projeto %}<div><dt>Projeto</dt><dd>{{ d.projeto }}</dd></div>{% endif %}
+    <div><dt>Arquivo</dt><dd><a href="{{ gh(d.caminho) }}"><code>{{ d.caminho }}</code></a></dd></div>
+  </dl>
+  {% if emp %}<p><a class="link-seta" href="{{ rel }}fundamentalista/{{ emp.ticker }}/">Página de {{ emp.nome }}</a></p>{% endif %}
+  {% for x in usado_em %}<p><a class="link-seta" href="{{ rel }}atividades/{{ x.id }}/">{{ x.titulo }}</a></p>{% endfor %}
+</aside>
+</div>
+</div>
+{% endblock %}

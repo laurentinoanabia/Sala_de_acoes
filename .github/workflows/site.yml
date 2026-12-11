@@ -1,0 +1,51 @@
+# Portfólio digital: gera o site a partir do repositório e publica no GitHub Pages.
+#  - Em todo pull request: gera e checa links (não publica).
+#  - Em todo push no main: gera, checa e publica (se a variável PUBLICAR_SITE = true).
+# Para ligar a publicação: Settings > Pages > Source: "GitHub Actions";
+# Settings > Secrets and variables > Actions > Variables > New: PUBLICAR_SITE = true.
+name: Portfólio (site)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gerar e checar o site
+        run: python ferramentas/site.py --checar
+      - name: Enviar o site para o Pages
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PUBLICAR_SITE == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  publicar:
+    needs: gerar
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PUBLICAR_SITE == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

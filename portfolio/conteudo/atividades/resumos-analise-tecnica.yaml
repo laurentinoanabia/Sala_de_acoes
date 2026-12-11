@@ -1,0 +1,21 @@
+titulo: Resumos de estudo — médias móveis e MACD (Pring)
+area: analise-tecnica
+tipo: Estudo
+data: 2026-12-10
+destaque: false
+status: em andamento
+resumo: >-
+  Resumos de estudo da bibliografia da mentoria de análise técnica: capítulo 11 (médias móveis) e o
+  MACD (linha, sinal e histograma), de Martin J. Pring, Análise Técnica Explicada.
+participacao:
+  modalidade: individual
+  papel: Estudo e síntese do material da disciplina.
+  equipe: []
+secoes:
+  - titulo: Situação
+    texto: Os PDFs dos resumos estão no PR #4 e passam a aparecer nesta página quando ele for incorporado ao `main`.
+documentos:
+  - materiais/estudos/analise-tecnica/Resumo_Cap11_Medias_Moveis.pdf
+  - materiais/estudos/analise-tecnica/Resumo_MACD_verso.pdf
+fontes:
+  - PRING, Martin J. Análise Técnica Explicada. 5. ed. McGraw-Hill, 2014.

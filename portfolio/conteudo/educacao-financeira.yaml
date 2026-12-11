@@ -1,0 +1,34 @@
+# Projeto de Educação Financeira (demanda do CORECON-PB). Preencha cada bloco quando houver material;
+# bloco com texto vazio aparece como "aguardando material". Documentos: coloque os arquivos em
+# materiais/educacao-financeira/ e liste os caminhos em `documentos`.
+titulo: Projeto de Educação Financeira
+subtitulo: Demanda do Conselho Regional de Economia da Paraíba (CORECON-PB)
+status: aguardando material
+participacao:
+  modalidade: coletivo
+  papel: ""            # descreva a sua parte quando o material for incorporado
+  equipe:
+    - {nome: Gabriel Pinheiro, papel: colega de equipe (TPAE II)}
+    - {nome: Arthur Almeida, papel: colega de equipe (TPAE II)}
+  nota: Papéis individuais a registrar quando o material for incorporado.
+blocos:
+  - {titulo: Contextualização e justificativa, texto: ""}
+  - {titulo: Objetivos, texto: ""}
+  - {titulo: Problema de pesquisa, texto: ""}
+  - {titulo: Metodologia, texto: ""}
+  - {titulo: Desenvolvimento das atividades, texto: ""}
+  - {titulo: Pesquisa (questionário), texto: ""}
+  - {titulo: Tratamento e análise de dados, texto: ""}
+  - {titulo: Resultados, texto: ""}
+  - {titulo: Indicadores e visualizações, texto: ""}
+  - {titulo: Materiais educativos e site, texto: ""}
+  - {titulo: Apresentações e entregas, texto: ""}
+pendencias:
+  - Documento do projeto ou demanda do CORECON-PB (contexto, justificativa, objetivos)
+  - Questionário aplicado (PDF ou link do formulário) e período de aplicação
+  - Base de respostas anonimizada (CSV ou XLSX) para os gráficos
+  - Relatório, apresentação ou slides do TPAE II
+  - Endereço do site desenvolvido, se houver
+  - Divisão de tarefas da equipe e a sua contribuição
+documentos: []
+links: []

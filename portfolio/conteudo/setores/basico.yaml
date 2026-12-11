@@ -1,0 +1,45 @@
+# Estudo setorial do Setor Básico. A composição vem de carteira/basico.csv; retornos do CSV do Monitor
+# indicado em `retornos`; resultados do trimestre dos boletins executivos. Aqui fica só o texto e o roteiro.
+nome: Setor Básico
+subtitulo: Materiais básicos, petróleo e gás, combustíveis, química, papel e celulose e saneamento na B3
+retornos: boletins/semanal/dados/2026-11-26_BASICO.csv
+retornos_data: 26/11/2026
+resumo_trimestre: boletins/resumos/3T26.md
+apresentacao: >-
+  O Setor Básico do Monitor 2026 da Sala de Ações reúne 20 ações de empresas que produzem ou
+  distribuem insumos para o resto da economia — minério e aço, petróleo e derivados, petroquímicos,
+  celulose e papel — além de duas empresas de saneamento. São negócios de capital intensivo, com receitas
+  muito ligadas a preços internacionais (minério, Brent, celulose) e ao câmbio, o que torna o setor
+  sensível ao ciclo global e à China.
+kpis:
+  - {bloco: Mineração, empresas: "VALE3, BRAP4, CMIN3", metricas: "minério (US$/t), embarques, custo C1, China"}
+  - {bloco: Siderurgia, empresas: "GGBR4, GOAU4, USIM5, CSNA3", metricas: "volume de aço, spread, importações"}
+  - {bloco: Petróleo & Gás, empresas: "PETR3, PETR4, PRIO3, BRAV3, RECV3", metricas: "Brent, produção, lifting cost"}
+  - {bloco: Distribuição e holding, empresas: "UGPA3, VBBR3, CSAN3", metricas: "EBITDA/m³, volume; desconto de holding"}
+  - {bloco: Química, empresas: BRKM5, metricas: "spreads petroquímicos, reestruturação, PL negativo"}
+  - {bloco: Papel & Celulose, empresas: "SUZB3, KLBN11", metricas: "celulose (US$/t), custo caixa/t, câmbio"}
+  - {bloco: Saneamento, empresas: "SBSP3, CSMG3", metricas: "tarifa, revisão tarifária, capex, universalização"}
+kpis_fonte: docs/rotina-do-lider.md
+# Roteiro completo do estudo setorial. status: feito | parcial | a fazer. O site mostra o progresso.
+roteiro:
+  - {item: Caracterização do setor, status: feito, onde: "#composicao"}
+  - {item: Principais empresas, status: feito, onde: "#empresas"}
+  - {item: Indicadores operacionais por subsetor, status: feito, onde: "#kpis"}
+  - {item: Indicadores financeiros e múltiplos, status: feito, onde: "#multiplos"}
+  - {item: Desempenho na bolsa (retornos), status: feito, onde: "#retornos"}
+  - {item: Resultados do trimestre por subsetor, status: feito, onde: "#trimestre"}
+  - {item: Riscos e pontos em aberto, status: parcial, onde: "#riscos"}
+  - {item: Importância econômica e participação no PIB, status: a fazer}
+  - {item: Cadeia produtiva e principais agentes, status: a fazer}
+  - {item: Oferta, demanda e estrutura de mercado, status: a fazer}
+  - {item: Concorrência e concentração, status: a fazer}
+  - {item: Regulação e políticas públicas, status: a fazer}
+  - {item: Comércio exterior, status: a fazer}
+  - {item: Tendências, perspectivas e oportunidades, status: a fazer}
+riscos: |
+  Fatores que movimentaram o setor em out–nov/2026, segundo as sínteses semanais e os boletins do 3T26:
+  - **Preços de commodities**: minério a US$ 85/t no 3T26 (Vale) e Brent de US$ 113,43 (30/10) para US$ 98,32 (06/11).
+  - **Juros e câmbio**: Selic mantida em 13,75% em 04/11/2026; dólar perto de R$ 5,50.
+  - **Alavancagem e reestruturação**: Braskem (6,36x, acordo preliminar com credores em 23/11, sem homologação) e CSN (4,23x).
+  - **Regulação no saneamento**: revisão tarifária da Sabesp e ambiente pós-privatização da Copasa.
+  - **Pontos em aberto** dos boletins: holding da Metalúrgica Gerdau, 2T26 da Bradespar no ITR, fatia da Perfin na Copasa e conferência no release dos 18 boletins em revisão.

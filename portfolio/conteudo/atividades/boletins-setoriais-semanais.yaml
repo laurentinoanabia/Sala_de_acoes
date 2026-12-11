@@ -1,0 +1,31 @@
+titulo: Boletim Setorial semanal — Setor Básico
+area: setorial
+tipo: Boletim
+data: 2026-11-26
+periodo: semanas 47 e 48 de 2026
+destaque: false
+status: concluída
+resumo: >-
+  Boletim semanal do Setor Básico a partir do Monitor 2026: resumo executivo, retornos na semana, no
+  mês e no ano, volume, notícias das empresas em destaque e comparação com Ibovespa e CDI.
+participacao:
+  modalidade: individual
+  papel: Elaboração do boletim do Setor Básico a partir da aba BASICO do Monitor 2026.
+  equipe: []
+secoes:
+  - titulo: Metodologia
+    texto: |
+      - Base: aba BASICO do Monitor 2026 (preço de entrada em 31/12/2025, mês anterior, semana anterior e fechamento da semana).
+      - Retorno do setor: média simples dos papéis; subsetores conforme `carteira/basico.csv`.
+      - Pontos de atenção do Monitor (semanas curtas, feriados, base do "mês") registrados em cada edição.
+      - Roteiro em [Metodologia › Boletim semanal](../../metodologia/boletim-semanal/).
+  - titulo: Destaques da semana 48 (fechamento de 26/11/2026)
+    texto: |
+      O Setor Básico subiu +4,70% na semana, contra +7,28% do Ibovespa; 18 de 20 papéis subiram. A Braskem (−25,43%) e a Suzano (−0,58%) foram as exceções, e sem a Braskem o setor faria +6,28%. No ano, o Básico acumulava +6,02% (Ibovespa +10,13%), em 2º entre os 6 setores do Monitor.
+documentos:
+  - materiais/boletins-semanais/2026-S47_Boletim_Setorial_Basico.pdf
+  - materiais/boletins-semanais/2026-S48_Boletim_Setorial_Basico.pdf
+  - boletins/semanal/dados/2026-11-26_BASICO.csv
+  - materiais/setor-basico/notas/boletim-setorial-basico-2026-11-26.md
+fontes:
+  - Monitor 2026 (Google Sheets, aba BASICO), Sala de Ações UFPB.
