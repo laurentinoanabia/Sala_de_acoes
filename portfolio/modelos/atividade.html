@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, participacao, selo_status, selo_modalidade, doc_linha %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('atividades/', 'Atividades'), (None, a.titulo)], rel) }}
+<div class="layout-lateral">
+<div class="principal">
+<header class="pagina-cab">
+  <p class="sobretitulo">{{ areas_nomes.get(a.area, a.area) }} · {{ a.tipo }}</p>
+  <h1>{{ a.titulo }}</h1>
+  <p class="lead">{{ a.resumo }}</p>
+  <p class="selos">{{ selo_modalidade(a.participacao.modalidade if a.participacao else '') }} {{ selo_status(a.status) }}</p>
+</header>
+{% for s in a.secoes or [] %}
+<section class="bloco"><h2>{{ s.titulo }}</h2>{{ s.texto|md }}</section>
+{% endfor %}
+{{ participacao(a.participacao) }}
+{% if a._docs or a._extras %}
+<section class="bloco"><h2>Documentos anexados</h2>
+  <ul class="docs">{% for d in a._docs %}{{ doc_linha(d, rel, arq) }}{% endfor %}
+  {% for c in a._extras %}<li class="doc"><span class="doc-ico" aria-hidden="true">{{ c.rsplit('.',1)[1]|upper }}</span><span class="doc-txt"><a href="{{ arq(c) }}" download>{{ c.rsplit('/',1)[1] }}</a><small>Arquivo de dados · <a href="{{ gh(c) }}">{{ gh_rotulo }}</a></small></span></li>{% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% if a._faltando %}<section class="bloco"><h2>Ainda não incorporados</h2><ul class="pendencias">{% for c in a._faltando %}<li><code>{{ c }}</code></li>{% endfor %}</ul><p class="nota">Arquivos citados no cadastro que ainda não estão na branch principal do repositório.</p></section>{% endif %}
+{% if a.links %}<section class="bloco"><h2>Links</h2><ul class="lista-links">{% for l in a.links %}<li><a href="{{ l.url }}">{{ l.rotulo }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% if a.fontes %}<section class="bloco"><h2>Fontes e referências</h2><ul>{% for f in a.fontes %}<li>{{ f }}</li>{% endfor %}</ul></section>{% endif %}
+</div>
+<aside class="lateral">
+  <dl class="ficha ficha-col">
+    {% if a.data %}<div><dt>Data</dt><dd>{{ a.data|data }}</dd></div>{% endif %}
+    {% if a.periodo %}<div><dt>Período</dt><dd>{{ a.periodo }}</dd></div>{% endif %}
+    <div><dt>Área</dt><dd>{{ areas_nomes.get(a.area, a.area) }}</dd></div>
+    <div><dt>Tipo</dt><dd>{{ a.tipo }}</dd></div>
+    {% if a.status %}<div><dt>Situação</dt><dd>{{ a.status }}</dd></div>{% endif %}
+    <div><dt>Cadastro</dt><dd><a href="{{ gh(a.fonte_yaml) }}">{{ a.fonte_yaml.rsplit('/',1)[1] }}</a></dd></div>
+  </dl>
+</aside>
+</div>
+</div>
+{% endblock %}

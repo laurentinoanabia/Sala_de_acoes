@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, selo_modalidade %}
+{% block conteudo %}
+{% set b = e.boletins[0] if e.boletins else None %}
+<div class="largura">
+{{ migalhas([('fundamentalista/', 'Fundamentalista'), (None, e.ticker)], rel) }}
+<header class="pagina-cab empresa-cab">
+  <div>
+    <p class="sobretitulo">{{ e.subsetor }} · {{ e.segmento }}</p>
+    <h1>{{ e.nome }} <span class="ticker ticker-g">{{ e.ticker }}</span></h1>
+    {% if b %}<p class="lead">{{ b.subtitulo }}{% if b._data %} · publicado em {{ b._data|data }}{% endif %}</p>{% endif %}
+    <p class="selos">
+      {% if b %}{{ selo_modalidade('coletivo' if b._analistas|length > 1 else 'individual') }}{% endif %}
+      {% if b and b.revisao %}<span class="selo selo-em-revisão" title="Feito sem o release de RI; pontos em aberto listados nas fontes">Em revisão</span>{% endif %}
+    </p>
+  </div>
+  {% if b %}
+  <dl class="ficha-rapida">
+    <div><dt>Cotação de referência</dt><dd>R$ {{ b.cotacao.preco }} <small>({{ b.cotacao.data }})</small></dd></div>
+    <div><dt>Entrada na carteira</dt><dd>R$ {{ e.entrada|num(2) }} <small>(31/12/2025)</small></dd></div>
+    <div><dt>Variação</dt><dd class="{{ 'pos' if e.var_entrada and e.var_entrada > 0 else 'neg' }}">{{ e.var_entrada|num(1, true) }}%</dd></div>
+    <div><dt>Analista{{ 's' if b._analistas|length > 1 }}</dt><dd>{{ b._analistas|join(' e ') }}</dd></div>
+  </dl>
+  {% endif %}
+</header>
+
+<nav class="sumario" aria-label="Nesta página">
+  <a href="#empresa">1. Empresa</a><a href="#setor">2. Setor</a><a href="#financeira">3. Análise financeira</a><a href="#valuation">4. Valuation</a><a href="#conclusao">5. Conclusão</a><a href="#documentos">Documentos e fontes</a>
+</nav>
+
+{% if e.boletins|length > 1 %}
+<div class="periodos" role="tablist" aria-label="Período do boletim">
+  {% for x in e.boletins %}<button type="button" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}" aria-controls="p-{{ x._periodo }}" data-aba="p-{{ x._periodo }}">{{ x._periodo }}</button>{% endfor %}
+  <span class="nota">Compare os períodos: cada aba mostra o boletim completo daquele trimestre.</span>
+</div>
+{% endif %}
+
+<section class="bloco" id="empresa">
+  <h2><span class="num">1</span> Apresentação da empresa</h2>
+  <dl class="ficha">
+    <div><dt>Segmento</dt><dd>{{ e.segmento }}</dd></div>
+    <div><dt>Setor (boletim)</dt><dd>{{ b.setor if b else '—' }}</dd></div>
+    <div><dt>Relações com investidores</dt><dd>{% if e.ri %}<a href="{{ e.ri }}" rel="noopener">{{ e.ri|replace('https://','') }}</a>{% else %}—{% endif %}</dd></div>
+    <div><dt>Documentos oficiais</dt><dd><a href="https://www.rad.cvm.gov.br/ENET/frmConsultaExternaCVM.aspx" rel="noopener">CVM — RAD (DFP, ITR, fatos relevantes)</a></dd></div>
+  </dl>
+  {% if e.ficha.modelo %}<h3>Modelo de negócio</h3>{{ e.ficha.modelo|md }}{% else %}<p class="pendente">Histórico, modelo de negócio e posição competitiva: em elaboração na ficha da empresa.</p>{% endif %}
+  {% if e.ficha.tese %}<h3>Tese</h3>{{ e.ficha.tese|md }}{% endif %}
+</section>
+
+<section class="bloco" id="setor">
+  <h2><span class="num">2</span> Análise setorial</h2>
+  <p>A {{ e.nome }} está no subsetor <strong>{{ e.subsetor }}</strong> do <a href="{{ rel }}setorial/basico/">estudo do Setor Básico</a>, que traz composição, retornos, múltiplos comparados e a leitura do trimestre por subsetor.</p>
+  {% if e.ficha.kpis %}<h3>Métricas que movem o resultado</h3><div class="kpis-lista">{{ e.ficha.kpis|replace('- [ ] ','- ')|md }}</div>{% endif %}
+</section>
+
+{% for x in e.boletins %}
+<div class="painel-periodo" id="p-{{ x._periodo }}"{% if not loop.first %} hidden{% endif %}>
+<section class="bloco" id="{{ 'financeira' if loop.first else 'financeira-' ~ x._periodo }}">
+  <h2><span class="num">3</span> Análise financeira <small>· {{ x._periodo }}</small></h2>
+  {% if x.visao_geral and x.visao_geral.titulo %}<h3>{{ x.visao_geral.titulo }}</h3>{% endif %}
+  <div class="texto-duplo">
+    {% for p in (x.texto.esquerda or []) + (x.texto.direita or []) %}<p>{{ p|mdi }}</p>{% endfor %}
+  </div>
+  {% if x.dados_financeiros %}
+  <figure class="figura">
+    <figcaption>{{ x.dados_financeiros.titulo }}</figcaption>
+    <div class="tabela-rolagem"><table class="tabela tabela-fin">
+      <thead><tr><th scope="col"></th>{% for c in x.dados_financeiros.colunas %}<th scope="col" class="n">{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>{% for l in x.dados_financeiros.linhas %}<tr><th scope="row">{{ l[0] }}</th>{% for v in l[1:] %}<td class="n">{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+    </table></div>
+    {% if x.dados_financeiros.nota %}<p class="nota">{{ x.dados_financeiros.nota|mdi }}</p>{% endif %}
+  </figure>
+  {% endif %}
+  {% if x._grafico %}
+  <figure class="figura">
+    <figcaption>{{ x.grafico.titulo }}</figcaption>
+    {{ x._grafico }}
+    {% if x.grafico.nota %}<p class="nota">{{ x.grafico.nota|mdi }}</p>{% endif %}
+  </figure>
+  {% endif %}
+</section>
+
+<section class="bloco" id="{{ 'valuation' if loop.first else 'valuation-' ~ x._periodo }}">
+  <h2><span class="num">4</span> Valuation e dados da ação <small>· {{ x._periodo }}</small></h2>
+  {% if x.dados_acao %}
+  <div class="tabela-rolagem"><table class="tabela tabela-fin">
+    <caption class="vh">{{ x.dados_acao.titulo }}</caption>
+    <thead><tr><th scope="col"></th>{% for c in x.dados_acao.colunas %}<th scope="col" class="n">{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for l in x.dados_acao.linhas %}<tr><th scope="row">{{ l[0] }}</th>{% for v in l[1:] %}<td class="n">{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {% if x.dados_acao.nota %}<p class="nota"><strong>Premissas:</strong> {{ x.dados_acao.nota|mdi }}</p>{% endif %}
+  {% endif %}
+  <p class="nota">EV/EBITDA e fluxo de caixa descontado não fazem parte do padrão do boletim executivo; quando forem calculados, entram aqui com as premissas.</p>
+</section>
+
+<section class="bloco conclusao" id="{{ 'conclusao' if loop.first else 'conclusao-' ~ x._periodo }}">
+  <h2><span class="num">5</span> Conclusão — indicação acadêmica <small>· {{ x._periodo }}</small></h2>
+  <blockquote>{{ x.indicacao|mdi }}</blockquote>
+  <p class="nota">Analista{{ 's' if x._analistas|length > 1 }}: {{ x._analistas|join(', ') }} · Coordenação: {{ x.coordenador }}</p>
+</section>
+</div>
+{% endfor %}
+
+{% if e.ficha.riscos %}<section class="bloco"><h2>Riscos</h2>{{ e.ficha.riscos|md }}</section>{% endif %}
+
+{% if e.indicadores %}
+<section class="bloco">
+  <h2>Índices de balanço e de mercado</h2>
+  <p class="nota">Calculados por <code>ferramentas/indicadores.py</code> a partir de <code>{{ e.indicadores.caminho }}</code> ({{ e.indicadores.unidade }}). Fonte: {{ e.indicadores.fonte }}. ‡ = lucro ou PL negativo, sem leitura tradicional.</p>
+  <div class="tabela-rolagem"><table class="tabela tabela-fin">
+    <thead><tr>{% for c in e.indicadores.cab %}<th scope="col"{% if loop.index > 3 %} class="n"{% endif %}>{{ c }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for l in e.indicadores.linhas if l[3:]|reject('equalto','—')|list %}<tr>{% for v in l %}<td{% if loop.index > 3 %} class="n"{% endif %}>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endif %}
+
+<section class="bloco" id="documentos">
+  <h2>Documentos e fontes</h2>
+  {% for x in e.boletins %}{% set pdf = arq(x._pdf) if x._pdf else None %}
+  <div class="documento-bloco">
+    <h3>Boletim executivo {{ x._periodo }}</h3>
+    {% if pdf %}
+    <div class="visor"><iframe src="{{ pdf }}#view=FitH" title="Boletim executivo {{ e.ticker }} {{ x._periodo }} (PDF)" loading="lazy"></iframe></div>
+    <p class="acoes-doc"><a class="botao botao-sec" href="{{ pdf }}" target="_blank" rel="noopener">Abrir PDF</a> <a class="botao botao-sec" href="{{ pdf }}" download>Baixar</a> <a class="link-ext" href="{{ gh(x._yaml) }}">Dados do boletim (YAML) — {{ gh_rotulo }}</a></p>
+    {% endif %}
+  </div>
+  {% endfor %}
+  {% for tit, txt in e.ficha.fontes.items() %}
+  <details class="fontes"{% if loop.first %} open{% endif %}><summary>{{ tit }}</summary>{{ txt|md }}</details>
+  {% endfor %}
+  {% if e.painel.obs %}<p class="nota"><strong>Painel do setor:</strong> {{ e.painel.obs }}</p>{% endif %}
+  <p class="nota">Ficha completa: <a href="{{ gh(e.ficha.caminho) }}">{{ e.ficha.caminho }}</a> ({{ gh_rotulo|lower }}).</p>
+</section>
+</div>
+{% endblock %}

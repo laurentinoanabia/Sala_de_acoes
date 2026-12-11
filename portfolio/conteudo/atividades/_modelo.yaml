@@ -1,0 +1,21 @@
+# Modelo de atividade. Copie para <id>.yaml (o nome do arquivo vira o endereço da página).
+# Campos vazios não aparecem no site. Não invente: deixe vazio o que não tiver fonte.
+titulo: Título da atividade
+area: atividades            # fundamentalista | setorial | analise-tecnica | educacao-financeira | atividades
+tipo: Estudo                # Boletim, Estudo, Apresentação, Pesquisa, Ferramenta, Curso, Evento, ...
+data: 2026-12-31            # data de entrega (AAAA-MM-DD)
+periodo: ""                 # opcional, ex.: "nov–dez/2026"
+destaque: false             # true para aparecer na página inicial
+status: concluída           # concluída | em andamento | em revisão | aguardando material
+resumo: Uma ou duas frases.
+participacao:
+  modalidade: individual    # individual | coletivo
+  papel: O que eu fiz, com verbos concretos.
+  equipe: []                # [{nome: ..., papel: ...}]
+secoes:                     # blocos livres em Markdown, na ordem
+  - titulo: Objetivos
+    texto: |
+      ...
+documentos: []              # caminhos no repositório (PDF, PPTX, DOCX, CSV, MD)
+links: []                   # [{rotulo: ..., url: ...}]
+fontes: []                  # referências bibliográficas ou de dados

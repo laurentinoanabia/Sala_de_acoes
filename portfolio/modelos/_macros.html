@@ -1,0 +1,43 @@
+{% macro selo_modalidade(m) -%}
+{% if m == 'coletivo' %}<span class="selo selo-coletivo">Coletivo</span>{% elif m == 'individual' %}<span class="selo selo-individual">Individual</span>{% endif %}
+{%- endmacro %}
+
+{% macro selo_status(s) -%}
+{% if s %}<span class="selo selo-status selo-{{ s|replace(' ','-')|lower }}">{{ s }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro cartao(c, rel, areas_nomes) -%}
+<article class="cartao" data-area="{{ c.area }}" data-tipo="{{ c.tipo }}" data-ano="{{ c.data.year if c.data else '' }}">
+  <p class="sobretitulo">{{ areas_nomes.get(c.area, c.area) }}{% if c.tipo|lower not in areas_nomes.get(c.area, c.area)|lower %} · {{ c.tipo }}{% endif %}</p>
+  <h3><a href="{{ rel }}{{ c.url }}">{{ c.titulo }}</a></h3>
+  {% if c.resumo %}<p>{{ c.resumo|truncate(190) }}</p>{% endif %}
+  <p class="cartao-pe">{% if c.data %}<time datetime="{{ c.data }}">{{ c.data|data }}</time>{% endif %} {{ selo_modalidade(c.modalidade) }} {{ selo_status(c.status) }}</p>
+</article>
+{%- endmacro %}
+
+{% macro doc_linha(d, rel, arq) -%}
+<li class="doc">
+  <span class="doc-ico doc-{{ d.ext[1:] }}" aria-hidden="true">{{ d.formato[:3]|upper if d.formato != 'PowerPoint' else 'PPT' }}</span>
+  <span class="doc-txt"><a href="{{ rel }}biblioteca/{{ d.id }}/">{{ d.titulo }}</a>
+  <small>{{ d.tipo }}{% if d.data %} · {{ d.data|data }}{% endif %}{% if d.autoria %} · {{ d.autoria }}{% endif %}{% if d.revisao %} · <span class="selo selo-em-revisão">em revisão</span>{% endif %}</small></span>
+  {% set a = arq(d.caminho) %}{% if a %}<a class="doc-baixar" href="{{ a }}" download aria-label="Baixar {{ d.titulo }}">Baixar</a>{% endif %}
+</li>
+{%- endmacro %}
+
+{% macro participacao(p) -%}
+{% if p %}
+<section class="bloco participacao" aria-labelledby="part-t">
+  <h2 id="part-t">Participação {{ selo_modalidade(p.modalidade) }}</h2>
+  {% if p.papel %}<p>{{ p.papel|mdi }}</p>{% else %}<p class="pendente">Minha contribuição individual ainda não foi registrada.</p>{% endif %}
+  {% if p.equipe %}<ul class="equipe">{% for m in p.equipe %}<li><strong>{{ m.nome }}</strong>{% if m.papel %} — {{ m.papel }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+  {% if p.nota %}<p class="nota">{{ p.nota }}</p>{% endif %}
+</section>
+{% endif %}
+{%- endmacro %}
+
+{% macro migalhas(itens, rel) -%}
+<nav class="migalhas" aria-label="Você está em"><ol>
+  <li><a href="{{ rel }}">Início</a></li>
+  {% for href, nome in itens %}<li>{% if href %}<a href="{{ rel }}{{ href }}">{{ nome }}</a>{% else %}<span aria-current="page">{{ nome }}</span>{% endif %}</li>{% endfor %}
+</ol></nav>
+{%- endmacro %}

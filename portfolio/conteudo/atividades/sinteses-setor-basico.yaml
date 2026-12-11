@@ -1,0 +1,27 @@
+titulo: Sínteses e repertórios de bolso do Setor Básico
+area: setorial
+tipo: Apresentação
+data: 2026-11-27
+periodo: 05/11–27/11/2026
+destaque: false
+status: concluída
+resumo: >-
+  Notas de preparação para a apresentação semanal do Setor Básico: sínteses da semana no Monitor 2026,
+  cinco empresas em destaque com sinal da semana, gatilho e próximo marco, e decks de apoio
+  (35 slides em 09/11; 10 slides em 27/11).
+participacao:
+  modalidade: individual
+  papel: Preparação e apresentação do Setor Básico; escolha e conferência das notícias de cada empresa em destaque.
+  equipe: []
+secoes:
+  - titulo: Critério do Sinal da Semana
+    texto: Alta se o retorno semanal passa de +1%; Baixa se fica abaixo de −1%; Estabilidade entre os dois.
+  - titulo: Observação sobre os arquivos
+    texto: Os decks (.pptx) não estão no repositório; ficam aqui as notas de conteúdo de cada edição, com números, fontes e ressalvas.
+documentos:
+  - materiais/setor-basico/notas/sintese-setor-basico-2026-11-05.md
+  - materiais/setor-basico/notas/sintese-setor-basico-2026-11-09.md
+  - materiais/setor-basico/notas/repertorio-de-bolso-monitor-2026-11-09.md
+  - materiais/setor-basico/notas/repertorio-de-bolso-monitor-2026-11-27.md
+fontes:
+  - Monitor 2026 (aba BASICO), releases de resultados e notícias citadas em cada nota.

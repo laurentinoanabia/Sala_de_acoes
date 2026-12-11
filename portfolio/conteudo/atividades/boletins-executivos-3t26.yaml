@@ -1,0 +1,34 @@
+titulo: Boletins Executivos do 3T26 — Setor Básico
+area: fundamentalista
+tipo: Boletim
+data: 2026-12-07
+periodo: 30/11–07/12/2026
+destaque: true
+status: em revisão
+resumo: >-
+  Vinte boletins de orientação acadêmica, de uma página cada, sobre os resultados do 3º trimestre de
+  2026 das empresas do Setor Básico: visão geral do trimestre, dados financeiros, gráfico, dados da ação
+  e indicação acadêmica.
+participacao:
+  modalidade: individual
+  papel: >-
+    Como líder do Setor Básico, elaborei e revisei os boletins (o da Sabesp em dupla com Gabriel
+    Henrique), padronizei métricas por subsetor e registrei fontes e pontos em aberto na ficha de cada empresa.
+  equipe:
+    - {nome: Gabriel Henrique, papel: coautor do boletim da Sabesp (SBSP3)}
+    - {nome: Prof. Dr. Sinézio Fernandes Maia, papel: coordenador}
+secoes:
+  - titulo: Objetivo
+    texto: Registrar, com fonte, o que mudou em cada empresa no trimestre e o efeito sobre a tese, num formato de uma página que caiba numa reunião.
+  - titulo: Metodologia
+    texto: |
+      - Fonte prioritária: release de resultados e ITR. Sem o release, imprensa e relatórios de corretoras nomeados, com o boletim marcado **EM REVISÃO** e os pontos em aberto listados na ficha da empresa.
+      - Cotação de referência: fechamento do pregão seguinte à divulgação.
+      - Números ajustados **e** reportados lado a lado; divergências entre fontes registradas na nota da tabela.
+      - P/L, P/VP e dividend yield: estimativas próprias, com a base na nota.
+      - Padrão completo em [Metodologia › Boletim executivo](../../metodologia/boletim-executivo/).
+  - titulo: Resultado
+    texto: Os 20 boletins estão na seção [Análise Fundamentalista](../../fundamentalista/), um por empresa, e a leitura consolidada do trimestre em [Setor Básico](../../setorial/basico/).
+documentos:
+  - boletins/resumos/3T26.md
+links: []

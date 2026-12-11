@@ -17,6 +17,7 @@ Organização da análise fundamentalista das **20 empresas do Setor Básico** a
 | Consultar fórmulas e armadilhas dos índices | [`docs/indicadores.md`](docs/indicadores.md) |
 | Organizar a semana e a temporada de resultados | [`docs/rotina-do-lider.md`](docs/rotina-do-lider.md) |
 | Ver a ficha de uma empresa | `empresas/<TICKER>/README.md` |
+| **Atualizar o portfólio digital** (site) | [`docs/portfolio/manutencao.md`](docs/portfolio/manutencao.md) |
 
 ## Boletim Executivo em 4 comandos
 
@@ -48,6 +49,13 @@ python ferramentas/indicadores.py empresas/KLBN11/indicadores.yaml empresas/SUZB
 python ferramentas/boletim_semanal.py boletins/semanal/dados/2026-11-26_BASICO.csv --semana 48 --pregoes 3
 ```
 
+## Portfólio digital
+
+O site do portfólio é gerado a partir deste repositório: `python ferramentas/site.py --servir` mostra no
+computador, e o GitHub Actions publica no GitHub Pages a cada push no `main`. Cadastros em `portfolio/`;
+manual em [`docs/portfolio/manutencao.md`](docs/portfolio/manutencao.md); auditoria e plano em
+[`docs/portfolio/`](docs/portfolio/).
+
 ## Estrutura
 
 ```
@@ -62,13 +70,16 @@ boletins/
   <PERÍODO>/            PDFs finais, um por empresa: 3T26/VALE3_3T26.pdf
   resumos/              síntese dos boletins de cada período (3T26.md), tabela via ferramentas/resumo_boletins.py
   semanal/dados/        CSVs exportados do Monitor                       → saida/ rascunhos .md
-ferramentas/            scripts Python (boletim executivo, semanal, indicadores)
+ferramentas/            scripts Python (boletim executivo, semanal, indicadores, site.py do portfólio)
+portfolio/              cadastros, modelos e estilo do portfólio digital (site)
 docs/                   padrões de redação, rotina do líder, guia de indicadores
 materiais/
   modelos/              boletins executivos de referência (SBSP3 2T26 e anual 2026)
   estudos/              Guia Consolidado, Guia de Estudos (Braskem), Análise de Balanço
   apresentacoes/        apresentações completas (Klabin 2025/3T26)
   boletins-semanais/    boletins setoriais publicados (semanas 47 e 48)
+  analise-tecnica/      dados das atividades de análise técnica (séries e leituras)
+  setor-basico/notas/   sínteses e repertórios de bolso do Setor Básico (nov/2026)
 ```
 
 ## Carteira do Setor Básico

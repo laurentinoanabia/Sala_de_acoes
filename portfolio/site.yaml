@@ -1,0 +1,90 @@
+# Configuração geral do portfólio. Edite aqui textos fixos, perfil e linha do tempo.
+# Regra: nada sem fonte. Cada item da linha do tempo aponta para o arquivo que o comprova.
+
+titulo: Ana Beatriz Laurentino
+subtitulo: Portfólio de Análise Econômica e Mercado de Capitais · Sala de Ações UFPB
+url_base: https://laurentinoanabia.github.io/Sala_de_acoes/
+repositorio:
+  url: https://github.com/laurentinoanabia/Sala_de_acoes
+  branch: main
+  publico: true           # false se o repositório voltar a ser privado (muda o rótulo dos links "ver no GitHub")
+
+perfil:
+  nome: Ana Beatriz Laurentino
+  papel: Líder do Setor Básico · Sala de Ações UFPB
+  formacao: Graduanda em Ciências Econômicas · Universidade Federal da Paraíba (ingresso 2026.1)
+  apresentacao: >-
+    Este portfólio reúne, num só lugar e com as fontes originais, o trabalho que desenvolvo na Sala de
+    Ações da UFPB: o acompanhamento fundamentalista das 20 empresas do Setor Básico da B3, os boletins
+    setoriais semanais, a mentoria de análise técnica e os projetos de extensão. Cada número exibido
+    vem de um documento do repositório, com a fonte indicada.
+  interesses: [Análise fundamentalista, Estudos setoriais, Análise técnica, Mercado de capitais, Dados e BI]
+  contato: []            # ex.: {rotulo: LinkedIn, url: https://...}  — preencha quando quiser publicar
+
+sala_de_acoes:
+  nome: Sala de Ações — UFPB
+  descricao: >-
+    Projeto de extensão da Universidade Federal da Paraíba dedicado à análise de empresas listadas na
+    B3 e à formação de analistas acadêmicos. Os estudantes acompanham setores da bolsa no Monitor 2026,
+    produzem boletins semanais e trimestrais e participam de mentorias de análise fundamentalista e
+    técnica.
+  coordenacao: Prof. Dr. Sinézio Fernandes Maia (coordenador geral)
+  coordenacao_adjunta: [Profa. Dra. Mércia Santos da Cruz, Profa. Dra. Carla Calixto da Silva, Profa. Ms. Marilza Pereira Valentini]
+  fonte_coordenacao: materiais/apresentacoes/KLBN11_apresentacao_2025_3T26.pptx (slide de equipe)
+  aviso: Material acadêmico e didático. Não constitui recomendação de investimento.
+
+areas:
+  - id: fundamentalista
+    nome: Análise Fundamentalista
+    resumo: Boletins executivos trimestrais das empresas do Setor Básico, com dados, múltiplos e fontes.
+  - id: setorial
+    nome: Estudos Setoriais
+    resumo: O Setor Básico da B3 do macro à empresa — composição, subsetores, retornos e resultados.
+  - id: analise-tecnica
+    nome: Análise Técnica
+    resumo: Mentoria de análise técnica — MACD, médias móveis e comparação de estratégias.
+  - id: educacao-financeira
+    nome: Educação Financeira
+    resumo: Projeto de educação financeira ligado a uma demanda do CORECON-PB.
+  - id: atividades
+    nome: Outras atividades
+    resumo: Estudos, apresentações, ferramentas e capacitações.
+
+linha_do_tempo:
+  - data: 2026-03-01
+    precisao: semestre
+    rotulo: 2026.1
+    titulo: Ingresso em Ciências Econômicas na UFPB
+    area: formacao
+  - data: 2026-10-26
+    titulo: Boletim executivo da Sabesp (2T26), em dupla com Gabriel Henrique
+    area: fundamentalista
+    link: fundamentalista/SBSP3/
+  - data: 2026-11-05
+    titulo: Primeiras sínteses do Setor Básico no Monitor 2026
+    area: setorial
+    link: atividades/sinteses-setor-basico/
+  - data: 2026-11-09
+    titulo: Repertório de bolso do Setor Básico (35 slides) para a apresentação semanal
+    area: setorial
+    link: atividades/sinteses-setor-basico/
+  - data: 2026-11-19
+    titulo: Boletim Setorial semanal — Básico, semana 47
+    area: setorial
+    link: atividades/boletins-setoriais-semanais/
+  - data: 2026-11-26
+    titulo: Boletim Setorial semanal — Básico, semana 48
+    area: setorial
+    link: atividades/boletins-setoriais-semanais/
+  - data: 2026-11-30
+    titulo: Liderança do Setor Básico — estrutura do repositório, padrões e ferramentas
+    area: atividades
+    link: atividades/repositorio-setor-basico/
+  - data: 2026-12-07
+    titulo: 20 boletins executivos do 3T26 do Setor Básico
+    area: fundamentalista
+    link: fundamentalista/
+  - data: 2026-12-10
+    titulo: Mentoria de análise técnica — MACD e MACDS em ALOS3 e TIMS3
+    area: analise-tecnica
+    link: analise-tecnica/macd-alos3-tims3/

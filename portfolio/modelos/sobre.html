@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Sobre')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Sobre</p>
+  <h1>{{ cfg.perfil.nome }}</h1>
+  <p class="lead">{{ cfg.perfil.papel }} · {{ cfg.perfil.formacao }}</p>
+</header>
+<div class="duas-colunas">
+  <section class="bloco">
+    <h2>Este portfólio</h2>
+    <p>{{ cfg.perfil.apresentacao }}</p>
+    <p><strong>Interesses:</strong> {{ cfg.perfil.interesses|join(' · ') }}.</p>
+    {% if cfg.perfil.contato %}<ul class="lista-links">{% for c in cfg.perfil.contato %}<li><a href="{{ c.url }}">{{ c.rotulo }}</a></li>{% endfor %}</ul>{% endif %}
+  </section>
+  <section class="bloco">
+    <h2>{{ cfg.sala_de_acoes.nome }}</h2>
+    <p>{{ cfg.sala_de_acoes.descricao }}</p>
+    <dl class="ficha ficha-col">
+      <div><dt>Coordenação geral</dt><dd>{{ cfg.sala_de_acoes.coordenacao }}</dd></div>
+      <div><dt>Coordenação adjunta</dt><dd>{{ cfg.sala_de_acoes.coordenacao_adjunta|join('<br>'|safe) }}</dd></div>
+    </dl>
+  </section>
+</div>
+<section class="secao">
+  <h2>Trajetória</h2>
+  <ol class="tempo">
+  {% for i in linha %}
+    <li class="tempo-{{ i.area }}"><time>{{ i.rotulo }}</time><div><span class="sobretitulo">{{ areas_nomes.get(i.area, i.area) }}</span>{% if i.link %}<a href="{{ rel }}{{ i.link }}">{{ i.titulo }}</a>{% else %}<span>{{ i.titulo }}</span>{% endif %}</div></li>
+  {% endfor %}
+  </ol>
+</section>
+<section class="secao">
+  <h2>Como ler este portfólio</h2>
+  <ul>
+    <li><strong>Fontes.</strong> Todo número vem de release, ITR/DFP, relatório nomeado ou do Monitor 2026, e a fonte aparece na nota da tabela. Estimativas próprias estão marcadas.</li>
+    <li><strong>Em revisão.</strong> Boletins feitos sem o release de RI levam esse selo, e os pontos em aberto ficam listados nas fontes da empresa.</li>
+    <li><strong>Individual × coletivo.</strong> Trabalhos em equipe mostram todos os autores, e a minha parte é descrita apenas quando registrada.</li>
+    <li><strong>Sem recomendação.</strong> {{ cfg.sala_de_acoes.aviso }}</li>
+  </ul>
+</section>
+</div>
+{% endblock %}

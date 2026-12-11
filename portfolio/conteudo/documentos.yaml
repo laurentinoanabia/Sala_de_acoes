@@ -1,0 +1,48 @@
+# Metadados extras dos documentos da biblioteca, por caminho no repositório.
+# O site encontra sozinho os PDFs, PPTX, DOCX e notas em boletins/ e materiais/; aqui você só completa
+# ou corrige: titulo, descricao, data (AAAA-MM-DD), autoria, tipo, area, publicar (false = só listado).
+materiais/boletins-semanais/2026-S47_Boletim_Setorial_Basico.pdf:
+  titulo: Boletim Setorial — Básico, semana 47 (até 19/11/2026)
+  data: 2026-11-19
+  autoria: Ana Beatriz Laurentino
+materiais/boletins-semanais/2026-S48_Boletim_Setorial_Basico.pdf:
+  titulo: Boletim Setorial — Básico, semana 48 (até 26/11/2026)
+  data: 2026-11-26
+  autoria: Ana Beatriz Laurentino
+materiais/modelos/Boletim_Trimestral_SBSP3_2T26_modelo.pdf:
+  titulo: Modelo do boletim trimestral (Sabesp 2T26)
+  data: 2026-10-26
+  descricao: Boletim de referência usado como padrão visual e editorial dos boletins executivos.
+materiais/modelos/Boletim_Anual_SBSP3_2026_modelo.pdf:
+  titulo: Modelo do boletim anual (Sabesp 2026, 1S26)
+  data: 2026-10-26
+  descricao: Versão anual do boletim de referência.
+materiais/estudos/Guia_Consolidado_Indicadores.pdf:
+  titulo: Guia Consolidado de Indicadores — índices de balanço e de mercado
+  autoria: Sala de Ações UFPB / Prof. Dr. Sinézio Fernandes Maia
+  descricao: Roteiro único de fórmulas, interpretação e leitura crítica usado nos boletins.
+  data: 2026-11-30
+materiais/estudos/Guia_de_Estudos_Indices_de_Mercado.docx:
+  titulo: Guia de Estudos — Índices de Mercado (exemplo Braskem)
+  autoria: Sala de Ações UFPB — Curso de Extensão em Análise Fundamentalista
+  data: 2026-11-30
+materiais/estudos/Analise_de_balanco.pdf:
+  titulo: Análise de balanços (apostila)
+  autoria: material de apoio de terceiros (a confirmar)
+  publicar: false
+  data: 2026-11-30
+materiais/apresentacoes/KLBN11_apresentacao_2025_3T26.pptx:
+  titulo: "Klabin: plano de negócios — produção, florestas e projetos (apresentação)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-30
+  area: fundamentalista
+materiais/estudos/analise-tecnica/Resumo_Cap11_Medias_Moveis.pdf:
+  titulo: Resumo — Cap. 11, Médias móveis (Pring)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-10
+  area: analise-tecnica
+materiais/estudos/analise-tecnica/Resumo_MACD_verso.pdf:
+  titulo: Resumo — MACD (Pring)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-10
+  area: analise-tecnica

@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas, participacao, selo_status %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('analise-tecnica/', 'Análise Técnica'), (None, a.titulo)], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Análise técnica · {{ a.data|data }}</p>
+  <h1>{{ a.titulo }}</h1>
+  <p class="lead">{{ a.subtitulo }}</p>
+  <p class="selos">{{ selo_status(a.status) }}</p>
+</header>
+
+<dl class="ficha ficha-4">
+  <div><dt>Mercado</dt><dd>{{ a.mercado }}</dd></div>
+  <div><dt>Timeframe</dt><dd>{{ a.timeframe }}</dd></div>
+  <div><dt>Janela de observação</dt><dd>{{ a.janela }}</dd></div>
+  <div><dt>Indicadores</dt><dd>{{ a.indicadores|join(' · ') }}</dd></div>
+</dl>
+
+<section class="bloco">
+  <h2>Regras da atividade</h2>
+  {{ a.regras|md }}
+  {% if a.nao_aplicado %}<p class="nota">Não fizeram parte desta atividade: {{ a.nao_aplicado|join(', ') }}.</p>{% endif %}
+</section>
+
+<nav class="sumario" aria-label="Ativos">{% for at in a.ativos %}<a href="#{{ at.ticker }}">{{ at.ticker }} · {{ at.nome }}</a>{% endfor %}</nav>
+
+{% for at in a.ativos %}
+<section class="bloco ativo" id="{{ at.ticker }}">
+  <h2><span class="ticker ticker-g">{{ at.ticker }}</span> {{ at.nome }} <small>· {{ at.segmento }}</small></h2>
+  {% if at.grafico %}
+  <figure class="figura">
+    <figcaption>Fechamento diário e MACD 12/26/9 — {{ at.serie_inicio }} a {{ at.serie_fim }} ({{ at.n_pregoes }} pregões). Triângulos: compras (verde) e vendas (vermelho) da estratégia MACDS.</figcaption>
+    {{ at.grafico }}
+    <p class="legenda"><span class="lg lg-tinta"></span>Preço / linha MACD <span class="lg lg-ouro"></span>Linha de sinal <span class="lg lg-hist"></span>Histograma</p>
+  </figure>
+  {% endif %}
+
+  <div class="tres-colunas leitura">
+    <div class="leitura-obs"><h3>Observações técnicas</h3><p class="nota">O que o gráfico mostra.</p><ul>{% for o in at.observacoes %}<li>{{ o }}</li>{% endfor %}</ul></div>
+    <div class="leitura-hip"><h3>Hipóteses</h3><p class="nota">Leitura possível, não certeza.</p><ul>{% for o in at.hipoteses %}<li>{{ o }}</li>{% endfor %}</ul></div>
+    <div class="leitura-con"><h3>Conclusões</h3><p class="nota">O que o resultado das operações confirmou.</p><ul>{% for o in at.conclusoes %}<li>{{ o }}</li>{% endfor %}</ul></div>
+  </div>
+
+  <div class="duas-figuras fig-tabela">
+    <figure class="figura"><figcaption>Retorno por estratégia na janela</figcaption>{{ at.comparacao }}</figure>
+    <div class="tabela-rolagem"><table class="tabela tabela-fin">
+      <caption>Pay off por estratégia (1 ação por operação)</caption>
+      <thead><tr><th scope="col">Estratégia</th><th scope="col" class="n">Operações</th><th scope="col" class="n">Lucro R$</th><th scope="col" class="n">%</th></tr></thead>
+      <tbody>{% for e in at.estrategias %}<tr><th scope="row">{{ e.nome }}</th><td class="n">{{ e.operacoes }}</td><td class="n {{ 'pos' if e.lucro > 0 else 'neg' }}">{{ e.lucro|num(2, true) }}</td><td class="n {{ 'pos' if e.retorno > 0 else 'neg' }}">{{ e.retorno|num(2, true) }}%</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </div>
+
+  {% for nome, ops in at.ops.items() %}
+  <details class="operacoes"><summary>Operações — {{ nome }} ({{ ops|length }})</summary>
+    <div class="tabela-rolagem"><table class="tabela tabela-fin">
+      <thead><tr><th scope="col">#</th><th scope="col">Compra</th><th scope="col" class="n">Preço</th><th scope="col">Venda</th><th scope="col" class="n">Preço</th><th scope="col" class="n">Lucro R$</th><th scope="col" class="n">%</th></tr></thead>
+      <tbody>{% for o in ops %}<tr><td>{{ loop.index }}</td><td>{{ o.compra }}</td><td class="n">{{ o.pc|num(2) }}</td><td>{{ o.venda }}{% if o.aberta %} <small>(em aberto)</small>{% endif %}</td><td class="n">{{ o.pv|num(2) }}</td><td class="n {{ 'pos' if o.lucro > 0 else 'neg' }}">{{ o.lucro|num(2, true) }}</td><td class="n {{ 'pos' if o.ret > 0 else 'neg' }}">{{ o.ret|num(2, true) }}%</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </details>
+  {% endfor %}
+</section>
+{% endfor %}
+
+{% if a._leituras %}
+<section class="bloco">
+  <h2>Divergências registradas</h2>
+  <div class="tabela-rolagem"><table class="tabela">
+    <thead><tr><th scope="col">Ativo</th><th scope="col">Tipo</th><th scope="col">Ponto A</th><th scope="col">Ponto B</th><th scope="col">Leitura</th></tr></thead>
+    <tbody>{% for l in a._leituras %}<tr><th scope="row">{{ l.ticker }}</th><td>{{ l.tipo }}</td><td>{{ l.data_a }} · R$ {{ l.preco_a }} · {{ l.macd_a }}</td><td>{{ l.data_b }} · R$ {{ l.preco_b }} · {{ l.macd_b }}</td><td>{{ l.leitura }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endif %}
+
+<section class="bloco"><h2>Limitações</h2><p>{{ a.limitacoes }}</p></section>
+{{ participacao(a.participacao) }}
+<section class="bloco">
+  <h2>Dados e arquivos</h2>
+  <ul class="lista-links">
+    <li>{% set s = arq(a.serie) %}<a href="{{ s }}" download>Série diária (CSV)</a> — fechamento, MACD, sinal e histograma · <a href="{{ gh(a.serie) }}">{{ gh_rotulo }}</a></li>
+    {% if a.leituras %}<li><a href="{{ arq(a.leituras) }}" download>Leituras de divergência (CSV)</a> · <a href="{{ gh(a.leituras) }}">{{ gh_rotulo }}</a></li>{% endif %}
+    <li>Cadastro da análise: <a href="{{ gh(a.fonte_yaml) }}"><code>{{ a.fonte_yaml }}</code></a></li>
+  </ul>
+  <p class="nota">Fechamentos diários do Yahoo Finance, conferidos com o TradingView. Exercício acadêmico, sem recomendação de investimento.</p>
+</section>
+</div>
+{% endblock %}

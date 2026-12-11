@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Biblioteca')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Biblioteca digital</p>
+  <h1>Documentos</h1>
+  <p class="lead">{{ docs|length }} documentos do repositório, com visualização no navegador quando o formato permite e download do original. A lista é montada automaticamente a partir das pastas <code>boletins/</code> e <code>materiais/</code>.</p>
+</header>
+<div class="filtros filtros-bib" data-filtro-alvo="#lista-docs tbody tr">
+  <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Título, empresa, autoria…"></label>
+  <label>Área <select data-filtro="area"><option value="">Todas</option>{% for a in areas %}<option value="{{ a }}">{{ areas_nomes.get(a, a) }}</option>{% endfor %}</select></label>
+  <label>Tipo <select data-filtro="tipo"><option value="">Todos</option>{% for t in tipos %}<option>{{ t }}</option>{% endfor %}</select></label>
+  <label>Ano <select data-filtro="ano"><option value="">Todos</option>{% for y in anos %}<option>{{ y }}</option>{% endfor %}</select></label>
+  <label>Projeto <select data-filtro="projeto"><option value="">Todos</option>{% for p in projetos %}<option>{{ p }}</option>{% endfor %}</select></label>
+  <label>Formato <select data-filtro="formato"><option value="">Todos</option>{% for f in formatos %}<option>{{ f }}</option>{% endfor %}</select></label>
+  <p class="filtro-cont" aria-live="polite"></p>
+</div>
+<div class="tabela-rolagem">
+<table class="tabela tabela-docs" id="lista-docs">
+  <caption class="vh">Documentos da biblioteca</caption>
+  <thead><tr><th scope="col">Documento</th><th scope="col">Tipo</th><th scope="col">Área</th><th scope="col">Data</th><th scope="col">Formato</th><th scope="col"><span class="vh">Ações</span></th></tr></thead>
+  <tbody>
+  {% for d in docs %}
+  <tr data-area="{{ d.area }}" data-tipo="{{ d.tipo }}" data-ano="{{ d.ano or '' }}" data-projeto="{{ d.projeto or '' }}" data-formato="{{ d.formato }}" data-texto="{{ d.titulo }} {{ d.autoria }} {{ d.ticker or '' }} {{ d.projeto or '' }}">
+    <th scope="row"><a href="{{ rel }}biblioteca/{{ d.id }}/">{{ d.titulo }}</a>{% if d.autoria %}<small>{{ d.autoria }}{% if d.coletivo %} · coletivo{% endif %}</small>{% endif %}{% if d.revisao %} <span class="selo selo-em-revisão">em revisão</span>{% endif %}{% if not d.publicar %} <span class="selo">só consulta</span>{% endif %}</th>
+    <td>{{ d.tipo }}</td><td>{{ areas_nomes.get(d.area, d.area) }}</td><td>{{ d.data|data }}</td><td>{{ d.formato }}</td>
+    <td>{% set a = arq(d.caminho) %}{% if a %}<a href="{{ a }}" download aria-label="Baixar {{ d.titulo }}">Baixar</a>{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+</div>
+{% endblock %}

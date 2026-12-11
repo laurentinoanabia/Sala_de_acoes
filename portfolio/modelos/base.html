@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if rota %}{{ titulo }} · {% endif %}{{ cfg.titulo }} — Sala de Ações UFPB</title>
+<meta name="description" content="{{ (descricao or cfg.perfil.apresentacao)|striptags|truncate(180) }}">
+<meta property="og:title" content="{{ titulo }}">
+<meta property="og:description" content="{{ (descricao or cfg.perfil.apresentacao)|striptags|truncate(180) }}">
+<meta name="theme-color" content="#0f1f33">
+<link rel="icon" href="{{ rel }}estatico/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ rel }}estatico/site.css">
+<script defer src="{{ rel }}estatico/site.js"></script>
+</head>
+<body data-rel="{{ rel }}">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="marca" href="{{ rel }}" aria-label="Início">
+      <img src="{{ rel }}estatico/marca.svg" alt="" width="34" height="34">
+      <span><strong>{{ cfg.perfil.nome }}</strong><small>Sala de Ações · UFPB</small></span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      {% set itens = [('fundamentalista/','Fundamentalista','fundamentalista'),('setorial/','Setorial','setorial'),('analise-tecnica/','Técnica','analise-tecnica'),('educacao-financeira/','Educação Financeira','educacao-financeira'),('atividades/','Atividades','atividades'),('biblioteca/','Biblioteca','biblioteca'),('sobre/','Sobre','sobre')] %}
+      <ul id="menu">
+      {% for href, nome, sid in itens %}
+        <li><a href="{{ rel }}{{ href }}"{% if secao == sid %} aria-current="page"{% endif %}>{{ nome }}</a></li>
+      {% endfor %}
+      </ul>
+    </nav>
+    <button class="btn-busca" type="button" data-abrir-busca aria-label="Buscar (atalho /)">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Buscar</span><kbd>/</kbd>
+    </button>
+    <button class="btn-menu" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<main id="conteudo">
+{% block conteudo %}{% endblock %}
+</main>
+<footer class="rodape">
+  <div class="rodape-in">
+    <div>
+      <p class="rodape-nome">{{ cfg.perfil.nome }}</p>
+      <p>{{ cfg.perfil.papel }}<br>{{ cfg.perfil.formacao }}</p>
+    </div>
+    <div>
+      <p>{{ cfg.sala_de_acoes.aviso }}</p>
+      <p>Conteúdo gerado a partir do <a href="{{ site.repo_url }}">repositório da Sala de Ações</a>{% if not site.repo_publico %} (acesso restrito){% endif %}. Atualizado em {{ hoje|data }}.</p>
+    </div>
+  </div>
+</footer>
+<div class="busca" id="busca" role="dialog" aria-modal="true" aria-label="Busca" hidden>
+  <div class="busca-caixa">
+    <div class="busca-topo">
+      <label for="busca-campo" class="vh">Buscar no portfólio</label>
+      <input id="busca-campo" type="search" placeholder="Buscar empresas, análises, documentos…" autocomplete="off">
+      <button type="button" data-fechar-busca aria-label="Fechar busca">Esc</button>
+    </div>
+    <ol class="busca-res" id="busca-res" aria-live="polite"></ol>
+  </div>
+</div>
+</body>
+</html>

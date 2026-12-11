@@ -1,0 +1,6 @@
+ticker,tipo,data_a,preco_a,macd_a,data_b,preco_b,macd_b,leitura
+ALOS3,Divergência de baixa,2025-12-04,29.7,0.95,2026-02-26,32.88,0.69,"Preço fez topo mais alto, MACD fez topo mais baixo. Alerta confirmado: venda em 03/03/2026 e MACD abaixo de zero em 12/03/2026."
+ALOS3,Divergência de alta,2026-06-17,26.47,-0.81,2026-08-18,25.37,-0.48,"Preço fez fundo mais baixo, MACD fez fundo mais alto. Antecedeu a compra de 25/08/2026 e a alta até R$ 35,83 em outubro."
+ALOS3,Perda de força no histograma,2026-10-09,35.83,0.64,2026-10-20,35.7,0.17,"Preço no mesmo nível, histograma encolhendo de 0,64 para 0,17 (valores da coluna MACD aqui são o histograma). Avisou a venda de 23/10/2026."
+TIMS3,Divergência de alta,2026-05-19,22.21,-1.18,2026-08-18,17.94,-1.0,"Preço fez fundo bem mais baixo, MACD fez fundo mais alto: vendedores perdendo força."
+TIMS3,Divergência de alta (fundo duplo),2026-08-18,17.94,-1.0,2026-10-09,18.1,-0.14,"Preço repetiu o fundo perto de R$ 18, MACD quase no zero. Reforça a leitura de exaustão da queda."

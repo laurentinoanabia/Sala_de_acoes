@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([(None, 'Estudos Setoriais')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Estudos Setoriais</p>
+  <h1>Setores da bolsa, do macro à empresa</h1>
+  <p class="lead">Cada estudo apresenta um setor econômico de forma completa: composição, indicadores, desempenho, resultados das empresas e riscos. A estrutura aceita novos setores com um arquivo em <code>portfolio/conteudo/setores/</code>.</p>
+</header>
+<div class="grade-3">
+{% for sid, s in setores.items() %}
+  <article class="cartao">
+    <p class="sobretitulo">Estudo setorial</p>
+    <h3><a href="{{ rel }}setorial/{{ sid }}/">{{ s.nome }}</a></h3>
+    <p>{{ s.subtitulo }}</p>
+    {% set feitos = s.roteiro|selectattr('status','equalto','feito')|list|length %}
+    <p class="cartao-pe">Roteiro: {{ feitos }} de {{ s.roteiro|length }} tópicos concluídos</p>
+  </article>
+{% endfor %}
+</div>
+</div>
+{% endblock %}

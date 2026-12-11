@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('metodologia/', 'Metodologia'), (None, titulo)], rel) }}
+<header class="pagina-cab"><p class="sobretitulo">Metodologia</p><h1>{{ titulo }}</h1></header>
+<article class="texto-longo">{{ corpo }}</article>
+<p class="nota">Original: <a href="{{ gh(caminho) }}"><code>{{ caminho }}</code></a>.</p>
+</div>
+{% endblock %}
