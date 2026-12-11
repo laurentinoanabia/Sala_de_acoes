@@ -12,11 +12,7 @@ resumo: >-
 participacao:
   modalidade: individual
   papel: >-
-    Como líder do Setor Básico, elaborei e revisei os boletins (o da Sabesp em dupla com Gabriel
-    Henrique), padronizei métricas por subsetor e registrei fontes e pontos em aberto na ficha de cada empresa.
-  equipe:
-    - {nome: Gabriel Henrique, papel: coautor do boletim da Sabesp (SBSP3)}
-    - {nome: Prof. Dr. Sinézio Fernandes Maia, papel: coordenador}
+    Como líder do Setor Básico, elaborei e revisei os boletins (o da Sabesp em dupla), padronizei métricas por subsetor e registrei fontes e pontos em aberto na ficha de cada empresa.
 secoes:
   - titulo: Objetivo
     texto: Registrar, com fonte, o que mudou em cada empresa no trimestre e o efeito sobre a tese, num formato de uma página que caiba numa reunião.

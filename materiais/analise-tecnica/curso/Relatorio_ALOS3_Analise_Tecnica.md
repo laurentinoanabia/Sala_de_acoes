@@ -2,7 +2,7 @@
 
 Nov 26, 2026 · @Ana Beatriz  Laurentino
 
-Sala de Ações UFPB · Programa de Trainee 2026 · Mentoria de Análise Técnica · Prof. Dr. Sinézio Fernandes Maia. Ativo: ALOS3 (Allos). Janela de observação: 30/10/2025 a 30/10/2026.
+Sala de Ações UFPB · Programa de Trainee 2026 · Mentoria de Análise Técnica. Ativo: ALOS3 (Allos). Janela de observação: 30/10/2025 a 30/10/2026.
 
 ## 1. Tendências: primária, secundária e terciária
 

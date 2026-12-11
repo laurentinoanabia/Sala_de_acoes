@@ -28,9 +28,6 @@ sala_de_acoes:
     B3 e à formação de analistas acadêmicos. Os estudantes acompanham setores da bolsa no Monitor 2026,
     produzem boletins semanais e trimestrais e participam de mentorias de análise fundamentalista e
     técnica.
-  coordenacao: Prof. Dr. Sinézio Fernandes Maia (coordenador geral)
-  coordenacao_adjunta: [Profa. Dra. Mércia Santos da Cruz, Profa. Dra. Carla Calixto da Silva, Profa. Ms. Marilza Pereira Valentini]
-  fonte_coordenacao: materiais/apresentacoes/KLBN11_apresentacao_2025_3T26.pptx (slide de equipe)
   aviso: Material acadêmico e didático. Não constitui recomendação de investimento.
 
 areas:
@@ -45,7 +42,7 @@ areas:
     resumo: Curso e mentoria de análise técnica — Teoria de Dow, MACD, médias móveis e comparação de estratégias.
   - id: educacao-financeira
     nome: Educação Financeira
-    resumo: Pesquisa e Glossário da Economia com o CORECON-PB (TPAE II) e aulas para o ensino médio.
+    resumo: Pesquisa e Glossário da Economia com o CORECON-PB e aulas para o ensino médio.
   - id: atividades
     nome: Outras atividades
     resumo: Monitor de Renda Fixa, estudos, apresentações e ferramentas.
@@ -56,7 +53,7 @@ linha_do_tempo:
     area: educacao-financeira
     link: atividades/roteiro-reserva-emergencia/
   - data: 2026-10-22
-    titulo: TPAE II — problema e plano de pesquisa do Glossário da Economia para o CORECON-PB
+    titulo: Problema e plano de pesquisa do Glossário da Economia para o CORECON-PB
     area: educacao-financeira
     link: educacao-financeira/
   - data: 2026-10-30
@@ -76,7 +73,7 @@ linha_do_tempo:
     area: analise-tecnica
     link: atividades/curso-analise-tecnica/
   - data: 2026-12-15
-    titulo: Banca do TPAE II no CORECON-PB (prevista)
+    titulo: Apresentação final no CORECON-PB (prevista)
     area: educacao-financeira
     link: educacao-financeira/
   - data: 2026-03-01
@@ -85,7 +82,7 @@ linha_do_tempo:
     titulo: Ingresso em Ciências Econômicas na UFPB
     area: formacao
   - data: 2026-10-26
-    titulo: Boletim executivo da Sabesp (2T26), em dupla com Gabriel Henrique
+    titulo: Boletim executivo da Sabesp (2T26), em dupla
     area: fundamentalista
     link: fundamentalista/SBSP3/
   - data: 2026-11-05

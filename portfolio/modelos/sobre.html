@@ -18,10 +18,6 @@
   <section class="bloco">
     <h2>{{ cfg.sala_de_acoes.nome }}</h2>
     <p>{{ cfg.sala_de_acoes.descricao }}</p>
-    <dl class="ficha ficha-col">
-      <div><dt>Coordenação geral</dt><dd>{{ cfg.sala_de_acoes.coordenacao }}</dd></div>
-      <div><dt>Coordenação adjunta</dt><dd>{{ cfg.sala_de_acoes.coordenacao_adjunta|join('<br>'|safe) }}</dd></div>
-    </dl>
   </section>
 </div>
 <section class="secao">
@@ -37,7 +33,7 @@
   <ul>
     <li><strong>Fontes.</strong> Todo número vem de release, ITR/DFP, relatório nomeado ou do Monitor 2026, e a fonte aparece na nota da tabela. Estimativas próprias estão marcadas.</li>
     <li><strong>Em revisão.</strong> Boletins feitos sem o release de RI levam esse selo, e os pontos em aberto ficam listados nas fontes da empresa.</li>
-    <li><strong>Individual × coletivo.</strong> Trabalhos em equipe mostram todos os autores, e a minha parte é descrita apenas quando registrada.</li>
+    <li><strong>Individual × coletivo.</strong> Trabalhos em equipe aparecem marcados como coletivos, e a minha parte é descrita apenas quando registrada.</li>
     <li><strong>Sem recomendação.</strong> {{ cfg.sala_de_acoes.aviso }}</li>
   </ul>
 </section>

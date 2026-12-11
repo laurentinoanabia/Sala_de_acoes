@@ -12,7 +12,6 @@ resumo: >-
 participacao:
   modalidade: individual
   papel: Preparação e apresentação do Setor Básico; escolha e conferência das notícias de cada empresa em destaque.
-  equipe: []
 secoes:
   - titulo: Critério do Sinal da Semana
     texto: Alta se o retorno semanal passa de +1%; Baixa se fica abaixo de −1%; Estabilidade entre os dois.

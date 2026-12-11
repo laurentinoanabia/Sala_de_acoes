@@ -462,7 +462,7 @@ class Site:
                 an = b.get("analistas") or []
                 d.update(titulo=f"Boletim executivo — {self.carteira.get(b['ticker'], {}).get('empresa', b['empresa'])} ({b['ticker']}) {b['_periodo']}",
                          tipo="Boletim executivo", area="fundamentalista", data=b["_data"],
-                         autoria=", ".join(an), coletivo=len(an) > 1, projeto=f"Boletins executivos {b['_periodo']}",
+                         autoria=self.cfg["perfil"]["nome"] + (" (em equipe)" if len(an) > 1 else ""), coletivo=len(an) > 1, projeto=f"Boletins executivos {b['_periodo']}",
                          revisao=bool(b.get("revisao")), ticker=b["ticker"],
                          descricao=f"{b.get('setor', '')}. Cotação de referência R$ {b.get('cotacao', {}).get('preco', '')} ({b.get('cotacao', {}).get('data', '')}).")
             elif c.startswith("materiais/boletins-semanais/"):
@@ -479,8 +479,8 @@ class Site:
             elif c.startswith("materiais/analise-tecnica/curso/"):
                 d.update(tipo="Página interativa" if ext == ".html" else "Relatório e estudo",
                          area="analise-tecnica", projeto="Curso de Análise Técnica")
-            elif c.startswith("materiais/educacao-financeira/tpae-ii/"):
-                d.update(tipo="Entrega do projeto", area="educacao-financeira", projeto="TPAE II · CORECON-PB")
+            elif c.startswith("materiais/educacao-financeira/pesquisa-corecon/"):
+                d.update(tipo="Entrega do projeto", area="educacao-financeira", projeto="Pesquisa e Glossário · CORECON-PB")
             elif c.startswith("materiais/educacao-financeira/ensino-medio/"):
                 d.update(tipo="Slides da aula" if ext == ".html" else "Material de aula", area="educacao-financeira",
                          projeto="Educação financeira no ensino médio")
@@ -616,7 +616,9 @@ class Site:
         out = tpl.render(cfg=self.cfg, rel=rel, rota=rota, titulo=titulo, secao=secao, descricao=descricao,
                          site=self, arq=arq, gh=self.link_repo, gh_rotulo=("Ver no GitHub" if self.repo_publico else "Ver no GitHub (acesso restrito)"),
                          areas_nomes=AREAS_NOMES, hoje=date.today(), **ctx)
-        out = re.sub(r'"@REPO@([^"]+)"', lambda m: '"' + (arq(m.group(1)) or self.link_repo(m.group(1))) + '"', out)
+        # só materiais/ e boletins/ viram cópia no site; arquivos de trabalho (carteira/, empresas/...) apontam para o GitHub
+        out = re.sub(r'"@REPO@([^"]+)"', lambda m: '"' + ((arq(m.group(1)) if m.group(1).startswith(("materiais/", "boletins/")) else None)
+                                                          or self.link_repo(m.group(1))) + '"', out)
         dest = self.destino / rota / "index.html" if rota else self.destino / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(out, encoding="utf-8")
