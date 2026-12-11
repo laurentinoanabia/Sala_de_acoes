@@ -1,0 +1,515 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tesouro Direto na prática — Parte 2 (visual novo)</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>:root{--ink:#0E2240;--paper:#FFF7EA;--lav:#E5EFFC;--card:#FFFDF9;--violet:#1F5FD1;--lime:#FF9F43;--coral:#3FB6E8;--sun:#FFC93C;--muted:#44546A;--soft:#C6D6EE;--line:#C9D8EE;}
+section{padding:128px;background:var(--paper);color:var(--ink);font-family:'Nunito Sans',Arial,sans-serif;display:flex;flex-direction:column;gap:48px;box-sizing:border-box;}
+section.alt{background:var(--lav);}
+section.dark{background:var(--ink);color:var(--paper);}
+section.accent{background:var(--violet);color:var(--paper);}
+section.foot{padding:128px 128px 160px;}
+section.cover{justify-content:space-between;}
+section.center{justify-content:center;}
+h1{font-family:'Fredoka',Arial,sans-serif;font-size:120px;font-weight:600;line-height:1.05;letter-spacing:-1px;color:var(--ink);}
+h2{font-family:'Fredoka',Arial,sans-serif;font-size:64px;font-weight:600;line-height:1.1;color:var(--ink);}
+h3{font-family:'Fredoka',Arial,sans-serif;font-size:40px;font-weight:600;line-height:1.15;color:var(--ink);}
+p{font-size:30px;line-height:1.4;color:var(--muted);}
+.dark h1,.dark h2,.dark h3,.accent h1,.accent h2,.accent h3{color:var(--paper);}
+.accent .card h3,.dark .card h3{color:var(--ink);}
+.head{display:flex;flex-direction:column;gap:12px;align-items:flex-start;}
+.eyebrow{background:var(--lime);color:var(--ink);border:3px solid var(--ink);border-radius:40px;padding:6px 22px;font-size:24px;line-height:1.4;font-weight:800;letter-spacing:2px;text-transform:uppercase;}
+.lead{font-size:40px;line-height:1.3;color:var(--ink);}
+.dark .lead,.accent .lead{color:var(--paper);}
+.small{font-size:24px;line-height:1.4;color:var(--muted);}
+.dark .small{color:var(--soft);}
+.ink{color:var(--ink);}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.3;color:var(--muted);}
+.dark .source{color:var(--soft);}
+.art{position:absolute;}
+.cards{display:flex;gap:40px;}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;}
+.card{flex:1;background:var(--card);border:3px solid var(--ink);border-radius:32px;padding:36px;display:flex;flex-direction:column;gap:16px;box-shadow:10px 10px 0 var(--ink);}
+.card.lime{background:var(--lime);}
+.card.lav{background:var(--lav);}
+.card.lime .tag,.card.lime .num,.card.lime .bignum,.card.lime .ico{color:var(--ink);}
+.ch{display:flex;gap:16px;align-items:center;}
+.ch.between{justify-content:space-between;}
+.ico{width:48px;height:48px;color:var(--violet);flex:none;}
+.ico.big{width:72px;height:72px;}
+.tag{font-size:24px;line-height:1.4;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--violet);}
+.num{font-family:'Fredoka',Arial,sans-serif;font-size:64px;font-weight:600;line-height:1.1;color:var(--violet);}
+.bignum{font-family:'Fredoka',Arial,sans-serif;font-size:120px;font-weight:600;line-height:1;color:var(--violet);}
+.callout{background:var(--lime);color:var(--ink);border:3px solid var(--ink);border-radius:24px;padding:24px 36px;box-shadow:8px 8px 0 var(--ink);}
+.rows{display:flex;flex-direction:column;flex:1;}
+.row{display:flex;gap:32px;align-items:center;padding:14px 0;border-top:3px dashed var(--line);}
+.rnum{width:80px;height:80px;flex:none;box-sizing:border-box;border:3px solid var(--ink);border-radius:40px;background:var(--lime);font-family:'Fredoka',Arial,sans-serif;font-size:40px;font-weight:600;line-height:74px;text-align:center;color:var(--ink);}
+.rtext{display:flex;flex-direction:column;gap:4px;flex:1;}
+.split{display:flex;gap:64px;align-items:flex-start;}
+.split.mid{align-items:center;}
+.col{display:flex;flex-direction:column;gap:24px;flex:1;}
+.tablebox{display:flex;flex-direction:column;gap:16px;flex:none;}
+.tbl{background:var(--card);border:3px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:10px 10px 0 var(--ink);}
+table{width:100%;font-size:28px;color:var(--ink);font-family:'Nunito Sans',Arial,sans-serif;}
+th,td{padding:16px 20px;}
+th{color:var(--paper);}
+tr.hd{background:var(--ink);}
+tr.b{background:var(--card);}
+tr.z{background:var(--lav);}
+td.hl{color:var(--violet);}
+.timeline{display:flex;gap:20px;align-items:center;}
+.mile{width:360px;flex:none;box-sizing:border-box;background:var(--violet);border:3px solid var(--ink);border-radius:32px;padding:32px;display:flex;flex-direction:column;gap:12px;box-shadow:10px 10px 0 var(--ink);}
+.mile h3{color:var(--paper);}
+.mile .tag{color:var(--paper);}
+.onink{color:var(--paper);}
+.arrow{width:64px;height:32px;flex:none;background:var(--ink);}
+.obj{display:flex;gap:28px;align-items:center;padding:16px 0;border-top:3px dashed var(--line);}
+.oico{width:56px;height:56px;color:var(--violet);flex:none;}
+.objt{flex:1;color:var(--ink);}
+.pill{width:480px;flex:none;box-sizing:border-box;background:var(--violet);color:var(--paper);border:3px solid var(--ink);border-radius:20px;padding:14px 28px;font-weight:700;box-shadow:6px 6px 0 var(--ink);}
+.flow{display:flex;gap:40px;align-items:center;}
+.bank{flex:none;width:440px;}
+.mid{flex:1;display:flex;flex-direction:column;gap:20px;align-items:center;}
+.midlab{color:var(--ink);font-weight:700;text-align:center;}
+.link{width:520px;height:2px;color:var(--violet);border-width:6px;}
+.link.back{color:var(--coral);}
+.intro{display:flex;flex-direction:column;gap:32px;width:1000px;align-items:flex-start;}
+.formula{font-family:'Fredoka',Arial,sans-serif;font-size:40px;font-weight:600;line-height:1.2;color:var(--violet);}
+.seesaw{position:relative;width:640px;height:200px;flex:none;}
+.chip{position:absolute;background:var(--card);border:3px solid var(--ink);border-radius:20px;padding:4px 16px;font-size:24px;line-height:1.4;font-weight:800;color:var(--ink);}
+.persona{flex-direction:row;gap:28px;align-items:flex-start;padding:32px;}
+.ptext{display:flex;flex-direction:column;gap:8px;flex:1;}
+ul.list{font-size:30px;line-height:1.4;color:var(--ink);padding-left:40px;}
+ul.list li{margin-bottom:20px;}
+ul.refs{font-size:24px;line-height:1.4;color:var(--muted);padding-left:32px;}
+ul.refs li{margin-bottom:10px;}
+ul.refs a{color:var(--violet);}
+@keyframes rise{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0px);}}
+@keyframes pop{from{opacity:0;transform:scale(0.92);}to{opacity:1;transform:scale(1);}}
+.card,.row,.obj,.mile,.intro,.callout{animation:rise 500ms ease-out both;animation-delay:calc(var(--i, 0) * 120ms);}
+.art{animation:pop 700ms ease-out both;animation-delay:200ms;}
+
+body{margin:0;background:#222;font-family:'Nunito Sans',Arial,sans-serif} *{box-sizing:border-box} h1,h2,h3,p{margin:0}
+.frame{width:min(96vw,1280px);margin:24px auto} .scale{width:100%;aspect-ratio:16/9;overflow:hidden;position:relative;container-type:inline-size}
+.scale>section{position:absolute;top:0;left:0;width:1920px;height:1080px;transform-origin:0 0;transform:scale(calc(100cqw / 1920px))}
+.nt{background:#fff;padding:8px 16px;border-radius:0 0 8px 8px} .nt pre{white-space:pre-wrap;font-family:inherit;font-size:14px}
+</style></head><body><div class="frame"><div class="scale"><section id="cover" class="dark cover">
+<svg class="art" style="right:128px;top:200px;width:600px;height:600px" aria-label="Celular com gráfico subindo e moedas" viewBox="0 0 600 600" width="600" height="600"><circle cx="300" cy="300" r="280" fill="#1F5FD1"/><path d="M40 480 v30 a70 20 0 0 0 140 0 v-30" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><ellipse cx="110" cy="480" rx="70" ry="20" fill="#FFE08A" stroke="#0E2240" stroke-width="6"/><path d="M40 444 v30 a70 20 0 0 0 140 0 v-30" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><ellipse cx="110" cy="444" rx="70" ry="20" fill="#FFE08A" stroke="#0E2240" stroke-width="6"/><path d="M40 408 v30 a70 20 0 0 0 140 0 v-30" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><ellipse cx="110" cy="408" rx="70" ry="20" fill="#FFE08A" stroke="#0E2240" stroke-width="6"/><rect x="185" y="60" width="250" height="470" rx="44" fill="#FFF7EA" stroke="#0E2240" stroke-width="8"/><rect x="210" y="110" width="200" height="350" rx="18" fill="#FFFFFF" stroke="#0E2240" stroke-width="6"/><rect x="275" y="80" width="70" height="12" rx="6" fill="#0E2240"/><circle cx="310" cy="495" r="14" fill="none" stroke="#0E2240" stroke-width="6"/><rect x="232" y="350" width="36" height="90" rx="8" fill="#FF9F43" stroke="#0E2240" stroke-width="5"/><rect x="292" y="290" width="36" height="150" rx="8" fill="#3FB6E8" stroke="#0E2240" stroke-width="5"/><rect x="352" y="210" width="36" height="230" rx="8" fill="#1F5FD1" stroke="#0E2240" stroke-width="5"/><polyline points="236,300 290,250 330,262 380,172" fill="none" stroke="#0E2240" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polygon points="384,140 402,184 360,176" fill="#0E2240"/><circle cx="505" cy="140" r="48" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><circle cx="505" cy="140" r="28" fill="none" stroke="#0E2240" stroke-width="5"/><path d="M500 300 L507 317 L524 324 L507 331 L500 348 L493 331 L476 324 L493 317 Z" fill="#FF9F43"/><path d="M110 120 L116 134 L130 140 L116 146 L110 160 L104 146 L90 140 L104 134 Z" fill="#FF9F43"/><path d="M470 520 L475 531 L486 536 L475 541 L470 552 L465 541 L454 536 L465 531 Z" fill="#FFC93C"/></svg>
+<div class="intro">
+<p class="eyebrow">Educação Financeira · Aula 2</p>
+<h1>Tesouro Direto na prática</h1>
+<p class="lead">Como investir, os títulos Reserva, RendA+ e Educa+ — e o que são CDI e CDB</p>
+</div>
+<p class="small">Sala de Ações · UFPB · Novembro de 2026</p>
+
+</section>
+</div><details class="nt"><summary>Slide 1 · notas</summary><pre>FALA: Bom dia, pessoal! Na aula passada a gente viu o que é o Tesouro Direto e como ele se compara com a poupança. Hoje a gente vai para a prática: como investir de verdade, quais são os títulos novos com objetivo (Reserva, RendA+ e Educa+) e, no fim, dois nomes que vocês veem em todo app de banco: CDI e CDB.
+
+PARA VOCÊ: a aula tem 3 partes e termina com uma dinâmica de 10 minutos. Se o tempo apertar, os slides de aprofundamento (marcação a mercado e a conta do CDB) podem ser passados mais rápido.</pre></details></div><div class="frame"><div class="scale"><section id="relembrando" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Relembrando a aula 1</p>
+<h2>Tesouro Direto: você empresta dinheiro ao governo</h2>
+</div>
+<p class="lead">O governo devolve com juros. Já conhecemos as três famílias de títulos:</p>
+<div class="cards">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="activity" class="ico"></i><p class="tag">Pós-fixado</p></div><h3>Tesouro Selic</h3><p>Acompanha a taxa Selic. Bom para a reserva de emergência.</p></div>
+<div class="card lime" style="--i:1"><div class="ch"><i data-lucide="lock" class="ico"></i><p class="tag">Prefixado</p></div><h3>Tesouro Prefixado</h3><p class="ink">Taxa combinada no dia da compra: você já sabe quanto recebe no vencimento.</p></div>
+<div class="card" style="--i:2"><div class="ch"><i data-lucide="chart" class="ico"></i><p class="tag">Híbrido</p></div><h3>Tesouro IPCA+</h3><p>Inflação mais uma taxa fixa. Protege o poder de compra no longo prazo.</p></div>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 2 · notas</summary><pre>FALA: Quem lembra o que é o Tesouro Direto? (deixe responderem) Isso: é emprestar dinheiro para o governo federal. Em troca, ele devolve com juros. Os títulos se dividem em três famílias: o Selic, que acompanha a taxa básica de juros; o Prefixado, em que a taxa é combinada no dia da compra; e o IPCA+, que paga a inflação mais uma taxa fixa.
+
+PARA VOCÊ: "pós-fixado" quer dizer que o rendimento só é conhecido depois, porque depende da Selic de cada dia. "Prefixado" é o contrário: a taxa é fixada antes. "Híbrido" mistura as duas coisas: uma parte varia (a inflação) e outra é fixa.</pre></details></div><div class="frame"><div class="scale"><section id="roteiro" class="alt">
+<div class="head">
+<p class="eyebrow">Roteiro</p>
+<h2>O que vamos ver hoje</h2>
+</div>
+<div class="cards">
+<div class="card" style="--i:0"><div class="ch between"><p class="bignum">01</p><i data-lucide="key" class="ico big"></i></div><h3>Como investir no Tesouro Direto</h3><p>Passo a passo, custos, impostos e marcação a mercado.</p></div>
+<div class="card" style="--i:1"><div class="ch between"><p class="bignum">02</p><i data-lucide="star" class="ico big"></i></div><h3>Títulos com objetivo</h3><p>Tesouro Reserva, Tesouro RendA+ e Tesouro Educa+.</p></div>
+<div class="card lime" style="--i:2"><div class="ch between"><p class="bignum">03</p><i data-lucide="trust" class="ico big"></i></div><h3>Além do Tesouro: CDI e CDB</h3><p class="ink">O que são, quanto rendem e quem garante o seu dinheiro.</p></div>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 3 · notas</summary><pre>FALA: Hoje são três partes. Primeiro, como investir na prática: o passo a passo e quanto custa. Depois, três títulos que têm um objetivo específico. E por último, saindo do Tesouro, a gente vai entender o CDI e o CDB, que aparecem em todo app de banco.
+
+PARA VOCÊ: no fim tem uma dinâmica em grupos. Vale avisar a turma logo no começo que eles vão precisar usar o que aprenderem.</pre></details></div><div class="frame"><div class="scale"><section id="passo-a-passo">
+<div class="head">
+<p class="eyebrow">Parte 1 · Como investir</p>
+<h2>Do zero à primeira compra em 5 passos</h2>
+</div>
+<div class="split">
+<div class="rows">
+<div class="row" style="--i:0"><p class="rnum">1</p><div class="rtext"><h3>Tenha CPF e conta em banco ou corretora</h3><p>Menor de 18? A conta é aberta com um responsável legal.</p></div></div>
+<div class="row" style="--i:1"><p class="rnum">2</p><div class="rtext"><h3>Acesse o Tesouro Direto</h3><p>Pelo site ou app do Tesouro, ou no app do seu banco.</p></div></div>
+<div class="row" style="--i:2"><p class="rnum">3</p><div class="rtext"><h3>Simule antes de comprar</h3><p>Ele mostra quanto cada título rende, já com impostos.</p></div></div>
+<div class="row" style="--i:3"><p class="rnum">4</p><div class="rtext"><h3>Escolha o título e o valor</h3><p>Transfira por Pix ou TED e confirme a compra.</p></div></div>
+<div class="row" style="--i:4"><p class="rnum">5</p><div class="rtext"><h3>Acompanhe e resgate quando precisar</h3><p>O extrato mostra o saldo. Dá para vender antes do prazo.</p></div></div>
+</div>
+<svg class="pop" style="width:400px;height:580px;flex:none" aria-label="Celular com uma lista de tarefas concluídas" viewBox="0 0 400 580" width="400" height="580"><circle cx="200" cy="300" r="190" fill="#FF9F43"/><rect x="80" y="40" width="240" height="500" rx="40" fill="#FFFDF9" stroke="#0E2240" stroke-width="8"/><rect x="165" y="62" width="70" height="12" rx="6" fill="#0E2240"/><circle cx="130" cy="150" r="22" fill="#1F5FD1" stroke="#0E2240" stroke-width="5"/><polyline points="119,150 127,159 142,141" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="168" y="136" width="120" height="12" rx="6" fill="#0E2240"/><rect x="168" y="158" width="80" height="10" rx="5" fill="#C6D6EE"/><circle cx="130" cy="250" r="22" fill="#1F5FD1" stroke="#0E2240" stroke-width="5"/><polyline points="119,250 127,259 142,241" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="168" y="236" width="120" height="12" rx="6" fill="#0E2240"/><rect x="168" y="258" width="80" height="10" rx="5" fill="#C6D6EE"/><circle cx="130" cy="350" r="22" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="168" y="336" width="120" height="12" rx="6" fill="#0E2240"/><rect x="168" y="358" width="80" height="10" rx="5" fill="#C6D6EE"/><rect x="110" y="430" width="180" height="56" rx="28" fill="#3FB6E8" stroke="#0E2240" stroke-width="5"/><circle cx="340" cy="110" r="40" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><circle cx="340" cy="110" r="24" fill="none" stroke="#0E2240" stroke-width="4"/><path d="M50 460 L56 474 L70 480 L56 486 L50 500 L44 486 L30 480 L44 474 Z" fill="#1F5FD1"/></svg>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 4 · notas</summary><pre>FALA: Investir no Tesouro é mais simples do que parece. Primeiro: você precisa de CPF e de uma conta num banco ou corretora que trabalhe com o Tesouro Direto. Quem tem menos de 18 anos também pode investir, mas um responsável abre a conta junto. Depois você entra no site ou app do Tesouro, ou no próprio app do banco. Antes de comprar, usem o simulador: ele mostra quanto cada título rende, já descontando imposto. Aí é escolher o título, transferir o dinheiro e confirmar. Depois é só acompanhar.
+
+PARA VOCÊ: corretora é uma instituição que faz a ponte entre você e os investimentos. Hoje muitas não cobram nada para operar o Tesouro. Se perguntarem "qual corretora?", não indique uma específica: diga para comparar taxas e ver se ela é habilitada no site do Tesouro Direto.</pre></details></div><div class="frame"><div class="scale"><section id="custos" class="alt foot">
+<div class="head">
+<p class="eyebrow">Quanto custa</p>
+<h2>Três custos para ficar de olho</h2>
+</div>
+<div class="cards">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="key" class="ico"></i><p class="tag">Valor mínimo</p></div><p class="num">1%</p><p>do preço do título. Em 17/09/2026, o Prefixado 2029 saía por R$ 7,46 e o Tesouro Selic por R$ 198,41.</p></div>
+<div class="card" style="--i:1"><div class="ch"><i data-lucide="lock" class="ico"></i><p class="tag">Custódia da B3</p></div><p class="num">0,20% a.a.</p><p>Paga pela guarda dos títulos. No Tesouro Selic e no Reserva, é zero até R$ 10 mil.</p></div>
+<div class="card" style="--i:2"><div class="ch"><i data-lucide="clock" class="ico"></i><p class="tag">Imposto de Renda</p></div><p class="num">22,5% → 15%</p><p>Só sobre o lucro, e a alíquota cai quanto mais tempo você fica. Tabela no próximo slide.</p></div>
+</div>
+<p class="callout" style="--i:3">Muitas corretoras não cobram taxa própria. Compare antes de abrir a conta.</p>
+<p class="source" style="bottom:auto;top:952px;left:50%;transform:translateX(-50%)">Fontes: B3 (tarifas do Tesouro Direto); InvestNews, preços de 17/09/2026.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 5 · notas</summary><pre>FALA: Quanto precisa para começar? Bem pouco: você compra pedaços do título, a partir de 1% do preço dele. Tem título que dá para comprar com menos de 10 reais. Existe uma taxa de custódia de 0,20% ao ano, que é o "aluguel do cofre" da B3, a bolsa que guarda os títulos. No Tesouro Selic e no Reserva, ela é zero até 10 mil reais. E existe o Imposto de Renda, que cai com o tempo.
+
+PARA VOCÊ: custódia = guarda. A B3 é quem registra que aquele título é seu. "a.a." quer dizer "ao ano". O preço do título muda todo dia, por isso os valores mínimos são só um exemplo de setembro.</pre></details></div><div class="frame"><div class="scale"><section id="impostos" class="foot">
+<div class="head">
+<p class="eyebrow">Impostos</p>
+<h2>Quanto mais tempo, menos imposto</h2>
+</div>
+<div class="split">
+<div class="tablebox" style="width:920px">
+<div class="tbl">
+<table>
+<tr class="hd"><th style="width:60%">Tempo aplicado</th><th style="width:40%">IR sobre o lucro</th></tr>
+<tr class="b"><td>Até 180 dias</td><td>22,5%</td></tr>
+<tr class="z"><td>De 181 a 360 dias</td><td>20%</td></tr>
+<tr class="b"><td>De 361 a 720 dias</td><td>17,5%</td></tr>
+<tr class="z"><td>Acima de 720 dias</td><td class="hl">15%</td></tr>
+</table>
+</div>
+<p class="small">Vale para Tesouro e CDB. A poupança é isenta.</p>
+</div>
+<div class="card lime" style="--i:1"><div class="ch"><i data-lucide="warning" class="ico"></i><p class="tag">IOF</p></div><h3>O pedágio dos primeiros 30 dias</h3><p class="ink">Resgatou antes de 30 dias? O IOF pode levar até 96% do lucro no 1º dia. Do 30º dia em diante, ele some.</p></div>
+</div>
+<p class="callout" style="--i:2">Lucro de R$ 100 em 1 ano → IR de 17,5% = R$ 17,50. Você fica com R$ 82,50.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 6 · notas</summary><pre>FALA: O imposto é só sobre o lucro, nunca sobre o dinheiro que você colocou. E ele diminui com o tempo: quem fica mais de dois anos paga 15%. Tem também o IOF, que só aparece se você tirar o dinheiro antes de 30 dias. É um incentivo para não ficar entrando e saindo. No exemplo: lucrei 100 reais em um ano, pago 17,50 e fico com 82,50.
+
+PARA VOCÊ: o imposto é descontado automaticamente na hora do resgate, a pessoa não precisa pagar nada por fora. "Regressiva" quer dizer que a alíquota vai caindo. Essas mesmas regras valem para CDB, que aparece na parte 3.</pre></details></div><div class="frame"><div class="scale"><section id="marcacao" class="alt">
+<div class="head">
+<p class="eyebrow">Aprofundando</p>
+<h2>Marcação a mercado</h2>
+</div>
+<div class="split">
+<div class="col">
+<p class="ink">Prefixados e IPCA+ são negociados todo dia. Se os juros sobem, quem compra agora quer a taxa nova — e o seu título, com a taxa antiga, vale menos.</p>
+<div class="seesaw">
+<svg style="position:absolute;left:0px;top:0px;width:640px;height:200px" aria-label="Gangorra: o lado dos juros sobe e o lado do preço desce" viewBox="0 0 640 200" width="640" height="200"><polygon points="320,120 268,196 372,196" fill="#1F5FD1" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><line x1="60" y1="64" x2="580" y2="172" stroke="#0E2240" stroke-width="24" stroke-linecap="round"/><line x1="60" y1="64" x2="580" y2="172" stroke="#FF9F43" stroke-width="12" stroke-linecap="round"/><circle cx="100" cy="36" r="30" fill="#3FB6E8" stroke="#0E2240" stroke-width="6"/><rect x="500" y="94" width="60" height="60" rx="12" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/></svg>
+<p class="chip" style="left:0px;top:116px;width:210px">Juros sobem</p>
+<p class="chip" style="left:400px;top:6px;width:170px">Preço cai</p>
+</div>
+</div>
+<div class="tablebox" style="width:860px">
+<p class="tag">Título que paga R$ 1.000 daqui a 1 ano</p>
+<div class="tbl">
+<table>
+<tr class="hd"><th style="width:55%">Juros do mercado</th><th style="width:45%">Preço do título hoje</th></tr>
+<tr class="b"><td>11% ao ano</td><td class="hl">R$ 900,90 (subiu)</td></tr>
+<tr class="z"><td>13% ao ano (sua compra)</td><td>R$ 884,96</td></tr>
+<tr class="b"><td>15% ao ano</td><td>R$ 869,57 (caiu)</td></tr>
+</table>
+</div>
+</div>
+</div>
+<p class="callout" style="--i:1">Levou até o vencimento? Recebe a taxa combinada. O risco é de quem vende antes.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 7 · notas</summary><pre>FALA: Esse é o ponto mais difícil da aula, então vamos com calma. Funciona como uma gangorra: quando os juros sobem, o preço do título cai. Imaginem que eu comprei um título que vai me pagar 1.000 reais daqui a um ano, com juros de 13%. Hoje ele vale 884,96. Se amanhã os juros do mercado subirem para 15%, ninguém vai querer o meu título de 13%, então para vender eu preciso baixar o preço: ele passa a valer 869,57. Se os juros caírem para 11%, o meu título fica mais atraente e passa a valer 900,90. Mas atenção: quem leva até o fim recebe os 13% combinados, sem susto.
+
+PARA VOCÊ: a conta é 1.000 dividido por (1 + taxa). Ex.: 1.000 ÷ 1,13 = 884,96. Isso se chama "trazer a valor presente". O Tesouro Selic quase não sofre com isso, e o Tesouro Reserva não sofre nada, por isso eles são os indicados para a reserva de emergência.</pre></details></div><div class="frame"><div class="scale"><section id="reserva" class="dark center foot" data-transition="fade">
+<svg class="art" style="right:128px;top:240px;width:560px;height:560px" aria-label="Celular com relógio e raio, representando resgate a qualquer hora" viewBox="0 0 560 560" width="560" height="560"><circle cx="280" cy="280" r="260" fill="#1F5FD1"/><rect x="150" y="50" width="260" height="460" rx="44" fill="#FFFDF9" stroke="#0E2240" stroke-width="8"/><rect x="245" y="70" width="70" height="12" rx="6" fill="#0E2240"/><circle cx="280" cy="230" r="90" fill="#FF9F43" stroke="#0E2240" stroke-width="8"/><rect x="275" y="150" width="10" height="20" rx="5" fill="#0E2240"/><rect x="275" y="290" width="10" height="20" rx="5" fill="#0E2240"/><rect x="200" y="225" width="20" height="10" rx="5" fill="#0E2240"/><rect x="340" y="225" width="20" height="10" rx="5" fill="#0E2240"/><line x1="280" y1="230" x2="280" y2="178" stroke="#0E2240" stroke-width="10" stroke-linecap="round"/><line x1="280" y1="230" x2="320" y2="252" stroke="#0E2240" stroke-width="10" stroke-linecap="round"/><circle cx="280" cy="230" r="10" fill="#0E2240"/><polygon points="300,350 245,425 283,425 262,488 332,398 292,398 312,350" fill="#3FB6E8" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><circle cx="85" cy="170" r="42" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><circle cx="85" cy="170" r="25" fill="none" stroke="#0E2240" stroke-width="5"/><circle cx="485" cy="420" r="34" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><circle cx="485" cy="420" r="19" fill="none" stroke="#0E2240" stroke-width="4"/><path d="M470 100 L477 117 L494 124 L477 131 L470 148 L463 131 L446 124 L463 117 Z" fill="#FF9F43"/><path d="M90 420 L96 434 L110 440 L96 446 L90 460 L84 446 L70 440 L84 434 Z" fill="#FF9F43"/></svg>
+<div class="intro">
+<p class="eyebrow">Parte 2 · Títulos com objetivo</p>
+<h1>Tesouro Reserva</h1>
+<p class="lead">A “poupança 24 horas” do governo.</p>
+<p class="small" style="font-size:40px" data-fit="grow">Lançado em 11 de maio de 2026 para quem quer montar a reserva de emergência começando com R$ 1.</p>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 8 · notas</summary><pre>FALA: Agora, os títulos novos. O primeiro é bem recente: o Tesouro Reserva, lançado em maio deste ano. A ideia é concorrer com a poupança: é tão fácil quanto ela, mas rende mais.
+
+PARA VOCÊ: reserva de emergência é o dinheiro guardado para imprevistos (o celular quebrou, perdeu o emprego). O mais importante nela não é render muito, e sim poder sacar rápido sem perder dinheiro. Por isso o Reserva foi pensado para esse uso.</pre></details></div><div class="frame"><div class="scale"><section id="reserva-como" class="foot">
+<div class="head">
+<p class="eyebrow">Tesouro Reserva</p>
+<h2>Como ele funciona</h2>
+</div>
+<div class="grid3">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="key" class="ico"></i><p class="num">R$ 1</p></div><p>É o mínimo para aplicar e também para resgatar.</p></div>
+<div class="card lime" style="--i:1"><div class="ch"><i data-lucide="clock" class="ico"></i><p class="num">24 horas</p></div><p class="ink">Resgate via Pix, inclusive fim de semana e feriado.</p></div>
+<div class="card" style="--i:2"><div class="ch"><i data-lucide="chart" class="ico"></i><p class="num">100% Selic</p></div><p>Rende praticamente o mesmo que o Tesouro Selic.</p></div>
+<div class="card" style="--i:3"><div class="ch"><i data-lucide="lock" class="ico"></i><p class="num">Não cai</p></div><p>Sem marcação a mercado: o saldo não oscila.</p></div>
+<div class="card" style="--i:4"><div class="ch"><i data-lucide="book" class="ico"></i><p class="num">IR e IOF</p></div><p>Mesma tabela regressiva; IOF só antes de 30 dias.</p></div>
+<div class="card lav" style="--i:5"><div class="ch"><i data-lucide="lightning" class="ico"></i><p class="num">No app</p></div><p>Começou no Banco do Brasil; outros estão chegando.</p></div>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 9 · notas</summary><pre>FALA: Como funciona? Dá para começar com 1 real. O resgate cai via Pix a qualquer hora, até no domingo à noite. Ele rende o mesmo que o Tesouro Selic, ou seja, acompanha a Selic. E uma diferença importante: o valor não oscila, ele só cresce. Paga imposto como os outros títulos. Ele começou pelo app do Banco do Brasil, e outros bancos e corretoras estão sendo conectados.
+
+PARA VOCÊ: segundo a InfoMoney, só há uma pausa de manutenção da meia-noite à 1h. A B3 tem um programa para os bancos se conectarem à nova plataforma 24 horas até 31/12/2026, por isso a lista de onde comprar está aumentando. Se perguntarem "onde eu compro?", peça para verem no app do próprio banco ou no site do Tesouro Direto.</pre></details></div><div class="frame"><div class="scale"><section id="reserva-compara" class="alt foot">
+<div class="head">
+<p class="eyebrow">Comparando</p>
+<h2>Poupança × Selic × Reserva</h2>
+</div>
+<div class="tbl">
+<table>
+<tr class="hd"><th style="width:22%"></th><th style="width:26%">Poupança</th><th style="width:26%">Tesouro Selic</th><th style="width:26%">Tesouro Reserva</th></tr>
+<tr class="b"><td>Quanto rende</td><td>0,5% ao mês + TR</td><td>100% da Selic</td><td class="hl">100% da Selic</td></tr>
+<tr class="z"><td>Aplicação mínima</td><td>Qualquer valor</td><td>1% do título (≈ R$ 198)</td><td class="hl">R$ 1</td></tr>
+<tr class="b"><td>Resgate</td><td>Na hora, mas só rende no “aniversário”</td><td>Dias úteis, no horário da plataforma</td><td class="hl">24 h por dia, via Pix</td></tr>
+<tr class="z"><td>O valor oscila?</td><td>Não</td><td>Um pouco, no curto prazo</td><td class="hl">Não</td></tr>
+<tr class="b"><td>Imposto</td><td>Isenta</td><td>IR regressivo</td><td>IR regressivo</td></tr>
+<tr class="z"><td>Quem garante</td><td>FGC, até R$ 250 mil</td><td>Governo federal</td><td>Governo federal</td></tr>
+</table>
+</div>
+<p class="source"></p>
+
+</section>
+</div><details class="nt"><summary>Slide 10 · notas</summary><pre>FALA: Colocando lado a lado. A poupança é isenta de imposto, mas rende só 0,5% ao mês mais a TR quando a Selic está alta, ou seja, uns 70% da Selic. O Tesouro Selic rende a Selic inteira, mas só funciona em dias úteis e tem um mínimo maior. O Reserva junta o melhor dos dois: rende a Selic, começa com 1 real e funciona 24 horas. Ele paga imposto, mas mesmo assim rende mais que a poupança com os juros de hoje.
+
+PARA VOCÊ: TR é a Taxa Referencial, um índice pequeno que o Banco Central calcula e soma à poupança. "Aniversário" é o dia do mês em que você depositou: se sacar antes dele, perde o rendimento daquele mês. A regra da poupança muda se a Selic ficar em 8,5% ou menos: aí ela passa a render 70% da Selic + TR.</pre></details></div><div class="frame"><div class="scale"><section id="renda" class="foot">
+<svg class="art" style="right:128px;top:128px;width:320px;height:180px" aria-label="Ampulheta ao lado de uma pilha de moedas" viewBox="0 0 320 180" width="320" height="180"><ellipse cx="160" cy="95" rx="155" ry="85" fill="#E5EFFC"/><rect x="70" y="20" width="100" height="12" rx="6" fill="#0E2240"/><rect x="70" y="148" width="100" height="12" rx="6" fill="#0E2240"/><path d="M82 32 L158 32 L124 90 L158 148 L82 148 L116 90 Z" fill="#FFFDF9" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><polygon points="96,44 144,44 120,80" fill="#FFC93C"/><polygon points="92,145 148,145 120,116" fill="#FFC93C"/><path d="M200 140 v22 a45 13 0 0 0 90 0 v-22" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><ellipse cx="245" cy="140" rx="45" ry="13" fill="#FFE08A" stroke="#0E2240" stroke-width="5"/><path d="M200 114 v22 a45 13 0 0 0 90 0 v-22" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><ellipse cx="245" cy="114" rx="45" ry="13" fill="#FFE08A" stroke="#0E2240" stroke-width="5"/><path d="M200 88 v22 a45 13 0 0 0 90 0 v-22" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><ellipse cx="245" cy="88" rx="45" ry="13" fill="#FFE08A" stroke="#0E2240" stroke-width="5"/><path d="M290 24 L295 36 L307 41 L295 46 L290 58 L285 46 L273 41 L285 36 Z" fill="#1F5FD1"/></svg>
+<div class="head">
+<p class="eyebrow">Tesouro RendA+ · Aposentadoria Extra</p>
+<h2>RendA+: renda extra por 20 anos</h2>
+</div>
+<div class="timeline">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="chart" class="ico"></i><p class="tag">Fase 1 · Acumulação</p></div><h3>Você vai comprando</h3><p>Quando e quanto quiser, a partir de cerca de R$ 30. Rende IPCA + uma taxa fixa.</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="mile" style="--i:1"><p class="tag">Data de conversão</p><h3>Você escolhe o ano</h3><p class="onink">2030, 2035, 2040… até 2065</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card lime" style="--i:2"><div class="ch"><i data-lucide="home" class="ico"></i><p class="tag">Fase 2 · Renda</p></div><h3>240 parcelas mensais</h3><p class="ink">20 anos recebendo todo mês, com correção pela inflação.</p></div>
+</div>
+<p class="callout" style="--i:3">Exemplo: comprou o RendA+ 2060? Recebe de 2060 até 2080. Ele complementa o INSS, não substitui: o INSS paga a vida toda.</p>
+<p class="source">Fontes: Tesouro Nacional (material oficial do RendA+); InfoMoney.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 11 · notas</summary><pre>FALA: O RendA+ é para a aposentadoria. Funciona em duas fases. Na primeira, você vai comprando aos poucos, por anos. Você escolhe o ano em que quer se aposentar, de 2030 a 2065, de 5 em 5 anos. A partir desse ano, em vez de receber tudo de uma vez, você recebe 240 parcelas, ou seja, 20 anos de um dinheiro extra todo mês, corrigido pela inflação. Parece longe para vocês, mas quanto mais cedo começa, menos precisa guardar por mês.
+
+PARA VOCÊ: "correção pela inflação" significa que a parcela acompanha a alta dos preços, então ela mantém o poder de compra. O RendA+ é um tipo de IPCA+ (oficialmente é uma NTN-B). O INSS é a aposentadoria pública e é vitalícia; o RendA+ acaba depois de 20 anos.</pre></details></div><div class="frame"><div class="scale"><section id="educa" class="alt foot">
+<svg class="art" style="right:128px;top:128px;width:320px;height:180px" aria-label="Capelo de formatura sobre uma pilha de livros" viewBox="0 0 320 180" width="320" height="180"><ellipse cx="160" cy="95" rx="155" ry="85" fill="#FFF7EA"/><rect x="60" y="140" width="200" height="30" rx="6" fill="#3FB6E8" stroke="#0E2240" stroke-width="6"/><rect x="78" y="110" width="180" height="30" rx="6" fill="#1F5FD1" stroke="#0E2240" stroke-width="6"/><rect x="66" y="80" width="190" height="30" rx="6" fill="#FFC93C" stroke="#0E2240" stroke-width="6"/><rect x="120" y="44" width="80" height="30" rx="4" fill="#0E2240"/><polygon points="160,8 272,40 160,72 48,40" fill="#0E2240"/><line x1="252" y1="44" x2="252" y2="86" stroke="#FF9F43" stroke-width="6" stroke-linecap="round"/><circle cx="252" cy="90" r="8" fill="#FF9F43" stroke="#0E2240" stroke-width="3"/><path d="M30 20 L35 32 L47 37 L35 42 L30 54 L25 42 L13 37 L25 32 Z" fill="#1F5FD1"/></svg>
+<div class="head">
+<p class="eyebrow">Tesouro Educa+</p>
+<h2>Educa+: os estudos em 60 parcelas</h2>
+</div>
+<div class="timeline">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="users" class="ico"></i><p class="tag">Fase 1 · Acumulação</p></div><h3>A família junta</h3><p>De 3 a 18 anos antes, a partir de cerca de R$ 30. Parentes podem ajudar pela “vaquinha”.</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="mile" style="--i:1"><p class="tag">Início</p><h3>Janeiro do ano escolhido</h3><p class="onink">1ª parcela em 15/01</p></div>
+<x-shape kind="arrow-right" class="arrow"></x-shape>
+<div class="card lime" style="--i:2"><div class="ch"><i data-lucide="graduation-cap" class="ico"></i><p class="tag">Fase 2 · Estudos</p></div><h3>60 parcelas mensais</h3><p class="ink">5 anos, o tempo de uma graduação, corrigidos pela inflação.</p></div>
+</div>
+<p class="callout" style="--i:3">Exemplo: para receber R$ 1.000 por mês (em valores de hoje) de 2036 a 2040, seria preciso aplicar hoje cerca de R$ 28,2 mil, com a taxa de 14/10/2026: IPCA + 6,69% ao ano.</p>
+<p class="source">Fontes: Tesouro Direto; InfoMoney; simulação Valor Final com taxa do Tesouro Transparente (14/10/2026).</p>
+
+</section>
+</div><details class="nt"><summary>Slide 12 · notas</summary><pre>FALA: O Educa+ é o irmão mais novo do RendA+, só que pensado para os estudos. A família vai guardando durante anos e, no ano escolhido, o dinheiro volta em 60 parcelas, que são 5 anos, o tempo médio de uma faculdade. O primeiro pagamento sai sempre em 15 de janeiro. Tem até uma "vaquinha": avós, tios e padrinhos podem depositar para a criança. No exemplo: quem quiser 1.000 reais por mês durante a faculdade, a partir de 2036, precisaria aplicar hoje uns 28 mil. Se começar quando a criança nasce e for aos poucos, fica bem mais leve.
+
+PARA VOCÊ: o nome é só o objetivo. O dinheiro das parcelas pode ser usado para qualquer coisa, não precisa provar que foi para estudo. Os R$ 28,2 mil vêm de um simulador com a taxa do dia 14/10/2026; a taxa muda todo dia útil, então o valor é só uma ideia de grandeza.</pre></details></div><div class="frame"><div class="scale"><section id="renda-educa" class="foot">
+<div class="head">
+<p class="eyebrow">RendA+ e Educa+</p>
+<h2>O que saber antes de investir</h2>
+</div>
+<div class="split">
+<div class="tablebox" style="width:1000px">
+<div class="tbl">
+<table>
+<tr class="hd"><th style="width:30%"></th><th style="width:35%">RendA+</th><th style="width:35%">Educa+</th></tr>
+<tr class="b"><td>Objetivo</td><td>Aposentadoria</td><td>Estudos</td></tr>
+<tr class="z"><td>Parcelas</td><td>240 (20 anos)</td><td>60 (5 anos)</td></tr>
+<tr class="b"><td>Começa em</td><td>Ano escolhido, de 2030 a 2065</td><td>Janeiro do ano escolhido</td></tr>
+<tr class="z"><td>Rendimento</td><td>IPCA + taxa fixa</td><td>IPCA + taxa fixa</td></tr>
+<tr class="b"><td>Uso do dinheiro</td><td>Livre</td><td>Livre</td></tr>
+</table>
+</div>
+</div>
+<div class="card lime" style="--i:1">
+<div class="ch"><i data-lucide="warning" class="ico"></i><h3>Cuidados</h3></div>
+<ul class="list">
+<li>Carência de 60 dias: cada compra só pode ser vendida depois disso.</li>
+<li>Vender antes é possível, mas pelo preço de mercado: pode dar prejuízo.</li>
+<li>Custódia baixa para quem leva até o fim; quem sai antes paga mais.</li>
+</ul>
+</div>
+</div>
+<p class="source">Fontes: Tesouro Direto; B3 (tarifas do RendA+ e do Educa+); Nubank e InfoMoney (carência).</p>
+
+</section>
+</div><details class="nt"><summary>Slide 13 · notas</summary><pre>FALA: Os dois funcionam do mesmo jeito: rendem inflação mais uma taxa fixa e devolvem o dinheiro em parcelas. A diferença é o tempo: o RendA+ paga por 20 anos e o Educa+ por 5. Três cuidados: cada compra tem uma carência de 60 dias; dá para vender antes, mas pelo preço do dia, que pode estar mais baixo, lembram da marcação a mercado?; e a taxa de custódia é pensada para premiar quem leva até o fim.
+
+PARA VOCÊ: carência é um prazo em que não dá para resgatar. Como esses títulos são longos, o preço deles oscila bastante no caminho. Por isso eles não servem para reserva de emergência: são para objetivos de longo prazo.</pre></details></div><div class="frame"><div class="scale"><section id="objetivos" class="alt">
+<div class="head">
+<p class="eyebrow">Resumindo a parte 2</p>
+<h2>Qual título para qual objetivo?</h2>
+</div>
+<div class="rows">
+<div class="obj" style="--i:0"><i data-lucide="lightning" class="oico"></i><p class="objt">Reserva de emergência: sacar a qualquer hora, até no domingo</p><x-shape kind="arrow-right" class="arrow"></x-shape><p class="pill">Tesouro Reserva</p></div>
+<div class="obj" style="--i:1"><i data-lucide="lock" class="oico"></i><p class="objt">Valor certo numa data, levando até o vencimento</p><x-shape kind="arrow-right" class="arrow"></x-shape><p class="pill">Tesouro Prefixado</p></div>
+<div class="obj" style="--i:2"><i data-lucide="chart" class="oico"></i><p class="objt">Proteger o dinheiro da inflação por muitos anos</p><x-shape kind="arrow-right" class="arrow"></x-shape><p class="pill">Tesouro IPCA+</p></div>
+<div class="obj" style="--i:3"><i data-lucide="graduation-cap" class="oico"></i><p class="objt">Faculdade, curso técnico ou intercâmbio</p><x-shape kind="arrow-right" class="arrow"></x-shape><p class="pill">Tesouro Educa+</p></div>
+<div class="obj" style="--i:4"><i data-lucide="home" class="oico"></i><p class="objt">Renda extra todo mês na aposentadoria</p><x-shape kind="arrow-right" class="arrow"></x-shape><p class="pill">Tesouro RendA+</p></div>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 14 · notas</summary><pre>FALA: Resumindo a parte 2: o segredo é escolher pelo objetivo, não pelo título que está rendendo mais. Pergunta para a turma: e se eu quiser trocar de celular daqui a 2 anos e já saber quanto vou ter? (resposta: Prefixado, levando até o vencimento).
+
+PARA VOCÊ: o Tesouro Selic também serve para a reserva de emergência. A diferença para o Reserva é que o Selic funciona em dias úteis e pode oscilar um pouquinho no curto prazo.</pre></details></div><div class="frame"><div class="scale"><section id="cdi" class="foot" data-transition="fade">
+<svg class="art" style="right:128px;top:128px;width:320px;height:180px" aria-label="Dois bancos trocando dinheiro entre si" viewBox="0 0 320 180" width="320" height="180"><ellipse cx="160" cy="95" rx="155" ry="85" fill="#E5EFFC"/><polygon points="10,70 70,34 130,70" fill="#1F5FD1" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><rect x="18" y="70" width="104" height="10" fill="#0E2240"/><rect x="26" y="84" width="22" height="56" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="59" y="84" width="22" height="56" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="92" y="84" width="22" height="56" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="10" y="142" width="120" height="16" rx="4" fill="#0E2240"/><polygon points="190,70 250,34 310,70" fill="#FF9F43" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><rect x="198" y="70" width="104" height="10" fill="#0E2240"/><rect x="206" y="84" width="22" height="56" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="239" y="84" width="22" height="56" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="272" y="84" width="22" height="56" fill="#FFFDF9" stroke="#0E2240" stroke-width="5"/><rect x="190" y="142" width="120" height="16" rx="4" fill="#0E2240"/><circle cx="160" cy="40" r="20" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><path d="M130 100 Q160 78 182 100" fill="none" stroke="#3FB6E8" stroke-width="6" stroke-linecap="round"/><polygon points="186,104 172,104 182,92" fill="#3FB6E8"/></svg>
+<div class="head">
+<p class="eyebrow">Parte 3 · CDI e CDB</p>
+<h2>CDI: o empréstimo entre bancos</h2>
+</div>
+<div class="flow">
+<div class="card bank" style="--i:0"><p class="tag">Banco A</p><h3>Sobrou dinheiro</h3><p>no fim do dia</p></div>
+<div class="mid">
+<p class="midlab">empresta por 1 dia</p>
+<x-connector head="end" class="link"></x-connector>
+<x-connector head="end" from="tr" class="link back"></x-connector>
+<p class="midlab">devolve amanhã, com juros</p>
+</div>
+<div class="card bank lime" style="--i:1"><p class="tag">Banco B</p><h3>Faltou dinheiro</h3><p class="ink">no caixa</p></div>
+</div>
+<div class="grid3">
+<div class="card" style="--i:2"><div class="ch"><i data-lucide="book" class="ico"></i><p class="tag">O nome</p></div><p>Certificado de Depósito Interbancário: o papel desses empréstimos.</p></div>
+<div class="card" style="--i:3"><div class="ch"><i data-lucide="chart" class="ico"></i><p class="tag">A taxa</p></div><p>A média dos juros cobrados é a Taxa DI, calculada pela B3 todo dia útil.</p></div>
+<div class="card lav" style="--i:4"><div class="ch"><i data-lucide="clock" class="ico"></i><p class="tag">Hoje</p></div><p class="ink"><b>≈ 13,65% ao ano</b>, colada na Selic (13,75%), um pouco abaixo.</p></div>
+</div>
+<p class="source">Fontes: B3; Banco Central (Copom de 04/11/2026). CDI aproximado como Selic − 0,10 ponto (brapi).</p>
+
+</section>
+</div><details class="nt"><summary>Slide 15 · notas</summary><pre>FALA: Saindo do Tesouro. Todo dia os bancos fecham as contas. Tem banco que sobrou dinheiro e banco que ficou faltando, e pelas regras do Banco Central eles não podem fechar o dia no negativo. Então um empresta para o outro, só por uma noite, e cobra juros. A média desses juros é o que a gente chama de CDI, ou Taxa DI. Ela anda grudada na Selic: hoje, com a Selic em 13,75%, o CDI está por volta de 13,65% ao ano.
+
+PARA VOCÊ: o nome correto é Taxa DI; "CDI" virou apelido. A Selic é decidida pelo Copom do Banco Central (a última reunião foi em 04/11/2026, que manteve 13,75%), e o CDI acompanha ela de perto. O CDI é importante porque é a régua da renda fixa: quase todo CDB diz quanto rende como "% do CDI".</pre></details></div><div class="frame"><div class="scale"><section id="cdb" class="alt">
+<svg class="art" style="right:128px;top:128px;width:320px;height:180px" aria-label="Cofrinho de porco recebendo uma moeda" viewBox="0 0 320 180" width="320" height="180"><ellipse cx="160" cy="100" rx="155" ry="80" fill="#FFF7EA"/><rect x="100" y="140" width="26" height="30" rx="6" fill="#FF8FB1" stroke="#0E2240" stroke-width="5"/><rect x="180" y="140" width="26" height="30" rx="6" fill="#FF8FB1" stroke="#0E2240" stroke-width="5"/><polygon points="115,62 130,30 152,58" fill="#FF8FB1" stroke="#0E2240" stroke-width="5" stroke-linejoin="round"/><path d="M62 104 q-26 -8 -16 -32" fill="none" stroke="#0E2240" stroke-width="5" stroke-linecap="round"/><ellipse cx="155" cy="108" rx="95" ry="58" fill="#FF8FB1" stroke="#0E2240" stroke-width="6"/><ellipse cx="250" cy="110" rx="22" ry="26" fill="#FFB3CB" stroke="#0E2240" stroke-width="6"/><circle cx="245" cy="102" r="4" fill="#0E2240"/><circle cx="245" cy="118" r="4" fill="#0E2240"/><circle cx="208" cy="90" r="7" fill="#0E2240"/><rect x="130" y="54" width="50" height="9" rx="4" fill="#0E2240"/><circle cx="155" cy="24" r="18" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><path d="M290 30 L295 42 L307 47 L295 52 L290 64 L285 52 L273 47 L285 42 Z" fill="#1F5FD1"/></svg>
+<div class="head">
+<p class="eyebrow">CDB · Certificado de Depósito Bancário</p>
+<h2>CDB: você empresta para o banco</h2>
+</div>
+<p class="lead">O banco usa o seu dinheiro para emprestar a outras pessoas com juros maiores — e paga juros a você.</p>
+<div class="cards">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="activity" class="ico"></i><p class="tag">Pós-fixado</p></div><h3>% do CDI</h3><p>Ex.: 100% do CDI. Segue os juros da economia.</p></div>
+<div class="card" style="--i:1"><div class="ch"><i data-lucide="lock" class="ico"></i><p class="tag">Prefixado</p></div><h3>Taxa fixa</h3><p>Ex.: 13% ao ano. Ganho conhecido desde o início.</p></div>
+<div class="card" style="--i:2"><div class="ch"><i data-lucide="chart" class="ico"></i><p class="tag">Híbrido</p></div><h3>IPCA + taxa</h3><p>Ex.: IPCA + 6% ao ano. Protege da inflação.</p></div>
+</div>
+<p class="callout" style="--i:3">Confira a liquidez: tem CDB que deixa sacar todo dia e tem CDB que só paga no vencimento.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 16 · notas</summary><pre>FALA: O CDB é parecido com o Tesouro, só que você empresta para um banco em vez do governo. O banco pega esse dinheiro e empresta para outras pessoas, no cartão, no financiamento, cobrando juros bem maiores. Uma parte desses juros volta para você. Existem três tipos, iguais aos do Tesouro: o pós-fixado, que rende um percentual do CDI e é o mais comum; o prefixado; e o híbrido, que paga inflação mais uma taxa. Antes de comprar, olhem a liquidez: tem CDB que você saca quando quiser e tem CDB que só devolve no vencimento.
+
+PARA VOCÊ: liquidez é a facilidade de transformar o investimento em dinheiro. O CDB de liquidez diária costuma pagar um pouco menos, porque o banco não sabe por quanto tempo vai ficar com o dinheiro. Os impostos do CDB são os mesmos do Tesouro: IR regressivo e IOF antes de 30 dias.</pre></details></div><div class="frame"><div class="scale"><section id="cdb-conta" class="foot">
+<div class="head">
+<p class="eyebrow">Fazendo a conta</p>
+<h2>O que é “110% do CDI”?</h2>
+</div>
+<p class="lead">Multiplique o percentual pela taxa do CDI. Com o CDI em 13,65% ao ano:</p>
+<p class="formula">110% × 13,65% = 15,02% ao ano</p>
+<div class="tbl">
+<table>
+<tr class="hd"><th style="width:22%">% do CDI</th><th style="width:22%">Rende no ano</th><th style="width:28%">Lucro bruto (R$ 1.000)</th><th style="width:28%">Lucro líquido (IR 17,5%)</th></tr>
+<tr class="b"><td>90%</td><td>12,29%</td><td>R$ 122,85</td><td>R$ 101,35</td></tr>
+<tr class="z"><td>100%</td><td>13,65%</td><td>R$ 136,50</td><td>R$ 112,61</td></tr>
+<tr class="b"><td>110%</td><td>15,02%</td><td>R$ 150,15</td><td class="hl">R$ 123,87</td></tr>
+<tr class="z"><td>120%</td><td>16,38%</td><td>R$ 163,80</td><td class="hl">R$ 135,14</td></tr>
+</table>
+</div>
+<p class="source">Simulação: CDI parado em 13,65% por 12 meses e IR de 17,5% (aplicação de 1 ano). Na vida real, o CDI muda.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 17 · notas</summary><pre>FALA: Quando o app diz "110% do CDI", é só uma multiplicação: 110% vezes 13,65% dá uns 15% ao ano. Com mil reais por um ano, um CDB de 100% do CDI dá 136,50 de lucro. Tira o imposto de 17,5% e sobram 112,61. Um CDB de 120% do CDI deixaria 135,14 no bolso. Então por que todo mundo não pega o de 120%? Porque normalmente quem paga mais é banco menor, com mais risco. Isso leva à próxima pergunta: e se o banco quebrar?
+
+PARA VOCÊ: a conta de cada linha é: taxa do ano = percentual × 13,65%; lucro bruto = 1.000 × taxa; lucro líquido = lucro bruto × 0,825 (tirando 17,5%). Ex.: 1.000 × 15,015% = 150,15; 150,15 × 0,825 = 123,87. O CDI de 13,65% é uma aproximação: Selic de 13,75% menos 0,10 ponto.</pre></details></div><div class="frame"><div class="scale"><section id="fgc" class="alt foot">
+<svg class="art" style="right:128px;top:128px;width:320px;height:180px" aria-label="Escudo com sinal de confirmação" viewBox="0 0 320 180" width="320" height="180"><ellipse cx="160" cy="95" rx="155" ry="85" fill="#FFF7EA"/><path d="M160 10 L240 36 V88 C240 130 200 158 160 172 C120 158 80 130 80 88 V36 Z" fill="#1F5FD1" stroke="#0E2240" stroke-width="7" stroke-linejoin="round"/><polyline points="124,92 152,120 200,66" fill="none" stroke="#FF9F43" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="136" r="22" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><circle cx="280" cy="52" r="20" fill="#FFC93C" stroke="#0E2240" stroke-width="5"/><path d="M286 130 L291 142 L303 147 L291 152 L286 164 L281 152 L269 147 L281 142 Z" fill="#3FB6E8"/></svg>
+<div class="head">
+<p class="eyebrow">Segurança</p>
+<h2>Quem garante o seu dinheiro?</h2>
+</div>
+<div class="cards">
+<div class="card" style="--i:0"><div class="ch"><i data-lucide="verified" class="ico"></i><p class="tag">Tesouro Direto</p></div><p class="num">Governo federal</p><p>Quem paga é o Tesouro Nacional. É considerado o investimento mais seguro do país.</p></div>
+<div class="card lime" style="--i:1"><div class="ch"><i data-lucide="trust" class="ico"></i><p class="tag">CDB, poupança, LCI e LCA</p></div><p class="num">FGC</p><p class="ink">Se o banco quebrar, o Fundo Garantidor de Créditos devolve até R$ 250 mil por CPF, por instituição, com teto de R$ 1 milhão a cada 4 anos.</p></div>
+</div>
+<p class="callout" style="--i:2">Atenção: o limite vale por grupo financeiro. Dois bancos do mesmo grupo contam como um só.</p>
+<p class="source">Fontes: regras do FGC citadas por Neon, InfoMoney e InfinitePay; Tesouro Nacional.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 18 · notas</summary><pre>FALA: E se der errado? No Tesouro Direto, quem deve é o governo federal, por isso ele é considerado o investimento mais seguro do país. No CDB, quem deve é o banco. Se o banco quebrar, entra o FGC, um fundo que os próprios bancos bancam e que devolve até 250 mil reais por pessoa em cada instituição. A poupança e as LCI e LCA, que vimos no boletim, também têm essa proteção.
+
+PARA VOCÊ: o FGC cobre o valor aplicado mais os juros, até o limite. O teto de R$ 1 milhão vale a cada 4 anos, somando todas as instituições. Se alguém perguntar por que o banco pequeno paga mais: é porque o risco dele é maior; o FGC protege, mas o reembolso pode levar um tempo.</pre></details></div><div class="frame"><div class="scale"><section id="comparativo" class="foot">
+<div class="head">
+<p class="eyebrow">Juntando tudo</p>
+<h2>Tesouro, CDB ou poupança?</h2>
+</div>
+<div class="tbl">
+<table>
+<tr class="hd"><th style="width:25%"></th><th style="width:25%">Tesouro Selic ou Reserva</th><th style="width:25%">CDB 100% do CDI</th><th style="width:25%">Poupança</th></tr>
+<tr class="b"><td>Você empresta para</td><td>O governo</td><td>O banco</td><td>O banco</td></tr>
+<tr class="z"><td>Lucro com R$ 1.000 em 1 ano</td><td class="hl">≈ R$ 113</td><td class="hl">≈ R$ 113</td><td>≈ R$ 90</td></tr>
+<tr class="b"><td>Imposto</td><td>IR regressivo</td><td>IR regressivo</td><td>Isenta</td></tr>
+<tr class="z"><td>Garantia</td><td>Governo federal</td><td>FGC, até R$ 250 mil</td><td>FGC, até R$ 250 mil</td></tr>
+<tr class="b"><td>Saque</td><td>Todo dia (Reserva: 24 h)</td><td>Depende do CDB</td><td>Todo dia, mas rende no “aniversário”</td></tr>
+</table>
+</div>
+<p class="ink">Com os juros altos, Tesouro e CDB rendem mais que a poupança, mesmo pagando imposto.</p>
+<p class="source">Tesouro e CDB: simulação (Selic 13,75%, CDI 13,65%, IR 17,5%). Poupança: 12 meses até set/26, Monitor RF.</p>
+
+</section>
+</div><details class="nt"><summary>Slide 19 · notas</summary><pre>FALA: Juntando tudo: com mil reais por um ano, Tesouro Selic e um CDB de 100% do CDI dão por volta de 113 reais de lucro, já tirando o imposto. A poupança deu uns 90 nos últimos 12 meses. A poupança tem a vantagem de ser isenta e simples, mas com os juros altos ela perde. E os três são seguros: o Tesouro garantido pelo governo, o CDB e a poupança pelo FGC.
+
+PARA VOCÊ: os R$ 113 do Tesouro e do CDB são uma simulação (13,75% e 13,65% de juros no ano, menos 17,5% de IR). Os R$ 90 da poupança são o rendimento real de 12 meses até setembro de 2026, tirado do nosso Monitor RF, o mesmo número usado na dinâmica do tribunal. Se perguntarem, deixe claro que é uma comparação aproximada.</pre></details></div><div class="frame"><div class="scale"><section id="dinamica" class="accent" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Dinâmica · 10 minutos</p>
+<h2>Qual investimento combina?</h2>
+</div>
+<div class="grid2">
+<div class="card persona" style="--i:0"><svg style="width:120px;height:120px;flex:none" aria-label="Avatar do Lucas, de boné" viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="56" fill="#FF9F43" stroke="#0E2240" stroke-width="4"/><ellipse cx="60" cy="108" rx="34" ry="22" fill="#1F5FD1"/><circle cx="60" cy="56" r="22" fill="#F1C27D" stroke="#0E2240" stroke-width="4"/><path d="M38 50 Q60 22 82 50 Z" fill="#3FB6E8" stroke="#0E2240" stroke-width="4" stroke-linejoin="round"/><rect x="66" y="45" width="30" height="8" rx="4" fill="#3FB6E8" stroke="#0E2240" stroke-width="3"/><circle cx="53" cy="58" r="3" fill="#0E2240"/><circle cx="67" cy="58" r="3" fill="#0E2240"/><path d="M53 66 Q60 72 67 66" fill="none" stroke="#0E2240" stroke-width="3" stroke-linecap="round"/></svg><div class="ptext"><h3>Lucas, 16 anos</h3><p>Ganha R$ 50 por semana ajudando o tio e quer guardar para emergências. Pode precisar do dinheiro num domingo.</p></div></div>
+<div class="card persona" style="--i:1"><svg style="width:120px;height:120px;flex:none" aria-label="Avatar de um casal, os pais da Ana" viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="56" fill="#FFC93C" stroke="#0E2240" stroke-width="4"/><ellipse cx="40" cy="106" rx="22" ry="20" fill="#3FB6E8"/><ellipse cx="82" cy="106" rx="22" ry="20" fill="#1F5FD1"/><path d="M22 62 Q22 36 40 36 Q58 36 58 62 Z" fill="#0E2240"/><circle cx="40" cy="60" r="16" fill="#C68642" stroke="#0E2240" stroke-width="4"/><circle cx="82" cy="58" r="17" fill="#8D5524" stroke="#0E2240" stroke-width="4"/><path d="M65 54 Q82 34 99 54 Q92 46 82 45 Q72 46 65 54 Z" fill="#0E2240"/><circle cx="35" cy="61" r="2.5" fill="#0E2240"/><circle cx="45" cy="61" r="2.5" fill="#0E2240"/><circle cx="77" cy="59" r="2.5" fill="#0E2240"/><circle cx="87" cy="59" r="2.5" fill="#0E2240"/></svg><div class="ptext"><h3>Os pais da Ana, 9 anos</h3><p>Querem guardar desde já para a faculdade dela, que começa em 2035, e pagar as mensalidades mês a mês.</p></div></div>
+<div class="card persona" style="--i:2"><svg style="width:120px;height:120px;flex:none" aria-label="Avatar da Dona Rita, de óculos e coque" viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="56" fill="#3FB6E8" stroke="#0E2240" stroke-width="4"/><ellipse cx="60" cy="108" rx="34" ry="22" fill="#FF9F43"/><circle cx="60" cy="26" r="11" fill="#B8B8C8" stroke="#0E2240" stroke-width="4"/><circle cx="60" cy="58" r="22" fill="#E0AC69" stroke="#0E2240" stroke-width="4"/><path d="M38 54 Q60 26 82 54 Q72 42 60 42 Q48 42 38 54 Z" fill="#B8B8C8" stroke="#0E2240" stroke-width="3" stroke-linejoin="round"/><circle cx="52" cy="60" r="6" fill="none" stroke="#0E2240" stroke-width="3"/><circle cx="68" cy="60" r="6" fill="none" stroke="#0E2240" stroke-width="3"/><path d="M53 69 Q60 74 67 69" fill="none" stroke="#0E2240" stroke-width="3" stroke-linecap="round"/></svg><div class="ptext"><h3>Dona Rita, 50 anos</h3><p>Vai se aposentar em 2040 e quer um dinheiro extra todo mês, além do INSS.</p></div></div>
+<div class="card persona" style="--i:3"><svg style="width:120px;height:120px;flex:none" aria-label="Avatar do Pedro" viewBox="0 0 120 120" width="120" height="120"><circle cx="60" cy="60" r="56" fill="#9CC3FF" stroke="#0E2240" stroke-width="4"/><ellipse cx="60" cy="108" rx="34" ry="22" fill="#FFC93C"/><circle cx="60" cy="58" r="22" fill="#A0673D" stroke="#0E2240" stroke-width="4"/><path d="M38 52 Q60 22 82 52 Q76 40 60 38 Q44 40 38 52 Z" fill="#0E2240"/><circle cx="53" cy="60" r="3" fill="#0E2240"/><circle cx="67" cy="60" r="3" fill="#0E2240"/><path d="M53 68 Q60 73 67 68" fill="none" stroke="#0E2240" stroke-width="3" stroke-linecap="round"/></svg><div class="ptext"><h3>Pedro, 18 anos</h3><p>Tem R$ 3.000 e achou um CDB que paga 115% do CDI, mas só devolve no vencimento, daqui a 2 anos.</p></div></div>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 20 · notas</summary><pre>FALA: Agora é com vocês. Dividam a turma em 4 grupos, um personagem para cada. Cada grupo tem 5 minutos para escolher o investimento e explicar o porquê, pensando em prazo, liquidez e segurança. Depois cada grupo apresenta em 1 minuto.
+
+RESPOSTAS (só para você):
+Lucas: Tesouro Reserva. Começa com pouco, resgate 24 horas via Pix, não oscila.
+Ana: Tesouro Educa+ 2035. As 60 parcelas começam em janeiro de 2035 e pagam os 5 anos de faculdade.
+Dona Rita: Tesouro RendA+ 2040. Renda extra por 20 anos a partir de 2040, corrigida pela inflação.
+Pedro: o CDB rende bem e tem FGC, mas o dinheiro fica preso por 2 anos. Só vale se ele já tiver uma reserva de emergência e não for precisar do dinheiro antes. Boa pergunta para provocar: "e se ele precisar do dinheiro no meio do caminho?"</pre></details></div><div class="frame"><div class="scale"><section id="fechamento" class="dark center">
+<svg class="art" style="right:128px;top:280px;width:520px;height:520px" aria-label="Uma planta brotando de uma pilha de moedas" viewBox="0 0 520 520" width="520" height="520"><circle cx="260" cy="260" r="240" fill="#1F5FD1"/><path d="M260 330 C260 270 250 230 260 170" fill="none" stroke="#FF9F43" stroke-width="14" stroke-linecap="round"/><path d="M258 222 C200 212 168 172 172 130 C224 136 254 172 258 222 Z" fill="#FF9F43" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><path d="M262 186 C320 176 352 136 346 94 C296 100 266 136 262 186 Z" fill="#5ED3B0" stroke="#0E2240" stroke-width="6" stroke-linejoin="round"/><path d="M150 420 v40 a110 30 0 0 0 220 0 v-40" fill="#FFC93C" stroke="#0E2240" stroke-width="7"/><ellipse cx="260" cy="420" rx="110" ry="30" fill="#FFE08A" stroke="#0E2240" stroke-width="7"/><path d="M150 374 v40 a110 30 0 0 0 220 0 v-40" fill="#FFC93C" stroke="#0E2240" stroke-width="7"/><ellipse cx="260" cy="374" rx="110" ry="30" fill="#FFE08A" stroke="#0E2240" stroke-width="7"/><path d="M150 328 v40 a110 30 0 0 0 220 0 v-40" fill="#FFC93C" stroke="#0E2240" stroke-width="7"/><ellipse cx="260" cy="328" rx="110" ry="30" fill="#FFE08A" stroke="#0E2240" stroke-width="7"/><path d="M420 120 L427 137 L444 144 L427 151 L420 168 L413 151 L396 144 L413 137 Z" fill="#FFC93C"/><path d="M90 220 L96 234 L110 240 L96 246 L90 260 L84 246 L70 240 L84 234 Z" fill="#FF9F43"/></svg>
+<div class="intro">
+<p class="eyebrow">Para levar para casa</p>
+<h1>O pior investimento é não começar.</h1>
+<p class="lead">Monte a reserva primeiro, entenda custos e impostos e escolha pelo objetivo — não pelo rendimento da moda.</p>
+</div>
+
+</section>
+</div><details class="nt"><summary>Slide 21 · notas</summary><pre>FALA: Para fechar: vocês não precisam de muito dinheiro para começar, dá para começar com 1 real. Primeiro a reserva de emergência. Depois, escolham pelo objetivo: aposentadoria, estudos, um sonho daqui a alguns anos. E desconfiem de promessas de ganho fácil. Obrigada!
+
+PARA VOCÊ: se sobrar tempo, abra o simulador do site do Tesouro Direto no projetor e simule com a turma, por exemplo, R$ 50 por mês até os 25 anos.</pre></details></div><div class="frame"><div class="scale"><section id="fontes">
+<div class="head">
+<p class="eyebrow">Referências</p>
+<h2>Fontes</h2>
+</div>
+<ul class="refs">
+<li><a href="https://www.tesourodireto.com.br/b/invista-na-educacao-com-o-educa-">Tesouro Direto — Invista na educação com o Educa+</a></li>
+<li><a href="https://www.tesourodireto.com.br/data/files/86/87/90/ED/EE85581048AB1358894D49A8/Tesouro%20RendA_.pdf">Tesouro Nacional — Tesouro RendA+ Aposentadoria Extra (material oficial)</a></li>
+<li><a href="https://b3.com.br/pt_br/produtos-e-servicos/tarifas/tarifas-de-tesouro-direto/">B3 — Tarifas do Tesouro Direto</a></li>
+<li><a href="https://www.infomoney.com.br/onde-investir/tesouro-reserva-como-funciona-e-quanto-rende-a-nova-poupanca-24-horas-do-governo/">InfoMoney — Tesouro Reserva: como funciona e quanto rende</a></li>
+<li><a href="https://www.diariodepernambuco.com.br/economia/2026/05/11713988-entenda-como-funciona-investir-no-tesouro-reserva.html">Agência Brasil (via Diário de Pernambuco) — Entenda como funciona investir no Tesouro Reserva, 11/05/2026</a></li>
+<li><a href="https://www.metropoles.com/brasil/copom-mantem-taxa-selic-e-juros-ficam-em-1375-ao-ano">Metrópoles — Copom mantém Selic em 13,75% ao ano, 04/11/2026</a></li>
+<li><a href="https://investnews.com.br/?p=264900">InvestNews — valores mínimos do Tesouro Direto, 17/09/2026</a></li>
+<li><a href="https://valorfinal.com.br/simulador-tesouro-educa-mais">Valor Final — simulador do Tesouro Educa+ (taxas de 14/10/2026)</a></li>
+<li><a href="https://neon.com.br/aprenda/investimentos/cdi/">Neon — O que é CDI e como funciona o FGC</a></li>
+<li><a href="https://brapi.dev/blog/o-que-e-cdi-guia-completo-2026">brapi — O que é CDI: guia completo 2026</a></li>
+<li>Monitor RF — Sala de Ações (UFPB), dados até setembro de 2026</li>
+</ul>
+
+</section>
+</div><details class="nt"><summary>Slide 22 · notas</summary><pre>PARA VOCÊ: todos os números da aula foram conferidos em novembro de 2026. Taxas de títulos e a Selic mudam; se for reapresentar mais para frente, atualize os slides de custos, Educa+, CDI, conta do CDB e comparativo.</pre></details></div>
+<script src="https://unpkg.com/lucide@latest"></script><script>
+function fit(){document.querySelectorAll('.scale').forEach(s=>{s.firstElementChild.style.transform='scale('+(s.clientWidth/1920)+')'})}
+addEventListener('resize',fit);fit();if(window.lucide)lucide.createIcons();</script></body></html>

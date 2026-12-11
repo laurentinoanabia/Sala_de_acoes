@@ -1,0 +1,143 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>ALOS3 médias 9 e 21</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a student's chart to follow day by day
+   IDEA a trading terminal chart: price, the two averages, buy/sell marks
+   PICTURE large line chart with MM9 and MM21, crosshair readout, trade markers
+   COLOUR white ground, ink navy, orange MM9, purple MM21, green buy, red sell
+   TYPE Red Hat Display + Red Hat Text
+   LAYOUT title and readout across the top, chart full width, tables below in two columns; stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1424);--ink:light-dark(#0b1f4b,#e6ecf7);--mut:light-dark(#5b6880,#9aa7bf);--line:light-dark(#e4e8ef,#243049);--px:light-dark(#3b4559,#c9d2e3);--m9:light-dark(#e07a10,#ffa24a);--m21:light-dark(#7d3cbd,#b88cff);--buy:light-dark(#1f8a4c,#4fd08a);--sell:light-dark(#c62f2f,#ff6b6b);--win:light-dark(#f3f6fb,#121c31);--card:light-dark(#f7f9fc,#131d33)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(18px,3vw,36px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:1280px;margin:0 auto}
+h1{font:800 clamp(28px,4vw,42px)/1.05 "Red Hat Display",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.lead{color:var(--mut);margin:0;max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:end}
+.read{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;font-variant-numeric:tabular-nums}
+.read .d{grid-column:1/-1;font-weight:700}
+.read span{color:var(--mut);font-size:14px}
+.read b{font-size:18px;white-space:nowrap}
+.st{grid-column:1/-1;font-size:14px;font-weight:700}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px;align-items:center}
+.ctl button{font:500 14px "Red Hat Text",sans-serif;padding:8px 12px;min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctl .sep{width:1px;height:28px;background:var(--line);margin:0 4px}
+.key{display:inline-flex;align-items:center;gap:6px}
+.key i{display:inline-block;width:18px;height:3px;border-radius:2px}
+.fig{position:relative;height:clamp(340px,52vh,520px);touch-action:pan-y}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px "Red Hat Text",sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+h2{font:700 20px/1.2 "Red Hat Display",sans-serif;margin:0 0 4px}
+.rule{color:var(--mut);font-size:14px;margin:0 0 8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:6px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{color:var(--mut);font-weight:500}
+td:first-child,th:first-child{text-align:left}
+tr.tot td{font-weight:700;border-top:2px solid var(--ink);border-bottom:0}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--win)}
+.pos{color:var(--buy)}.neg{color:var(--sell)}
+.note{color:var(--mut);font-size:13px;margin-top:18px}
+@media(max-width:760px){.top{grid-template-columns:1fr}.tabs{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<div class="band">
+<div class="top">
+<div><h1>ALOS3 com as médias de 9 e 21</h1>
+<p class="lead">Passe o dedo ou o mouse no gráfico para ver o fechamento e as duas médias de cada dia. Clique numa operação da tabela para ir até ela.</p></div>
+<div class="read" id="read" aria-live="polite"></div>
+</div>
+<div class="ctl">
+<span class="key"><i style="background:var(--px)"></i>fechamento</span>
+<span class="key"><i style="background:var(--m9)"></i>média 9</span>
+<span class="key"><i style="background:var(--m21)"></i>média 21</span>
+<span class="sep"></span>
+<button id="bMM" aria-pressed="true">Operações M&amp;M</button>
+<button id="bMP" aria-pressed="false">Operações M&amp;P</button>
+<span class="sep"></span>
+<button data-p="all" aria-pressed="true">Ano todo</button>
+<button data-p="1t">Nov–Jan</button>
+<button data-p="2t">Fev–Abr</button>
+<button data-p="3t">Mai–Jul</button>
+<button data-p="4t">Ago–Out</button>
+</div>
+<div class="fig" id="fig"><svg id="s" role="img" aria-label="Gráfico da ALOS3 com médias móveis de 9 e 21 dias"></svg></div>
+</div>
+
+<div class="band">
+<div class="tabs">
+<div><h2>M&amp;M: média 9 × média 21</h2><p class="rule">Compra quando a 9 cruza para cima da 21; vende quando cruza para baixo.</p><div class="scroll"><table id="tMM"></table></div></div>
+<div><h2>M&amp;P: preço × média 21</h2><p class="rule">Compra quando o preço fecha acima da 21; vende quando fecha abaixo. As 5 operações mais longas (a regra deu 11).</p><div class="scroll"><table id="tMP"></table></div></div>
+</div>
+<p class="note">Médias móveis simples dos fechamentos diários, como o MA Cross do TradingView. Dados do Yahoo Finance, sem ajuste de proventos. A M&amp;M 1 começa em 30/10/2025, dia em que a 9 cruzou a 21; a venda de 23/12/2025 saiu por centavos de diferença entre as médias. Faixa clara = janela 30/10/2025 a 30/10/2026; as médias começam em outubro para já estarem formadas.</p>
+</div>
+
+<script>
+{
+const D=[["2025-10-01",25.61,25.557,24.951,2655200],["2025-10-02",25.22,25.546,25.017,2339700],["2025-10-03",25.2,25.558,25.065,2482600],["2025-10-06",24.74,25.44,25.077,3046400],["2025-10-07",24.32,25.307,25.079,6382300],["2025-10-08",24.42,25.19,25.091,2382300],["2025-10-09",24.23,25.048,25.092,3008100],["2025-10-10",23.99,24.84,25.065,2518300],["2025-10-13",24.06,24.643,25.049,1727200],["2025-10-14",23.79,24.441,25.017,2629000],["2025-10-15",24.19,24.327,24.986,5154600],["2025-10-16",23.94,24.187,24.924,2665100],["2025-10-17",24.07,24.112,24.866,2383600],["2025-10-20",24.27,24.107,24.816,3840000],["2025-10-21",24.3,24.093,24.778,2776100],["2025-10-22",24.3,24.101,24.707,2818100],["2025-10-23",24.4,24.147,24.653,2198000],["2025-10-24",24.53,24.199,24.609,2084500],["2025-10-27",24.7,24.3,24.57,3057400],["2025-10-28",24.42,24.326,24.501,2599100],["2025-10-29",24.53,24.391,24.44,2515300],["2025-10-30",24.73,24.464,24.398,1155200],["2025-10-31",24.95,24.54,24.385,5819800],["2025-11-03",24.97,24.614,24.374,5645800],["2025-11-04",25.25,24.72,24.398,2383600],["2025-11-05",25.95,24.892,24.476,3237100],["2025-11-06",26.16,25.073,24.559,2508800],["2025-11-07",26.12,25.231,24.649,1666300],["2025-11-10",26.42,25.453,24.764,2964300],["2025-11-11",26.82,25.708,24.896,4018200],["2025-11-12",27.09,25.97,25.053,4495500],["2025-11-13",28.33,26.346,25.25,13538100],["2025-11-14",28.81,26.772,25.482,10601400],["2025-11-17",27.99,27.077,25.669,4678200],["2025-11-18",27.89,27.292,25.841,3829800],["2025-11-19",27.33,27.422,25.985,3072700],["2025-11-21",26.96,27.516,26.112,3503000],["2025-11-24",27.76,27.664,26.272,4560300],["2025-11-25",28.03,27.799,26.439,3078000],["2025-11-26",27.96,27.896,26.594,7285000],["2025-11-27",27.93,27.851,26.761,2321400],["2025-11-28",28.35,27.8,26.943,5522200],["2025-12-01",28.39,27.844,27.117,8913800],["2025-12-02",28.98,27.966,27.309,4184700],["2025-12-03",29.1,28.162,27.506,3880700],["2025-12-04",29.7,28.467,27.718,5171300],["2025-12-05",27.24,28.409,27.779,37996500],["2025-12-08",27.56,28.357,27.846,4806500],["2025-12-09",27.97,28.358,27.934,7478700],["2025-12-10",28.36,28.406,28.026,5997700],["2025-12-11",28.66,28.44,28.114,5363900],["2025-12-12",29.15,28.524,28.212,8254900],["2025-12-15",29.39,28.57,28.262,11022600],["2025-12-16",28.32,28.483,28.239,6472900],["2025-12-17",27.77,28.269,28.229,8103900],["2025-12-18",27.9,28.342,28.229,5142400],["2025-12-19",28.0,28.391,28.261,5367200],["2025-12-22",27.38,28.326,28.281,5115300],["2025-12-23",28.1,28.297,28.297,8893700],["2025-12-26",28.28,28.254,28.309,2065100],["2025-12-29",28.11,28.139,28.316,2954200],["2025-12-30",28.37,28.026,28.337,3554800],["2026-01-02",28.55,28.051,28.347,7930300],["2026-01-05",28.64,28.148,28.359,3747100],["2026-01-06",29.07,28.278,28.363,4019800],["2026-01-07",28.77,28.363,28.347,3955000],["2026-01-08",28.91,28.533,28.31,7186000],["2026-01-09",29.24,28.66,28.405,6764200],["2026-01-12",29.43,28.788,28.494,3987100],["2026-01-13",28.93,28.879,28.54,4612900],["2026-01-14",28.97,28.946,28.569,3399900],["2026-01-15",29.26,29.024,28.597,3896100],["2026-01-16",28.76,29.038,28.579,5035600],["2026-01-19",28.44,28.968,28.533,2568000],["2026-01-20",28.5,28.938,28.542,2288600],["2026-01-21",29.14,28.963,28.607,5690600],["2026-01-22",29.4,28.981,28.679,9860500],["2026-01-23",29.77,29.019,28.763,5308000],["2026-01-26",29.82,29.118,28.879,3164000],["2026-01-27",30.49,29.287,28.993,4484800],["2026-01-28",31.17,29.499,29.13,5974100],["2026-01-29",30.78,29.723,29.258,6837800],["2026-01-30",30.9,29.997,29.378,6516300],["2026-02-02",31.27,30.304,29.508,5405300],["2026-02-03",31.65,30.583,29.651,9378500],["2026-02-04",31.01,30.762,29.743,5376600],["2026-02-05",31.47,30.951,29.872,5576800],["2026-02-06",31.58,31.147,29.999,6134700],["2026-02-09",31.51,31.26,30.107,5221700],["2026-02-10",31.29,31.273,30.196,3837600],["2026-02-11",31.54,31.358,30.32,6022900],["2026-02-12",31.15,31.386,30.424,6992500],["2026-02-13",30.67,31.319,30.491,8374900],["2026-02-18",30.93,31.239,30.594,6574200],["2026-02-19",31.64,31.309,30.747,4591400],["2026-02-20",31.88,31.354,30.908,4130100],["2026-02-23",31.77,31.376,31.033,2860900],["2026-02-24",32.04,31.434,31.159,7035500],["2026-02-25",32.13,31.528,31.271,3699000],["2026-02-26",32.88,31.677,31.417,7988100],["2026-02-27",32.69,31.848,31.521,4813600],["2026-03-02",32.23,32.021,31.572,4215300],["2026-03-03",31.37,32.07,31.6,7579700],["2026-03-04",32.02,32.112,31.653,3563100],["2026-03-05",31.15,32.031,31.648,3327900],["2026-03-06",30.68,31.91,31.601,4390900],["2026-03-09",30.86,31.779,31.594,4949100],["2026-03-10",30.89,31.641,31.567,6939400],["2026-03-11",30.23,31.347,31.502,25316900],["2026-03-12",29.47,30.989,31.405,8472800],["2026-03-13",28.92,30.621,31.292,8129200],["2026-03-16",29.5,30.413,31.195,5895100],["2026-03-17",29.55,30.139,31.119,8107200],["2026-03-18",29.73,29.981,31.074,7420900],["2026-03-19",29.75,29.878,31.018,4425100],["2026-03-20",28.8,29.649,30.883,5619600],["2026-03-23",29.89,29.538,30.788,4581700],["2026-03-24",29.85,29.496,30.697,3008200],["2026-03-25",30.28,29.586,30.613,13785500],["2026-03-26",29.6,29.661,30.492,4259100],["2026-03-27",29.2,29.628,30.317,8153800],["2026-03-30",29.01,29.568,30.142,3798700],["2026-03-31",30.34,29.636,30.052,6650500],["2026-04-01",30.98,29.772,30.033,11168000],["2026-04-02",30.3,29.939,29.951,4813500],["2026-04-06",30.47,30.003,29.919,3289000],["2026-04-07",30.53,30.079,29.912,3699100],["2026-04-08",31.73,30.24,29.953,6522200],["2026-04-09",32.29,30.539,30.02,3073700],["2026-04-10",32.91,30.951,30.148,8604300],["2026-04-13",33.14,31.41,30.322,12390700],["2026-04-14",33.3,31.739,30.531,3838500],["2026-04-15",33.57,32.027,30.725,9195800],["2026-04-16",33.27,32.357,30.902,6622300],["2026-04-17",33.8,32.727,31.096,3938800],["2026-04-20",33.5,33.057,31.274,6969100],["2026-04-22",32.86,33.182,31.468,3216300],["2026-04-23",31.89,33.138,31.563,4588600],["2026-04-24",31.61,32.993,31.647,3316700],["2026-04-27",31.27,32.786,31.694,2701600],["2026-04-28",30.99,32.529,31.76,3330200],["2026-04-29",30.12,32.146,31.804,3819300],["2026-04-30",30.65,31.854,31.882,6773400],["2026-05-04",30.23,31.458,31.877,3199800],["2026-05-05",30.34,31.107,31.846,8069700],["2026-05-06",31.21,30.923,31.89,6090100],["2026-05-07",30.29,30.746,31.881,6525000],["2026-05-08",30.35,30.606,31.872,4026600],["2026-05-11",29.8,30.442,31.78,5201600],["2026-05-12",29.4,30.266,31.643,5269000],["2026-05-13",28.45,30.08,31.43,12413500],["2026-05-14",28.87,29.882,31.227,3839000],["2026-05-15",28.74,29.717,31.01,2462000],["2026-05-18",28.64,29.528,30.775,2895000],["2026-05-19",28.06,29.178,30.527,3932300],["2026-05-20",28.66,28.997,30.282,4840500],["2026-05-21",28.72,28.816,30.055,3696600],["2026-05-22",28.12,28.629,29.829,4561900],["2026-05-25",28.79,28.561,29.681,6458500],["2026-05-26",28.68,28.587,29.542,6297300],["2026-05-27",28.55,28.551,29.412,1947400],["2026-05-28",28.63,28.539,29.3,3643700],["2026-05-29",28.21,28.491,29.209,7452800],["2026-06-01",27.78,28.46,29.072,10443300],["2026-06-02",27.63,28.346,28.949,8244900],["2026-06-03",27.28,28.186,28.803,7540900],["2026-06-05",26.95,28.056,28.6,6051600],["2026-06-08",26.86,27.841,28.437,4611400],["2026-06-09",27.0,27.654,28.277,6899800],["2026-06-10",26.68,27.447,28.129,7818400],["2026-06-11",27.2,27.288,28.024,6905400],["2026-06-12",27.07,27.161,27.958,5690600],["2026-06-15",26.6,27.03,27.85,9138600],["2026-06-16",26.76,26.933,27.756,7562900],["2026-06-17",26.47,26.843,27.652,9092700],["2026-06-18",26.64,26.809,27.585,6323100],["2026-06-19",26.55,26.774,27.484,3661200],["2026-06-22",27.13,26.789,27.409,9823100],["2026-06-23",26.94,26.818,27.352,5104100],["2026-06-24",27.05,26.801,27.27,5121600],["2026-06-25",27.69,26.87,27.222,6818500],["2026-06-26",28.04,27.03,27.198,2523400],["2026-06-29",28.06,27.174,27.171,2066200],["2026-06-30",28.06,27.351,27.164,4695300],["2026-07-01",28.0,27.502,27.174,4893000],["2026-07-02",28.1,27.674,27.197,4507800],["2026-07-03",28.2,27.793,27.24,2094100],["2026-07-06",27.62,27.869,27.272,3920700],["2026-07-07",27.17,27.882,27.287,4803900],["2026-07-08",26.94,27.799,27.284,3136000],["2026-07-09",27.7,27.761,27.333,3766400],["2026-07-10",28.7,27.832,27.404,4672700],["2026-07-13",28.11,27.838,27.454,2524400],["2026-07-14",28.24,27.864,27.532,2164500],["2026-07-15",28.23,27.879,27.602,2730500],["2026-07-16",27.8,27.834,27.665,3194800],["2026-07-17",27.32,27.801,27.698,4410500],["2026-07-20",27.3,27.816,27.733,3784300],["2026-07-21",27.1,27.833,27.732,3393000],["2026-07-22",27.47,27.808,27.757,3389800],["2026-07-23",26.93,27.611,27.751,3706800],["2026-07-24",26.19,27.398,27.68,2831300],["2026-07-27",26.79,27.237,27.62,2744700],["2026-07-28",27.14,27.116,27.577,2780600],["2026-07-29",26.58,26.98,27.506,3072000],["2026-07-30",27.22,26.969,27.469,3363100],["2026-07-31",27.09,26.946,27.421,2171300],["2026-08-03",27.39,26.978,27.382,6393300],["2026-08-04",27.57,26.989,27.38,3060400],["2026-08-05",27.49,27.051,27.395,3593200],["2026-08-06",27.0,27.141,27.398,5106400],["2026-08-07",26.94,27.158,27.362,5752400],["2026-08-10",27.06,27.149,27.284,2820600],["2026-08-11",26.05,27.09,27.186,5141600],["2026-08-12",26.22,26.979,27.09,4124600],["2026-08-13",26.07,26.866,26.987,4200200],["2026-08-14",25.69,26.677,26.886,5725200],["2026-08-17",25.44,26.44,26.797,3330000],["2026-08-18",25.37,26.204,26.705,2814300],["2026-08-19",25.67,26.057,26.637,6382100],["2026-08-20",25.44,25.89,26.54,3484200],["2026-08-21",26.08,25.781,26.5,4158000],["2026-08-24",26.01,25.777,26.491,4226500],["2026-08-25",26.56,25.814,26.48,3763600],["2026-08-26",26.43,25.854,26.446,3297900],["2026-08-27",26.21,25.912,26.429,3300100],["2026-08-28",26.41,26.02,26.39,2344500],["2026-08-31",26.69,26.167,26.371,4714400],["2026-09-01",27.32,26.35,26.368,8040900],["2026-09-02",28.53,26.693,26.413,7907200],["2026-09-03",29.02,27.02,26.486,8780600],["2026-09-04",28.81,27.331,26.572,4061500],["2026-09-08",29.22,27.627,26.681,5794500],["2026-09-09",28.52,27.859,26.75,3908600],["2026-09-10",29.07,28.177,26.894,3944100],["2026-09-11",28.63,28.423,27.009,3688300],["2026-09-14",28.44,28.618,27.122,4292700],["2026-09-15",28.53,28.752,27.257,2870100],["2026-09-16",28.46,28.744,27.401,9049300],["2026-09-17",28.29,28.663,27.54,5922600],["2026-09-18",28.87,28.67,27.692,5027400],["2026-09-21",29.7,28.723,27.895,5891600],["2026-09-22",29.72,28.857,28.069,11646600],["2026-09-23",29.34,28.887,28.227,2837400],["2026-09-24",29.12,28.941,28.349,3664800],["2026-09-25",28.98,29.001,28.47,2778400],["2026-09-28",28.57,29.006,28.583,3408200],["2026-09-29",28.77,29.04,28.695,2658500],["2026-09-30",29.49,29.173,28.829,11148000],["2026-10-01",29.65,29.26,28.94,5757100],["2026-10-02",30.51,29.35,29.034,10273900],["2026-10-05",33.06,29.721,29.226,22405900],["2026-10-06",34.29,30.271,29.487,11668500],["2026-10-07",34.46,30.864,29.737,10041700],["2026-10-08",35.13,31.548,30.051,10428800],["2026-10-09",35.83,32.354,30.373,9069000],["2026-10-13",34.8,33.024,30.667,6433900],["2026-10-14",34.71,33.604,30.966,7036100],["2026-10-15",34.64,34.159,31.257,13319000],["2026-10-16",34.5,34.602,31.544,10875400],["2026-10-19",34.88,34.804,31.858,5172100],["2026-10-20",35.7,34.961,32.183,8360200],["2026-10-21",35.26,35.05,32.448,7292200],["2026-10-22",34.85,35.019,32.692,7924800],["2026-10-23",35.14,34.942,32.969,7345900],["2026-10-26",26.19,33.986,32.829,27436100],["2026-10-27",25.85,33.001,32.68,13677300],["2026-10-28",24.51,31.876,32.487,18491200],["2026-10-29",23.55,30.659,32.238,15172100],["2026-10-30",23.5,29.394,31.953,15266300]];
+const MM=[["2025-10-30",24.73,"2025-12-23",28.10],["2026-01-07",28.77,"2026-03-11",30.23],["2026-04-06",30.47,"2026-04-30",30.65],["2026-06-29",28.06,"2026-07-23",26.93],["2026-09-02",28.53,"2026-10-28",24.51]];
+const MP=[["2025-12-30",28.37,"2026-01-19",28.44],["2026-01-21",29.14,"2026-03-03",31.37],["2026-03-31",30.34,"2026-04-24",31.61],["2026-08-28",26.41,"2026-09-28",28.57],["2026-09-29",28.77,"2026-10-26",26.19]];
+const P={all:["2025-10-01","2026-10-30"],"1t":["2025-10-30","2026-01-31"],"2t":["2026-02-01","2026-04-30"],"3t":["2026-05-01","2026-07-31"],"4t":["2026-08-01","2026-10-30"]};
+const s=document.getElementById('s'),fig=document.getElementById('fig'),read=document.getElementById('read');
+const br=n=>n.toFixed(2).replace('.',',');
+const dt=x=>x.slice(8)+'/'+x.slice(5,7)+'/'+x.slice(2,4);
+const days=(a,b)=>Math.round((new Date(b)-new Date(a))/864e5);
+let range=P.all,show={MM:true,MP:false},hover=D.length-1,hl=null;
+const idx=d=>D.findIndex(r=>r[0]===d);
+function readout(i){const r=D[i],up=r[2]>r[3];
+read.innerHTML=`<div class="d">${dt(r[0])}</div><span>Fechamento</span><span>Volume</span><b>R$ ${br(r[1])}</b><b>${(r[4]/1e6).toFixed(1).replace('.',',')} mi</b><span style="color:var(--m9)">Média 9</span><span style="color:var(--m21)">Média 21</span><b>${br(r[2])}</b><b>${br(r[3])}</b><div class="st" style="color:${up?'var(--buy)':'var(--sell)'}">${up?'9 acima da 21: tendência curta de alta':'9 abaixo da 21: tendência curta de baixa'}</div>`}
+function draw(){
+const W=fig.clientWidth,H=fig.clientHeight,L=44,R=W<520?10:16,T=14,VB=H-26,VH=Math.min(60,H*.14),B=VB-VH-12;
+const a=D.findIndex(r=>r[0]>=range[0]);let b=D.length-1;while(D[b][0]>range[1])b--;
+const V=D.slice(a,b+1);let lo=Infinity,hi=-Infinity;V.forEach(r=>{lo=Math.min(lo,r[1],r[2],r[3]);hi=Math.max(hi,r[1],r[2],r[3])});
+const pad=(hi-lo)*.08;lo-=pad;hi+=pad;
+const X=i=>L+(i-a)/(Math.max(1,b-a))*(W-L-R),Y=v=>B-(v-lo)/(hi-lo)*(B-T);
+const step=[.5,1,2,4].find(k=>(hi-lo)/k<=7);
+let o='';
+const w0=idx('2025-10-30');if(w0>=a)o+=`<rect x="${X(Math.max(a,w0))}" y="${T}" width="${X(b)-X(Math.max(a,w0))}" height="${VB-T}" fill="var(--win)"/>`;
+for(let v=Math.ceil(lo/step)*step;v<=hi;v+=step)o+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${br(v).replace(',00','')}</text>`;
+const mn=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];let last='',k=0;
+for(let i=a;i<=b;i++){const m=D[i][0].slice(0,7);if(m!==last){last=m;if(b-a<120||k%2===0||W>=520)o+=`<text x="${X(i)}" y="${H-6}" text-anchor="middle">${mn[+m.slice(5)-1]}/${m.slice(2,4)}</text>`;k++}}
+const vmax=Math.max(...V.map(r=>r[4])),bw=Math.max(1,(W-L-R)/(b-a+1)*.7);
+for(let i=a;i<=b;i++){const h=D[i][4]/vmax*VH;o+=`<rect x="${X(i)-bw/2}" y="${VB-h}" width="${bw}" height="${h}" fill="var(--line)"/>`}
+const pl=(c,col,w)=>`<polyline fill="none" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" points="${V.map((r,j)=>X(a+j).toFixed(1)+','+Y(r[c]).toFixed(1)).join(' ')}"/>`;
+o+=pl(1,'var(--px)',1.4)+pl(3,'var(--m21)',2.4)+pl(2,'var(--m9)',2.4);
+const ops=(list,tag)=>list.map((t,n)=>{const i1=idx(t[0]),i2=idx(t[2]);if(i2<a||i1>b)return'';const on=hl===tag+n;
+const x1=X(i1),x2=X(i2),y1=Y(t[1]),y2=Y(t[3]);
+return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${t[3]>=t[1]?'var(--buy)':'var(--sell)'}" stroke-width="${on?4:2}" stroke-dasharray="${on?'':'5 4'}"/>
+<path d="M${x1},${y1+6}l-6,10h12z" fill="var(--buy)"/><path d="M${x2},${y2-6}l-6,-10h12z" fill="var(--sell)"/>
+<text x="${x1}" y="${y1+30}" text-anchor="${x1>W-50?'end':x1<L+30?'start':'middle'}" style="fill:var(--buy);font-weight:700">${tag}${n+1}</text>`}).join('');
+if(show.MM)o+=ops(MM,'M&M ');
+if(show.MP)o+=ops(MP,'M&P ');
+const hi_=Math.min(Math.max(hover,a),b),hx=X(hi_);
+o+=`<line x1="${hx}" x2="${hx}" y1="${T}" y2="${VB}" stroke="var(--ink)" stroke-dasharray="2 3"/><circle cx="${hx}" cy="${Y(D[hi_][1])}" r="4" fill="var(--px)"/><circle cx="${hx}" cy="${Y(D[hi_][2])}" r="4" fill="var(--m9)"/><circle cx="${hx}" cy="${Y(D[hi_][3])}" r="4" fill="var(--m21)"/>`;
+s.innerHTML=o;readout(hi_);
+s.onpointermove=s.onpointerdown=e=>{const r=s.getBoundingClientRect(),x=e.clientX-r.left;hover=Math.round(a+(x-L)/(W-L-R)*(b-a));hover=Math.min(Math.max(hover,a),b);draw()};
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+function table(id,list,tag){let tc=0,tv=0,td=0;
+const rows=list.map((t,n)=>{const l=t[3]-t[1],p=l/t[1]*100,dd=days(t[0],t[2]);tc+=t[1];tv+=t[3];td+=dd;
+return `<tr data-k="${tag}${n}" data-a="${t[0]}" data-b="${t[2]}"><td>${n+1}</td><td>${dt(t[0])}</td><td>${br(t[1])}</td><td>${dt(t[2])}</td><td>${br(t[3])}</td><td>${dd}</td><td class="${l>=0?'pos':'neg'}">${l>=0?'+':'−'}${br(Math.abs(p))}%</td></tr>`}).join('');
+const tl=tv-tc;
+document.getElementById(id).innerHTML=`<thead><tr><th>#</th><th>Compra</th><th>R$</th><th>Venda</th><th>R$</th><th>Dias</th><th>%</th></tr></thead><tbody>${rows}</tbody><tfoot><tr class="tot"><td colspan="2">Pay off</td><td>${br(tc)}</td><td></td><td>${br(tv)}</td><td>${td}</td><td class="${tl>=0?'pos':'neg'}">${tl>=0?'+':'−'}${br(Math.abs(tl/tc*100))}%</td></tr></tfoot>`}
+table('tMM',MM,'M&M ');table('tMP',MP,'M&P ');
+document.querySelectorAll('tbody tr').forEach(tr=>tr.onclick=()=>{const k=tr.dataset.k,isMM=k.startsWith('M&M');
+show[isMM?'MM':'MP']=true;document.getElementById(isMM?'bMM':'bMP').setAttribute('aria-pressed','true');
+hl=k;const A=new Date(tr.dataset.a),B=new Date(tr.dataset.b);A.setDate(A.getDate()-25);B.setDate(B.getDate()+25);
+range=[A.toISOString().slice(0,10),B.toISOString().slice(0,10)>'2026-10-30'?'2026-10-30':B.toISOString().slice(0,10)];hover=idx(tr.dataset.a);
+document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed','false'));draw();fig.scrollIntoView({behavior:'smooth',block:'center'})});
+['MM','MP'].forEach(t=>{const bt=document.getElementById('b'+t);bt.onclick=()=>{show[t]=!show[t];bt.setAttribute('aria-pressed',show[t]);draw()}});
+document.querySelectorAll('[data-p]').forEach(bt=>bt.onclick=()=>{range=P[bt.dataset.p];hl=null;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===bt));draw()});
+}
+</script>
+
+</body></html>

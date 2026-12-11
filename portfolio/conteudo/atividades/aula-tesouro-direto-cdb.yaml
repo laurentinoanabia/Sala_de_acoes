@@ -1,0 +1,32 @@
+titulo: "Aula 2: Tesouro Direto na prática, CDI e CDB"
+area: educacao-financeira
+tipo: Aula
+data: 2026-11-18
+periodo: ensino médio · cerca de 50 minutos
+destaque: false
+status: concluída
+resumo: >-
+  Aula de continuação para o ensino médio, em 22 slides: como investir no Tesouro, custos e impostos,
+  marcação a mercado, Tesouro Reserva, RendA+ e Educa+, CDI, CDB e FGC, com uma dinâmica de quatro personagens.
+participacao:
+  modalidade: coletivo
+  papel: Preparei os slides e o roteiro e apresentei a aula em dupla, alternando os slides com uma colega.
+  equipe: []
+  nota: Nome da colega de apresentação a incluir depois da autorização dela.
+secoes:
+  - titulo: Estrutura da aula
+    texto: |
+      - **Como investir:** passo a passo da primeira compra (menor de 18 anos investe com um responsável), custos, tabela de IR e IOF e marcação a mercado com uma conta simples.
+      - **Títulos com objetivo:** Tesouro Reserva (a partir de R$ 1, resgate via Pix), RendA+ e Educa+ e o quadro "qual título para qual objetivo".
+      - **CDI e CDB:** empréstimo entre bancos, a conta de "110% do CDI" com R$ 1.000, a garantia do FGC e a comparação Tesouro × CDB × poupança.
+      - **Fechamento:** dinâmica em que a turma escolhe o investimento de quatro personagens com objetivos diferentes.
+  - titulo: Números usados
+    texto: >-
+      Selic de 13,75% (mantida pelo Copom em 04/11/2026) e CDI aproximado de 13,65%. Os lucros de Tesouro e
+      CDB são simulações; o da poupança é o rendimento de 12 meses até setembro/2026 do Monitor RF. Material
+      de nov/2026, sem recomendação de investimento.
+documentos:
+  - materiais/educacao-financeira/ensino-medio/Aula2_Tesouro_Direto_na_pratica_slides.html
+  - materiais/educacao-financeira/ensino-medio/Aula2_resumo_e_respostas_da_dinamica.md
+fontes:
+  - Tesouro Direto e B3 (tarifas, Educa+ e RendA+), InfoMoney e Monitor RF da Sala de Ações.

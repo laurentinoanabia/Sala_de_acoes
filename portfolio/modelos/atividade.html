@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import migalhas, participacao, selo_status, selo_modalidade, doc_linha %}
+{% from "_macros.html" import migalhas, participacao, selo_status, selo_modalidade, doc_linha, figuras %}
 {% block conteudo %}
 <div class="largura">
 {{ migalhas([('atividades/', 'Atividades'), (None, a.titulo)], rel) }}
@@ -12,8 +12,9 @@
   <p class="selos">{{ selo_modalidade(a.participacao.modalidade if a.participacao else '') }} {{ selo_status(a.status) }}</p>
 </header>
 {% for s in a.secoes or [] %}
-<section class="bloco"><h2>{{ s.titulo }}</h2>{{ s.texto|md }}</section>
+<section class="bloco"><h2>{{ s.titulo }}</h2>{{ s.texto|md }}{{ figuras(a._graficos, s.titulo) }}</section>
 {% endfor %}
+{{ figuras(a._graficos) }}
 {{ participacao(a.participacao) }}
 {% if a._docs or a._extras %}
 <section class="bloco"><h2>Documentos anexados</h2>

@@ -7,7 +7,7 @@
 <div class="layout-lateral">
 <div class="principal">
 <header class="pagina-cab">
-  <p class="sobretitulo">{{ d.tipo }} · {{ d.formato }}</p>
+  <p class="sobretitulo">{{ d.tipo }}{% if d.formato != d.tipo %} · {{ d.formato }}{% endif %}</p>
   <h1>{{ d.titulo }}</h1>
   {% if d.descricao %}<p class="lead">{{ d.descricao }}</p>{% endif %}
   {% if d.revisao %}<p class="selos"><span class="selo selo-em-revisão">Em revisão</span></p>{% endif %}
@@ -16,6 +16,9 @@
   <div class="aviso-caixa"><p>Este documento está listado para consulta, mas não é publicado no site{% if d.autoria %} ({{ d.autoria }}){% endif %}. O original está no repositório.</p></div>
 {% elif d.ext == '.pdf' %}
   <div class="visor visor-alto"><iframe src="{{ a }}#view=FitH" title="{{ d.titulo }} (PDF)"></iframe></div>
+{% elif d.ext == '.html' %}
+  <div class="visor visor-alto"><iframe src="{{ a }}" title="{{ d.titulo }} (página interativa)" sandbox="allow-scripts allow-popups"></iframe></div>
+  <p class="nota">Página interativa original, exibida sem alterações. Se não aparecer bem nesta janela, use “Abrir em tela cheia”.</p>
 {% elif corpo %}
   <article class="texto-longo">{{ corpo }}</article>
 {% else %}
@@ -23,7 +26,7 @@
 {% endif %}
 </div>
 <aside class="lateral">
-  {% if a %}<p class="acoes-doc"><a class="botao" href="{{ a }}" download>Baixar ({{ (d.tamanho / 1024)|round|int }} KB)</a>{% if d.ext == '.pdf' %} <a class="botao botao-sec" href="{{ a }}" target="_blank" rel="noopener">Abrir em tela cheia</a>{% endif %}</p>{% endif %}
+  {% if a %}<p class="acoes-doc"><a class="botao" href="{{ a }}" download>Baixar ({{ (d.tamanho / 1024)|round|int }} KB)</a>{% if d.ext in ('.pdf', '.html') %} <a class="botao botao-sec" href="{{ a }}" target="_blank" rel="noopener">Abrir em tela cheia</a>{% endif %}</p>{% endif %}
   <dl class="ficha ficha-col">
     {% if d.data %}<div><dt>Data</dt><dd>{{ d.data|data }}</dd></div>{% endif %}
     {% if d.autoria %}<div><dt>Autoria</dt><dd>{{ d.autoria }}{% if d.coletivo %} <span class="selo selo-coletivo">Coletivo</span>{% endif %}</dd></div>{% endif %}

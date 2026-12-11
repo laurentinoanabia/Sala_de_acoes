@@ -1,34 +1,137 @@
-# Projeto de Educação Financeira (demanda do CORECON-PB). Preencha cada bloco quando houver material;
-# bloco com texto vazio aparece como "aguardando material". Documentos: coloque os arquivos em
-# materiais/educacao-financeira/ e liste os caminhos em `documentos`.
-titulo: Projeto de Educação Financeira
-subtitulo: Demanda do Conselho Regional de Economia da Paraíba (CORECON-PB)
-status: aguardando material
+# Página de Educação Financeira. Duas frentes:
+# 1) o projeto TPAE II com o CORECON-PB (blocos, gráficos, achados e documentos abaixo);
+# 2) aulas e dinâmicas no ensino médio: cada uma é uma atividade com `area: educacao-financeira`
+#    em portfolio/conteudo/atividades/ e aparece sozinha no fim da página.
+# Fontes: materiais/educacao-financeira/tpae-ii/ (E03, E04, análise dos dados, auditoria do site).
+titulo: Educação Financeira
+subtitulo: Um projeto de pesquisa e extensão com o CORECON-PB e aulas para o ensino médio pela Sala de Ações.
+intro: >-
+  Duas frentes, com papéis diferentes. No **TPAE II**, a equipe 01 da disciplina pesquisou o que estudantes da
+  UFPB sabem e fazem com dinheiro e construiu um glossário de economia em linguagem simples para o CORECON-PB.
+  Na **Sala de Ações**, aulas e dinâmicas de Tesouro Direto, CDB e reserva de emergência foram preparadas para
+  turmas de ensino médio.
+projeto_titulo: "TPAE II com o CORECON-PB: pesquisa e Glossário da Economia"
+tipo: Projeto de extensão
+data: 2026-12-15
+periodo: set–dez/2026
+destaque: true
+resumo: >-
+  Pesquisa com 60 estudantes da UFPB sobre conhecimento e comportamento financeiro e site de glossário
+  para o programa "PB sem dívidas" do CORECON-PB. Banca em 15/12/2026.
+status: em andamento
 participacao:
   modalidade: coletivo
-  papel: ""            # descreva a sua parte quando o material for incorporado
+  papel: >-
+    Os documentos de entrega publicados aqui (E03, E04), a análise dos dados da pesquisa e a auditoria do site
+    levam a minha assinatura. A divisão completa de tarefas da equipe ainda será registrada.
   equipe:
-    - {nome: Gabriel Pinheiro, papel: colega de equipe (TPAE II)}
-    - {nome: Arthur Almeida, papel: colega de equipe (TPAE II)}
-  nota: Papéis individuais a registrar quando o material for incorporado.
+    - {nome: Ana Beatriz Laurentino, papel: integrante da equipe 01}
+    - {nome: Arthur Almeida, papel: integrante da equipe 01}
+    - {nome: Gabriel Pinheiro, papel: integrante da equipe 01}
+    - {nome: Prof. Alessio, papel: orientador}
+  nota: >-
+    Disciplina PSAE00320 – Técnicas de Pesquisa e Análise Econômica II (UFPB, 2026.2), turma 01. Demandante:
+    Conselho Regional de Economia da Paraíba (CORECON-PB).
 blocos:
-  - {titulo: Contextualização e justificativa, texto: ""}
-  - {titulo: Objetivos, texto: ""}
-  - {titulo: Problema de pesquisa, texto: ""}
-  - {titulo: Metodologia, texto: ""}
-  - {titulo: Desenvolvimento das atividades, texto: ""}
-  - {titulo: Pesquisa (questionário), texto: ""}
-  - {titulo: Tratamento e análise de dados, texto: ""}
-  - {titulo: Resultados, texto: ""}
-  - {titulo: Indicadores e visualizações, texto: ""}
-  - {titulo: Materiais educativos e site, texto: ""}
-  - {titulo: Apresentações e entregas, texto: ""}
+  - titulo: Contextualização e demanda
+    texto: >-
+      Em reunião de 22/09/2026, o CORECON-PB pediu um **site de conhecimento** que explicasse indicadores
+      econômicos, ligado à Comissão de Educação Financeira e ao programa **"PB sem dívidas"**, com foco em reduzir
+      o endividamento. A ideia inicial da equipe (aulas em escolas de João Pessoa) mudou em 22/10/2026 para o
+      glossário.
+  - titulo: Problema e pergunta de pesquisa
+    texto: >-
+      Termos como inflação, juros, Selic e inadimplência aparecem todo dia no noticiário e nas contas das famílias,
+      mas poucas pessoas conseguem entendê-los. **Pergunta:** quais termos da economia a população da Paraíba mais
+      precisa entender, e como explicá-los em um glossário acessível que apoie o "PB sem dívidas"?
+  - titulo: Objetivos
+    texto: |
+      **Geral:** criar um site de glossário com termos da economia explicados de forma acessível.
+
+      - Definir com o CORECON a lista de termos prioritários.
+      - Escrever cada verbete em linguagem simples: o que é, um exemplo do dia a dia e por que importa.
+      - Destacar crédito, juros, inadimplência e renegociação; garantir leitura no celular e contraste.
+  - titulo: Metodologia
+    texto: >-
+      Pesquisa aplicada em duas frentes: conteúdo (termos de fontes oficiais, como Banco Central e IBGE, reescritos
+      com a fonte citada) e um **questionário** com 6 questões de conhecimento, autopercepção, comportamento e
+      contexto familiar. Testes não paramétricos (Mann-Whitney, Kruskal-Wallis, Fisher, qui-quadrado, Spearman),
+      com significância em p < 0,05.
+  - titulo: Pesquisa (questionário)
+    texto: >-
+      60 estudantes de graduação responderam ao formulário, com consentimento: 32 de Ciências Econômicas (53,3%)
+      e 55 na primeira metade do curso (91,7%). Amostra por conveniência. A base anonimizada não é publicada aqui.
+  - titulo: Resultados
+    texto: >-
+      Média de **4,57 acertos em 6 (76,1%)**, mas só 14 estudantes (23,3%) têm reserva de emergência de 3 meses
+      ou mais. O conhecimento quase não se relaciona com o comportamento; o hábito de planejar e o exemplo da
+      família, sim. 56 (93,3%) usariam ou talvez usariam o glossário.
+  - titulo: Materiais educativos e site
+    texto: >-
+      O **Glossário da Economia** é um site estático (HTML, CSS e JavaScript lendo dados em JSON) com glossário
+      A–Z de 122 verbetes, 10 simuladores, trilhas, perguntas e um painel da pesquisa. Em 08/12/2026 o site passou
+      por uma auditoria em 12 páginas, no computador e no celular, e por uma reformulação em duas etapas.
+  - titulo: Apresentações e entregas
+    texto: >-
+      Entregas da disciplina: E03 (problema e plano de pesquisa, 22/10/2026), E04 (repositório e plano de dados,
+      20/10/2026), versão preliminar (26/11/2026), apresentação na disciplina (10/12/2026) e **banca no CORECON-PB
+      em 15/12/2026**.
+graficos:
+  - titulo: Acerto por questão de conhecimento (N = 60)
+    sufixo: "%"
+    casas: 1
+    sinal: false
+    margem: 230
+    itens:
+      - [Q1 Definição de reserva, 90.0]
+      - [Q6 Diversificação, 90.0]
+      - [Q4 Inflação × rendimento, 86.7]
+      - [Q5 Juros compostos, 75.0]
+      - [Q3 Onde guardar a reserva, 70.0]
+      - [Q2 Meses de reserva (3 a 6), 45.0]
+    nota: >-
+      Q3 mudou de texto durante a coleta; só na versão 2 (n = 40) o acerto foi de 55,0%. Q2 pelo critério estrito
+      (3 a 6 meses); pelo critério "3 meses ou mais", 93,3%. Fonte: análise dos dados, 16/11/2026.
+  - titulo: Distribuição da nota de conhecimento (alunos por número de acertos)
+    sufixo: ""
+    casas: 0
+    sinal: false
+    margem: 120
+    itens:
+      - [6 acertos, 17]
+      - [5 acertos, 18]
+      - [4 acertos, 13]
+      - [3 acertos, 8]
+      - [2 acertos, 3]
+      - [1 acerto, 0]
+      - [0 acertos, 1]
+    nota: "Média 4,57; mediana 5; desvio-padrão 1,32. Fonte: análise dos dados, 16/11/2026."
+achados:
+  - {achado: "Domínio do básico, lacunas em cálculo e aplicação", numeros: "Média 4,57/6 (76,1%); 25,0% erram juros compostos; só 45,0% acertam o tamanho da reserva"}
+  - {achado: Saber não vira fazer, numeros: "Nota × ter reserva: ρ = 0,13 (p = 0,30); × poupar: ρ = −0,05; × planejar: ρ = −0,02"}
+  - {achado: O hábito explica a reserva, numeros: "Planeja sempre: 6 de 9 com reserva completa; nunca planeja: 0 de 12. Poupar × reserva: ρ = 0,45 (p < 0,001)"}
+  - {achado: Contradição central, numeros: "42 de 56 (75,0%) sabem que a reserva deve cobrir 3 meses ou mais e não a têm"}
+  - {achado: "Cursar Economia aumenta a confiança, não o desempenho", numeros: "Big Three 2,50 × 2,54 (p = 0,71); autoavaliação ≥ 4: 53,1% × 21,4% (p = 0,017)"}
+  - {achado: A família forma o comportamento, numeros: "Família com reserva → aluno com alguma reserva: 84,6% × 52,4% (p = 0,013; razão de chances 5,0)"}
+  - {achado: Há demanda pelo glossário, numeros: "93,3% usariam ou talvez usariam; investimentos é o tema mais pedido (66,7%)"}
+achados_nota: >-
+  Estudo exploratório: os resultados descrevem esta amostra e não representam a UFPB como um todo. Comparações
+  entre cursos com 5 a 11 pessoas são apenas indicativas.
+limitacoes:
+  - Amostra por conveniência (N = 60), concentrada em Economia e nos primeiros períodos.
+  - O formulário mudou durante a coleta; o acerto da Q3 na primeira versão está inflado.
+  - "O período de coleta difere entre os documentos: 28/10 a 15/11/2026 na análise dos dados e 2 a 5/11/2026 no resumo do projeto."
+  - Dados autodeclarados; o gabarito da Q2 depende do critério adotado.
+documentos:
+  - materiais/educacao-financeira/tpae-ii/E03_Definicao_do_problema_e_plano_de_pesquisa.md
+  - materiais/educacao-financeira/tpae-ii/E04_Repositorio_e_plano_de_dados.md
+  - materiais/educacao-financeira/tpae-ii/Analise_dos_dados_pesquisa_UFPB.md
+  - materiais/educacao-financeira/tpae-ii/Glossario_da_Economia_auditoria_do_site.md
+links:
+  - {rotulo: Glossário da Economia (site da equipe), url: "https://laurentinoanabia.github.io/TPAEII_equipe01/"}
 pendencias:
-  - Documento do projeto ou demanda do CORECON-PB (contexto, justificativa, objetivos)
-  - Questionário aplicado (PDF ou link do formulário) e período de aplicação
-  - Base de respostas anonimizada (CSV ou XLSX) para os gráficos
-  - Relatório, apresentação ou slides do TPAE II
-  - Endereço do site desenvolvido, se houver
-  - Divisão de tarefas da equipe e a sua contribuição
-documentos: []
-links: []
+  - Registrar a divisão de tarefas da equipe (quem fez o quê) antes da publicação.
+  - Resultado da banca no CORECON-PB (15/12/2026).
+ensino_medio: >-
+  Materiais preparados em out–nov/2026 para turmas de ensino médio. Os números das aulas são de nov/2026
+  (Selic de 13,75%) e servem como exemplo daquela data.

@@ -8,7 +8,7 @@ CSV ou adiciona PDFs, e o site se refaz sozinho a cada push no `main`.
 | Você faz | O site mostra |
 |---|---|
 | Novo boletim em `boletins/executivo/dados/<TICKER>_<PERÍODO>.yaml` + PDF em `boletins/<PERÍODO>/` | Nova aba de período na página da empresa, PDF na biblioteca, contadores da página inicial, tabela de múltiplos |
-| PDF, PPTX, DOCX ou `.md` novo em `materiais/` | Entrada na biblioteca (tipo deduzido pela pasta) e página de visualização |
+| PDF, PPTX, DOCX, `.md` ou `.html` novo em `materiais/` | Entrada na biblioteca (tipo deduzido pela pasta) e página de visualização; páginas `.html` abrem numa janela isolada, sem alteração |
 | Mudança em `carteira/basico.csv` | Composição do setor e subsetores |
 | Texto em `empresas/<TICKER>/README.md` (Modelo de negócio, Tese, Riscos, Fontes do boletim) | Seções 1 e "Documentos e fontes" da página da empresa |
 | Mudança em `docs/*.md` | Página correspondente em Metodologia |
@@ -19,7 +19,8 @@ CSV ou adiciona PDFs, e o site se refaz sozinho a cada push no `main`.
 | Nova atividade ou projeto | `portfolio/conteudo/atividades/<id>.yaml` (copie `_modelo.yaml`). O nome do arquivo vira o endereço |
 | Nova análise técnica | `portfolio/conteudo/analise-tecnica/<id>.yaml` + série em CSV (`ticker,data,fechamento,macd,sinal,histograma`) |
 | Novo setor | `portfolio/conteudo/setores/<id>.yaml` (modelo: `basico.yaml`) |
-| Educação Financeira | `portfolio/conteudo/educacao-financeira.yaml` (preencha os blocos) + arquivos em `materiais/educacao-financeira/` |
+| Educação Financeira | `portfolio/conteudo/educacao-financeira.yaml` (projeto TPAE II: blocos, gráficos, achados) + arquivos em `materiais/educacao-financeira/`. Aulas e dinâmicas são atividades com `area: educacao-financeira` e aparecem no fim da página |
+| Gráfico de barras numa atividade | Campo `graficos` no YAML: `titulo`, `itens: [[rótulo, valor], ...]`, `sufixo`, `casas`, `sinal: false` para contagens, `apos: <título da seção>` para posicionar |
 | Título, autoria, data ou ocultar um documento | `portfolio/conteudo/documentos.yaml` (`publicar: false` deixa o arquivo só listado) |
 | Perfil, linha do tempo, contatos | `portfolio/site.yaml` |
 

@@ -1,0 +1,25 @@
+titulo: "Dinâmica: Tribunal da Poupança × Tesouro Direto"
+area: educacao-financeira
+tipo: Dinâmica
+data: 2026-11-11
+periodo: ensino médio · cerca de 20 minutos
+destaque: false
+status: concluída
+resumo: >-
+  Dinâmica de fechamento em formato de júri: duas defesas, promotoria e júri discutem onde um jovem deve
+  guardar o primeiro dinheiro, e a juíza fecha com os números reais.
+participacao:
+  modalidade: individual
+  papel: Escolhi o formato e preparei a dinâmica, com as fichas de cada papel, a cédula de pontuação e a ficha da juíza com provas e veredito.
+secoes:
+  - titulo: Como funciona
+    texto: |
+      - **Papéis:** Defesa da Poupança, Defesa do Tesouro Direto, Promotoria (procura os pontos fracos dos dois lados), Júri e Juíza.
+      - **Roteiro:** preparação, abertura, interrogatório, confronto direto, perguntas do júri, alegações finais e votação.
+      - **Regra central:** só vale argumento com fato. Número inventado pode ser contestado pela promotoria.
+  - titulo: Por que um tribunal
+    texto: >-
+      O formato obriga a turma a comparar liquidez, segurança, rendimento e imposto com argumentos, em vez de
+      decorar a resposta. A decisão final depende dos números apresentados pela juíza.
+documentos:
+  - materiais/educacao-financeira/ensino-medio/Tribunal_Poupanca_x_Tesouro.md
