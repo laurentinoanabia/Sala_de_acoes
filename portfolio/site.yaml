@@ -42,15 +42,43 @@ areas:
     resumo: O Setor Básico da B3 do macro à empresa — composição, subsetores, retornos e resultados.
   - id: analise-tecnica
     nome: Análise Técnica
-    resumo: Mentoria de análise técnica — MACD, médias móveis e comparação de estratégias.
+    resumo: Curso e mentoria de análise técnica — Teoria de Dow, MACD, médias móveis e comparação de estratégias.
   - id: educacao-financeira
     nome: Educação Financeira
-    resumo: Projeto de educação financeira ligado a uma demanda do CORECON-PB.
+    resumo: Pesquisa e Glossário da Economia com o CORECON-PB (TPAE II) e aulas para o ensino médio.
   - id: atividades
     nome: Outras atividades
-    resumo: Estudos, apresentações, ferramentas e capacitações.
+    resumo: Monitor de Renda Fixa, estudos, apresentações e ferramentas.
 
 linha_do_tempo:
+  - data: 2026-10-17
+    titulo: Roteiro de apresentação sobre reserva de emergência
+    area: educacao-financeira
+    link: atividades/roteiro-reserva-emergencia/
+  - data: 2026-10-22
+    titulo: TPAE II — problema e plano de pesquisa do Glossário da Economia para o CORECON-PB
+    area: educacao-financeira
+    link: educacao-financeira/
+  - data: 2026-10-30
+    titulo: Monitor de Renda Fixa, semana 44 — parte de renda fixa (slides 10 a 24)
+    area: atividades
+    link: atividades/monitor-renda-fixa-2026-10/
+  - data: 2026-11-16
+    titulo: Análise dos dados da pesquisa de educação financeira (60 estudantes da UFPB)
+    area: educacao-financeira
+    link: educacao-financeira/
+  - data: 2026-11-18
+    titulo: "Aula 2 para o ensino médio: Tesouro Direto na prática, CDI e CDB"
+    area: educacao-financeira
+    link: atividades/aula-tesouro-direto-cdb/
+  - data: 2026-11-26
+    titulo: Relatórios de análise técnica de ALOS3 e TIMS3 pela Teoria de Dow
+    area: analise-tecnica
+    link: atividades/curso-analise-tecnica/
+  - data: 2026-12-15
+    titulo: Banca do TPAE II no CORECON-PB (prevista)
+    area: educacao-financeira
+    link: educacao-financeira/
   - data: 2026-03-01
     precisao: semestre
     rotulo: 2026.1

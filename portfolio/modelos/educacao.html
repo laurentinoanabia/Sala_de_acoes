@@ -1,21 +1,24 @@
 {% extends "base.html" %}
-{% from "_macros.html" import migalhas, participacao, selo_status, doc_linha %}
+{% from "_macros.html" import migalhas, participacao, selo_status, selo_modalidade, doc_linha, cartao, figuras %}
 {% block conteudo %}
 <div class="largura">
 {{ migalhas([(None, 'Educação Financeira')], rel) }}
 <header class="pagina-cab">
-  <p class="sobretitulo">Projeto de extensão</p>
+  <p class="sobretitulo">Educação Financeira</p>
   <h1>{{ e.titulo }}</h1>
   <p class="lead">{{ e.subtitulo }}</p>
-  <p class="selos">{{ selo_status(e.status) }}</p>
 </header>
+{% if e.intro %}<div class="texto-longo">{{ e.intro|md }}</div>{% endif %}
 
 {% set preenchidos = e.blocos|selectattr('texto')|list|length %}
+<section class="secao" id="tpae">
+  <p class="sobretitulo">Projeto de extensão{% if e.periodo %} · {{ e.periodo }}{% endif %}</p>
+  <h2>{{ e.projeto_titulo or e.titulo }}</h2>
+  <p class="selos">{{ selo_modalidade(e.participacao.modalidade if e.participacao else '') }} {{ selo_status(e.status) }}</p>
 {% if preenchidos == 0 %}
 <div class="aviso-caixa">
-  <h2>Seção pronta, aguardando o material do projeto</h2>
-  <p>Ainda não há documentos deste projeto no repositório. A estrutura abaixo já está montada; cada bloco é preenchido em <code>portfolio/conteudo/educacao-financeira.yaml</code>, e os arquivos vão para <code>materiais/educacao-financeira/</code>. Nada aqui é preenchido sem fonte.</p>
-  <h3>Para completar esta página</h3>
+  <h3>Seção pronta, aguardando o material do projeto</h3>
+  <p>Cada bloco é preenchido em <code>portfolio/conteudo/educacao-financeira.yaml</code>, e os arquivos vão para <code>materiais/educacao-financeira/</code>. Nada aqui é preenchido sem fonte.</p>
   <ol>{% for p in e.pendencias %}<li>{{ p }}</li>{% endfor %}</ol>
 </div>
 {% endif %}
@@ -23,13 +26,43 @@
 <div class="grade-blocos">
 {% for b in e.blocos %}
   <section class="bloco-mini{% if not b.texto %} vazio{% endif %}">
-    <h2><span class="num">{{ loop.index }}</span> {{ b.titulo }}</h2>
+    <h3><span class="num">{{ loop.index }}</span> {{ b.titulo }}</h3>
     {% if b.texto %}{{ b.texto|md }}{% else %}<p class="pendente">Aguardando material.</p>{% endif %}
   </section>
 {% endfor %}
 </div>
 
+{% if e._graficos %}
+{{ figuras(e._graficos) }}
+{% endif %}
+{% if e.achados %}
+<section class="bloco"><h3>Achados da pesquisa</h3>
+  <div class="tabela-rolagem"><table class="tabela">
+    <caption class="vh">Achados da pesquisa e números que os sustentam</caption>
+    <thead><tr><th scope="col">#</th><th scope="col">Achado</th><th scope="col">Números (N = 60)</th></tr></thead>
+    <tbody>{% for x in e.achados %}<tr><td>{{ loop.index }}</td><th scope="row">{{ x.achado }}</th><td>{{ x.numeros }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% if e.achados_nota %}<p class="nota">{{ e.achados_nota }}</p>{% endif %}
+</section>
+{% endif %}
+{% if e.limitacoes %}<section class="bloco"><h3>Limitações</h3><ul>{% for l in e.limitacoes %}<li>{{ l|mdi }}</li>{% endfor %}</ul></section>{% endif %}
+
 {{ participacao(e.participacao) }}
-{% if e._docs %}<section class="bloco"><h2>Documentos</h2><ul class="docs">{% for d in e._docs %}{{ doc_linha(d, rel, arq) }}{% endfor %}</ul></section>{% endif %}
+{% if e._docs %}<section class="bloco"><h3>Documentos do projeto</h3><ul class="docs">{% for d in e._docs %}{{ doc_linha(d, rel, arq) }}{% endfor %}</ul></section>{% endif %}
+{% if e.links %}<section class="bloco"><h3>Links</h3><ul class="lista-links">{% for l in e.links %}<li><a href="{{ l.url }}">{{ l.rotulo }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% if preenchidos and e.pendencias %}<section class="bloco"><h3>Pontos em aberto</h3><ul class="pendencias">{% for p in e.pendencias %}<li>{{ p }}</li>{% endfor %}</ul></section>{% endif %}
+</section>
+
+{% if ativs %}
+<section class="secao" id="ensino-medio">
+  <p class="sobretitulo">Sala de Ações · frente de escolas</p>
+  <h2>Aulas e dinâmicas no ensino médio</h2>
+  {% if e.ensino_medio %}<p>{{ e.ensino_medio|mdi }}</p>{% endif %}
+  <div class="grade-3">
+  {% for x in ativs %}{{ cartao({'titulo':x.titulo,'url':'atividades/'~x.id~'/','area':x.area,'tipo':x.tipo,'data':x.data,'resumo':x.resumo,'modalidade':x.participacao.modalidade,'status':x.status}, rel, areas_nomes) }}{% endfor %}
+  </div>
+</section>
+{% endif %}
+<p class="nota">Conteúdo educativo, sem recomendação de investimento. Números valem para a data indicada em cada material.</p>
 </div>
 {% endblock %}

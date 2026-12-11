@@ -253,7 +253,7 @@ details summary { cursor: pointer; padding: 12px 0; font-weight: 600; color: var
 details[open] summary { border-bottom: 1px solid var(--linha); margin-bottom: 12px; }
 details.fontes li { overflow-wrap: anywhere; font-size: 0.9rem; }
 .aviso-caixa { background: var(--branco); border: 1px solid var(--linha); border-left: 3px solid var(--ouro); padding: 20px 24px; margin: 0 0 28px; }
-.aviso-caixa h2 { font-size: 1.3rem; }
+.aviso-caixa h2, .aviso-caixa h3 { font-size: 1.3rem; }
 .texto-longo { max-width: 78ch; font-size: 1.02rem; }
 .texto-longo h2 { margin-top: 1.6em; }
 .texto-longo li { margin-bottom: 0.3em; }
@@ -297,7 +297,7 @@ details.fontes li { overflow-wrap: anywhere; font-size: 0.9rem; }
 .etapas li { margin-bottom: 6px; }
 .grade-blocos { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; margin-bottom: 36px; }
 .bloco-mini { background: var(--branco); border: 1px solid var(--linha); padding: 16px 18px; }
-.bloco-mini h2 { font-size: 1.05rem; display: flex; gap: 10px; align-items: center; }
+.bloco-mini h2, .bloco-mini h3 { font-size: 1.05rem; display: flex; gap: 10px; align-items: center; }
 .bloco-mini.vazio { background: transparent; border-style: dashed; }
 .bloco-mini .num { width: 22px; height: 22px; font-size: 0.74rem; transform: none; }
 .equipe { padding-left: 18px; }

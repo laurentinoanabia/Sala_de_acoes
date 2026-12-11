@@ -59,7 +59,7 @@ AREAS_NOMES = {
     "formacao": "Formação",
 }
 FORMATOS = {".pdf": "PDF", ".pptx": "PowerPoint", ".docx": "Word", ".xlsx": "Excel",
-            ".csv": "CSV", ".md": "Texto", ".yaml": "Dados (YAML)"}
+            ".csv": "CSV", ".md": "Texto", ".yaml": "Dados (YAML)", ".html": "Página interativa"}
 
 
 # --------------------------------------------------------------------------- utilidades
@@ -210,7 +210,7 @@ def svg_barras_linha(g: dict) -> Markup | None:
 
 
 def svg_barras_h(itens: list[tuple[str, float]], sufixo="%", casas=1, destaque: str | None = None,
-                 titulo="Gráfico", ml: int = 120) -> Markup:
+                 titulo="Gráfico", ml: int = 120, sinal: bool = True) -> Markup:
     """Barras horizontais; com negativos, o zero fica proporcional ao maior positivo e ao maior negativo."""
     n = len(itens)
     W, linha_h, mt = 720, 28, 10
@@ -232,8 +232,7 @@ def svg_barras_h(itens: list[tuple[str, float]], sufixo="%", casas=1, destaque: 
         p.append(f'<text x="{ml - 10}" y="{y + 18}" text-anchor="end" class="eixo">{html.escape(rot)}</text>')
         p.append(f'<line x1="{ml}" x2="{W - mr}" y1="{y + linha_h / 2:.1f}" y2="{y + linha_h / 2:.1f}" stroke="{COR["grade"]}" stroke-dasharray="1 3"/>')
         p.append(f'<rect x="{x:.1f}" y="{y + 5}" width="{max(w, 1):.1f}" height="{linha_h - 10}" fill="{cor}" opacity="{op}"/>')
-        sinal = "+" if v > 0 else ""
-        rot_v = f"{sinal}{num(v, casas)}{sufixo}"
+        rot_v = f"{'+' if (v > 0 and sinal) else ''}{num(v, casas)}{sufixo}"
         if v >= 0:
             p.append(f'<text x="{x + w + 6:.1f}" y="{y + 18}" class="rotulo">{rot_v}</text>')
         elif w > 64:
@@ -243,6 +242,20 @@ def svg_barras_h(itens: list[tuple[str, float]], sufixo="%", casas=1, destaque: 
     p.append(f'<line x1="{x0:.1f}" x2="{x0:.1f}" y1="{mt}" y2="{H - mt}" stroke="#8a8f98"/>')
     p.append("</svg>")
     return Markup("".join(p))
+
+
+def montar_graficos(lista: list | None) -> list[dict]:
+    """Gráficos declarados no YAML (campo `graficos`): barras horizontais com rótulo e valor.
+    Cada item: {titulo, itens: [[rótulo, valor], ...], sufixo, casas, sinal, margem, nota}."""
+    out = []
+    for g in lista or []:
+        itens = [(str(r), float(v)) for r, v in g.get("itens", [])]
+        if not itens:
+            continue
+        out.append({**g, "_svg": svg_barras_h(itens, sufixo=g.get("sufixo", "%"), casas=g.get("casas", 1),
+                                               titulo=g.get("titulo", "Gráfico"), ml=g.get("margem", 160),
+                                               sinal=g.get("sinal", True))})
+    return out
 
 
 def svg_macd(serie: list[dict], ticker: str, sinais: list[tuple[str, str, float]] | None = None) -> Markup:
@@ -436,7 +449,7 @@ class Site:
         docs = []
         caminhos = set()
         for padrao in ("boletins/*/*.pdf", "materiais/**/*.pdf", "materiais/**/*.pptx", "materiais/**/*.docx",
-                       "materiais/**/*.xlsx", "materiais/**/*.md"):
+                       "materiais/**/*.xlsx", "materiais/**/*.md", "materiais/**/*.html"):
             for p in RAIZ.glob(padrao):
                 caminhos.add(p.relative_to(RAIZ).as_posix())
         por_pdf = {b["_pdf"]: b for b in self.boletins if b["_pdf"]}
@@ -460,6 +473,17 @@ class Site:
                 d.update(tipo="Modelo", area="fundamentalista", projeto="Boletins executivos")
             elif c.startswith("materiais/apresentacoes/"):
                 d.update(tipo="Apresentação", area="fundamentalista", projeto="Apresentações")
+            elif c.startswith("materiais/monitor-renda-fixa/"):
+                d.update(tipo={".pdf": "Síntese de dados", ".pptx": "Apresentação"}.get(ext, "Roteiro e estudo"),
+                         area="atividades", projeto="Monitor de Renda Fixa")
+            elif c.startswith("materiais/analise-tecnica/curso/"):
+                d.update(tipo="Página interativa" if ext == ".html" else "Relatório e estudo",
+                         area="analise-tecnica", projeto="Curso de Análise Técnica")
+            elif c.startswith("materiais/educacao-financeira/tpae-ii/"):
+                d.update(tipo="Entrega do projeto", area="educacao-financeira", projeto="TPAE II · CORECON-PB")
+            elif c.startswith("materiais/educacao-financeira/ensino-medio/"):
+                d.update(tipo="Slides da aula" if ext == ".html" else "Material de aula", area="educacao-financeira",
+                         projeto="Educação financeira no ensino médio")
             elif "analise-tecnica" in c:
                 d.update(tipo="Resumo de estudo", area="analise-tecnica", projeto="Mentoria de análise técnica")
             elif c.startswith("materiais/estudos/"):
@@ -509,6 +533,7 @@ class Site:
             a["_faltando"] = [c for c, d in zip(a.get("documentos", []), a["_docs"]) if d is None and not (RAIZ / c).exists()]
             a["_extras"] = [c for c, d in zip(a.get("documentos", []), a["_docs"]) if d is None and (RAIZ / c).exists()]
             a["_docs"] = [d for d in a["_docs"] if d]
+            a["_graficos"] = montar_graficos(a.get("graficos"))
             out.append(a)
         out.sort(key=lambda a: a["data"] or date(1900, 1, 1), reverse=True)
         return out
@@ -712,9 +737,15 @@ class Site:
     def pag_educacao(self):
         e = self.educ
         e["_docs"] = [self.doc(c) for c in e.get("documentos", []) if self.doc(c)]
-        self.escrever("educacao-financeira/", "educacao.html", e["titulo"], "educacao-financeira", e.get("subtitulo", ""), e=e)
+        e["_graficos"] = montar_graficos(e.get("graficos"))
+        e["data"] = para_data(e.get("data"))
+        ativs = [x for x in self.atividades if x.get("area") == "educacao-financeira"]
+        self.escrever("educacao-financeira/", "educacao.html", e["titulo"], "educacao-financeira", e.get("subtitulo", ""),
+                      e=e, ativs=ativs)
         self.indexar(e["titulo"], "educacao-financeira/", "educacao-financeira", "Projeto",
-                     f"{e.get('subtitulo', '')} CORECON questionário educação financeira")
+                     f"{e.get('subtitulo', '')} CORECON questionário educação financeira glossário "
+                     + " ".join(str(b.get("texto", "")) for b in e.get("blocos", [])),
+                     e["data"].year if e["data"] else None)
 
     def pag_atividades(self):
         for a in self.atividades:
@@ -743,9 +774,9 @@ class Site:
                           "destaque": a.get("destaque")})
         e = self.educ
         cards.append({"titulo": e["titulo"], "url": "educacao-financeira/", "area": "educacao-financeira",
-                      "tipo": "Projeto de extensão", "data": None, "resumo": e.get("subtitulo", ""),
+                      "tipo": e.get("tipo", "Projeto de extensão"), "data": para_data(e.get("data")), "resumo": e.get("resumo") or e.get("subtitulo", ""),
                       "modalidade": e.get("participacao", {}).get("modalidade", ""), "status": e.get("status", ""),
-                      "destaque": False})
+                      "destaque": bool(e.get("destaque"))})
         cards.sort(key=lambda c: c["data"] or date(1900, 1, 1), reverse=True)
         return cards
 
@@ -830,8 +861,8 @@ def checar(destino: Path) -> int:
     """Verifica links internos (href/src) de todas as páginas geradas."""
     erros = 0
     for pag in destino.rglob("*.html"):
-        if pag.name == "404.html":
-            continue
+        if pag.name == "404.html" or pag.relative_to(destino).parts[0] == "arquivos":
+            continue  # 404 usa base absoluta; arquivos/ são originais copiados do repositório
         t = pag.read_text(encoding="utf-8")
         for alvo in re.findall(r'(?:href|src|data)="([^"]+)"', t):
             if re.match(r"^(https?:|mailto:|#|data:|javascript:)", alvo):

@@ -1,0 +1,61 @@
+titulo: "Curso de Análise Técnica: Teoria de Dow em ALOS3 e TIMS3"
+area: analise-tecnica
+tipo: Curso
+data: 2026-11-26
+periodo: janela de 30/10/2025 a 30/10/2026
+destaque: true
+status: concluída
+resumo: >-
+  Relatórios de análise gráfica de ALOS3 e TIMS3 (tendências, fases, volume, congestões e boleta pela Teoria
+  de Dow), guia de estudos introdutório e páginas interativas com médias móveis de 9 e 21 dias.
+participacao:
+  modalidade: individual
+  papel: >-
+    Escrevi o guia de estudos e os dois relatórios e montei as boletas e as páginas interativas da atividade.
+  equipe:
+    - {nome: Prof. Dr. Sinézio Fernandes Maia, papel: mentor (Mentoria de Análise Técnica)}
+  nota: Programa de Trainee 2026 da Sala de Ações UFPB · Mentoria de Análise Técnica.
+secoes:
+  - titulo: O que foi feito
+    texto: |
+      - **Guia de estudos (16/11/2026):** Teoria de Dow, candles, tendência, suporte e resistência, volume, indicadores (médias, IFR, MACD, Bollinger, estocástico), padrões, Fibonacci, gestão de risco e uma visão crítica do que a pesquisa diz.
+      - **Relatórios (26/11/2026):** tendências primária, secundária e terciária; fases; volume × tendência; congestões e ângulo; boleta com Buy and Hold, Teórica e até 5 operações pela Teoria de Dow.
+      - **Páginas interativas:** médias móveis de 9 e 21 dias com as regras M&M (9 × 21) e M&P (preço × 21), e a folha da atividade de MACD.
+  - titulo: Resultado da boleta
+    texto: |
+      Retorno de 1 ação por operação, só com o preço (sem proventos), na janela de 30/10/2025 a 30/10/2026.
+
+      | Estratégia | ALOS3 | TIMS3 |
+      | --- | --- | --- |
+      | Teórica (melhor compra e venda possíveis) | +49,28% | +35,06% |
+      | Teoria de Dow (pay off) | +1,18% (5 operações) | −0,51% (3 operações) |
+      | Buy and Hold | −4,97% | −23,26% |
+  - titulo: Observações, hipóteses e conclusões
+    texto: |
+      - **Observação (ALOS3):** alta primária de +111% (jan/2025 a 21/10/2026) e, em 26/10/2026, um gap de baixa com volume 4,6 vezes a média.
+      - **Hipótese (ALOS3):** o pânico de outubro veio sem baixa sensível antes; pode ser efeito de notícia ou o início de uma baixa primária. Ainda indefinido no fim da janela.
+      - **Observação (TIMS3):** alta primária de +109% até fev/2026, seguida de baixa primária de −42%.
+      - **Conclusão:** nas duas ações, a Teoria de Dow ficou acima do Buy and Hold, ficando posicionada só parte do tempo (144 de 365 dias na ALOS3). Na TIMS3, ela não ganhou dinheiro, mas evitou quase toda a queda.
+      - **Limite:** com proventos, o Buy and Hold seria cerca de +9,2% (ALOS3) e −17,4% (TIMS3). A boleta usa só o preço, como pede o exercício.
+graficos:
+  - titulo: Retorno por estratégia — ALOS3 (%)
+    apos: Resultado da boleta
+    casas: 2
+    itens: [[Teórica, 49.28], [Teoria de Dow, 1.18], [Buy and Hold, -4.97]]
+  - titulo: Retorno por estratégia — TIMS3 (%)
+    apos: Resultado da boleta
+    casas: 2
+    itens: [[Teórica, 35.06], [Teoria de Dow, -0.51], [Buy and Hold, -23.26]]
+    nota: "Fonte: cotações diárias do Yahoo Finance (ALOS3.SA e TIMS3.SA), fechamento sem ajuste de proventos."
+documentos:
+  - materiais/analise-tecnica/curso/Relatorio_ALOS3_Analise_Tecnica.md
+  - materiais/analise-tecnica/curso/Relatorio_TIMS3_Analise_Tecnica.md
+  - materiais/analise-tecnica/curso/Guia_de_estudos_Analise_Tecnica.md
+  - materiais/analise-tecnica/curso/ALOS3_medias_moveis_9_21.html
+  - materiais/analise-tecnica/curso/TIMS3_medias_moveis_9_21.html
+  - materiais/analise-tecnica/curso/Folha_MACD_ALOS3_TIMS3.html
+links:
+  - {rotulo: "Atividade de MACD e MACDS em ALOS3 e TIMS3 (janela de 01/10/2025)", url: ../../analise-tecnica/macd-alos3-tims3/}
+fontes:
+  - Material da Mentoria de Análise Técnica (bibliografia de Pring e Noronha).
+  - Yahoo Finance, históricos de ALOS3.SA e TIMS3.SA.

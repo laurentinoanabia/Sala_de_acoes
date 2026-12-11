@@ -46,3 +46,94 @@ materiais/estudos/analise-tecnica/Resumo_MACD_verso.pdf:
   autoria: Ana Beatriz Laurentino
   data: 2026-12-10
   area: analise-tecnica
+# --- Monitor de Renda Fixa (out/2026)
+materiais/monitor-renda-fixa/2026-10/Monitor_RF_RV_semana44_final.pptx:
+  titulo: Monitor RF e RV — semana 44 (deck final de 30/10/2026)
+  autoria: João Gabriel F. Dias, Júlia Andrade e Ana Beatriz Laurentino (analistas acadêmicos); Prof. Dr. Sinézio F. Maia
+  coletivo: true
+  data: 2026-10-30
+  descricao: Apresentação completa da semana 44, com dados de setembro/2026. A parte de renda fixa são os slides 10 a 24.
+materiais/monitor-renda-fixa/2026-10/Roteiro_renda_fixa_slides_10_a_24.md:
+  titulo: Roteiro de fala — renda fixa, slides 10 a 24
+  autoria: Ana Beatriz Laurentino
+  data: 2026-10-30
+materiais/monitor-renda-fixa/2026-10/Noticias_renda_fixa_outubro_2026.md:
+  titulo: Notícias de renda fixa de outubro/2026
+  autoria: Ana Beatriz Laurentino
+  data: 2026-10-29
+  descricao: Eleição e juros, Selic em pausa, inflação e dólar, com fontes. Visão de 28/10/2026.
+materiais/monitor-renda-fixa/2026-10/Conceitos_de_renda_fixa.md:
+  titulo: Renda fixa explicada do zero — perguntas e respostas
+  autoria: Ana Beatriz Laurentino
+  data: 2026-10-30
+materiais/monitor-renda-fixa/2026-10/Sintese_Monitor_RF_e_Boletim_Set26.pdf:
+  titulo: Síntese do Monitor RF 2026 e do boletim de setembro/2026
+  autoria: Ana Beatriz Laurentino (conferência da base da Sala de Ações)
+  data: 2026-10-28
+  descricao: Resumo da planilha do monitor (jan/2023 a set/2026) e os erros encontrados na base.
+# --- Curso de Análise Técnica
+materiais/analise-tecnica/curso/Relatorio_ALOS3_Analise_Tecnica.md:
+  titulo: Relatório ALOS3 — análise técnica (30/10/2025 a 30/10/2026)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+materiais/analise-tecnica/curso/Relatorio_TIMS3_Analise_Tecnica.md:
+  titulo: Relatório TIMS3 — análise técnica (30/10/2025 a 30/10/2026)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+materiais/analise-tecnica/curso/Guia_de_estudos_Analise_Tecnica.md:
+  titulo: Guia de estudos — análise técnica (introdutório)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-16
+materiais/analise-tecnica/curso/ALOS3_medias_moveis_9_21.html:
+  titulo: ALOS3 com médias móveis de 9 e 21 (página interativa)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  descricao: Regras M&M (média 9 × média 21) e M&P (preço × média 21). Dados do Yahoo Finance, sem ajuste de proventos.
+materiais/analise-tecnica/curso/TIMS3_medias_moveis_9_21.html:
+  titulo: TIMS3 com médias móveis de 9 e 21 (página interativa)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  descricao: Regras M&M (média 9 × média 21) e M&P (preço × média 21). Dados do Yahoo Finance, sem ajuste de proventos.
+materiais/analise-tecnica/curso/Folha_MACD_ALOS3_TIMS3.html:
+  titulo: Folha MACD — ALOS3 e TIMS3 (página interativa)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-10
+  descricao: Valores da ficha da atividade de MACD e MACDS, janela de 01/10/2025 a 30/10/2026.
+# --- Educação financeira
+materiais/educacao-financeira/tpae-ii/E03_Definicao_do_problema_e_plano_de_pesquisa.md:
+  titulo: TPAE II — E03, definição do problema e plano de pesquisa
+  autoria: Ana Beatriz Laurentino (equipe 01 do TPAE II)
+  data: 2026-10-22
+materiais/educacao-financeira/tpae-ii/E04_Repositorio_e_plano_de_dados.md:
+  titulo: TPAE II — E04, repositório e plano de dados
+  autoria: "Ana Beatriz Laurentino, com a equipe 01 (Arthur Almeida e Gabriel Pinheiro)"
+  coletivo: true
+  data: 2026-10-20
+materiais/educacao-financeira/tpae-ii/Analise_dos_dados_pesquisa_UFPB.md:
+  titulo: Educação financeira entre estudantes da UFPB — análise dos dados (N = 60)
+  autoria: Ana Beatriz Laurentino (equipe 01 do TPAE II)
+  data: 2026-11-16
+materiais/educacao-financeira/tpae-ii/Glossario_da_Economia_auditoria_do_site.md:
+  titulo: Glossário da Economia — auditoria e reformulação do site
+  autoria: Ana Beatriz Laurentino (equipe 01 do TPAE II)
+  data: 2026-12-08
+materiais/educacao-financeira/ensino-medio/Aula2_Tesouro_Direto_na_pratica_slides.html:
+  titulo: "Aula 2: Tesouro Direto na prática, CDI e CDB (22 slides)"
+  autoria: Ana Beatriz Laurentino, em dupla com uma colega
+  coletivo: true
+  data: 2026-11-18
+  descricao: Slides em HTML com notas do apresentador. Os ícones carregam de uma biblioteca on-line.
+materiais/educacao-financeira/ensino-medio/Aula2_resumo_e_respostas_da_dinamica.md:
+  titulo: Aula 2 — resumo e respostas da dinâmica
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-18
+  publicar: false   # cita a colega de apresentação pelo nome; liberar depois da autorização dela
+materiais/educacao-financeira/ensino-medio/Tribunal_Poupanca_x_Tesouro.md:
+  titulo: Tribunal da Poupança × Tesouro Direto — fichas da dinâmica
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-11
+materiais/educacao-financeira/ensino-medio/Roteiro_Reserva_de_Emergencia.md:
+  titulo: Roteiro de apresentação — reserva de emergência
+  autoria: Ana Beatriz Laurentino (roteiro para o grupo de 8 integrantes)
+  coletivo: true
+  data: 2026-10-17

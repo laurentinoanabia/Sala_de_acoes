@@ -1,0 +1,93 @@
+titulo: "Monitor de Renda Fixa — outubro/2026 (semana 44)"
+area: atividades
+tipo: Monitor de mercado
+data: 2026-10-30
+periodo: dados até set/2026; contexto de out/2026
+destaque: true
+status: concluída
+resumo: >-
+  Parte de renda fixa (slides 10 a 24) do Monitor RF e RV da Sala de Ações na semana 44: DI Futuro, Selic,
+  títulos do Tesouro, CDI, poupança, CDB, LCI/LCA, CRI/CRA e debêntures, com os dados de setembro e a
+  conjuntura de outubro depois da eleição.
+participacao:
+  modalidade: coletivo
+  papel: >-
+    Apresentei a parte de renda fixa (slides 10 a 24), com roteiro de fala, notícias do mês e explicações de
+    conceitos. A renda variável (slides 25 a 35) ficou com os colegas.
+  equipe:
+    - {nome: Ana Beatriz Laurentino, papel: analista acadêmica — renda fixa}
+    - {nome: João Gabriel F. Dias, papel: analista acadêmico}
+    - {nome: Júlia Andrade, papel: analista acadêmica}
+    - {nome: Prof. Dr. Sinézio Fernandes Maia, papel: coordenador da Sala de Ações}
+  nota: Equipe conforme a capa do deck final de 30/10/2026.
+secoes:
+  - titulo: O que mostrei
+    texto: |
+      - **Setembro (dados do monitor):** o Copom cortou a Selic de 14% para 13,75% em 16/09, o quinto corte seguido; o IPCA subiu 0,82% no mês e 4,58% em 12 meses. Os pós-fixados tiveram ganho real pequeno e os títulos IPCA+ se destacaram com a queda dos juros reais.
+      - **Outubro (contexto):** depois do 2º turno, em 26/10 as taxas do Tesouro Direto tiveram o maior salto diário da série iniciada em 2004; o Prefixado 2029 foi a 15,26% e o Tesouro recomprou R$ 31,6 bilhões em 26 e 27/10.
+      - **Leitura didática:** a queda de preço só vira perda para quem vende antes do vencimento; quem carrega o título recebe a taxa contratada.
+  - titulo: Retorno real em setembro/2026
+    texto: >-
+      Retorno nominal do mês descontado o IPCA de setembro (+0,82%), segundo o roteiro final da apresentação.
+  - titulo: Retorno nominal em 12 meses (out/2025 a set/2026)
+    texto: >-
+      Janela de 12 meses já corrigida: a base do monitor somava 13 meses nessa coluna.
+  - titulo: Fato, hipótese e estimativa
+    texto: |
+      - **Fato:** os números de setembro vêm da base do monitor, com o IPCA de setembro corrigido.
+      - **Hipótese:** por que o prefixado de 2027 ficou abaixo do CDI em setembro (a queda de juros se concentrou nos prazos longos).
+      - **Estimativa:** o fechamento de outubro (cerca de 1,07% no mês para ativos ligados ao CDI) foi uma estimativa, não um dado oficial.
+      - **Probabilidades do Copom** mudavam ao longo do dia; o Copom manteve a Selic em 13,75% em 04/11/2026.
+  - titulo: Cuidados com a base de dados
+    texto: |
+      A conferência da base (síntese de 28/10/2026) encontrou erros que mudam números, já corrigidos nos valores desta página:
+
+      - a coluna "últimos 12 meses" somava 13 meses;
+      - o IPCA "de setembro" repetia o de agosto;
+      - as colunas mensais de renda variável estavam deslocadas em três meses;
+      - o "dobrar capital" usava retorno de 9 meses como anual.
+
+      CDB, LCI/LCA e CRI/CRA são proxies (percentuais do CDI), não produtos reais. Conteúdo educacional, sem recomendação de investimento.
+graficos:
+  - titulo: Retorno real em setembro/2026 (%)
+    apos: Retorno real em setembro/2026
+    casas: 2
+    margem: 200
+    itens:
+      - [NTN-B com cupom, 1.49]
+      - [NTN-B Principal (IPCA+), 1.15]
+      - [Selic, 0.26]
+      - [CDI, 0.26]
+      - [IDA-DI, 0.19]
+      - [Tesouro Selic (LFT), 0.15]
+      - [Prefixado com cupom (NTN-F), 0.13]
+      - [Prefixado (LTN), 0.07]
+      - [Poupança, -0.15]
+      - [IDA-IPCA Infra, -0.40]
+    nota: "Fonte: base do Monitor RF da Sala de Ações (set/2026), conforme o roteiro final de 30/10/2026."
+  - titulo: Retorno nominal em 12 meses, out/2025 a set/2026 (%)
+    apos: Retorno nominal em 12 meses (out/2025 a set/2026)
+    casas: 2
+    margem: 200
+    itens:
+      - [Selic, 14.47]
+      - [CDI, 14.47]
+      - [IDA-DI, 13.55]
+      - [NTN-B Principal (IPCA+), 13.51]
+      - [LCI/LCA (proxy), 12.94]
+      - [Tesouro Selic (LFT), 12.65]
+      - [Prefixado (LTN), 11.56]
+      - [Prefixado com cupom (NTN-F), 11.35]
+      - [Poupança, 8.31]
+      - [IDA-IPCA Infra, 5.20]
+    nota: "Fonte: base do Monitor RF (set/2026), conforme o roteiro final. LCI/LCA é proxy de 90% do CDI."
+documentos:
+  - materiais/monitor-renda-fixa/2026-10/Monitor_RF_RV_semana44_final.pptx
+  - materiais/monitor-renda-fixa/2026-10/Roteiro_renda_fixa_slides_10_a_24.md
+  - materiais/monitor-renda-fixa/2026-10/Noticias_renda_fixa_outubro_2026.md
+  - materiais/monitor-renda-fixa/2026-10/Conceitos_de_renda_fixa.md
+  - materiais/monitor-renda-fixa/2026-10/Sintese_Monitor_RF_e_Boletim_Set26.pdf
+fontes:
+  - Base do Monitor RF da Sala de Ações (jan/2023 a set/2026).
+  - IBGE, IPCA de setembro/2026 (divulgado em 09/10/2026).
+  - Notícias de outubro/2026 listadas no arquivo de notícias, com links.

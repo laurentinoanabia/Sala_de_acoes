@@ -1,0 +1,21 @@
+titulo: "Roteiro de apresentação: reserva de emergência"
+area: educacao-financeira
+tipo: Roteiro de apresentação
+data: 2026-10-17
+periodo: cerca de 8 a 10 minutos
+destaque: false
+status: concluída
+resumo: >-
+  Roteiro de falas para uma apresentação em grupo sobre reserva de emergência: o que é, como criar, por que
+  importa e onde guardar, com respostas para perguntas prováveis.
+participacao:
+  modalidade: coletivo
+  papel: Escrevi o roteiro de falas e as perguntas e respostas, sobre os 6 slides feitos pelo grupo de 8 integrantes.
+secoes:
+  - titulo: Conteúdo
+    texto: |
+      - O que é a reserva de emergência e quanto guardar (exemplo: R$ 2.400 ÷ R$ 800 de gastos = 3 meses de cobertura).
+      - Onde deixar o dinheiro: liquidez, segurança e rendimento; Tesouro Selic, CDB de liquidez diária e o FGC.
+      - Perguntas prováveis: ações e criptomoedas, poupança, imposto do CDB e juros compostos.
+documentos:
+  - materiais/educacao-financeira/ensino-medio/Roteiro_Reserva_de_Emergencia.md

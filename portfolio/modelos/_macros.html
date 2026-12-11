@@ -41,3 +41,9 @@
   {% for href, nome in itens %}<li>{% if href %}<a href="{{ rel }}{{ href }}">{{ nome }}</a>{% else %}<span aria-current="page">{{ nome }}</span>{% endif %}</li>{% endfor %}
 </ol></nav>
 {%- endmacro %}
+
+{% macro figuras(lista, apos=None) -%}
+{% for g in lista or [] %}{% if (g.apos or None) == apos %}
+<figure class="figura"><figcaption>{{ g.titulo }}</figcaption>{{ g._svg }}{% if g.nota %}<p class="nota">{{ g.nota }}</p>{% endif %}</figure>
+{% endif %}{% endfor %}
+{%- endmacro %}
