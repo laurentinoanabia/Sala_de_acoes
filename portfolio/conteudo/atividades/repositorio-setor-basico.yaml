@@ -11,7 +11,6 @@ resumo: >-
 participacao:
   modalidade: individual
   papel: Definição da estrutura, dos padrões editoriais e da rotina semanal e trimestral do setor.
-  equipe: []
 secoes:
   - titulo: Ferramentas em Python
     texto: |
@@ -27,5 +26,4 @@ secoes:
     texto: Semana (notícias, Monitor, boletim semanal) e temporada de resultados (agenda, cotação de referência, boletim executivo, revisão do líder). Detalhes em [Metodologia › Rotina do líder](../../metodologia/rotina-do-lider/).
 documentos:
   - carteira/basico.csv
-  - carteira/painel.md
 links: []

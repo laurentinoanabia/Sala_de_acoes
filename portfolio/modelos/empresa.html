@@ -19,7 +19,7 @@
     <div><dt>Cotação de referência</dt><dd>R$ {{ b.cotacao.preco }} <small>({{ b.cotacao.data }})</small></dd></div>
     <div><dt>Entrada na carteira</dt><dd>R$ {{ e.entrada|num(2) }} <small>(31/12/2025)</small></dd></div>
     <div><dt>Variação</dt><dd class="{{ 'pos' if e.var_entrada and e.var_entrada > 0 else 'neg' }}">{{ e.var_entrada|num(1, true) }}%</dd></div>
-    <div><dt>Analista{{ 's' if b._analistas|length > 1 }}</dt><dd>{{ b._analistas|join(' e ') }}</dd></div>
+    <div><dt>Análise</dt><dd>{{ cfg.perfil.nome }}{% if b._analistas|length > 1 %} (em equipe){% endif %}</dd></div>
   </dl>
   {% endif %}
 </header>
@@ -96,7 +96,7 @@
 <section class="bloco conclusao" id="{{ 'conclusao' if loop.first else 'conclusao-' ~ x._periodo }}">
   <h2><span class="num">5</span> Conclusão — indicação acadêmica <small>· {{ x._periodo }}</small></h2>
   <blockquote>{{ x.indicacao|mdi }}</blockquote>
-  <p class="nota">Analista{{ 's' if x._analistas|length > 1 }}: {{ x._analistas|join(', ') }} · Coordenação: {{ x.coordenador }}</p>
+  <p class="nota">Análise: {{ cfg.perfil.nome }}{% if x._analistas|length > 1 %} (em equipe){% endif %}</p>
 </section>
 </div>
 {% endfor %}

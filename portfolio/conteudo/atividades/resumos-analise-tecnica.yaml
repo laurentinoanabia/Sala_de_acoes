@@ -10,7 +10,6 @@ resumo: >-
 participacao:
   modalidade: individual
   papel: Estudo e síntese do material da disciplina.
-  equipe: []
 secoes:
   - titulo: Situação
     texto: Os PDFs dos resumos estão no PR #4 e passam a aparecer nesta página quando ele for incorporado ao `main`.

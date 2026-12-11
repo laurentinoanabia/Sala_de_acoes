@@ -11,8 +11,6 @@ resumo: >-
 participacao:
   modalidade: coletivo
   papel: Preparei os slides e o roteiro e apresentei a aula em dupla, alternando os slides com uma colega.
-  equipe: []
-  nota: Nome da colega de apresentação a incluir depois da autorização dela.
 secoes:
   - titulo: Estrutura da aula
     texto: |
@@ -27,6 +25,5 @@ secoes:
       de nov/2026, sem recomendação de investimento.
 documentos:
   - materiais/educacao-financeira/ensino-medio/Aula2_Tesouro_Direto_na_pratica_slides.html
-  - materiais/educacao-financeira/ensino-medio/Aula2_resumo_e_respostas_da_dinamica.md
 fontes:
   - Tesouro Direto e B3 (tarifas, Educa+ e RendA+), InfoMoney e Monitor RF da Sala de Ações.

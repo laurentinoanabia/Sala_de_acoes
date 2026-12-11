@@ -13,8 +13,6 @@ janela: 01/10/2025 a 30/10/2026
 participacao:
   modalidade: individual
   papel: Cálculo do MACD 12/26/9, identificação dos sinais e divergências, preenchimento da folha e leitura dos resultados.
-  equipe:
-    - {nome: Prof. Dr. Sinézio Fernandes Maia, papel: mentor}
 serie: materiais/analise-tecnica/macd-alos3-tims3/serie.csv
 leituras: materiais/analise-tecnica/macd-alos3-tims3/leituras.csv
 regras: |

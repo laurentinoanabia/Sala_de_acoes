@@ -1,41 +1,32 @@
 # Página de Educação Financeira. Duas frentes:
-# 1) o projeto TPAE II com o CORECON-PB (blocos, gráficos, achados e documentos abaixo);
-# 2) aulas e dinâmicas no ensino médio: cada uma é uma atividade com `area: educacao-financeira`
-#    em portfolio/conteudo/atividades/ e aparece sozinha no fim da página.
-# Fontes: materiais/educacao-financeira/tpae-ii/ (E03, E04, análise dos dados, auditoria do site).
+# 1) pesquisa e Glossário da Economia com o CORECON-PB (blocos, gráficos, achados e documentos abaixo);
+# 2) aulas e dinâmicas no ensino médio: atividades com `area: educacao-financeira`, listadas no fim da página.
+# A pedido da Ana (11/12/2026): sem nome da disciplina e sem nomes de outras pessoas.
 titulo: Educação Financeira
 subtitulo: Um projeto de pesquisa e extensão com o CORECON-PB e aulas para o ensino médio pela Sala de Ações.
 intro: >-
-  Duas frentes, com papéis diferentes. No **TPAE II**, a equipe 01 da disciplina pesquisou o que estudantes da
-  UFPB sabem e fazem com dinheiro e construiu um glossário de economia em linguagem simples para o CORECON-PB.
+  Duas frentes. Com o **CORECON-PB**, um projeto de pesquisa e extensão investigou o que estudantes da UFPB
+  sabem e fazem com dinheiro e construiu um glossário de economia em linguagem simples.
   Na **Sala de Ações**, aulas e dinâmicas de Tesouro Direto, CDB e reserva de emergência foram preparadas para
   turmas de ensino médio.
-projeto_titulo: "TPAE II com o CORECON-PB: pesquisa e Glossário da Economia"
+projeto_titulo: "Pesquisa e Glossário da Economia com o CORECON-PB"
 tipo: Projeto de extensão
 data: 2026-12-15
 periodo: set–dez/2026
 destaque: true
 resumo: >-
   Pesquisa com 60 estudantes da UFPB sobre conhecimento e comportamento financeiro e site de glossário
-  para o programa "PB sem dívidas" do CORECON-PB. Banca em 15/12/2026.
+  para o programa "PB sem dívidas" do CORECON-PB. Apresentação final em 15/12/2026.
 status: em andamento
 participacao:
   modalidade: coletivo
   papel: >-
-    Os documentos de entrega publicados aqui (E03, E04), a análise dos dados da pesquisa e a auditoria do site
-    levam a minha assinatura. A divisão completa de tarefas da equipe ainda será registrada.
-  equipe:
-    - {nome: Ana Beatriz Laurentino, papel: integrante da equipe 01}
-    - {nome: Arthur Almeida, papel: integrante da equipe 01}
-    - {nome: Gabriel Pinheiro, papel: integrante da equipe 01}
-    - {nome: Prof. Alessio, papel: orientador}
-  nota: >-
-    Disciplina PSAE00320 – Técnicas de Pesquisa e Análise Econômica II (UFPB, 2026.2), turma 01. Demandante:
-    Conselho Regional de Economia da Paraíba (CORECON-PB).
+    Projeto em equipe. Escrevi a análise dos dados da pesquisa publicada aqui e participei da construção e da
+    revisão do site.
 blocos:
   - titulo: Contextualização e demanda
     texto: >-
-      Em reunião de 22/09/2026, o CORECON-PB pediu um **site de conhecimento** que explicasse indicadores
+      Em setembro de 2026, o CORECON-PB pediu um **site de conhecimento** que explicasse indicadores
       econômicos, ligado à Comissão de Educação Financeira e ao programa **"PB sem dívidas"**, com foco em reduzir
       o endividamento. A ideia inicial da equipe (aulas em escolas de João Pessoa) mudou em 22/10/2026 para o
       glossário.
@@ -73,9 +64,8 @@ blocos:
       por uma auditoria em 12 páginas, no computador e no celular, e por uma reformulação em duas etapas.
   - titulo: Apresentações e entregas
     texto: >-
-      Entregas da disciplina: E03 (problema e plano de pesquisa, 22/10/2026), E04 (repositório e plano de dados,
-      20/10/2026), versão preliminar (26/11/2026), apresentação na disciplina (10/12/2026) e **banca no CORECON-PB
-      em 15/12/2026**.
+      Plano de pesquisa e de dados (out/2026), versão preliminar (26/11/2026), apresentação (10/12/2026) e
+      **apresentação final no CORECON-PB em 15/12/2026**.
 graficos:
   - titulo: Acerto por questão de conhecimento (N = 60)
     sufixo: "%"
@@ -120,18 +110,13 @@ achados_nota: >-
 limitacoes:
   - Amostra por conveniência (N = 60), concentrada em Economia e nos primeiros períodos.
   - O formulário mudou durante a coleta; o acerto da Q3 na primeira versão está inflado.
-  - "O período de coleta difere entre os documentos: 28/10 a 15/11/2026 na análise dos dados e 2 a 5/11/2026 no resumo do projeto."
   - Dados autodeclarados; o gabarito da Q2 depende do critério adotado.
 documentos:
-  - materiais/educacao-financeira/tpae-ii/E03_Definicao_do_problema_e_plano_de_pesquisa.md
-  - materiais/educacao-financeira/tpae-ii/E04_Repositorio_e_plano_de_dados.md
-  - materiais/educacao-financeira/tpae-ii/Analise_dos_dados_pesquisa_UFPB.md
-  - materiais/educacao-financeira/tpae-ii/Glossario_da_Economia_auditoria_do_site.md
+  - materiais/educacao-financeira/pesquisa-corecon/Analise_dos_dados_pesquisa_UFPB.md
 links:
-  - {rotulo: Glossário da Economia (site da equipe), url: "https://laurentinoanabia.github.io/TPAEII_equipe01/"}
+  - {rotulo: Glossário da Economia (site do projeto), url: "https://laurentinoanabia.github.io/TPAEII_equipe01/"}
 pendencias:
-  - Registrar a divisão de tarefas da equipe (quem fez o quê) antes da publicação.
-  - Resultado da banca no CORECON-PB (15/12/2026).
+  - Resultado da apresentação final no CORECON-PB (15/12/2026).
 ensino_medio: >-
   Materiais preparados em out–nov/2026 para turmas de ensino médio. Os números das aulas são de nov/2026
   (Selic de 13,75%) e servem como exemplo daquela data.

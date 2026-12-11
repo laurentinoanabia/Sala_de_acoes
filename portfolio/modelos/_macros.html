@@ -29,7 +29,6 @@
 <section class="bloco participacao" aria-labelledby="part-t">
   <h2 id="part-t">Participação {{ selo_modalidade(p.modalidade) }}</h2>
   {% if p.papel %}<p>{{ p.papel|mdi }}</p>{% else %}<p class="pendente">Minha contribuição individual ainda não foi registrada.</p>{% endif %}
-  {% if p.equipe %}<ul class="equipe">{% for m in p.equipe %}<li><strong>{{ m.nome }}</strong>{% if m.papel %} — {{ m.papel }}{% endif %}</li>{% endfor %}</ul>{% endif %}
   {% if p.nota %}<p class="nota">{{ p.nota }}</p>{% endif %}
 </section>
 {% endif %}

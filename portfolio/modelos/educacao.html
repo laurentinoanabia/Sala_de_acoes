@@ -11,7 +11,7 @@
 {% if e.intro %}<div class="texto-longo">{{ e.intro|md }}</div>{% endif %}
 
 {% set preenchidos = e.blocos|selectattr('texto')|list|length %}
-<section class="secao" id="tpae">
+<section class="secao" id="pesquisa">
   <p class="sobretitulo">Projeto de extensão{% if e.periodo %} · {{ e.periodo }}{% endif %}</p>
   <h2>{{ e.projeto_titulo or e.titulo }}</h2>
   <p class="selos">{{ selo_modalidade(e.participacao.modalidade if e.participacao else '') }} {{ selo_status(e.status) }}</p>
