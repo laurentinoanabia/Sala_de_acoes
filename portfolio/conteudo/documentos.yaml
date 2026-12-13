@@ -119,3 +119,58 @@ materiais/educacao-financeira/ensino-medio/Roteiro_Reserva_de_Emergencia.md:
   autoria: Ana Beatriz Laurentino (roteiro para uma apresentação em grupo)
   coletivo: true
   data: 2026-10-17
+# --- Trabalhos incluídos em 13/12/2026 (Drive e semana 49)
+materiais/estudos/braskem/BRKM5_DFP2025_Sintese_e_Conclusoes.pdf:
+  titulo: Braskem — síntese do Relatório da Administração e das Notas Explicativas (DFP 2025)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-09-18
+  tipo: Síntese de dados
+  area: fundamentalista
+  projeto: Leitura de DFP
+  ticker: BRKM5
+materiais/estudos/braskem/BRKM5_DFP2025_Guia_de_Estudos.pdf:
+  titulo: Braskem — guia de estudos de saúde financeira, econômica e de mercado (DFP 2025)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-09-18
+  tipo: Material de estudo
+  area: fundamentalista
+  projeto: Leitura de DFP
+  ticker: BRKM5
+materiais/estudos/klabin/KLBN11_Balanco_Vertical_2023-2025.xlsx:
+  titulo: Klabin — balanço, DRE e análise vertical, 2023 a 2025 (planilha)
+  autoria: Ana Beatriz Laurentino
+  data: 2026-09-11
+  tipo: Planilha
+  area: fundamentalista
+  projeto: Leitura de DFP
+  ticker: KLBN11
+materiais/apresentacoes/Klabin_x_Suzano_plano_de_negocios.pptx:
+  titulo: "Klabin x Suzano: plano de negócios comparado (apresentação)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-27
+materiais/apresentacoes/SUZB3_plano_de_negocios_2025_3T26.pptx:
+  titulo: "Suzano: plano de negócios — produção e alocação de capital (apresentação)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-27
+  ticker: SUZB3
+materiais/apresentacoes/Roteiro_de_falas_Suzano_e_Klabin.pdf:
+  titulo: Roteiro de falas — Suzano e Klabin
+  autoria: Ana Beatriz Laurentino
+  data: 2026-10-29
+  tipo: Roteiro
+materiais/boletins-semanais/2026-S49_Boletim_Setorial_Basico.pdf:
+  titulo: Boletim Setorial — Básico, semana 49 (até 03/12/2026)
+  data: 2026-12-03
+  autoria: Ana Beatriz Laurentino
+materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pptx:
+  titulo: "Setor Básico: resumo da semana 49 (apresentação de 5 minutos)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-04
+  area: setorial
+  projeto: Boletim Setorial semanal
+materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pdf:
+  titulo: "Setor Básico: resumo da semana 49 (apresentação de 5 minutos, PDF)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-04
+  area: setorial
+  projeto: Boletim Setorial semanal

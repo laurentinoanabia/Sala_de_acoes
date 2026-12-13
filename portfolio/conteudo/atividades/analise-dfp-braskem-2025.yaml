@@ -1,0 +1,30 @@
+titulo: "Braskem: leitura do DFP 2025 e guia de indicadores"
+area: fundamentalista
+tipo: Estudo
+data: 2026-09-18
+periodo: exercício de 2025 (DFP de 31/12/2025)
+destaque: false
+status: concluída
+resumo: >-
+  Leitura sistemática do DFP 2025 da Braskem (BRKM5): síntese do Relatório da Administração e das
+  Notas Explicativas, e guia de estudos com indicadores de liquidez, estrutura de capital,
+  rentabilidade e mercado calculados para 2024 e 2025.
+participacao:
+  modalidade: individual
+  papel: Leitura do DFP, síntese das conclusões e cálculo e interpretação dos indicadores.
+secoes:
+  - titulo: Principais conclusões
+    texto: |
+      - Patrimônio líquido negativo (passivo a descoberto) de R$ 16,5 bilhões no consolidado em 31/12/2025.
+      - Passivo circulante maior que o ativo circulante: liquidez corrente de 0,76 em 2025, contra 1,31 em 2024.
+      - Parecer da KPMG sem ressalva, mas com parágrafo de ênfase sobre a continuidade operacional.
+      - Ciclo de baixa da petroquímica global, rebaixamentos de rating e default da controlada Braskem Idesa.
+  - titulo: Estrutura do guia
+    texto: Três blocos de indicadores (liquidez e estrutura de capital; rentabilidade; mercado de capitais), cada um com conceito, fórmula, cálculo com os dados da Braskem e interpretação, mais perguntas de revisão.
+documentos:
+  - materiais/estudos/braskem/BRKM5_DFP2025_Sintese_e_Conclusoes.pdf
+  - materiais/estudos/braskem/BRKM5_DFP2025_Guia_de_Estudos.pdf
+links:
+  - {rotulo: Página da Braskem (BRKM5), url: ../../fundamentalista/BRKM5/}
+fontes:
+  - Braskem S.A., Demonstrações Financeiras Padronizadas (DFP) de 31/12/2025, com parecer da KPMG de 26/03/2026 (CVM).
