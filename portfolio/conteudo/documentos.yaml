@@ -73,11 +73,13 @@ materiais/monitor-renda-fixa/2026-10/Sintese_Monitor_RF_e_Boletim_Set26.pdf:
   descricao: Resumo da planilha do monitor (jan/2023 a set/2026) e os erros encontrados na base.
 # --- Curso de Análise Técnica
 materiais/analise-tecnica/curso/Relatorio_ALOS3_Analise_Tecnica.md:
-  titulo: Relatório ALOS3 — análise técnica (30/10/2025 a 30/10/2026)
+  titulo: Relatório ALOS3 — análise técnica, primeira versão (longa)
+  descricao: Substituída pelo relatório final de 2 páginas.
   autoria: Ana Beatriz Laurentino
   data: 2026-11-26
 materiais/analise-tecnica/curso/Relatorio_TIMS3_Analise_Tecnica.md:
-  titulo: Relatório TIMS3 — análise técnica (30/10/2025 a 30/10/2026)
+  titulo: Relatório TIMS3 — análise técnica, primeira versão (longa)
+  descricao: Substituída pelo relatório final de 2 páginas.
   autoria: Ana Beatriz Laurentino
   data: 2026-11-26
 materiais/analise-tecnica/curso/Guia_de_estudos_Analise_Tecnica.md:
@@ -339,3 +341,151 @@ materiais/estudos/klabin/Roteiro_apresentacao_Klabin.md:
   area: fundamentalista
   projeto: "Apresentação da Klabin"
   ticker: KLBN11
+# --- Análise técnica: material incluído em 14/12/2026
+materiais/analise-tecnica/curso/exercicios/Relatorio_final_ALOS3_Dow.html:
+  titulo: "Relatório final ALOS3 — Teoria de Dow (2 páginas)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Relatório
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+  descricao: "Dow: +9,83% em 5 operações, contra −4,97% do Buy and Hold."
+materiais/analise-tecnica/curso/exercicios/Relatorio_final_TIMS3_Dow.html:
+  titulo: "Relatório final TIMS3 — Teoria de Dow (2 páginas)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Relatório
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+  descricao: "Dow: +2,34% em 5 operações, contra −23,26% do Buy and Hold."
+materiais/analise-tecnica/curso/exercicios/Boletas_ALOS3_TIMS3_Dow.xlsx:
+  titulo: "Boletas de ALOS3 e TIMS3 pela Teoria de Dow (planilha)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Planilha
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+materiais/analise-tecnica/curso/exercicios/ALOS3_medias_moveis_9_21.pdf:
+  titulo: "ALOS3 — cruzamento de médias móveis 9 e 21 (relatório)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-03
+  tipo: Relatório
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+  descricao: "5 operações: −0,10%, contra −4,97% do Buy and Hold."
+materiais/analise-tecnica/curso/exercicios/TIMS3_medias_moveis_9_21.pdf:
+  titulo: "TIMS3 — cruzamento de médias móveis 9 e 21 (relatório)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-03
+  tipo: Relatório
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+  descricao: "5 operações: +0,70%, contra −23,26% do Buy and Hold."
+materiais/analise-tecnica/curso/exercicios/Exercicio_01_ALOS3_boleta.md:
+  titulo: "Exercício 1 — ALOS3, boleta de suporte e resistência"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+  descricao: "S&R: +17,57% em 5 operações, com correções da boleta em papel."
+materiais/analise-tecnica/curso/exercicios/Exercicio_02_ALOS3_Dow.md:
+  titulo: "Exercício 2 — ALOS3, boleta Trade002 pela Teoria de Dow"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-25
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+  descricao: "Regra fixa de topos e fundos; Dow +1,18%."
+materiais/analise-tecnica/curso/exercicios/Exercicio_02_ALOS3_Dow.xlsx:
+  titulo: "Exercício 2 — ALOS3, boleta Trade002 (planilha)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-25
+  tipo: Planilha
+  area: analise-tecnica
+  projeto: "Curso de Análise Técnica"
+materiais/analise-tecnica/curso/resumos/Resumo_capitulos_3_5_6_7.html:
+  titulo: "Resumo dos caps. 3, 5, 6 e 7 (Pring) para imprimir"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+  descricao: "7 páginas, com figuras desenhadas e mini glossário."
+materiais/analise-tecnica/curso/resumos/Resumo_1_pagina_topicos.pdf:
+  titulo: "Os 4 capítulos em 1 página — versão em tópicos"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Resumo_1_pagina_cola.pdf:
+  titulo: "Os 4 capítulos em 1 página — versão em tabela"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Cap03_Teoria_de_Dow.md:
+  titulo: "Cap. 3 — Teoria de Dow (resumo)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Cap05_Suportes_e_Resistencias.md:
+  titulo: "Cap. 5 — Suportes e resistências (resumo)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Cap06_Linhas_de_Tendencia.md:
+  titulo: "Cap. 6 — Linhas de tendência (resumo)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Cap07_Volume.md:
+  titulo: "Cap. 7 — Volume (resumo)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Cap11_Medias_Moveis.md:
+  titulo: "Cap. 11 — Médias móveis (resumo em tópicos)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-03
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Glossario_Analise_Tecnica.md:
+  titulo: "Glossário de análise técnica"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Aula_tendencias_fases_e_volume.md:
+  titulo: "Anotações de aula — tendências, fases, ângulo e volume"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-23
+  tipo: Notas de aula
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Resumo_Cap3_Teoria_de_Dow.docx:
+  titulo: "Cap. 3 — Teoria de Dow em texto corrido (1 página)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-11-26
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
+materiais/analise-tecnica/curso/resumos/Resumo_Cap11_Medias_Moveis.docx:
+  titulo: "Cap. 11 — Médias móveis em texto corrido"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-03
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Resumos de análise técnica"
