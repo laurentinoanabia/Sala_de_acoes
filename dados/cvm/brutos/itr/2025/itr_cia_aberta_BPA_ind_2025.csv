@@ -797,6 +797,398 @@ CNPJ_CIA;DT_REFER;VERSAO;DENOM_CIA;CD_CVM;GRUPO_DFP;MOEDA;ESCALA_MOEDA;ORDEM_EXE
 03.847.461/0001-92;2025-09-30;1;BRADESPAR S.A.;018724;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01;Intangíveis;4191.0000000000;S
 03.847.461/0001-92;2025-09-30;1;BRADESPAR S.A.;018724;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
 03.847.461/0001-92;2025-09-30;1;BRADESPAR S.A.;018724;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;28056661.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1;Ativo Total;27353348.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;8330488.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01;Ativo Circulante;8266163.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.01;Caixa e Equivalentes de Caixa;5434648.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.01;Caixa e Equivalentes de Caixa;4760555.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02;Aplicações Financeiras;13891.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02;Aplicações Financeiras;14320.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;13891.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;14320.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03;Contas a Receber;1772464.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.03;Contas a Receber;2088907.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.01;Clientes;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.03.01;Clientes;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.04;Estoques;777738.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.04;Estoques;847818.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.05;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.05;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06;Tributos a Recuperar;67930.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.06;Tributos a Recuperar;168279.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06.01;Tributos Correntes a Recuperar;67930.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.06.01;Tributos Correntes a Recuperar;168279.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08;Outros Ativos Circulantes;263817.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08;Outros Ativos Circulantes;386284.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03;Outros;263817.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03;Outros;386284.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.01;Adiantamentos a fornecedores;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.01;Adiantamentos a fornecedores;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.02;Impostos a recuperar;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.02;Impostos a recuperar;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.03;Outros ativos;263817.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.03;Outros ativos;386284.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02;Ativo Não Circulante;19726173.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02;Ativo Não Circulante;19087185.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01;Ativo Realizável a Longo Prazo;2717306.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01;Ativo Realizável a Longo Prazo;2644289.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04;Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.04;Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.01;Clientes;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.04.01;Clientes;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05;Estoques;1761172.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.05;Estoques;1859807.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05.01;Estoques;1761172.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.05.01;Estoques;1859807.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07;Tributos Diferidos;138926.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.07;Tributos Diferidos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10;Outros Ativos Não Circulantes;817208.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10;Outros Ativos Não Circulantes;784482.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.03;Depositos judiciais;105712.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.03;Depositos judiciais;111614.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.04;Impostos a recuperar;281507.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.04;Impostos a recuperar;264780.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.05;Outros ativos;429989.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.05;Outros ativos;408088.0000000000;N
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02;Investimentos;3368508.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02;Investimentos;2687396.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01;Participações Societárias;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01;Participações Societárias;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.02;Propriedades para Investimento;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.02;Propriedades para Investimento;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03;Imobilizado;9439962.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03;Imobilizado;9558359.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.01;Imobilizado em Operação;6838719.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03.01;Imobilizado em Operação;6747339.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.02;Direito de Uso em Arrendamento;110238.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03.02;Direito de Uso em Arrendamento;114273.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.03;Imobilizado em Andamento;2491005.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03.03;Imobilizado em Andamento;2696747.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04;Intangível;4200397.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.04;Intangível;4197141.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01;Intangíveis;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.04.01;Intangíveis;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+08.902.291/0001-15;2025-03-31;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;28056661.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1;Ativo Total;27072525.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;8330488.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01;Ativo Circulante;7925310.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.01;Caixa e Equivalentes de Caixa;5434648.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.01;Caixa e Equivalentes de Caixa;4088155.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02;Aplicações Financeiras;13891.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02;Aplicações Financeiras;14799.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;13891.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;14799.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03;Contas a Receber;1772464.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.03;Contas a Receber;2111820.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.01;Clientes;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.03.01;Clientes;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.04;Estoques;777738.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.04;Estoques;869164.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.05;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.05;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06;Tributos a Recuperar;67930.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.06;Tributos a Recuperar;435800.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06.01;Tributos Correntes a Recuperar;67930.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.06.01;Tributos Correntes a Recuperar;435800.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.07;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08;Outros Ativos Circulantes;263817.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08;Outros Ativos Circulantes;405572.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03;Outros;263817.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03;Outros;405572.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.01;Adiantamentos a fornecedores;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.01;Adiantamentos a fornecedores;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.02;Impostos a recuperar;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.02;Impostos a recuperar;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.03;Outros Ativos;263817.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.03;Outros Ativos;402372.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.04;Despesas Antecipadas;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.04;Despesas Antecipadas;3200.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.06;Dividendos a Receber;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.06;Dividendos a Receber;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02;Ativo Não Circulante;19726173.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02;Ativo Não Circulante;19147215.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01;Ativo Realizável a Longo Prazo;2717306.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01;Ativo Realizável a Longo Prazo;2719318.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04;Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.04;Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.01;Clientes;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.04.01;Clientes;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05;Estoques;1761172.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.05;Estoques;1954823.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05.01;Estoques;1761172.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.05.01;Estoques;1954823.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.06;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07;Tributos Diferidos;138926.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.07;Tributos Diferidos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10;Outros Ativos Não Circulantes;817208.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10;Outros Ativos Não Circulantes;764495.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.03;Depósitos Judiciais;105712.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.03;Depósitos Judiciais;114769.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.04;Tributos a Recuperar;281507.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.04;Tributos a Recuperar;285555.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.05;Outros Ativos;429989.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.05;Outros Ativos;364171.0000000000;N
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02;Investimentos;3368508.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02;Investimentos;2459129.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01;Participações Societárias;3368508.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01;Participações Societárias;2459129.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.02;Propriedades para Investimento;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.02;Propriedades para Investimento;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03;Imobilizado;9439962.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03;Imobilizado;9772347.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.01;Imobilizado em Operação;6838719.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03.01;Imobilizado em Operação;6681070.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.02;Direito de Uso em Arrendamento;110238.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03.02;Direito de Uso em Arrendamento;109470.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.03;Imobilizado em Andamento;2491005.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03.03;Imobilizado em Andamento;2981807.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04;Intangível;4200397.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.04;Intangível;4196421.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01;Intangíveis;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.04.01;Intangíveis;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+08.902.291/0001-15;2025-06-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;28056661.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1;Ativo Total;26421452.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;8330488.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01;Ativo Circulante;6883954.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.01;Caixa e Equivalentes de Caixa;5434648.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.01;Caixa e Equivalentes de Caixa;2123334.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02;Aplicações Financeiras;13891.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02;Aplicações Financeiras;17444.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;13891.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;17444.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03;Contas a Receber;1772464.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.03;Contas a Receber;3148889.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.01;Clientes;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.03.01;Clientes;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.04;Estoques;777738.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.04;Estoques;818594.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.05;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.05;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06;Tributos a Recuperar;67930.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.06;Tributos a Recuperar;275970.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06.01;Tributos Correntes a Recuperar;67930.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.06.01;Tributos Correntes a Recuperar;275970.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.07;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08;Outros Ativos Circulantes;263817.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08;Outros Ativos Circulantes;499723.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03;Outros;263817.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03;Outros;499723.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.01;Adiantamentos a fornecedores;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.01;Adiantamentos a fornecedores;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.02;Impostos a recuperar;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.02;Impostos a recuperar;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.03;Outros ativos;263817.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.03;Outros ativos;492306.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.04;Despesas Antecipadas;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.04;Despesas Antecipadas;7417.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.06;Dividendos a receber;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.06;Dividendos a receber;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02;Ativo Não Circulante;19726173.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02;Ativo Não Circulante;19537498.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01;Ativo Realizável a Longo Prazo;2717306.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01;Ativo Realizável a Longo Prazo;2868861.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04;Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.04;Contas a Receber;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.01;Clientes;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.04.01;Clientes;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05;Estoques;1761172.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.05;Estoques;2030856.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05.01;Estoques;1761172.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.05.01;Estoques;2030856.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.06;Ativos Biológicos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07;Tributos Diferidos;138926.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.07;Tributos Diferidos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10;Outros Ativos Não Circulantes;817208.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10;Outros Ativos Não Circulantes;838005.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.03;Depositos judiciais;105712.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.03;Depositos judiciais;124057.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.04;Impostos a recuperar;281507.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.04;Impostos a recuperar;366591.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.05;Outros ativos;429989.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.05;Outros ativos;347357.0000000000;N
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02;Investimentos;3368508.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02;Investimentos;2375334.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01;Participações Societárias;3368508.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01;Participações Societárias;2375334.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.02;Propriedades para Investimento;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.02;Propriedades para Investimento;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03;Imobilizado;9439962.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03;Imobilizado;10101706.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.01;Imobilizado em Operação;6838719.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03.01;Imobilizado em Operação;6662273.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.02;Direito de Uso em Arrendamento;110238.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03.02;Direito de Uso em Arrendamento;105772.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.03;Imobilizado em Andamento;2491005.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03.03;Imobilizado em Andamento;3333661.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04;Intangível;4200397.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04;Intangível;4191597.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01;Intangíveis;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01;Intangíveis;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+08.902.291/0001-15;2025-09-30;1;CSN MINERAÇÃO S.A.;025585;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
 10.629.105/0001-68;2025-03-31;1;PRIO S.A.;022187;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;26601034.0000000000;S
 10.629.105/0001-68;2025-03-31;1;PRIO S.A.;022187;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1;Ativo Total;27284874.0000000000;S
 10.629.105/0001-68;2025-03-31;1;PRIO S.A.;022187;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;12467.0000000000;S
@@ -2915,6 +3307,408 @@ CNPJ_CIA;DT_REFER;VERSAO;DENOM_CIA;CD_CVM;GRUPO_DFP;MOEDA;ESCALA_MOEDA;ORDEM_EXE
 33.000.167/0001-01;2025-09-30;1;PETROLEO BRASILEIRO S.A. PETROBRAS;009512;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01;Intangíveis;0.0000000000;S
 33.000.167/0001-01;2025-09-30;1;PETROLEO BRASILEIRO S.A. PETROBRAS;009512;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
 33.000.167/0001-01;2025-09-30;1;PETROLEO BRASILEIRO S.A. PETROBRAS;009512;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;64753895.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1;Ativo Total;62728479.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;16637210.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01;Ativo Circulante;14362998.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.01;Caixa e Equivalentes de Caixa;5666618.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.01;Caixa e Equivalentes de Caixa;3632633.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02;Aplicações Financeiras;895573.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02;Aplicações Financeiras;947438.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;860591.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;911364.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.03;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado - Ações Usiminas;860591.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.01.03;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado - Ações Usiminas;911364.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;34982.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;36074.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03;Contas a Receber;1555141.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.03;Contas a Receber;1630391.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.01;Clientes;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.03.01;Clientes;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.04;Estoques;6839246.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.04;Estoques;6318787.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.05;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.05;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06;Tributos a Recuperar;668137.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.06;Tributos a Recuperar;644587.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06.01;Tributos Correntes a Recuperar;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.06.01;Tributos Correntes a Recuperar;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08;Outros Ativos Circulantes;1012495.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08;Outros Ativos Circulantes;1189162.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03;Outros;1012495.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03;Outros;1189162.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.03;Instrumentos Financeiros Derivativos;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.03;Instrumentos Financeiros Derivativos;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.04;Despesas Antecipadas;208557.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.04;Despesas Antecipadas;269590.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.06;Dividendos a receber;501267.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.06;Dividendos a receber;502112.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.07;Outros;302671.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.01.08.03.07;Outros;417460.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02;Ativo Não Circulante;48116685.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02;Ativo Não Circulante;48365481.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01;Ativo Realizável a Longo Prazo;12091380.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01;Ativo Realizável a Longo Prazo;12385482.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;142423.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;132071.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04;Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.04;Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.01;Clientes;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.04.01;Clientes;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05;Estoques;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.05;Estoques;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07;Tributos Diferidos;4750333.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.07;Tributos Diferidos;4424582.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10;Outros Ativos Não Circulantes;7198624.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10;Outros Ativos Não Circulantes;7828829.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.03;Tributos a recuperar;1838343.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.03;Tributos a recuperar;1844800.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.04;Depósitos judiciais;202212.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.04;Depósitos judiciais;201321.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.05;Despesas antecipadas;43152.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.05;Despesas antecipadas;43511.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.06;Créditos partes relacionadas;4293152.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.06;Créditos partes relacionadas;4916046.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.07;Outros;821765.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.01.10.07;Outros;823151.0000000000;N
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02;Investimentos;26292822.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02;Investimentos;26001450.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01;Participações Societárias;26157265.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01;Participações Societárias;25866432.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.02;Propriedades para Investimento;135557.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.02.02;Propriedades para Investimento;135018.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03;Imobilizado;9664413.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03;Imobilizado;9905835.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.01;Imobilizado em Operação;7642617.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03.01;Imobilizado em Operação;7647439.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.02;Direito de Uso em Arrendamento;37582.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03.02;Direito de Uso em Arrendamento;36924.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.03;Imobilizado em Andamento;1984214.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.03.03;Imobilizado em Andamento;2221472.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04;Intangível;68070.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.04;Intangível;72714.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01;Intangíveis;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.04.01;Intangíveis;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+33.042.730/0001-04;2025-03-31;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;64753895.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1;Ativo Total;62441939.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;16637210.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01;Ativo Circulante;13086250.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.01;Caixa e Equivalentes de Caixa;5666618.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.01;Caixa e Equivalentes de Caixa;2088073.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02;Aplicações Financeiras;895573.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02;Aplicações Financeiras;834560.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;860591.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;668605.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.03;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado - Ações Usiminas;860591.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.01.03;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado - Ações Usiminas;668605.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;34982.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;165955.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03;Contas a Receber;1555141.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.03;Contas a Receber;1630275.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.01;Clientes;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.03.01;Clientes;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.04;Estoques;6839246.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.04;Estoques;6671060.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.05;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.05;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06;Tributos a Recuperar;668137.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.06;Tributos a Recuperar;738137.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06.01;Tributos Correntes a Recuperar;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.06.01;Tributos Correntes a Recuperar;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.07;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08;Outros Ativos Circulantes;1012495.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08;Outros Ativos Circulantes;1124145.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03;Outros;1012495.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03;Outros;1124145.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.03;Instrumentos Financeiros Derivativos;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.03;Instrumentos Financeiros Derivativos;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.04;Despesas Antecipadas;208557.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.04;Despesas Antecipadas;218157.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.06;Dividendos a receber;501267.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.06;Dividendos a receber;396103.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.07;Outros;302671.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.01.08.03.07;Outros;509885.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02;Ativo Não Circulante;48116685.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02;Ativo Não Circulante;49355689.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01;Ativo Realizável a Longo Prazo;12091380.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01;Ativo Realizável a Longo Prazo;12696414.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;142423.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04;Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.04;Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.01;Clientes;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.04.01;Clientes;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05;Estoques;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.05;Estoques;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.06;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07;Tributos Diferidos;4750333.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.07;Tributos Diferidos;4399095.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10;Outros Ativos Não Circulantes;7198624.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10;Outros Ativos Não Circulantes;8297319.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.03;Tributos a recuperar;1838343.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.03;Tributos a recuperar;2168950.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.04;Depósitos judiciais;202212.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.04;Depósitos judiciais;210664.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.05;Despesas antecipadas;43152.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.05;Despesas antecipadas;56494.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.06;Créditos partes relacionadas;4293152.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.06;Créditos partes relacionadas;5033009.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.07;Outros;821765.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.01.10.07;Outros;828202.0000000000;N
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02;Investimentos;26292822.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02;Investimentos;26501360.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01;Participações Societárias;26157265.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01;Participações Societárias;26366881.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.02;Propriedades para Investimento;135557.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.02.02;Propriedades para Investimento;134479.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03;Imobilizado;9664413.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03;Imobilizado;10089593.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.01;Imobilizado em Operação;7642617.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03.01;Imobilizado em Operação;7542684.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.02;Direito de Uso em Arrendamento;37582.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03.02;Direito de Uso em Arrendamento;34875.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.03;Imobilizado em Andamento;1984214.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.03.03;Imobilizado em Andamento;2512034.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04;Intangível;68070.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.04;Intangível;68322.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01;Intangíveis;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.04.01;Intangíveis;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+33.042.730/0001-04;2025-06-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-06-30;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;64753895.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1;Ativo Total;62057682.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;16637210.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01;Ativo Circulante;11133173.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.01;Caixa e Equivalentes de Caixa;5666618.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.01;Caixa e Equivalentes de Caixa;700793.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02;Aplicações Financeiras;895573.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02;Aplicações Financeiras;896613.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;860591.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;263792.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01.01;Títulos para Negociação;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01.02;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.01.03;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado - Ações Usiminas;860591.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.01.03;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado - Ações Usiminas;263792.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;34982.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.02.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;632821.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03;Contas a Receber;1555141.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.03;Contas a Receber;1442171.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.01;Clientes;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.03.01;Clientes;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.03.02;Outras Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.04;Estoques;6839246.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.04;Estoques;6506401.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.05;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.05;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06;Tributos a Recuperar;668137.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.06;Tributos a Recuperar;404514.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.06.01;Tributos Correntes a Recuperar;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.06.01;Tributos Correntes a Recuperar;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.07;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.07;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08;Outros Ativos Circulantes;1012495.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08;Outros Ativos Circulantes;1182681.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03;Outros;1012495.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03;Outros;1182681.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.03;Instrumentos Financeiros Derivativos;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.03;Instrumentos Financeiros Derivativos;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.04;Despesas Antecipadas;208557.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.04;Despesas Antecipadas;182166.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.06;Dividendos a receber;501267.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.06;Dividendos a receber;382048.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01.08.03.07;Outros;302671.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.01.08.03.07;Outros;618467.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02;Ativo Não Circulante;48116685.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02;Ativo Não Circulante;50924509.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01;Ativo Realizável a Longo Prazo;12091380.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01;Ativo Realizável a Longo Prazo;12671635.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.01;Aplicações Financeiras Avaliadas a Valor Justo através do Resultado;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.01.01;Títulos Designados a Valor Justo;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.02;Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;142423.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.03;Aplicações Financeiras Avaliadas ao Custo Amortizado;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04;Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.04;Contas a Receber;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.01;Clientes;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.04.01;Clientes;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.04.02;Outras Contas a Receber;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.05;Estoques;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.05;Estoques;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.06;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.06;Ativos Biológicos;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07;Tributos Diferidos;4750333.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.07;Tributos Diferidos;4475408.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.07.01;Imposto de Renda e Contribuição Social Diferidos;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.08;Despesas Antecipadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09;Créditos com Partes Relacionadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.01;Créditos com Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.02;Créditos com Controladas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.03;Créditos com Controladores;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.09.04;Créditos com Outras Partes Relacionadas;0.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10;Outros Ativos Não Circulantes;7198624.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10;Outros Ativos Não Circulantes;8196227.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.01;Ativos Não-Correntes a Venda;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.02;Ativos de Operações Descontinuadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.03;Tributos a recuperar;1838343.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.03;Tributos a recuperar;2485087.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.04;Depósitos judiciais;202212.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.04;Depósitos judiciais;225799.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.05;Despesas antecipadas;43152.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.05;Despesas antecipadas;55969.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.06;Créditos partes relacionadas;4293152.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.06;Créditos partes relacionadas;4362374.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.01.10.07;Outros;821765.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.01.10.07;Outros;1066998.0000000000;N
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02;Investimentos;26292822.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02;Investimentos;27835808.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01;Participações Societárias;26157265.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01;Participações Societárias;27701869.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.01;Participações em Coligadas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.02;Participações em Controladas;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.03;Participações em Controladas em Conjunto;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.01.04;Outros Investimentos;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.02.02;Propriedades para Investimento;135557.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.02.02;Propriedades para Investimento;133939.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03;Imobilizado;9664413.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03;Imobilizado;10352409.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.01;Imobilizado em Operação;7642617.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03.01;Imobilizado em Operação;8110104.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.02;Direito de Uso em Arrendamento;37582.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03.02;Direito de Uso em Arrendamento;35754.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.03.03;Imobilizado em Andamento;1984214.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.03.03;Imobilizado em Andamento;2206551.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04;Intangível;68070.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04;Intangível;64657.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01;Intangíveis;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01;Intangíveis;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
+33.042.730/0001-04;2025-09-30;1;CIA SIDERURGICA NACIONAL;004030;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-09-30;1.02.04.01.01;Contrato de Concessão;0.0000000000;S
 33.256.439/0001-39;2025-03-31;1;ULTRAPAR PARTICIPACOES S.A.;018465;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1;Ativo Total;15883147.0000000000;S
 33.256.439/0001-39;2025-03-31;1;ULTRAPAR PARTICIPACOES S.A.;018465;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;ÚLTIMO;2025-03-31;1;Ativo Total;15638721.0000000000;S
 33.256.439/0001-39;2025-03-31;1;ULTRAPAR PARTICIPACOES S.A.;018465;DF Individual - Balanço Patrimonial Ativo;REAL;MIL;PENÚLTIMO;2024-12-31;1.01;Ativo Circulante;143708.0000000000;S
