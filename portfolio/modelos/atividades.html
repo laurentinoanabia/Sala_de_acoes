@@ -4,19 +4,11 @@
 <div class="largura">
 {{ migalhas([(None, 'Atividades')], rel) }}
 <header class="pagina-cab">
-  <p class="sobretitulo">Registro de atividades</p>
   <h1>Atividades e projetos</h1>
-  <p class="lead">Tudo o que foi desenvolvido na Sala de Ações, com página própria, participação individual ou coletiva e documentos anexados. Novas atividades entram com um arquivo em <code>portfolio/conteudo/atividades/</code>.</p>
+  <p class="lead">Tudo o que desenvolvi na Sala de Ações, separado por área. Cada atividade tem página própria, diz se o trabalho foi individual ou em equipe e traz os documentos.</p>
 </header>
 
-<section class="secao">
-  <h2>Linha do tempo</h2>
-  <ol class="tempo">
-  {% for i in linha %}
-    <li class="tempo-{{ i.area }}"><time>{{ i.rotulo }}</time><div><span class="sobretitulo">{{ areas_nomes.get(i.area, i.area) }}</span>{% if i.link %}<a href="{{ rel }}{{ i.link }}">{{ i.titulo }}</a>{% else %}<span>{{ i.titulo }}</span>{% endif %}</div></li>
-  {% endfor %}
-  </ol>
-</section>
+
 
 <section class="secao">
   <h2>Todas as atividades</h2>
@@ -26,9 +18,22 @@
     <label>Ano <select data-filtro="ano"><option value="">Todos</option>{% for c in cards if c.data %}{% if loop.changed(c.data.year) %}<option>{{ c.data.year }}</option>{% endif %}{% endfor %}</select></label>
     <p class="filtro-cont" aria-live="polite"></p>
   </div>
-  <div class="grade-3 lista-ativ">
-  {% for c in cards %}{{ cartao(c, rel, areas_nomes) }}{% endfor %}
+  <div class="lista-ativ">
+  {% for a in cfg.areas %}{% set lista = cards|selectattr('area', 'equalto', a.id)|list %}{% if lista %}
+  <section class="ativ-area area-{{ a.id }}" data-grupo>
+    <h3>{{ a.nome }} <small>{{ lista|length }}</small></h3>
+    <div class="grade-3">{% for c in lista %}{{ cartao(c, rel, areas_nomes) }}{% endfor %}</div>
+  </section>
+  {% endif %}{% endfor %}
   </div>
+</section>
+<section class="secao secao-tempo">
+  <h2>Linha do tempo</h2>
+  <ol class="tempo">
+  {% for i in linha %}
+    <li class="tempo-{{ i.area }} area-{{ i.area }}"><time>{{ i.rotulo }}</time><div><span class="sobretitulo">{{ areas_nomes.get(i.area, i.area) }}</span>{% if i.link %}<a href="{{ rel }}{{ i.link }}">{{ i.titulo }}</a>{% else %}<span>{{ i.titulo }}</span>{% endif %}</div></li>
+  {% endfor %}
+  </ol>
 </section>
 </div>
 {% endblock %}

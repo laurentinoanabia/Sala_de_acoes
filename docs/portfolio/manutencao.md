@@ -78,3 +78,10 @@ ferramentas/site.py       gerador e verificador de links
 .github/workflows/site.yml build em PRs; build + publicação no main
 _site/                    saída gerada (não vai para o Git)
 ```
+
+## Visual do site (dezembro de 2026)
+
+- Cores e fontes ficam no começo de `portfolio/estatico/site.css`. Cada área tem uma cor própria (`--a-fundamentalista`, `--a-setorial`, `--a-analise-tecnica`, `--a-educacao-financeira`, `--a-atividades`, `--a-metodologia`), usada nos cartões, na biblioteca e na linha do tempo.
+- Fontes: Schibsted Grotesk (títulos, interface e números) e Newsreader (textos de leitura), servidas do próprio site em `portfolio/estatico/fontes/` (licença SIL OFL, arquivos ao lado).
+- A biblioteca agrupa os documentos por área e por projeto. Para mudar o grupo de um documento, preencha `projeto:` em `portfolio/conteudo/documentos.yaml`. Projetos com até 6 documentos abrem já expandidos.
+- O gráfico da capa usa a série real da ALOS3 em `materiais/analise-tecnica/macd-alos3-tims3/serie.csv`.
