@@ -267,8 +267,10 @@ def lpa(c):
     r = Resultado(None)
     ll = _ins(r, "Lucro dos Controladores 12m (R$ mil)", _v(c.fluxo_12m, "lucro_controladores"), c.rotulo)
     ac = c.mercado["acoes_base_atual"] if c.mercado else None
-    r.insumos["Ações em circulação na base atual (após desdobramentos)"] = ac
+    r.insumos["Ações em circulação na base atual (após desdobramentos)" + (" ÷ ações por unit" if c.mercado and c.mercado.get("unit") else "")] = ac
     r.valor = None if ll is None or not ac else ll * 1000 / ac
+    if c.mercado and c.mercado.get("unit"):
+        r.obs.append(f"Valor por unit ({c.mercado['unit']} ações), comparável à cotação da unit.")
     r.alerta = ll is not None and ll < 0
     if c.mercado and c.mercado.get("fator_eventos", 1) != 1:
         r.obs.append(f"Ações do período multiplicadas por {c.mercado['fator_eventos']:.6g} (desdobramentos/bonificações posteriores) para comparar com a cotação atual.")
@@ -279,8 +281,10 @@ def vpa(c):
     r = Resultado(None)
     pl = _ins(r, "PL dos Controladores (R$ mil)", _v(c.fim, "pl_controladores"), c.rotulo)
     ac = c.mercado["acoes_base_atual"] if c.mercado else None
-    r.insumos["Ações em circulação na base atual (após desdobramentos)"] = ac
+    r.insumos["Ações em circulação na base atual (após desdobramentos)" + (" ÷ ações por unit" if c.mercado and c.mercado.get("unit") else "")] = ac
     r.valor = None if pl is None or not ac else pl * 1000 / ac
+    if c.mercado and c.mercado.get("unit"):
+        r.obs.append(f"Valor por unit ({c.mercado['unit']} ações), comparável à cotação da unit.")
     r.alerta = pl is not None and pl < 0
     return r
 
@@ -494,10 +498,17 @@ INDICADORES = [
          formula="Valor de Mercado / Receita Líquida (12m)", leitura="menor, melhor (comprador)",
          interpretacao="Quanto o mercado paga por real de receita; útil quando há prejuízo.", obs="",
          f=_mercado_razao("vm", "", den_fluxo="receita_liquida", nome_den="Receita Líquida 12m")),
-    dict(id="dy", nome="Dividend Yield", grupo="Mercado", un="%", aplica={A, L},
+    dict(id="dy", nome="Dividend Yield (caixa)", grupo="Mercado", un="%", aplica={A, L},
+         formula="Dividendos e JCP pagos aos acionistas (12m, DFC 6.03) / Valor de Mercado", leitura="maior, melhor",
+         interpretacao="Retorno em proventos efetivamente pagos sobre o valor de mercado. Critério padrão da base.",
+         obs="Regime de caixa, como o DY de sites e corretoras (que usam proventos pagos por ação). Linhas de "
+             "dividendos pagos a não controladores das controladas são excluídas. Por ser caixa, um provento "
+             "declarado em dezembro e pago em janeiro entra no ano seguinte.",
+         f=lambda c: _inverso(_mercado_razao("vm", "", den_fluxo="dividendos_pagos", nome_den="Dividendos e JCP pagos 12m")(c))),
+    dict(id="dy_declarado", nome="Dividend Yield (competência)", grupo="Mercado", un="%", aplica={A, L},
          formula="Dividendos e JCP declarados (12m, DMPL) / Valor de Mercado", leitura="maior, melhor",
-         interpretacao="Retorno em proventos sobre o valor de mercado.",
-         obs="Proventos pelo regime de competência (declarados na DMPL), não pela data de pagamento; o DY de sites usa proventos pagos por ação.",
+         interpretacao="Proventos atribuídos ao período em que foram declarados (referência ao DY pelo caixa).",
+         obs="Regime de competência (declarados na DMPL, coluna dos controladores).",
          f=lambda c: _inverso(_mercado_razao("vm", "", den_fluxo="proventos_declarados", nome_den="Proventos declarados 12m")(c))),
     dict(id="payout", nome="Payout", grupo="Mercado", un="%", aplica={A, L},
          formula="Dividendos e JCP declarados (12m, DMPL) / Lucro Líquido dos Controladores (12m)", leitura="contexto",

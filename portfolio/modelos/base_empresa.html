@@ -116,10 +116,15 @@
     <thead><tr><th scope="col">Nível</th><th scope="col">Período</th><th scope="col">Tema</th><th scope="col">Mensagem</th></tr></thead>
     <tbody>{% for a in alertas %}<tr><td><span class="nivel nivel-{{ a.nivel }}">{{ a.nivel }}</span></td><td>{{ a.periodo }}</td><td>{{ a.tema }}</td><td>{{ a.mensagem }}</td></tr>{% else %}<tr><td colspan="4">Nenhum alerta.</td></tr>{% endfor %}</tbody>
   </table></div>
-  {% if js.reapresentacoes %}<h3>Valores reapresentados em documentos posteriores</h3>
-  <div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Período</th><th>Linha</th><th class="n">Original</th><th class="n">Reapresentado</th><th>Documento</th></tr></thead>
-  <tbody>{% for r in js.reapresentacoes %}<tr><td>{{ r.periodo }}</td><td>{{ r.linha }}</td><td class="n">{{ (r.valor_original/1000)|num(1) }}</td><td class="n">{{ (r.valor_reapresentado/1000)|num(1) }}</td><td>{{ r.documento_comparativo }}</td></tr>{% endfor %}</tbody></table></div>
+  {% if js.reapresentacoes %}<h3>Valores reapresentados em documentos posteriores (R$ milhões)</h3>
+  <p class="nota">Regra da base: o exercício passa inteiro para o valor reapresentado quando sai a DFP do ano seguinte (colunas comparativas da DFP e dos ITR desse ano). Até lá fica o original, e a diferença já conhecida aparece aqui.{% if js.exercicios_reapresentados %} Exercícios com valores reapresentados: {% for a, d in js.exercicios_reapresentados.items() %}{{ a }} ({{ d }}){% if not loop.last %}; {% endif %}{% endfor %}.{% endif %}</p>
+  <div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Período</th><th>Linha</th><th class="n">Original</th><th class="n">Reapresentado</th><th>Documento</th><th>Na base</th></tr></thead>
+  <tbody>{% for r in js.reapresentacoes %}<tr><td>{{ r.periodo }}</td><td>{{ r.linha }}</td><td class="n">{{ (r.valor_original/1000)|num(1) }}</td><td class="n">{{ (r.valor_reapresentado/1000)|num(1) }}</td><td>{{ r.documento_comparativo }}</td><td>{{ r.valor_na_base }}</td></tr>{% endfor %}</tbody></table></div>
   {% else %}<p class="nota">Nenhum valor reapresentado nas colunas comparativas dos documentos posteriores (conferidos: receita, EBIT, lucro, ativo, PL, empréstimos e FCO).</p>{% endif %}
+  {% if js.holding and js.individual_x_consolidado %}<h3>Holding: controladora (individual) x consolidado, R$ milhões</h3>
+  <p class="nota">A base usa o consolidado. Numa holding, a dívida e o caixa que pesam para o acionista são os da controladora (individual); a diferença para o consolidado é o que está nas controladas.</p>
+  <div class="tabela-rolagem"><table class="tabela"><thead><tr><th>Exercício</th><th>Linha</th><th class="n">Consolidado</th><th class="n">Controladora (individual)</th></tr></thead>
+  <tbody>{% for r in js.individual_x_consolidado %}<tr><td>{{ r.exercicio }}</td><td>{{ r.linha }}</td><td class="n">{{ (r.consolidado/1000)|num(1) }}</td><td class="n">{{ (r.individual/1000)|num(1) }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
 </section>
 
 <section class="bloco" id="fontes">

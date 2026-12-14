@@ -113,8 +113,17 @@ exercício.
 **Versões e reapresentações.** A CVM guarda todas as versões entregues; a base usa a **mais recente** e
 lista as demais (com data de entrega) nos alertas. Além disso, compara o valor original de cada período
 com a coluna comparativa dos documentos seguintes (receita, EBIT, lucro, ativo, PL, empréstimos, FCO):
-diferenças acima de 0,1% vão para `reapresentacoes.csv`. **Decisão provisória:** a base mantém o valor
-do documento original do período e registra o reapresentado (ver seção 9).
+diferenças acima de 0,1% vão para `reapresentacoes.csv`.
+
+**Regra (decidida em 14/12/2026): a base usa o valor reapresentado.** Um exercício passa *inteiro* para
+os valores reapresentados quando já saiu a DFP do ano seguinte e cada ITR do exercício tem o ITR
+correspondente no ano seguinte, no mesmo escopo (consolidado ou individual). Os valores vêm das colunas
+comparativas desses documentos: fluxos acumulados, DRE de cada trimestre e balanço de 31/12. A troca é em
+bloco para que o 4º trimestre (DFP − ITR de 9 meses) nunca misture versões. Os balanços de 31/03, 30/06 e
+30/09 não têm coluna comparativa e ficam como no original. Enquanto a DFP seguinte não sai (hoje, 2025 e
+2026), fica o original, e as diferenças já conhecidas aparecem em `reapresentacoes.csv` com
+`valor_na_base = original`. A trilha de auditoria aponta o documento que forneceu o número
+("coluna comparativa: reapresentado").
 
 **Períodos.**
 - *Anual*: exercícios encerrados (DFP 2023, 2024, 2025). O saldo de 31/12/2022 e os fluxos de 2022
@@ -136,17 +145,30 @@ EBITDA "ajustado" do release). A D&A também é procurada na DFC; se as duas div
 alerta informativo com os dois valores.
 
 **Dívida.** Dívida bruta = empréstimos e financiamentos circulante (2.01.04) + não circulante (2.02.01),
-que incluem debêntures e, quando a empresa assim classifica, arrendamentos. Dívida líquida = dívida
+que incluem debêntures e, quando a empresa assim classifica, arrendamentos. **Decisão:** a base fica nas
+contas padronizadas da CVM e não soma obrigações de PPP, arrendamentos em outras contas nem outras
+obrigações financeiras das notas explicativas, porque isso exigiria leitura manual, empresa a empresa, sem
+trilha automática. Por isso a dívida pode ficar abaixo da divulgada no release quando a empresa inclui essas obrigações. Dívida líquida = dívida
 bruta − caixa e equivalentes (1.01.01) − aplicações financeiras circulantes (1.01.02).
 
 **CAPEX e FCL.** CAPEX = aquisições de imobilizado, intangível e ativos de contrato identificadas na DFC
 (regime de caixa). FCL = FCO − CAPEX. O CAPEX do release costuma ser por competência e difere.
 
-**Proventos.** Dividend yield e payout usam dividendos + JCP **declarados** na DMPL (coluna do PL dos
-controladores), em 12 meses. Os **pagos** (DFC) aparecem na demonstração de fluxo de caixa.
+**Proventos (decidido em 14/12/2026).** O **DY padrão é pelo caixa**: dividendos + JCP **pagos** aos
+acionistas na DFC (atividades de financiamento, 12 meses) ÷ valor de mercado, como o DY de sites e
+corretoras. Linhas de dividendos pagos a não controladores das controladas ficam fora. Ao lado sai o
+**DY por competência** (declarados na DMPL, coluna dos controladores). O payout usa os declarados ÷ lucro
+dos controladores.
 
 **Ações e eventos societários.** Ações em circulação = total − tesouraria, da composição do capital do
-mesmo documento. Valor de mercado = cotação como negociada na data × ações daquela data. A fonte de
+mesmo documento. Algumas companhias informam essa composição **em milhares de ações** e o arquivo da CVM
+não traz a escala. A base confere com a própria CVM: ações implícitas = lucro dos controladores ÷ lucro
+básico por ação (DRE 3.99, consolidada ou individual). Razão perto de 1.000 = quantidades multiplicadas por
+1.000, com alerta informativo; razão fora de 0,5–2 = alerta de dúvida. **Mais de uma classe:** valor de
+mercado = ações ON × cotação ON + ações PN × cotação PN (classes em `config/empresas.yaml`). Quando há PNA
+e PNB (Usiminas, Braskem), a CVM só informa o total de PN, cotado pelo ticker PN mais líquido. A cotação
+exibida, o beta e o retorno usam o ticker da própria linha. **Units (Klabin, decidido em 14/12/2026):**
+valor de mercado por KLBN3 e KLBN4; LPA e VPA por unit (5 ações), comparáveis à cotação da KLBN11. Valor de mercado = cotação como negociada na data × ações daquela data. A fonte de
 cotação já ajusta a série inteira por desdobramentos; a base desfaz esse ajuste para obter o preço
 negociado na data. LPA e VPA usam o número de ações na **base atual** (multiplicado pelos desdobramentos e
 bonificações posteriores), para que séries antigas sejam comparáveis com a cotação de hoje. A cada
@@ -177,7 +199,7 @@ ticker (ex.: PN, units), registre as classes em `config/empresas.yaml`; rode `pr
 
 ## 7. Indicadores
 
-São 48 indicadores em seis grupos (liquidez; endividamento e estrutura de capital; rentabilidade;
+São 49 indicadores em seis grupos (liquidez; endividamento e estrutura de capital; rentabilidade;
 eficiência operacional; crescimento; mercado), cada um com nome, fórmula, insumos, resultado, período,
 interpretação e observações. O [dicionário](https://laurentinoanabia.github.io/Sala_de_acoes/fundamentalista/base/dicionario/) é gerado a partir do
 mesmo código que calcula os números. Clicar num indicador na página da empresa mostra os insumos usados.
@@ -217,22 +239,22 @@ dos valores.
 - Receita e custo de construção (ICPC 01) entram na DRE: margens sobre a receita total são menores que
   as do release. A receita de construção está nas notas, não em conta padronizada.
 
-## 9. Decisões em aberto (para a líder do setor)
+## 9. Decisões da líder do setor (14/12/2026)
 
-1. **Reapresentações:** manter o valor original do período (atual) ou substituir pelo reapresentado
-   no documento seguinte? O original reproduz o que o mercado viu; o reapresentado é mais comparável.
-2. **Dívida:** incluir obrigações de PPP, arrendamentos fora de 2.01.04/2.02.01 e outras obrigações
-   financeiras? Exige leitura de notas explicativas, empresa a empresa.
-3. **Proventos:** DY por competência (declarados, CVM, atual) ou por caixa (pagos)?
-4. **Klabin (units):** valor de mercado pede cotações de KLBN3 e KLBN4 ou o uso da unit (1 ON + 4 PN).
-5. **Holdings** (BRAP4, GOAU4, CSAN3, UGPA3): usar o consolidado (padrão) ou também mostrar o
-   individual, que é o que interessa para a dívida da holding?
-6. **Área da carteira** (5 empresas): será construída na escala, quando houver os 5 processados.
+1. **Reapresentações:** valor reapresentado, trocado por exercício inteiro quando sai a DFP seguinte (seção 6).
+2. **Dívida:** só as contas padronizadas da CVM (2.01.04 + 2.02.01); PPP e outras obrigações das notas ficam fora.
+3. **Proventos:** DY pelo caixa (pagos, DFC) como padrão; DY por competência ao lado.
+4. **Klabin (units):** valor de mercado por KLBN3 e KLBN4; indicadores por ação calculados por unit.
+5. **Holdings** (BRAP4, GOAU4, CSAN3, UGPA3): consolidado como padrão; a página mostra também a
+   controladora (individual), com dívida, caixa e dívida líquida da própria holding.
+6. **Ritmo da escala:** a carteira primeiro, uma empresa por dia: SBSP3 (14/12), KLBN11, CSMG3, PRIO3,
+   RECV3 e depois as outras 15 na ordem de `carteira/basico.csv`. Cada empresa entra por um PR próprio,
+   depois de revisados os alertas.
 
 ## 10. Próximos passos
 
-Depois do OK no piloto: processar as outras 19 ações (tirar `_processar` de `config/empresas.yaml`),
-revisar os alertas de cada uma, ajustar as regras de busca onde o CAPEX ou os dividendos não forem
+Uma empresa por dia (seção 9): acrescentar o ticker em `_processar` de `config/empresas.yaml`,
+revisar os alertas, ajustar as regras de busca onde o CAPEX ou os dividendos não forem
 identificados, e montar o painel comparativo das cinco empresas da carteira, com leitura por segmento
 (saneamento, petróleo onshore e offshore, papel e embalagens).
 

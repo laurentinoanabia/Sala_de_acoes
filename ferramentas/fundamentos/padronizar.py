@@ -100,12 +100,13 @@ LINHAS = [
                           r"|^(imobilizado|intang[ií]vel|ativo imobilizado)$|^capex",
                 "exclui": r"venda|aliena|recebimento|resgate|baixa|^aplica[cç][oõ]es financeiras",
                 "sinal": -1}}),
-    ("dividendos_pagos", "Dividendos e JCP pagos (DFC)", "DFC_MI", "fluxo",
+    # pagos aos acionistas da companhia: exclui linhas de não controladores / minoritários das controladas
+    ("dividendos_pagos", "Dividendos e JCP pagos aos acionistas (DFC)", "DFC_MI", "fluxo",
      {"busca": {"pai": "6.03", "inclui": r"dividend|juros s(obre|/)\s*(o\s)?capital|\bjcp\b",
-                "exclui": r"receb", "sinal": -1}}),
+                "exclui": r"receb|n[ãa]o[ -]?controlador|minorit", "sinal": -1}}),
     ("da_dfc", "Depreciação e amortização informada na DFC (conferência)", "DFC_MI", "fluxo",
      {"busca": {"pai": "6.01", "inclui": r"deprecia|amortiza|exaust",
-                "exclui": r"custo[s]? de (transa|capta)|amortiza[cç][aã]o de (empr|financ|d[ií]vida|debent)|direito de uso|arrendamento|ativo financeiro",
+                "exclui": r"custo[s]? de (transa|capta)|amortiza[cç][aã]o de (empr|financ|d[ií]vida|debent|capta|custo|ágio|agio|deságio|desagio|pr[eê]mio)|juros|encargos|direito de uso|arrendamento|ativo financeiro",
                 "sinal": 1}}),
     # DMPL (coluna "Patrimônio Líquido", isto é, atribuível aos controladores)
     ("proventos_declarados", "Dividendos e JCP declarados (DMPL, controladores)", "DMPL", "fluxo",

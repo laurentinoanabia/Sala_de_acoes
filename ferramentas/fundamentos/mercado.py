@@ -18,7 +18,9 @@ import json
 import time
 from datetime import datetime, timezone
 
-from .comum import MERCADO, agora_iso, baixar, carteira, escrever_csv
+import yaml
+
+from .comum import CONFIG, MERCADO, agora_iso, baixar, carteira, escrever_csv
 
 FONTE = "Yahoo Finance (query1.finance.yahoo.com/v8/finance/chart), fonte complementar, não CVM"
 INICIO = int(datetime(2022, 12, 1, tzinfo=timezone.utc).timestamp())
@@ -54,7 +56,14 @@ def _serie(codigo: str) -> tuple[list[dict], list[dict]]:
 
 def main() -> None:
     quando = agora_iso()
-    codigos = [c["ticker"] for c in carteira()] + ["^BVSP"]
+    codigos = [c["ticker"] for c in carteira()]
+    cfg_p = CONFIG / "empresas.yaml"
+    cfg = (yaml.safe_load(cfg_p.read_text(encoding="utf-8")) or {}) if cfg_p.exists() else {}
+    for tk in list(codigos):  # tickers de cada classe (ON e PN) usados no valor de mercado
+        for t2 in ((cfg.get(tk) or {}).get("classes") or {}).values():
+            if t2 not in codigos:
+                codigos.append(t2)
+    codigos.append("^BVSP")
     falhas = []
     for tk in codigos:
         cod = tk if tk.startswith("^") else f"{tk}.SA"
