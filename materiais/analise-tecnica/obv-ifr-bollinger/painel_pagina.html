@@ -1,0 +1,259 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.oib{display:grid;gap:var(--cds-gap-xl);font-variant-numeric:tabular-nums}
+.oib h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 var(--cds-gap-sm)}
+.oib .lead{font-size:var(--cds-font-size-heading);max-width:66ch;margin:0}
+.oib .meta{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:var(--cds-gap-sm) 0 0;max-width:90ch}
+.oib .acao{display:grid;gap:var(--cds-gap-lg);border-top:2px solid var(--color-fg);padding-top:var(--cds-pad-lg)}
+.oib h2{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.oib h3{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.oib .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:var(--cds-gap-md)}
+.oib .kpi{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md)}
+.oib .kpi span{display:block;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.oib .kpi b{display:block;font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);white-space:nowrap}
+.oib .veredito{background:var(--color-panel);border:1px solid var(--color-border-line);border-left:6px solid var(--color-fg);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.oib .veredito p{margin:0}
+.oib .veredito .v{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);display:block;margin-bottom:var(--cds-gap-xs)}
+.oib .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.oib .fig{position:relative;min-height:540px}
+.oib .fig svg{display:block;width:100%;height:540px}
+.oib .fig text{fill:var(--cds-text-secondary);font-size:11px}
+.oib .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:6px;padding:6px 8px;font-size:12px;line-height:1.4;white-space:nowrap}
+.oib .leg{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.oib .leg i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:4px}
+.oib .leg i.area{height:10px;opacity:.35}
+.oib .wrap{overflow-x:auto}
+.oib table{border-collapse:collapse;width:100%;font-size:13px;min-width:860px}
+.oib th,.oib td{padding:6px;border-bottom:1px solid var(--color-border-line);text-align:left;vertical-align:top}
+.oib th{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium)}
+.oib td.ep{min-width:120px}
+.oib td.ep small{display:block;color:var(--color-fg-muted)}
+.oib td.lei{background:var(--color-bg-muted, transparent);font-weight:var(--cds-font-weight-medium)}
+.oib .ok{color:var(--color-ok)}.oib .bad{color:var(--color-bad)}
+.oib .folha{border:2px dashed var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.oib .folha ol,.oib .comp ul{margin:0;padding-left:1.3em;display:grid;gap:6px}
+.oib .nota{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);max-width:90ch}
+@media print{.oib .acao + .acao{break-before:page}}
+</style>
+
+<div class="oib">
+  <header id="topo">
+    <h1>OBV, IFR e Bollinger de ALOS3 e TIMS3</h1>
+    <p class="lead">No fechamento de 30/10/2026, a Allos terminou com IFR de <b data-draw="kTop" data-tk="ALOS3" data-source="resumo" data-field="ifr" data-where="ticker=ALOS3">—</b>, sobrevendida e em queda, e a TIM com IFR de <b data-draw="kTop" data-tk="TIMS3" data-source="resumo" data-field="ifr" data-where="ticker=TIMS3">—</b>, no meio da escala e com volume entrando.</p>
+    <p class="meta">Gráfico diário, de 30/10/2025 a 30/10/2026, a mesma janela da atividade de MACD. IFR 14 com a suavização de Wilder; Bandas de Bollinger de 20 dias e 2 desvios-padrão (populacional); OBV somado a partir de zero em 30/10/2025, em milhões de ações. Exercício acadêmico, sem recomendação de investimento.</p>
+  </header>
+
+  <section class="acao" id="alos3" data-tk="ALOS3">
+    <h2>ALOS3 · Allos</h2>
+    <div class="kpis">
+      <div class="kpi"><span>Fechamento 30/10/2026</span><b data-draw="k" data-f="fim" data-source="resumo" data-field="fim" data-where="ticker=ALOS3">—</b></div>
+      <div class="kpi"><span>Variação no período</span><b data-draw="k" data-f="var_pct" data-source="resumo" data-field="var_pct" data-where="ticker=ALOS3">—</b></div>
+      <div class="kpi"><span>IFR 14 no fim</span><b data-draw="k" data-f="ifr" data-source="resumo" data-field="ifr" data-where="ticker=ALOS3">—</b></div>
+      <div class="kpi"><span>%b no fim</span><b data-draw="k" data-f="pctb" data-source="resumo" data-field="pctb" data-where="ticker=ALOS3">—</b></div>
+      <div class="kpi"><span>Largura das bandas</span><b data-draw="k" data-f="largura" data-source="resumo" data-field="largura" data-where="ticker=ALOS3">—</b></div>
+      <div class="kpi"><span>OBV no fim (mi)</span><b data-draw="k" data-f="obv_fim" data-source="resumo" data-field="obv_fim" data-where="ticker=ALOS3">—</b></div>
+    </div>
+    <div class="veredito" id="alos3-sinal">
+      <p><span class="v">No fim: os três em modo de queda, com sobrevenda extrema</span>IFR abaixo de 30, preço colado na banda inferior com as bandas muito abertas e OBV caindo forte desde o pico de 09/10/2026. Concorda com o MACD (venda, abaixo do zero). Sobrevenda extrema costuma anteceder um repique, mas sozinha não é sinal de compra.</p>
+    </div>
+    <div class="card" id="alos3-grafico" data-embeddable>
+      <h3>Preço com Bandas de Bollinger, IFR e OBV, diário</h3>
+      <div class="fig" data-draw="chart" data-tk="ALOS3" data-source="indicadores"></div>
+      <div class="leg"><span><i style="background:var(--color-fg)"></i>Fechamento</span><span><i class="area" style="background:#2962ff"></i>Bandas (20, 2)</span><span><i style="background:#2962ff"></i>Média de 20</span><span>● fechou fora da banda</span><span><i style="background:#7e57c2"></i>IFR 14 (faixas 30 e 70)</span><span><i style="background:#ff6d00"></i>OBV</span></div>
+    </div>
+    <div class="card" id="alos3-ep">
+      <h3>Os momentos que importam, indicador por indicador</h3>
+      <div class="wrap"><table data-source="episodios" data-row-key="ticker,ordem"><thead><tr><th data-field="episodio">Episódio</th><th data-field="bollinger">Bollinger</th><th data-field="ifr">IFR</th><th data-field="obv">OBV</th><th data-field="macd">MACD (atividade anterior)</th><th data-field="leitura">Leitura</th></tr></thead><tbody data-draw="ep" data-tk="ALOS3"></tbody></table></div>
+    </div>
+    <div class="folha" id="alos3-folha">
+      <h3>Para escrever na folha: ALOS3</h3>
+      <ol>
+        <li><b>Configuração:</b> diário, 30/10/2025 a 30/10/2026; IFR 14 (Wilder), Bollinger 20 e 2 desvios, OBV acumulado desde 30/10/2025.</li>
+        <li><b>Bollinger:</b> 83,5% dos fechamentos dentro das bandas. O preço andou na banda superior em nov/2025 e em out/2026. Dois apertos: o de fev/2026 saiu para baixo (fechou abaixo da banda em 12/03) e o de 30/09/2026 saiu para cima (05/10, +8,4%).</li>
+        <li><b>IFR:</b> 30 pregões acima de 70 e 8 abaixo de 30; máximo de 87,7 (14/11/2025) e mínimo de 23,9 (30/10/2026). Divergências de baixa em dez/25 a fev/26 e em out/26; divergência de alta leve em jun a ago/26.</li>
+        <li><b>OBV:</b> subiu de 0 a 208,5 milhões (09/10/2026), confirmando a alta do ano. Divergiu no topo de outubro (preço no mesmo nível, OBV mais baixo), mas não no topo de fevereiro.</li>
+        <li><b>Comparação com o MACD:</b> IFR e MACD deram os mesmos avisos, porque medem a mesma coisa (momentum). O que veio de novo: o OBV avisou o topo de outubro, e a banda inferior confirmou a virada de março junto com o zero do MACD.</li>
+        <li><b>Conclusão:</b> tendência de baixa no curto prazo, com sobrevenda extrema. Concordo com a venda do MACD. Uma compra só faria sentido com o IFR voltando acima de 30, o OBV parando de cair e o preço voltando para dentro das bandas. Ressalva: a causa da queda de 25,5% em 26/10/2026 não está confirmada.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="acao" id="tims3" data-tk="TIMS3">
+    <h2>TIMS3 · TIM</h2>
+    <div class="kpis">
+      <div class="kpi"><span>Fechamento 30/10/2026</span><b data-draw="k" data-f="fim" data-source="resumo" data-field="fim" data-where="ticker=TIMS3">—</b></div>
+      <div class="kpi"><span>Variação no período</span><b data-draw="k" data-f="var_pct" data-source="resumo" data-field="var_pct" data-where="ticker=TIMS3">—</b></div>
+      <div class="kpi"><span>IFR 14 no fim</span><b data-draw="k" data-f="ifr" data-source="resumo" data-field="ifr" data-where="ticker=TIMS3">—</b></div>
+      <div class="kpi"><span>%b no fim</span><b data-draw="k" data-f="pctb" data-source="resumo" data-field="pctb" data-where="ticker=TIMS3">—</b></div>
+      <div class="kpi"><span>Largura das bandas</span><b data-draw="k" data-f="largura" data-source="resumo" data-field="largura" data-where="ticker=TIMS3">—</b></div>
+      <div class="kpi"><span>OBV no fim (mi)</span><b data-draw="k" data-f="obv_fim" data-source="resumo" data-field="obv_fim" data-where="ticker=TIMS3">—</b></div>
+    </div>
+    <div class="veredito" id="tims3-sinal">
+      <p><span class="v">No fim: neutro, com volume entrando</span>IFR no meio da escala, preço na metade de cima de bandas estreitas e OBV subindo desde agosto com o preço quase parado (acumulação). Concorda com a compra fraca do MACD, mas o preço ainda não confirmou: falta romper a faixa de R$ 19,6 a R$ 19,8.</p>
+    </div>
+    <div class="card" id="tims3-grafico" data-embeddable>
+      <h3>Preço com Bandas de Bollinger, IFR e OBV, diário</h3>
+      <div class="fig" data-draw="chart" data-tk="TIMS3" data-source="indicadores"></div>
+      <div class="leg"><span><i style="background:var(--color-fg)"></i>Fechamento</span><span><i class="area" style="background:#2962ff"></i>Bandas (20, 2)</span><span><i style="background:#2962ff"></i>Média de 20</span><span>● fechou fora da banda</span><span><i style="background:#7e57c2"></i>IFR 14 (faixas 30 e 70)</span><span><i style="background:#ff6d00"></i>OBV</span></div>
+    </div>
+    <div class="card" id="tims3-ep">
+      <h3>Os momentos que importam, indicador por indicador</h3>
+      <div class="wrap"><table data-source="episodios" data-row-key="ticker,ordem"><thead><tr><th data-field="episodio">Episódio</th><th data-field="bollinger">Bollinger</th><th data-field="ifr">IFR</th><th data-field="obv">OBV</th><th data-field="macd">MACD (atividade anterior)</th><th data-field="leitura">Leitura</th></tr></thead><tbody data-draw="ep" data-tk="TIMS3"></tbody></table></div>
+    </div>
+    <div class="folha" id="tims3-folha">
+      <h3>Para escrever na folha: TIMS3</h3>
+      <ol>
+        <li><b>Configuração:</b> diário, 30/10/2025 a 30/10/2026; IFR 14 (Wilder), Bollinger 20 e 2 desvios, OBV acumulado desde 30/10/2025.</li>
+        <li><b>Bollinger:</b> 89,6% dos fechamentos dentro das bandas. O aperto mais forte do ano (4,2% em 25/11/2025) saiu para baixo. O rompimento da banda superior em 20/01/2026 abriu a alta até R$ 28. De abril a julho/2026 o preço andou na banda inferior.</li>
+        <li><b>IFR:</b> 6 pregões acima de 70 e 22 abaixo de 30; máximo de 79,0 (12/02/2026) e mínimo de 21,4 (13/08/2026). Ficou abaixo de 30 de 29/07 a 18/08 com o preço ainda caindo. Divergência de baixa em fev/26 e de alta de ago a out/26.</li>
+        <li><b>OBV:</b> oscilou entre +38,5 milhões (05/05/2026) e −65,6 milhões (11/08/2026). Desde agosto subiu 50 milhões com o preço quase parado: acumulação.</li>
+        <li><b>Comparação com o MACD:</b> no topo de fevereiro, Bollinger, IFR e OBV avisaram antes da venda de 02/03. No fundo, IFR e OBV confirmam a divergência de alta do MACD.</li>
+        <li><b>Conclusão:</b> neutro com viés de alta. Momentum e volume melhoraram, mas o preço ainda não rompeu R$ 19,6 a R$ 19,8 (topo de setembro e banda superior). Concordo com a compra fraca do MACD, ainda sem confirmação.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="acao comp" id="comparacao">
+    <h2>O que o trio acrescentou ao MACD</h2>
+    <ul>
+      <li><b>O IFR repetiu o MACD.</b> Nas divergências das duas ações, IFR e MACD apontaram juntos. Serve para conferir a leitura, mas não é uma confirmação independente: os dois medem momentum.</li>
+      <li><b>O OBV foi o que mais acrescentou.</b> Avisou o topo de out/2026 em ALOS3 e o de fev/2026 em TIMS3, e mostra a acumulação de TIMS3 desde agosto. Falhou no topo de fev/2026 de ALOS3, quando subiu junto com o preço.</li>
+      <li><b>Bollinger mediu o contexto.</b> Os apertos avisaram que um movimento forte vinha, e fechar fora da banda inferior confirmou viradas. Nunca disse a direção: o mesmo aperto saiu para cima em ALOS3 (out/2026) e para baixo em TIMS3 (nov/2025).</li>
+      <li><b>Cuidado com o olhar de depois.</b> Os episódios foram escolhidos com o gráfico inteiro na frente. Em tempo real os mesmos sinais são mais ambíguos, e muitos alertas parecidos não deram em nada.</li>
+    </ul>
+  </section>
+
+  <p class="nota" id="fontes">Fechamento e volume diários do Yahoo Finance (ALOS3.SA, TIMS3.SA), baixados em 14/12/2026; os fechamentos batem com a série usada na atividade de MACD. Indicadores calculados por Claude a partir de jul/2025, para o IFR e as bandas já estarem estabilizados em 30/10/2025; o OBV começa em zero na data inicial, então só a direção dele importa. Os valores podem diferir por centavos dos do TradingView por ajuste de proventos. Os episódios e as leituras são interpretação, não sinal mecânico.</p>
+</div>
+
+<script>
+{
+const loc = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['R$ ', '']});
+const F = {
+  n1: loc.format(',.1f'), n2: loc.format(',.2f'),
+  r: (v) => 'R$ ' + loc.format(',.2f')(v),
+  pct: (v) => (v > 0 ? '+' : v < 0 ? '−' : '') + loc.format(',.1f')(Math.abs(v)) + '%',
+  s1: (v) => (v < 0 ? '−' : '') + loc.format(',.1f')(Math.abs(v)),
+  s2: (v) => (v < 0 ? '−' : '') + loc.format(',.2f')(Math.abs(v)),
+  dt: (s) => { const [y, m, d] = String(s).split('-'); return d + '/' + m + '/' + y; }
+};
+
+dash.calc('resumo', {
+  title: 'Resumo por ação',
+  description: 'Valores do último pregão (30/10/2026) e variação do fechamento no período.',
+  inputs: ['indicadores'],
+  fn: (indicadores) => ['ALOS3', 'TIMS3'].map((t) => {
+    const r = indicadores.filter((x) => x.ticker === t);
+    const a = r[0], z = r[r.length - 1];
+    return {ticker: t, fim: +z.fechamento, var_pct: (+z.fechamento / +a.fechamento - 1) * 100, ifr: +z.ifr14, pctb: +z.pct_b, largura: +z.largura_pct, obv_fim: +z.obv / 1e6};
+  })
+});
+
+dash.draw('kTop', (el) => {
+  const d = dash.data('resumo');
+  const r = d.status === 'ok' && d.data.find((x) => x.ticker === el.dataset.tk);
+  el.textContent = r ? F.n1(r.ifr) : '—';
+});
+
+dash.draw('k', (el) => {
+  const d = dash.data('resumo');
+  const tk = el.closest('[data-tk]').dataset.tk, f = el.dataset.f;
+  const r = d.status === 'ok' && d.data.find((x) => x.ticker === tk);
+  el.className = '';
+  if (!r) { el.textContent = '—'; return; }
+  if (f === 'fim') el.textContent = F.r(r.fim);
+  else if (f === 'var_pct') { el.textContent = F.pct(r.var_pct); el.className = r.var_pct >= 0 ? 'ok' : 'bad'; }
+  else if (f === 'ifr') { el.textContent = F.n1(r.ifr); el.className = r.ifr < 30 ? 'bad' : r.ifr > 70 ? 'ok' : ''; }
+  else if (f === 'pctb') el.textContent = F.s2(r.pctb);
+  else if (f === 'largura') el.textContent = F.n1(r.largura) + '%';
+  else if (f === 'obv_fim') el.textContent = F.s1(r.obv_fim);
+});
+
+dash.draw('ep', (tb) => {
+  const d = dash.data('episodios');
+  tb.replaceChildren();
+  if (d.status === 'error') { const c = tb.insertRow().insertCell(); c.colSpan = 6; c.textContent = 'Não foi possível carregar os episódios.'; return; }
+  if (d.status !== 'ok') return;
+  for (const r of d.data.filter((x) => x.ticker === tb.dataset.tk).sort((a, b) => +a.ordem - +b.ordem)) {
+    const tr = tb.insertRow();
+    tr.dataset.key = encodeURIComponent(r.ticker) + ',' + encodeURIComponent(r.ordem);
+    const c0 = tr.insertCell(); c0.className = 'ep';
+    const b = document.createElement('b'); b.textContent = r.episodio; c0.append(b);
+    const sm = document.createElement('small'); sm.textContent = r.periodo; c0.append(sm);
+    for (const f of ['bollinger', 'ifr', 'obv', 'macd']) tr.insertCell().textContent = r[f];
+    const cl = tr.insertCell(); cl.className = 'lei'; cl.textContent = r.leitura;
+  }
+});
+
+dash.draw('chart', {
+  mount: (el) => {
+    const svg = d3.select(el).append('svg').attr('role', 'img');
+    const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+    return {svg, tip};
+  },
+  update: (el, {svg, tip}) => {
+    const tk = el.dataset.tk;
+    const d = dash.data('indicadores');
+    svg.selectAll('*').remove();
+    if (d.status === 'error') { svg.append('text').attr('x', 10).attr('y', 24).text('Não foi possível carregar os dados.'); return; }
+    if (d.status !== 'ok') return;
+    const P = d3.utcParse('%Y-%m-%d');
+    const rows = d.data.filter((x) => x.ticker === tk).map((x) => ({d: P(x.data), raw: x.data, c: +x.fechamento, v: +x.volume, obv: +x.obv / 1e6, ifr: +x.ifr14, mm: +x.mm20, up: +x.banda_sup, lo: +x.banda_inf, pb: +x.pct_b, w: +x.largura_pct}));
+    const W = el.clientWidth, H = 540, narrow = W < 520;
+    const ml = 48, mr = 10, t1 = 10, h1 = 250, g = 28, t2 = t1 + h1 + g, h2 = 95, t3 = t2 + h2 + g, h3 = H - t3 - 24;
+    svg.attr('viewBox', `0 0 ${W} ${H}`).attr('aria-label', `Fechamento com Bandas de Bollinger, IFR 14 e OBV de ${tk}, 30/10/2025 a 30/10/2026`);
+    const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.d)).range([ml, W - mr]);
+    const y1 = d3.scaleLinear().domain([d3.min(rows, (r) => Math.min(r.lo, r.c)), d3.max(rows, (r) => Math.max(r.up, r.c))]).nice().range([t1 + h1, t1]);
+    const y2 = d3.scaleLinear().domain([0, 100]).range([t2 + h2, t2]);
+    const y3 = d3.scaleLinear().domain(d3.extent(rows, (r) => r.obv)).nice().range([t3 + h3, t3]);
+    const grid = (sc, top, ticks, fmt) => {
+      const a = svg.append('g').attr('transform', `translate(${ml},0)`).call(d3.axisLeft(sc).tickValues(ticks).tickFormat(fmt).tickSize(-(W - ml - mr)));
+      a.select('.domain').remove(); a.selectAll('line').style('stroke', 'var(--cds-chart-grid)');
+    };
+    grid(y1, t1, y1.ticks(5), (v) => F.n2(v).replace(',00', ''));
+    grid(y2, t2, [30, 50, 70], (v) => String(v));
+    grid(y3, t3, y3.ticks(3), (v) => F.s1(v).replace(',0', ''));
+    svg.append('g').attr('transform', `translate(0,${H - 24})`).call(d3.axisBottom(x).ticks(narrow ? 4 : 8).tickFormat(d3.utcFormat('%m/%y')).tickSizeOuter(0))
+      .call((a) => a.selectAll('.domain, line').style('stroke', 'var(--cds-chart-axis)'));
+    // Painel 1: bandas e preço
+    svg.append('path').datum(rows).attr('d', d3.area().x((r) => x(r.d)).y0((r) => y1(r.lo)).y1((r) => y1(r.up))).style('fill', '#2962ff').style('opacity', 0.1);
+    for (const k of ['up', 'lo']) svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => y1(r[k]))).style('fill', 'none').style('stroke', '#2962ff').style('stroke-width', 0.8).style('opacity', 0.7);
+    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => y1(r.mm))).style('fill', 'none').style('stroke', '#2962ff').style('stroke-width', 1).style('stroke-dasharray', '3 3');
+    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => y1(r.c))).style('fill', 'none').style('stroke', 'var(--color-fg)').style('stroke-width', 1.4);
+    svg.append('g').selectAll('circle').data(rows.filter((r) => r.pb > 1 || r.pb < 0)).join('circle')
+      .attr('cx', (r) => x(r.d)).attr('cy', (r) => y1(r.c)).attr('r', 2.6).style('fill', (r) => r.pb > 1 ? 'var(--color-ok)' : 'var(--color-bad)');
+    // Painel 2: IFR
+    svg.append('rect').attr('x', ml).attr('width', W - ml - mr).attr('y', y2(70)).attr('height', y2(30) - y2(70)).style('fill', '#7e57c2').style('opacity', 0.07);
+    for (const lv of [30, 70]) svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y2(lv)).attr('y2', y2(lv)).style('stroke', '#7e57c2').style('stroke-dasharray', '4 3').style('opacity', 0.7);
+    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => y2(r.ifr))).style('fill', 'none').style('stroke', '#7e57c2').style('stroke-width', 1.3);
+    svg.append('text').attr('x', ml + 4).attr('y', t2 - 6).text('IFR 14');
+    // Painel 3: OBV
+    if (y3.domain()[0] < 0 && y3.domain()[1] > 0) svg.append('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y3(0)).attr('y2', y3(0)).style('stroke', 'var(--cds-chart-reference)');
+    svg.append('path').datum(rows).attr('d', d3.line().x((r) => x(r.d)).y((r) => y3(r.obv))).style('fill', 'none').style('stroke', '#ff6d00').style('stroke-width', 1.4);
+    svg.append('text').attr('x', ml + 4).attr('y', t3 - 6).text('OBV (milhões de ações)');
+    // Tooltip
+    const cross = svg.append('line').attr('y1', t1).attr('y2', H - 24).style('stroke', 'var(--cds-chart-axis)').style('display', 'none');
+    const xs = rows.map((r) => +r.d);
+    svg.append('rect').attr('x', ml).attr('y', 0).attr('width', W - ml - mr).attr('height', H).style('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev);
+        const i = Math.max(0, Math.min(rows.length - 1, d3.bisectCenter(xs, +x.invert(px))));
+        const r = rows[i];
+        cross.attr('x1', x(r.d)).attr('x2', x(r.d)).style('display', null);
+        tip.style('display', null).text('');
+        tip.append('div').append('b').text(F.dt(r.raw));
+        tip.append('div').text('Fechamento: R$ ' + F.n2(r.c));
+        tip.append('div').text('Bandas: ' + F.n2(r.lo) + ' a ' + F.n2(r.up) + ' · média ' + F.n2(r.mm));
+        tip.append('div').text('%b: ' + F.s2(r.pb) + ' · largura ' + F.n1(r.w) + '%');
+        tip.append('div').text('IFR 14: ' + F.n1(r.ifr));
+        tip.append('div').text('OBV: ' + F.s1(r.obv) + ' mi · volume do dia ' + F.n1(r.v / 1e6) + ' mi');
+        const tw = tip.node().offsetWidth;
+        const left = x(r.d) + 12 + tw > W ? x(r.d) - tw - 12 : x(r.d) + 12;
+        tip.style('left', Math.max(4, left) + 'px').style('top', '8px');
+      })
+      .on('pointerleave', () => { tip.style('display', 'none'); cross.style('display', 'none'); });
+  }
+});
+}
+</script>

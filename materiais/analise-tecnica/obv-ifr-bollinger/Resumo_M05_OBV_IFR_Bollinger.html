@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>OBV, IFR e Bandas de Bollinger — resumo frente e verso</title>
+<style>
+@page { size: A4; margin: 11mm 11mm 10mm 11mm; }
+* { box-sizing: border-box; }
+body { font-family: "DejaVu Sans", sans-serif; font-size: 8.4pt; line-height: 1.34; color: #1d1d1f; margin: 0; }
+.pg { height: 276mm; display: flex; flex-direction: column; overflow: hidden; }
+.pg + .pg { break-before: page; }
+h1 { font-size: 14pt; margin: 0 0 1mm; }
+.sub { color: #666; font-size: 7pt; margin: 0 0 2mm; }
+h2 { font-size: 9.6pt; color: #1f4e79; margin: 2.2mm 0 1mm; border-bottom: 1px solid #c9d6e3; padding-bottom: .5mm; }
+h3 { font-size: 8.2pt; margin: 1.6mm 0 .6mm; }
+p { margin: 0 0 1.2mm; }
+ul, ol { margin: 0 0 1.2mm; padding-left: 4.2mm; }
+li { margin-bottom: .5mm; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; flex: 1; }
+.box { border-radius: 2px; padding: 1.6mm 2.2mm; margin: 1.2mm 0; }
+.azul { background: #eaf1f8; border-left: 3px solid #1f4e79; }
+.amar { background: #fff6dc; border-left: 3px solid #c99a00; }
+.verde { background: #e9f5ec; border-left: 3px solid #2e7d32; }
+.verm { background: #fdecea; border-left: 3px solid #c62828; }
+.form { font-family: "DejaVu Sans Mono", monospace; font-size: 7.4pt; background: #f3f3f3; padding: 1.2mm 2mm; margin: 1mm 0; border-radius: 2px; }
+table { border-collapse: collapse; width: 100%; margin: 1mm 0 1.4mm; font-size: 7.3pt; }
+th, td { border: 1px solid #c9c9c9; padding: .7mm 1.2mm; text-align: left; vertical-align: top; }
+th { background: #1f4e79; color: #fff; font-weight: bold; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+.pratica { font-size: 7.7pt; color: #333; }
+.pratica b { color: #1f4e79; }
+.rodape { color: #777; font-size: 6.3pt; border-top: 1px solid #ccc; padding-top: 1mm; margin-top: 1.5mm; }
+.ex { counter-reset: ex; }
+.ex li { margin-bottom: .9mm; }
+.gab { transform: rotate(180deg); background: #f4f4f4; border: 1px dashed #999; padding: 1.6mm 2.2mm; font-size: 7.3pt; margin-top: 1.2mm; }
+.gab b { color: #1f4e79; }
+.small { font-size: 6.9pt; color: #555; }
+</style>
+</head>
+<body>
+
+<!-- ===================== FRENTE ===================== -->
+<section class="pg">
+<h1>OBV, IFR e Bandas de Bollinger</h1>
+<p class="sub">Resumo frente e verso · Módulo 5 — Momentum e volume · Martin J. Pring, <i>Análise Técnica Explicada</i>, 5ª ed., com os autores originais de cada indicador · Sala de Ações (UFPB) · Exemplos práticos: ALOS3 e TIMS3, diário, 30/10/2025 a 30/10/2026</p>
+
+<div class="box azul"><b>Ideia central.</b> Os três respondem a <b>perguntas diferentes</b> sobre o mesmo gráfico.
+<b>Bollinger:</b> o preço está longe do "normal" recente, e a volatilidade está comprimida ou explodindo?
+<b>IFR:</b> o movimento está forte, fraco ou esticado demais?
+<b>OBV:</b> o volume (o dinheiro) está confirmando o movimento?
+Por isso combinam bem. IFR e MACD, ao contrário, medem a mesma coisa (momentum): usar os dois juntos dá a <i>falsa sensação</i> de confirmação dupla. Regra de ouro, como no MACD: <b>indicador avisa, só o preço confirma</b>.</div>
+
+<div class="cols">
+<div>
+<h2>1. OBV — On-Balance Volume (Granville, 1963)</h2>
+<p><b>O que é.</b> Um total acumulado de volume. A ideia de Joseph Granville: o volume vem antes do preço. Se o dinheiro está entrando, o volume dos dias de alta supera o dos dias de queda, mesmo com o preço parado.</p>
+<div class="form">Fechou acima de ontem → OBV = OBV de ontem + volume<br>Fechou abaixo de ontem → OBV = OBV de ontem − volume<br>Fechou igual → OBV não muda</div>
+<div class="box amar"><b>Exemplo (números fictícios), OBV começa em 0:</b>
+<table>
+<tr><th>Dia</th><th class="n">Fecha</th><th class="n">Volume</th><th>Conta</th><th class="n">OBV</th></tr>
+<tr><td>1</td><td class="n">10,00</td><td class="n">1.000</td><td>ponto de partida</td><td class="n">0</td></tr>
+<tr><td>2</td><td class="n">10,50</td><td class="n">1.500</td><td>subiu: 0 + 1.500</td><td class="n">1.500</td></tr>
+<tr><td>3</td><td class="n">10,20</td><td class="n">800</td><td>caiu: 1.500 − 800</td><td class="n">700</td></tr>
+<tr><td>4</td><td class="n">10,20</td><td class="n">600</td><td>igual: não muda</td><td class="n">700</td></tr>
+<tr><td>5</td><td class="n">10,80</td><td class="n">2.000</td><td>subiu: 700 + 2.000</td><td class="n">2.700</td></tr>
+</table>
+Repare: a queda do dia 3 teve volume baixo (800) e a alta do dia 5, volume alto (2.000). O OBV sobe mais que o preço: alta "com convicção".</div>
+<h3>Como ler</h3>
+<ul>
+<li><b>O nível não importa, só a direção.</b> O número depende do dia em que você começou a somar.</li>
+<li><b>Confirmação:</b> preço e OBV fazendo topos mais altos juntos = tendência saudável.</li>
+<li><b>Divergência:</b> preço faz topo mais alto e OBV não (distribuição: alguém vendendo na alta), ou preço faz fundo mais baixo e OBV não (acumulação).</li>
+<li><b>Rompimentos:</b> Pring trata o OBV como o preço: trace linhas de tendência e suportes no próprio OBV. Quando o OBV rompe antes do preço, é um aviso antecipado.</li>
+</ul>
+<div class="box verm"><b>Armadilhas.</b> (1) É tudo ou nada: um dia que sobe R$ 0,01 soma o volume inteiro. (2) Um único dia gigante distorce a linha por meses: em ALOS3, 05/12/2025 teve 38,0 milhões de ações, cerca de 7 vezes o normal. (3) Leilões, rebalanceamento de índices e vencimentos inflam o volume sem mudar a "convicção".</div>
+<p class="pratica"><b>Na prática (ALOS3, out/2026):</b> o preço ficou praticamente no topo (R$ 35,83 em 09/10 e R$ 35,70 em 20/10), mas o OBV caiu de 208 para 184 milhões: os dias de queda tinham mais volume. Divergência negativa <i>antes</i> do tombo de 26/10.</p>
+</div>
+
+<div>
+<h2>2. IFR — Índice de Força Relativa (Wilder, 1978)</h2>
+<p><b>O que é.</b> Em inglês, RSI. J. Welles Wilder criou um oscilador de momentum que compara o tamanho das altas com o das quedas recentes e coloca o resultado numa escala fixa de 0 a 100. Não tem nada a ver com "força relativa" entre uma ação e o índice (outro indicador, de mesmo nome).</p>
+<div class="form">RS  = média dos ganhos ÷ média das perdas (n = 14)<br>IFR = 100 − 100 ÷ (1 + RS)</div>
+<p class="small">RS = 1 (altas e quedas do mesmo tamanho) → IFR 50. Só altas → IFR 100. Só quedas → IFR 0.</p>
+<div class="box amar"><b>Passo a passo (n = 5 para caber na folha).</b> Fechamentos: 10,0 · 10,4 · 10,2 · 10,7 · 10,6 · 11,0.<br>
+① Variações: +0,4 · −0,2 · +0,5 · −0,1 · +0,4.<br>
+② Ganhos somam 1,3 → média 0,26. Perdas somam 0,3 → média 0,06 (perda entra como número positivo).<br>
+③ RS = 0,26 ÷ 0,06 = 4,33.<br>
+④ IFR = 100 − 100 ÷ 5,33 = 100 − 18,75 = <b>81,3</b>: sobrecomprado.<br>
+⑤ Dia seguinte fecha 10,7 (−0,3). Wilder <b>suaviza</b> as médias:<br>
+média ganho = (0,26 × 4 + 0) ÷ 5 = 0,208<br>
+média perda = (0,06 × 4 + 0,3) ÷ 5 = 0,108<br>
+RS = 1,93 → IFR = <b>65,8</b>. Uma queda de 2,7% derrubou o IFR 15 pontos.</div>
+<p class="small">Com n = 14 a regra é igual: (média anterior × 13 + valor de hoje) ÷ 14. Plataformas como o TradingView usam essa suavização de Wilder.</p>
+<h3>Como ler</h3>
+<ul>
+<li><b>70 / 30:</b> acima de 70, sobrecomprado; abaixo de 30, sobrevendido. São <b>alertas de esticamento</b>, não ordens. O sinal costuma ser o IFR <i>voltar</i> para dentro da faixa.</li>
+<li><b>Faixas mudam com a tendência:</b> na prática, em alta o IFR oscila por volta de 40–80 e em baixa por volta de 20–60. Um IFR que não passa de 60 num repique é sinal de mercado fraco.</li>
+<li><b>Linha 50:</b> acima, compradores dominam; abaixo, vendedores.</li>
+<li><b>Divergência:</b> topo mais alto no preço com topo mais baixo no IFR (perda de força), e o inverso nos fundos.</li>
+<li><b>Failure swing (Wilder):</b> o IFR passa de 70, recua, tenta de novo e não supera o topo anterior; o sinal vem quando perde o fundo entre os dois picos. Não depende do preço.</li>
+</ul>
+<div class="box verm"><b>Armadilha principal.</b> Em tendência forte, sobrecompra <b>persiste</b>. ALOS3 fechou acima de 70 em 05/11/2025 (R$ 25,95), chegou a 87,7 em 14/11 e o preço subiu até R$ 29,70 em dezembro. TIMS3 ficou abaixo de 30 de 29/07 a 18/08/2026 enquanto caía de R$ 19,48 para R$ 17,94. Vender só porque o IFR passou de 70 é brigar com a tendência.</div>
+</div>
+</div>
+</section>
+
+<!-- ===================== VERSO ===================== -->
+<section class="pg">
+<div class="cols">
+<div>
+<h2>3. Bandas de Bollinger (John Bollinger, anos 1980)</h2>
+<p><b>O que é.</b> Um envelope em volta de uma média móvel cuja largura se ajusta sozinha à volatilidade: bandas largas quando o preço oscila muito, estreitas quando está calmo.</p>
+<div class="form">Banda do meio = MM simples de 20 dias<br>Banda superior = MM20 + 2 × desvio-padrão (20)<br>Banda inferior = MM20 − 2 × desvio-padrão (20)<br>%b     = (Preço − Inferior) ÷ (Superior − Inferior)<br>Largura = (Superior − Inferior) ÷ MM20</div>
+<p class="small">O desvio-padrão é o <b>populacional</b> (divide por n, não por n − 1), como no padrão de Bollinger e no TradingView. %b = 1 é o preço na banda de cima, 0 na de baixo, 0,5 na média; acima de 1 ou abaixo de 0, fora das bandas.</p>
+<div class="box amar"><b>Exemplo (n = 5).</b> Fechamentos 10 · 11 · 12 · 11 · 11.<br>
+① Média = 55 ÷ 5 = 11.<br>
+② Desvios: −1 · 0 · +1 · 0 · 0 → quadrados somam 2.<br>
+③ Variância = 2 ÷ 5 = 0,4 → desvio-padrão = √0,4 = 0,63.<br>
+④ Bandas: 11 ± 2 × 0,63 → <b>9,74 e 12,26</b>.<br>
+⑤ Preço 11 → %b = (11 − 9,74) ÷ 2,52 = 0,50. Largura = 2,52 ÷ 11 = 23%.</div>
+<h3>Como ler</h3>
+<ul>
+<li><b>Squeeze (aperto):</b> largura no menor nível em meses = volatilidade adormecida. Volatilidade alterna: calma costuma vir antes de um movimento forte. <b>Mas o aperto não diz a direção.</b></li>
+<li><b>Andar na banda:</b> em tendência forte o preço "anda" colado na banda superior (ou inferior). Tocar a banda é força, não sinal de reversão.</li>
+<li><b>Média de 20 como referência:</b> numa alta, os recuos costumam parar perto dela; perder a média muda o quadro.</li>
+<li><b>Topos em M e fundos em W:</b> no segundo topo o preço não chega à banda (ou o %b é menor): fraqueza, parecido com uma divergência.</li>
+</ul>
+<div class="box verm"><b>Armadilhas.</b> (1) "95% dos preços ficam dentro" vale para a distribuição normal, e preço não é normal. No período, 83,5% dos fechamentos de ALOS3 e 89,6% dos de TIMS3 ficaram dentro das bandas. (2) Fechar fora da banda não é compra nem venda. (3) Depois de um salto enorme, a banda alarga e "engole" os dias seguintes: ALOS3 tinha largura de 55% em 30/10/2026.</div>
+<p class="pratica"><b>Na prática:</b> o squeeze de ALOS3 (largura de 5,8% em 30/09/2026) resolveu <b>para cima</b>: em 05/10 o preço subiu 8,4%, com 22,4 milhões de ações e IFR 79. O squeeze de TIMS3 (4,2% em 25/11/2025, o mais apertado do ano) resolveu <b>para baixo</b>: fechamentos abaixo da banda inferior em 03/12 e 05/12. Mesmo sinal, direções opostas.</p>
+</div>
+
+<div>
+<h2>4. Usando os três juntos</h2>
+<table>
+<tr><th>Pergunta</th><th>Indicador</th><th>Sinal de confirmação</th></tr>
+<tr><td>Onde está o preço e quanta volatilidade?</td><td>Bollinger</td><td>Rompe a banda depois de um squeeze</td></tr>
+<tr><td>Tem força ou está esticado?</td><td>IFR</td><td>Acima de 50 e subindo, sem divergência</td></tr>
+<tr><td>O volume concorda?</td><td>OBV</td><td>OBV rompe junto ou antes do preço</td></tr>
+</table>
+<ol>
+<li><b>Tendência primeiro:</b> preço acima ou abaixo da MM20 e da tendência maior.</li>
+<li><b>Bollinger:</b> largura (apertada ou larga?) e %b (onde está o preço?).</li>
+<li><b>IFR:</b> esticado? Divergência? Em que faixa ele oscila?</li>
+<li><b>OBV:</b> confirma ou diverge do preço?</li>
+<li><b>Decisão só com o preço:</b> rompimento de linha, média ou padrão.</li>
+</ol>
+<div class="box verde"><b>Em uma frase:</b> Bollinger diz <i>onde</i> o preço está e <i>quando</i> a volatilidade vai acordar; o IFR diz <i>com que força</i>; o OBV diz <i>se tem gente de verdade</i> por trás. Nenhum diz o que fazer sozinho.</div>
+
+<h2>5. Exercícios (faça antes de virar o gabarito)</h2>
+<ol class="ex">
+<li><b>OBV.</b> Comece em 0 no dia 1. Fechamentos e volumes: 20,00 (500) · 20,40 (900) · 20,10 (1.200) · 20,30 (400) · 20,25 (700) · 20,60 (1.100). Calcule o OBV de cada dia. O preço subiu 3%. O volume confirmou com força?</li>
+<li><b>IFR (n = 5, média simples).</b> Fechamentos: 50 · 49 · 50,5 · 51 · 50 · 52. Calcule o IFR. Depois, com o próximo fechamento em 51,4, calcule o novo IFR usando a suavização de Wilder.</li>
+<li><b>Bollinger (n = 5, k = 2).</b> Fechamentos: 20 · 22 · 21 · 23 · 24. Calcule média, desvio-padrão, bandas, %b do último preço e a largura.</li>
+<li><b>Interpretação.</b> Uma ação fecha acima da banda superior por 6 pregões seguidos, o IFR está em 85 e o OBV faz máxima nova. É hora de vender?</li>
+<li><b>Interpretação.</b> As bandas estão no aperto mais forte em 6 meses. Para que lado o preço vai sair? O que você usaria para decidir?</li>
+</ol>
+
+<div class="gab">
+<b>Gabarito.</b>
+<b>1)</b> OBV: 0 · 900 · −300 · 100 · −600 · 500. O preço subiu, mas o OBV terminou só em +500, depois de ficar negativo: os dias de queda tiveram volume parecido com os de alta. Confirmação fraca.
+<b>2)</b> Variações −1 · +1,5 · +0,5 · −1 · +2. Ganhos 4,0 → média 0,8; perdas 2,0 → média 0,4. RS = 2 → IFR = 100 − 100 ÷ 3 = 66,7. Com 51,4 (−0,6): ganho = (0,8 × 4 + 0) ÷ 5 = 0,64; perda = (0,4 × 4 + 0,6) ÷ 5 = 0,44; RS = 1,45 → IFR = 59,3.
+<b>3)</b> Média 22; quadrados dos desvios 4 + 0 + 1 + 1 + 4 = 10; variância 2; desvio 1,41. Bandas 19,17 e 24,83. %b de 24 = 4,83 ÷ 5,66 = 0,85. Largura = 5,66 ÷ 22 = 25,7%.
+<b>4)</b> Não. É o retrato de tendência forte ("andar na banda"), com o volume confirmando. Espere um sinal de fraqueza (divergência no IFR ou no OBV, failure swing, preço perdendo a MM20) antes de pensar em venda.
+<b>5)</b> O aperto não diz a direção. Espere o rompimento da banda e confira se o OBV rompe junto e se o IFR cruza 50 no mesmo sentido. ALOS3 (out/2026) saiu para cima; TIMS3 (nov/2025), para baixo.
+</div>
+</div>
+</div>
+<p class="rodape">Fontes: Pring, M. J. <i>Análise Técnica Explicada</i>, 5ª ed. (capítulos de momentum e de indicadores de volume); Wilder, J. W. <i>New Concepts in Technical Trading Systems</i> (1978); Granville, J. <i>Granville's New Key to Stock Market Profits</i> (1963); Bollinger, J. <i>Bollinger on Bollinger Bands</i> (2001). Exemplos de ALOS3 e TIMS3 calculados com fechamento e volume diários do Yahoo Finance; IFR 14 de Wilder, Bollinger 20/2, OBV somado a partir de 30/10/2025. Exercício acadêmico, sem recomendação de investimento.</p>
+</section>
+</body>
+</html>

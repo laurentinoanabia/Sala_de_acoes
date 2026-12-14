@@ -1,0 +1,42 @@
+titulo: "OBV, IFR e Bandas de Bollinger em ALOS3 e TIMS3"
+area: analise-tecnica
+tipo: Estudo
+data: 2026-12-14
+periodo: janela de 30/10/2025 a 30/10/2026
+destaque: false
+status: concluída
+resumo: >-
+  Resumo frente e verso de OBV, IFR e Bandas de Bollinger (cálculo passo a passo, leitura, armadilhas e
+  exercícios com gabarito) e aplicação dos três em ALOS3 e TIMS3, comparando com o que o MACD indicou.
+participacao:
+  modalidade: individual
+  papel: >-
+    Estudei os três indicadores, calculei OBV, IFR 14 e Bollinger 20/2 na janela da atividade de MACD e
+    escrevi a leitura de cada ação.
+  nota: Programa de Trainee 2026 da Sala de Ações UFPB · Mentoria de Análise Técnica.
+secoes:
+  - titulo: O que tem aqui
+    texto: |
+      - **Resumo frente e verso:** OBV (Granville), IFR (Wilder) e Bandas de Bollinger, com contas feitas à mão em números pequenos, como ler cada um, as armadilhas e 5 exercícios com gabarito.
+      - **Aplicação:** os três indicadores calculados dia a dia para ALOS3 e TIMS3, e cinco episódios por ação com o que Bollinger, IFR, OBV e MACD mostraram em cada um.
+  - titulo: Observações e conclusões
+    texto: |
+      - **IFR repete o MACD:** nas divergências das duas ações, IFR e MACD apontaram juntos, porque os dois medem momentum. Serve para conferir, não como confirmação independente.
+      - **OBV acrescentou mais:** avisou o topo de out/2026 em ALOS3 e o de fev/2026 em TIMS3, e mostrou a acumulação de TIMS3 desde agosto/2026. Falhou no topo de fev/2026 de ALOS3.
+      - **Bollinger mede o contexto:** os apertos das bandas avisaram movimentos fortes, mas não a direção: o de ALOS3 (set/2026) saiu para cima e o de TIMS3 (nov/2025), para baixo.
+      - **Fim da janela:** ALOS3 com IFR 23,9 e os três em modo de queda; TIMS3 neutra (IFR 52,4), com o OBV subindo e o preço sem rompimento.
+      - **Limite:** os episódios foram escolhidos olhando o gráfico inteiro; em tempo real os sinais são mais ambíguos.
+documentos:
+  - materiais/analise-tecnica/obv-ifr-bollinger/Resumo_M05_OBV_IFR_Bollinger_frente_verso.pdf
+  - materiais/analise-tecnica/obv-ifr-bollinger/indicadores.csv
+  - materiais/analise-tecnica/obv-ifr-bollinger/episodios.csv
+  - materiais/analise-tecnica/obv-ifr-bollinger/calcula.py
+links:
+  - {rotulo: "Atividade de MACD em ALOS3 e TIMS3", url: ../../analise-tecnica/macd-alos3-tims3/}
+  - {rotulo: "Resumos de estudo de análise técnica", url: ../resumos-analise-tecnica/}
+fontes:
+  - PRING, Martin J. Análise Técnica Explicada. 5. ed. McGraw-Hill, 2014.
+  - WILDER, J. Welles. New Concepts in Technical Trading Systems. 1978.
+  - GRANVILLE, Joseph. Granville's New Key to Stock Market Profits. 1963.
+  - BOLLINGER, John. Bollinger on Bollinger Bands. McGraw-Hill, 2001.
+  - Yahoo Finance, fechamento e volume diários de ALOS3.SA e TIMS3.SA.
