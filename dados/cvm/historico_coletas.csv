@@ -1,0 +1,10 @@
+data_extracao;arquivo;evento;sha256_anterior;sha256_novo;modificado_no_servidor
+2026-12-14T23:05:10Z;fca_cia_aberta_2026.zip;primeira coleta;;eb727598dbb8d1697e287647ca8712d0b967dee679c54a25f7c1d8d0ec065528;Sun, 13 Dec 2026 10:15:08 GMT
+2026-12-14T23:05:10Z;cad_cia_aberta.csv;primeira coleta;;dbabc94cb6b2e749f9dcd6b9b8d0a2d138f1d6ca540750a7c0ebd26c783e50c8;Mon, 14 Dec 2026 04:14:41 GMT
+2026-12-14T23:05:10Z;dfp_cia_aberta_2023.zip;primeira coleta;;9e3f6c1efbb859495761e2b7bb285652e0b46fac88b230cdd54a1b1f2ca3901e;Sun, 13 Dec 2026 10:33:13 GMT
+2026-12-14T23:05:10Z;dfp_cia_aberta_2024.zip;primeira coleta;;fd0317a1f507a1ccf13fe6a6cbe696593194a17a16077c1c2447418083274965;Sun, 13 Dec 2026 10:27:24 GMT
+2026-12-14T23:05:10Z;dfp_cia_aberta_2025.zip;primeira coleta;;703b4677eef09a6d8c75733d4552cbfc4ad2ed88c8d0c2324174be16255db735;Sun, 13 Dec 2026 10:21:52 GMT
+2026-12-14T23:05:10Z;itr_cia_aberta_2023.zip;primeira coleta;;dd927badb0cb845175712edd399ced867b39a724d69cbaa15e8d69837ba02f7f;Sun, 13 Dec 2026 11:40:31 GMT
+2026-12-14T23:05:10Z;itr_cia_aberta_2024.zip;primeira coleta;;a1ad42c35b1ce46fb3d5525b8c2501df53a65b67699ec4fce6edc312ada08a89;Sun, 13 Dec 2026 11:24:56 GMT
+2026-12-14T23:05:10Z;itr_cia_aberta_2025.zip;primeira coleta;;db14f7ec714d270d07164fe93ce779475bf8cb0331fa17db2fd657b181c7b9b8;Sun, 13 Dec 2026 11:08:47 GMT
+2026-12-14T23:05:10Z;itr_cia_aberta_2026.zip;primeira coleta;;350836c0a73b03f1fc090eb7c49eb9920929114ee59d1ad3da5e851135f2bd79;Sun, 13 Dec 2026 10:53:14 GMT
