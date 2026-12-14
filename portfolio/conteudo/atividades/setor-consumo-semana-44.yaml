@@ -1,0 +1,28 @@
+titulo: "Setor de consumo no Monitor: semana 44"
+area: setorial
+tipo: Estudo
+data: 2026-10-30
+periodo: semana 44 de 2026 (até 29/10/2026)
+destaque: false
+status: concluída
+resumo: >-
+  Análise do setor de consumo do Monitor na semana da queda de 26/10/2026: contexto de mercado,
+  desempenho das 20 empresas e dos subsetores, notícias, sinais técnicos, visão fundamentalista e
+  qualidade dos dados da planilha, com roteiro de apresentação de 6 minutos.
+participacao:
+  modalidade: individual
+  papel: Análise do setor a partir do Monitor, conferência dos dados e roteiro de apresentação.
+secoes:
+  - titulo: Principais conclusões
+    texto: |
+      - As 20 empresas de consumo caíram em média 29,0% na semana, contra 16,8% do Ibovespa; nenhuma subiu.
+      - A queda se concentrou em 26/10, com circuit breaker, dólar +8,2% e juros longos acima de 16%: o consumo caiu por juros e política, não por balanço.
+      - Resistiram alimentos, bebidas e farma (SLCE3, ABEV3, MBRF3, HYPE3); varejo, saúde privada e educação foram os mais atingidos.
+      - Os sinais técnicos da planilha precisavam de ajustes (preços fora das faixas, tickers e escalas antigos) antes de embasar decisões.
+documentos:
+  - materiais/setorial/consumo/Setor_de_consumo_semana_44.md
+  - materiais/setorial/consumo/Roteiro_consumo_semana_44.md
+links:
+  - {rotulo: "Setor de saúde na B3", url: ../setor-saude-b3/}
+fontes:
+  - Monitor 2026 (aba CONSUMO), Sala de Ações UFPB; imprensa e relatórios citados no documento.

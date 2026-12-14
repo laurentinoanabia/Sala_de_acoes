@@ -16,5 +16,9 @@ secoes:
     texto: Klabin S.A. — visão geral, modelo de negócio, posição de mercado, estratégia, florestas, manejo, distância às fábricas, da madeira ao produto, recursos; Projetos — ciclo de expansão, Puma I e Puma II e demais projetos.
 documentos:
   - materiais/apresentacoes/KLBN11_apresentacao_2025_3T26.pptx
+  - materiais/estudos/klabin/Guia_da_apresentacao_Klabin.md
+  - materiais/estudos/klabin/Roteiro_apresentacao_Klabin.md
+  - materiais/estudos/klabin/Plano_de_negocios_da_Klabin.md
+  - materiais/estudos/klabin/Como_a_Klabin_produz.md
 links:
   - {rotulo: Boletim executivo da Klabin (3T26), url: ../../fundamentalista/KLBN11/}
