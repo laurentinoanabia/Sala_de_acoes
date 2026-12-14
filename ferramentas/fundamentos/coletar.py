@@ -57,6 +57,13 @@ def _salvar_manifesto(manifesto: dict) -> None:
     escrever_csv(CVM / "manifesto.csv", sorted(manifesto.values(), key=lambda r: r["arquivo"]), CAMPOS_MANIFESTO)
 
 
+def _config() -> dict:
+    import yaml
+    from .comum import CONFIG
+    p = CONFIG / "empresas.yaml"
+    return (yaml.safe_load(p.read_text(encoding="utf-8")) or {}) if p.exists() else {}
+
+
 def identificar_empresas(manifesto: dict, quando: str) -> list[dict]:
     """Liga cada ticker da carteira ao CNPJ e ao código CVM pelos arquivos oficiais da CVM."""
     tickers = [c["ticker"] for c in carteira()]
@@ -94,11 +101,25 @@ def identificar_empresas(manifesto: dict, quando: str) -> list[dict]:
             ano_tk = max(r["_ano_fca"] for r in vm)
             vm = [r for r in vm if r["_ano_fca"] == ano_tk]
         cnpjs = sorted({r["CNPJ_Companhia"] for r in vm})
+        manual = (_config().get(tk) or {}).get("cnpj")
+        if not cnpjs and manual:
+            # ticker ausente do FCA: CNPJ informado em config/empresas.yaml, aceito só se existir no
+            # cadastro oficial da CVM (o nome registrado fica no arquivo para conferência)
+            if any(r["CNPJ_CIA"] == manual for r in cad):
+                cnpjs, ano_tk = [manual], None
+                vm = [r for r in fca_linhas if r.get("CNPJ_Companhia") == manual]
+                if vm:
+                    ano_tk = max(r["_ano_fca"] for r in vm)
+                    vm = [r for r in vm if r["_ano_fca"] == ano_tk]
+                    extra = [r for r in vm]
+                    escrever_csv(BRUTOS / "fca" / f"sem_ticker_{tk}.csv", extra, list(extra[0].keys()))
         if len(cnpjs) != 1:
             empresas.append({"ticker": tk, "cnpj": "", "cd_cvm": "", "observacao":
                              f"ticker não encontrado (ou ambíguo: {cnpjs}) nos FCA {anos_fca}"})
             continue
         fca_ano = ano_tk
+        origem_id = (f"CVM: FCA {fca_ano} (valor mobiliário) + cad_cia_aberta.csv" if not manual or cnpjs[0] != manual
+                     else "CNPJ de config/empresas.yaml conferido no cad_cia_aberta.csv (ticker ausente do FCA)")
         cnpj = cnpjs[0]
         # o cadastro pode ter mais de um registro por CNPJ (registros cancelados antigos): preferir ATIVO
         regs = [r for r in cad if r["CNPJ_CIA"] == cnpj]
@@ -111,7 +132,7 @@ def identificar_empresas(manifesto: dict, quando: str) -> list[dict]:
             "categoria_registro": c.get("CATEG_REG", ""), "tipo_mercado": c.get("TP_MERC", ""),
             "valor_mobiliario": "; ".join(sorted({r.get("Valor_Mobiliario", "") for r in vm})),
             "composicao_unit": "; ".join(sorted({r.get("Composicao_BDR_Unit", "") for r in vm if r.get("Composicao_BDR_Unit")})),
-            "fonte": f"CVM: FCA {fca_ano} (valor mobiliário) + cad_cia_aberta.csv",
+            "fonte": origem_id,
             "data_extracao": quando, "observacao": "",
         })
     cnpjs_alvo = {e["cnpj"] for e in empresas if e["cnpj"]}

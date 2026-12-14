@@ -14,3 +14,10 @@ SBSP3:
       entram na DRE com margem próxima de zero. Margens e prazos calculados sobre a receita total ficam
       menores do que os do release, que costuma excluir a construção. O valor da receita de construção
       está nas notas explicativas (não é conta padronizada da CVM).
+
+# Tickers que não aparecem no FCA (valores mobiliários) da CVM: CNPJ informado aqui e aceito só
+# se existir no cadastro oficial (cad_cia_aberta.csv); confira a denominação em dados/cvm/empresas.csv.
+CSNA3:
+  cnpj: "33.042.730/0001-04"
+CMIN3:
+  cnpj: "08.902.291/0001-15"
