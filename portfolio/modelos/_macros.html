@@ -17,9 +17,9 @@
 
 {% macro doc_linha(d, rel, arq) -%}
 <li class="doc">
-  <span class="doc-ico doc-{{ d.ext[1:] }}" aria-hidden="true">{{ d.formato[:3]|upper if d.formato != 'PowerPoint' else 'PPT' }}</span>
   <span class="doc-txt"><a href="{{ rel }}biblioteca/{{ d.id }}/">{{ d.titulo }}</a>
   <small>{{ d.tipo }}{% if d.data %} · {{ d.data|data }}{% endif %}{% if d.autoria %} · {{ d.autoria }}{% endif %}{% if d.revisao %} · <span class="selo selo-em-revisão">em revisão</span>{% endif %}</small></span>
+  <span class="doc-fmt">{{ d.formato }}</span>
   {% set a = arq(d.caminho) %}{% if a %}<a class="doc-baixar" href="{{ a }}" download aria-label="Baixar {{ d.titulo }}">Baixar</a>{% endif %}
 </li>
 {%- endmacro %}

@@ -4,14 +4,15 @@
 {% set a = arq(d.caminho) %}
 <div class="largura">
 {{ migalhas([('biblioteca/', 'Biblioteca'), (None, d.titulo|truncate(48))], rel) }}
-<div class="layout-lateral">
-<div class="principal">
-<header class="pagina-cab">
+<header class="pagina-cab area-{{ d.area }}">
   <p class="sobretitulo">{{ d.tipo }}{% if d.formato != d.tipo %} · {{ d.formato }}{% endif %}</p>
   <h1>{{ d.titulo }}</h1>
   {% if d.descricao %}<p class="lead">{{ d.descricao }}</p>{% endif %}
   {% if d.revisao %}<p class="selos"><span class="selo selo-em-revisão">Em revisão</span></p>{% endif %}
 </header>
+<div class="layout-lateral">
+<div class="principal">
+
 {% if not a %}
   <div class="aviso-caixa"><p>Este documento está listado para consulta, mas não é publicado no site{% if d.autoria %} ({{ d.autoria }}){% endif %}. O original está no repositório.</p></div>
 {% elif d.ext == '.pdf' %}

@@ -1,58 +1,38 @@
 {% extends "base.html" %}
 {% from "_macros.html" import cartao %}
 {% block conteudo %}
-<section class="capa-faixa">
-<div class="capa">
-  <div class="capa-in">
-    <p class="capa-quem">{{ cfg.perfil.papel }}</p>
-    <h1>Economia, mercado de capitais e pesquisa aplicada.</h1>
-    <p class="capa-lead">{{ cfg.perfil.apresentacao }}</p>
-    <p class="capa-acoes">
-      <a class="botao" href="{{ rel }}setorial/basico/">Ver o estudo do Setor Básico</a>
-      <a class="botao botao-sec" href="{{ rel }}biblioteca/">Abrir a biblioteca</a>
-    </p>
+<section class="hero">
+  <div class="hero-in">
+    <h1 class="hero-nome">Ana Beatriz<br>Laurentino</h1>
+    <div class="hero-lado">
+      <p class="hero-papel">Estudante de Ciências Econômicas na UFPB e líder do Setor Básico da Sala de Ações. Acompanho 20 empresas da B3, escrevo os boletins do setor e estudo análise técnica e educação financeira.</p>
+      <p class="hero-acoes">
+        <a class="botao botao-claro" href="{{ rel }}atividades/">Ver meus trabalhos</a>
+        <a class="botao botao-contorno" href="{{ rel }}biblioteca/">Abrir a biblioteca</a>
+      </p>
+    </div>
   </div>
-  <aside class="capa-ficha" aria-label="Resumo">
-    <dl>
-      <div><dt>Formação</dt><dd>{{ cfg.perfil.formacao }}</dd></div>
-      <div><dt>Atuação</dt><dd>{{ cfg.perfil.papel }}</dd></div>
-      <div><dt>Interesses</dt><dd>{{ cfg.perfil.interesses|join(' · ') }}</dd></div>
-    </dl>
-  </aside>
-</div>
-{% if assinatura %}
-<figure class="assinatura" aria-label="Gráfico de preço da ALOS3">
-  <svg viewBox="0 0 {{ assinatura.w }} {{ assinatura.h }}" preserveAspectRatio="none" aria-hidden="true">
-    <path class="ass-area" d="{{ assinatura.area }}"/>
-    <path class="ass-linha" d="{{ assinatura.d }}" pathLength="1" vector-effect="non-scaling-stroke"/>
-  </svg>
-  <figcaption class="largura">ALOS3, fechamento diário de {{ assinatura.ini }} a {{ assinatura.fim }}, da <a href="{{ rel }}analise-tecnica/macd-alos3-tims3/">atividade de MACD</a>. Máxima de R$ {{ assinatura.topo.v }} em {{ assinatura.topo.data }}.</figcaption>
-</figure>
-{% endif %}
-</section>
-
-<section class="faixa numeros" aria-label="Indicadores do portfólio">
-  <div class="largura">
-    <ul class="kpis">
-    {% for n, rotulo, href in numeros %}
-      <li><a href="{{ rel }}{{ href }}"><span class="kpi-n">{{ n }}</span><span class="kpi-r">{{ rotulo }}</span></a></li>
-    {% endfor %}
-    </ul>
-    <p class="nota">Contagem automática dos arquivos do repositório a cada atualização do site.</p>
+  {% if fita %}
+  <div class="fita" aria-label="Retorno das empresas que acompanho desde 31/12/2025">
+    <div class="fita-trilho">
+      {% for rep in [0, 1] %}<ul{% if rep %} aria-hidden="true"{% endif %}>{% for f in fita %}<li><a href="{{ rel }}fundamentalista/{{ f.t }}/"{% if rep %} tabindex="-1"{% endif %}><b>{{ f.t }}</b> <span class="{{ 'sobe' if f.v > 0 else 'desce' }}">{{ f.v|num(1, true) }}%</span></a></li>{% endfor %}</ul>{% endfor %}
+    </div>
   </div>
+  <p class="fita-nota">As 20 empresas do Setor Básico que eu acompanho, com o retorno desde 31/12/2025 até a cotação de referência do último boletim.</p>
+  {% endif %}
 </section>
 
 <section class="largura secao">
   <header class="secao-cab">
-    <h2>Áreas de atuação</h2>
-    <p class="secao-sub">Do macro à empresa, com a fonte de cada número.</p>
+    <h2>O que eu faço</h2>
   </header>
-  <ul class="areas">
+  <ul class="mosaico">
   {% for a in cfg.areas %}{% set s = stats.get(a.id, {}) %}
-    <li class="area-{{ a.id }}"><a href="{{ rel }}{% if a.id == 'setorial' %}setorial/basico/{% else %}{{ a.id }}/{% endif %}">
-      <span class="areas-t">{{ a.nome }}</span>
-      <span class="areas-r">{{ a.resumo }}</span>
-      <span class="areas-c">{{ s.ativ }} {{ 'atividade' if s.ativ == 1 else 'atividades' }}, {{ s.docs }} {{ 'documento' if s.docs == 1 else 'documentos' }}</span>
+    <li class="mos-{{ loop.index }} area-{{ a.id }}"><a href="{{ rel }}{% if a.id == 'setorial' %}setorial/basico/{% else %}{{ a.id }}/{% endif %}">
+      <span class="mos-t">{{ a.nome }}</span>
+      <span class="mos-r">{{ a.resumo }}</span>
+      {% if a.id == 'fundamentalista' and fita %}<span class="mos-tk" aria-hidden="true">{% for f in fita %}<span>{{ f.t }}</span>{% endfor %}</span>{% endif %}
+      <span class="mos-c"><b>{{ s.ativ }}</b> {{ 'atividade' if s.ativ == 1 else 'atividades' }} <b>{{ s.docs }}</b> {{ 'documento' if s.docs == 1 else 'documentos' }}</span>
     </a></li>
   {% endfor %}
   </ul>
@@ -62,20 +42,28 @@
   <header class="secao-cab">
     <h2>Trabalhos em destaque</h2>
   </header>
-  <div class="grade-3">
+  <div class="grade-3 destaques">
   {% for c in destaques %}{{ cartao(c, rel, areas_nomes) }}{% endfor %}
   </div>
+</section>
+
+<section class="largura secao numeros">
+  <ul class="kpis">
+  {% for n, rotulo, href in numeros %}
+    <li><a href="{{ rel }}{{ href }}"><span class="kpi-n">{{ n }}</span><span class="kpi-r">{{ rotulo }}</span></a></li>
+  {% endfor %}
+  </ul>
 </section>
 
 <section class="faixa faixa-escura">
   <div class="largura duas-colunas">
     <div>
-            <h2>{{ cfg.sala_de_acoes.nome }}</h2>
+      <h2>{{ cfg.sala_de_acoes.nome }}</h2>
       <p>{{ cfg.sala_de_acoes.descricao }}</p>
       <p><a class="link-seta" href="{{ rel }}sobre/">Sobre a Sala de Ações e esta trajetória</a></p>
     </div>
     <div>
-      <h2 class="h-menor">Linha do tempo</h2>
+      <h2 class="h-menor">Últimas entregas</h2>
       <ol class="tempo tempo-compacto">
       {% for i in linha|reverse %}
         <li><time>{{ i.rotulo }}</time>{% if i.link %}<a href="{{ rel }}{{ i.link }}">{{ i.titulo }}</a>{% else %}<span>{{ i.titulo }}</span>{% endif %}</li>

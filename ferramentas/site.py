@@ -865,7 +865,8 @@ class Site:
                            "ativ": len([c for c in cards if c["area"] == a["id"]])} for a in self.cfg["areas"]}
         self.escrever("", "inicio.html", self.cfg["titulo"], "inicio", self.cfg["perfil"]["apresentacao"],
                       numeros=self.numeros(), destaques=destaques[:3], linha=self.linha_do_tempo()[-6:],
-                      stats=stats, assinatura=self.assinatura())
+                      stats=stats, assinatura=self.assinatura(),
+                      fita=[{"t": tk, "v": e.get("var_entrada")} for tk, e in self.empresas.items() if e.get("var_entrada") is not None])
 
     def assinatura(self) -> dict | None:
         """Linha de preço real (ALOS3, atividade de MACD) desenhada na capa, com a fonte."""
