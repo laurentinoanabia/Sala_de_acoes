@@ -97,7 +97,11 @@ linha_do_tempo:
     area: educacao-financeira
     link: atividades/aula-tesouro-direto-cdb/
   - data: 2026-11-26
-    titulo: Relatórios de análise técnica de ALOS3 e TIMS3 pela Teoria de Dow
+    titulo: Relatórios de análise técnica de ALOS3 e TIMS3 pela Teoria de Dow (Dow +9,83% e +2,34%)
+    area: analise-tecnica
+    link: atividades/curso-analise-tecnica/
+  - data: 2026-12-03
+    titulo: Cruzamento de médias móveis 9 e 21 em ALOS3 e TIMS3
     area: analise-tecnica
     link: atividades/curso-analise-tecnica/
   - data: 2026-12-15

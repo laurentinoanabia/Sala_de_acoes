@@ -1,20 +1,42 @@
-titulo: Resumos de estudo — médias móveis e MACD (Pring)
+titulo: "Resumos de estudo de análise técnica: Dow, suportes, tendências, volume, médias e MACD"
 area: analise-tecnica
 tipo: Estudo
 data: 2026-12-10
+periodo: nov–dez/2026
 destaque: false
-status: em andamento
+status: concluída
 resumo: >-
-  Resumos de estudo da bibliografia da mentoria de análise técnica: capítulo 11 (médias móveis) e o
-  MACD (linha, sinal e histograma), de Martin J. Pring, Análise Técnica Explicada.
+  Resumos próprios da bibliografia da mentoria de análise técnica (Pring): Teoria de Dow (cap. 3),
+  suportes e resistências (cap. 5), linhas de tendência (cap. 6), volume (cap. 7), médias móveis
+  (cap. 11) e MACD, com glossário, notas de aula e versões de 1 página para revisão.
 participacao:
   modalidade: individual
-  papel: Estudo e síntese do material da disciplina.
+  papel: Estudo e síntese do material da mentoria, em texto próprio.
 secoes:
-  - titulo: Situação
-    texto: Os PDFs dos resumos estão no PR #4 e passam a aparecer nesta página quando ele for incorporado ao `main`.
+  - titulo: O que tem aqui
+    texto: |
+      - **Por capítulo:** resumos em tópicos dos caps. 3, 5, 6, 7 e 11, e glossário dos termos do curso.
+      - **Para imprimir:** resumo completo dos caps. 3, 5, 6 e 7 (7 páginas, com figuras desenhadas) e os 4 capítulos em 1 página, em duas versões (tópicos e tabela com desenhos).
+      - **Texto corrido:** cap. 3 (Teoria de Dow) e cap. 11 (médias móveis) em Word.
+      - **Aula:** anotações sobre duração das tendências, fases, ângulo, volume como "raio X" e confirmação com Ibovespa, IBrX, INDX e índices setoriais.
+      - **Frente e verso:** médias móveis (cap. 11) e MACD (linha, sinal e histograma).
+      - Os capítulos do livro não estão no site, por direitos autorais; os resumos são texto próprio.
 documentos:
+  - materiais/analise-tecnica/curso/resumos/Resumo_capitulos_3_5_6_7.html
+  - materiais/analise-tecnica/curso/resumos/Resumo_1_pagina_topicos.pdf
+  - materiais/analise-tecnica/curso/resumos/Resumo_1_pagina_cola.pdf
+  - materiais/analise-tecnica/curso/resumos/Cap03_Teoria_de_Dow.md
+  - materiais/analise-tecnica/curso/resumos/Cap05_Suportes_e_Resistencias.md
+  - materiais/analise-tecnica/curso/resumos/Cap06_Linhas_de_Tendencia.md
+  - materiais/analise-tecnica/curso/resumos/Cap07_Volume.md
+  - materiais/analise-tecnica/curso/resumos/Cap11_Medias_Moveis.md
+  - materiais/analise-tecnica/curso/resumos/Glossario_Analise_Tecnica.md
+  - materiais/analise-tecnica/curso/resumos/Aula_tendencias_fases_e_volume.md
+  - materiais/analise-tecnica/curso/resumos/Resumo_Cap3_Teoria_de_Dow.docx
+  - materiais/analise-tecnica/curso/resumos/Resumo_Cap11_Medias_Moveis.docx
   - materiais/estudos/analise-tecnica/Resumo_Cap11_Medias_Moveis.pdf
   - materiais/estudos/analise-tecnica/Resumo_MACD_verso.pdf
+links:
+  - {rotulo: "Curso de Análise Técnica: exercícios e relatórios", url: ../curso-analise-tecnica/}
 fontes:
   - PRING, Martin J. Análise Técnica Explicada. 5. ed. McGraw-Hill, 2014.
