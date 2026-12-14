@@ -60,8 +60,9 @@ def _salvar_manifesto(manifesto: dict) -> None:
 def identificar_empresas(manifesto: dict, quando: str) -> list[dict]:
     """Liga cada ticker da carteira ao CNPJ e ao código CVM pelos arquivos oficiais da CVM."""
     tickers = [c["ticker"] for c in carteira()]
-    # FCA: valores mobiliários (código de negociação -> CNPJ). Usa o ano mais recente disponível.
-    fca_linhas, fca_ano = [], None
+    # FCA: valores mobiliários (código de negociação -> CNPJ). Lê os 3 anos mais recentes: nem toda
+    # companhia entrega o FCA no mesmo ano, e vale o registro mais recente de cada ticker.
+    fca_linhas, anos_fca = [], []
     for ano in range(date.today().year, date.today().year - 3, -1):
         nome = f"fca_cia_aberta_{ano}.zip"
         url = f"{URL_CVM}/DOC/FCA/DADOS/{nome}"
@@ -71,12 +72,14 @@ def identificar_empresas(manifesto: dict, quando: str) -> list[dict]:
             continue
         z = zipfile.ZipFile(io.BytesIO(zb))
         interno = next(n for n in z.namelist() if "valor_mobiliario" in n)
-        fca_linhas = list(ler_csv_cvm(z.read(interno)))
-        fca_ano = ano
-        sel = [r for r in fca_linhas if r.get("Codigo_Negociacao", "").strip() in tickers]
+        linhas = list(ler_csv_cvm(z.read(interno)))
+        for r in linhas:
+            r["_ano_fca"] = ano
+        sel = [r for r in linhas if r.get("Codigo_Negociacao", "").strip() in tickers]
         _registrar_manifesto(manifesto, nome, url, zb, cab, 1, len(sel), quando)
-        escrever_csv(BRUTOS / "fca" / str(ano) / interno, sel, list(fca_linhas[0].keys()))
-        break
+        escrever_csv(BRUTOS / "fca" / str(ano) / interno, sel, list(linhas[0].keys()) if linhas else [])
+        fca_linhas += linhas
+        anos_fca.append(ano)
     if not fca_linhas:
         raise RuntimeError("FCA indisponível: não foi possível ligar tickers a CNPJs")
 
@@ -87,11 +90,15 @@ def identificar_empresas(manifesto: dict, quando: str) -> list[dict]:
     empresas = []
     for tk in tickers:
         vm = [r for r in fca_linhas if r.get("Codigo_Negociacao", "").strip() == tk]
+        if vm:
+            ano_tk = max(r["_ano_fca"] for r in vm)
+            vm = [r for r in vm if r["_ano_fca"] == ano_tk]
         cnpjs = sorted({r["CNPJ_Companhia"] for r in vm})
         if len(cnpjs) != 1:
             empresas.append({"ticker": tk, "cnpj": "", "cd_cvm": "", "observacao":
-                             f"ticker não encontrado (ou ambíguo: {cnpjs}) no FCA {fca_ano}"})
+                             f"ticker não encontrado (ou ambíguo: {cnpjs}) nos FCA {anos_fca}"})
             continue
+        fca_ano = ano_tk
         cnpj = cnpjs[0]
         # o cadastro pode ter mais de um registro por CNPJ (registros cancelados antigos): preferir ATIVO
         regs = [r for r in cad if r["CNPJ_CIA"] == cnpj]

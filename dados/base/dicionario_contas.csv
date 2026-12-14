@@ -1,0 +1,49 @@
+id;nome;demonstracao;natureza;regra
+ativo_total;Ativo Total;BPA;saldo;conta 1
+ativo_circulante;Ativo Circulante;BPA;saldo;conta 1.01
+caixa;Caixa e Equivalentes de Caixa;BPA;saldo;conta 1.01.01
+aplicacoes_cp;Aplicações Financeiras (circulante);BPA;saldo;conta 1.01.02
+contas_receber;Contas a Receber (circulante);BPA;saldo;conta 1.01.03
+estoques;Estoques (circulante);BPA;saldo;conta 1.01.04
+ativo_nao_circulante;Ativo Não Circulante;BPA;saldo;conta 1.02
+realizavel_lp;Ativo Realizável a Longo Prazo;BPA;saldo;conta 1.02.01
+investimentos;Investimentos;BPA;saldo;conta 1.02.02
+imobilizado;Imobilizado;BPA;saldo;conta 1.02.03
+intangivel;Intangível;BPA;saldo;conta 1.02.04
+passivo_e_pl;Passivo Total + Patrimônio Líquido;BPP;saldo;conta 2
+passivo_circulante;Passivo Circulante;BPP;saldo;conta 2.01
+fornecedores;Fornecedores;BPP;saldo;conta 2.01.02
+emprestimos_cp;Empréstimos e Financiamentos (circulante);BPP;saldo;conta 2.01.04
+passivo_nao_circulante;Passivo Não Circulante;BPP;saldo;conta 2.02
+emprestimos_lp;Empréstimos e Financiamentos (não circulante);BPP;saldo;conta 2.02.01
+patrimonio_liquido;Patrimônio Líquido (total, inclui não controladores);BPP;saldo;conta 2.03
+nao_controladores;Participação dos Não Controladores;BPP;saldo;conta 2.03.09
+receita_liquida;Receita Líquida;DRE;fluxo;conta 3.01
+custos;Custo dos Bens e/ou Serviços Vendidos;DRE;fluxo;conta 3.02
+lucro_bruto;Lucro Bruto;DRE;fluxo;conta 3.03
+despesas_operacionais;Despesas/Receitas Operacionais;DRE;fluxo;conta 3.04
+ebit;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);DRE;fluxo;conta 3.05
+resultado_financeiro;Resultado Financeiro;DRE;fluxo;conta 3.06
+lair;Lucro Antes dos Impostos (LAIR);DRE;fluxo;conta 3.07
+ir_cs;Imposto de Renda e Contribuição Social;DRE;fluxo;conta 3.08
+lucro_liquido;Lucro Líquido Consolidado do Período;DRE;fluxo;conta 3.11
+lucro_controladores;Lucro Líquido Atribuído aos Controladores;DRE;fluxo;conta 3.11.01 (se zero: 3.11)
+depreciacao_amortizacao;Depreciação, Amortização e Exaustão (DVA);DVA;fluxo;conta 7.04.01 × (−1)
+receitas_dva;"Receitas (DVA 7.01; referência, não é a receita bruta)";DVA;fluxo;conta 7.01
+fco;Fluxo de Caixa Operacional;DFC_MI;fluxo;conta 6.01
+fci;Fluxo de Caixa de Investimento;DFC_MI;fluxo;conta 6.02
+fcf;Fluxo de Caixa de Financiamento;DFC_MI;fluxo;conta 6.03
+variacao_cambial_caixa;Variação Cambial sobre Caixa;DFC_MI;fluxo;conta 6.04
+variacao_caixa;Aumento (Redução) de Caixa e Equivalentes;DFC_MI;fluxo;conta 6.05
+capex;CAPEX (aquisições de imobilizado, intangível e ativos de contrato);DFC_MI;fluxo;soma das subcontas de 6.02 cuja descrição casa com /(aquisi|adi[cç]|compra|investimento|aplica[cç])\w*.*(imobilizad|intang|ativos? de contrato|ativo financeiro|explora|desenvolvimento|propriedade|biol[oó]gic|ativo fixo|infraestrutura|po[cç]os)|^(imobilizado|intang[ií]vel|ativo imobilizado)$|^capex/ e não com /venda|aliena|recebimento|resgate|baixa|^aplica[cç][oõ]es financeiras/ × (−1)
+dividendos_pagos;Dividendos e JCP pagos (DFC);DFC_MI;fluxo;soma das subcontas de 6.03 cuja descrição casa com /dividend|juros s(obre|/)\s*(o\s)?capital|\bjcp\b/ e não com /receb/ × (−1)
+da_dfc;Depreciação e amortização informada na DFC (conferência);DFC_MI;fluxo;soma das subcontas de 6.01 cuja descrição casa com /deprecia|amortiza|exaust/ e não com /custo[s]? de (transa|capta)|amortiza[cç][aã]o de (empr|financ|d[ií]vida|debent)|direito de uso|arrendamento|ativo financeiro/
+proventos_declarados;Dividendos e JCP declarados (DMPL, controladores);DMPL;fluxo;soma das subcontas de 5.0 cuja descrição casa com /dividend|juros s(obre|/)\s*(o\s)?capital|\bjcp\b/ e não com /prescri|revers|reserva|adicion(al|ais) propost|receb|^dividendos adicionais/, coluna 'Patrimônio Líquido' × (−1)
+divida_bruta;Dívida Bruta;Derivada;saldo;"Empréstimos e Financiamentos circulante (2.01.04) + não circulante (2.02.01); inclui debêntures e arrendamentos quando a empresa os classifica nessas contas."
+caixa_aplicacoes;Caixa e Aplicações Financeiras (circulante);Derivada;saldo;Caixa e Equivalentes (1.01.01) + Aplicações Financeiras circulantes (1.01.02).
+divida_liquida;Dívida Líquida;Derivada;saldo;Dívida Bruta − Caixa e Aplicações (circulante).
+passivo_exigivel;Passivo Exigível (capital de terceiros);Derivada;saldo;Passivo Circulante + Passivo Não Circulante.
+pl_controladores;Patrimônio Líquido dos Controladores;Derivada;saldo;PL total (2.03) − Participação dos Não Controladores (2.03.09).
+ativo_permanente;Ativo Permanente (Investimentos + Imobilizado + Intangível);Derivada;saldo;1.02.02 + 1.02.03 + 1.02.04.
+ebitda;EBITDA (Resolução CVM 156/2022);Derivada;fluxo;"EBIT (3.05) + Depreciação, Amortização e Exaustão (DVA 7.04.01). Equivale a Lucro Líquido + IR/CS + Resultado Financeiro + D&A. Não é conta contábil padronizada; não exclui itens não recorrentes."
+fcl;Fluxo de Caixa Livre (FCO − CAPEX);Derivada;fluxo;Fluxo de Caixa Operacional (6.01) − CAPEX (aquisições identificadas em 6.02).
