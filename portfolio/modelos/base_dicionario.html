@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('fundamentalista/', 'Fundamentalista'), ('fundamentalista/base/', 'Base CVM'), (None, 'Dicionário')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Base fundamentalista · Metodologia</p>
+  <h1>Dicionário de indicadores</h1>
+  <p class="lead">Fórmula, leitura, interpretação econômica e observações de cada indicador. Esta página é gerada a partir do mesmo código que calcula os números, então nunca fica desatualizada em relação à base.</p>
+</header>
+<nav class="sumario" aria-label="Grupos">{% for g, itens in grupos %}<a href="#g{{ loop.index }}">{{ g }}</a>{% endfor %}<a href="#contas">Contas padronizadas</a></nav>
+{% for g, itens in grupos %}
+<section class="bloco" id="g{{ loop.index }}">
+  <h2>{{ g }}</h2>
+  <dl class="dicionario">
+  {% for i in itens %}
+    <div id="ind-{{ i.id }}">
+      <dt>{{ i.nome }} <span class="selo">{{ i.un }}</span> <span class="selo">{{ i.leitura }}</span></dt>
+      <dd><p class="formula">{{ i.formula }}</p><p>{{ i.interpretacao }}</p>{% if i.obs %}<p class="nota">{{ i.obs }}</p>{% endif %}
+      <p class="nota">Calculado em: {{ i.aplica|sort|join(', ')|replace('ltm', '12 meses (LTM)')|replace('trimestre', 'trimestre isolado') }}.</p></dd>
+    </div>
+  {% endfor %}
+  </dl>
+</section>
+{% endfor %}
+<section class="bloco" id="contas">
+  <h2>Contas padronizadas</h2>
+  <p>Como cada linha das demonstrações é montada a partir do plano de contas da CVM. "Conta" = código fixo da CVM; "busca" = soma de subcontas livres identificadas pela descrição (as contas encontradas ficam registradas na trilha de cada período).</p>
+  <div class="tabela-rolagem"><table class="tabela">
+    <thead><tr><th scope="col">Linha</th><th scope="col">Demonstração</th><th scope="col">Natureza</th><th scope="col">Regra</th></tr></thead>
+    <tbody>{% for c in contas %}<tr><th scope="row">{{ c.nome }}</th><td>{{ c.demonstracao }}</td><td>{{ c.natureza }}</td><td class="regra">{{ c.regra }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+</div>
+{% endblock %}

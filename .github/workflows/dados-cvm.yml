@@ -1,0 +1,68 @@
+# Base fundamentalista: atualização a partir dos dados abertos da CVM (+ cotações, fonte complementar).
+#  - Toda segunda-feira (e quando alguém rodar manualmente em Actions > "Base fundamentalista"):
+#    baixa os arquivos da CVM, guarda só as linhas das empresas do setor, recalcula os indicadores
+#    e, se algo mudou, abre um pull request "Atualização da base CVM" para revisão.
+#  - Em branches claude/**: roda quando o código da base muda e grava o resultado no próprio branch.
+# Nada é sobrescrito sem rastro: cada mudança fica no histórico do git e em dados/cvm/historico_coletas.csv.
+name: Base fundamentalista (CVM)
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # segunda-feira, 06:17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "ferramentas/fundamentos/**"
+      - "ferramentas/base_fundamentalista.py"
+      - ".github/workflows/dados-cvm.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: dados-cvm-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Coletar CVM (cadastro, FCA, DFP, ITR)
+        run: python ferramentas/base_fundamentalista.py coletar
+      - name: Coletar cotações (fonte complementar)
+        run: python ferramentas/base_fundamentalista.py mercado
+        continue-on-error: true
+      - name: Padronizar e calcular indicadores
+        run: |
+          if [ -f ferramentas/fundamentos/processar.py ]; then python ferramentas/base_fundamentalista.py processar; fi
+      - name: Gravar o resultado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          if git diff --cached --quiet; then echo "Nada mudou na CVM."; exit 0; fi
+          DATA=$(date -u +%Y-%m-%d)
+          if [ "${GITHUB_REF_NAME}" = "main" ]; then
+            RAMO="atualizacao/base-cvm-${DATA}"
+            git checkout -b "$RAMO"
+            git commit -m "Base CVM: atualização automática de ${DATA}"
+            git push origin "$RAMO"
+            gh api repos/${GITHUB_REPOSITORY}/pulls -f title="Atualização da base CVM (${DATA})" \
+              -f head="$RAMO" -f base=main \
+              -f body="Atualização automática da base fundamentalista. Confira dados/base/alertas.csv (dados ausentes, inconsistências e reapresentações) antes de aprovar." \
+              || echo "Não foi possível abrir o PR automaticamente; o branch $RAMO foi enviado."
+          else
+            git commit -m "Base CVM: dados coletados em ${DATA}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

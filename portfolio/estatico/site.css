@@ -646,3 +646,61 @@ main:has(> .faixa-escura:last-child) + .rodape { border-top: 1px solid rgba(255,
 .hero .botao-contorno:hover { background: rgba(255,255,255,.1); border-color: #fff; }
 .pagina-cab .botao { background: #fff; color: var(--cor-faixa); border-color: #fff; }
 .layout-lateral > .lateral .botao { background: var(--vinho); color: #fff; }
+
+/* ---------- Base fundamentalista (CVM) ---------- */
+.aviso-base { background: var(--rose-2); border: 1px solid var(--linha); border-left: 4px solid var(--a-fundamentalista); border-radius: var(--raio); padding: 14px 18px; margin: 0 0 22px; }
+.aviso-base p { margin: 0.3em 0; }
+.selo-carteira { background: var(--vinho); color: #fff; border-color: var(--vinho); }
+.mono { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.controles-base { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; position: sticky; top: 118px; z-index: 4; background: var(--papel); padding: 10px 0; margin: 0 0 18px; border-bottom: 1px solid var(--linha); }
+.controles-base .periodos { margin: 0; }
+.controles-base label { display: flex; gap: 8px; align-items: center; font-size: 0.85rem; font-weight: 650; color: var(--suave); }
+.controles-base select { font: 400 0.95rem var(--sans); padding: 8px 10px; min-height: 40px; border: 1px solid var(--linha-forte); border-radius: var(--raio); background: var(--branco); }
+.controles-base .botao { margin-left: auto; }
+.tabela-num td, .tabela-num th { font-variant-numeric: tabular-nums; }
+.tabela-num tbody th { min-width: 230px; }
+.tabela-num tr.derivada th { font-style: italic; }
+.tabela-num tr.destaque th, .tabela-num tr.destaque td { font-weight: 700; }
+.tabela-num th[hidden], .tabela-num td[hidden] { display: none; }
+.valor-trilha { font: inherit; color: inherit; background: none; border: 0; padding: 2px 4px; margin: -2px -4px; border-radius: 4px; cursor: pointer; text-decoration: underline dotted var(--linha-forte); text-underline-offset: 3px; }
+.valor-trilha:hover, .valor-trilha:focus-visible { background: var(--petroleo-claro); text-decoration-color: var(--petroleo); outline: none; }
+.ficha-rapida .valor-trilha { font: inherit; }
+.tabela td.neg .valor-trilha { color: var(--neg); }
+.falta { color: var(--suave); }
+.figura figcaption .btn-csv { float: right; font: 600 0.75rem var(--sans); padding: 4px 10px; border: 1px solid var(--linha-forte); border-radius: 999px; background: var(--branco); color: var(--tinta-2); cursor: pointer; }
+.figura figcaption .btn-csv:hover { border-color: var(--tinta); }
+.trilha { position: fixed; right: 0; top: 0; bottom: 0; width: min(560px, 100vw); background: var(--branco); border-left: 1px solid var(--linha-forte); box-shadow: -18px 0 40px rgba(38, 18, 28, 0.14); z-index: 60; display: flex; flex-direction: column; }
+.trilha[hidden] { display: none; }
+.trilha-cab { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--linha); background: var(--vinho); color: #fff; }
+.trilha-cab h2 { color: #fff; margin: 0; font-size: 1.05rem; }
+.trilha-cab button { font-size: 1.6rem; line-height: 1; background: none; border: 0; color: #fff; cursor: pointer; min-width: 44px; min-height: 44px; }
+.trilha-corpo { padding: 16px 20px 30px; overflow-y: auto; font-size: 0.92rem; }
+.trilha-valor { font-size: 1.05rem; }
+.trilha-tab { font-size: 0.84rem; margin: 10px 0; }
+.trilha-tab tfoot td { font-weight: 700; border-top: 2px solid var(--tinta); }
+.formula { font-family: var(--sans); background: var(--papel-2); border-radius: 6px; padding: 8px 12px; color: var(--tinta); }
+.leitura .comp { display: block; font-size: 0.88rem; }
+.comp-melhora { color: var(--pos); } .comp-piora { color: var(--neg); } .comp-estável { color: var(--suave); }
+.sinal { display: inline-block; font: 650 0.75rem var(--sans); padding: 4px 9px; border-radius: 999px; text-transform: uppercase; letter-spacing: .03em; }
+.sinal-melhora { background: #e3f2ea; color: var(--pos); } .sinal-piora { background: #fae3e1; color: var(--neg); } .sinal-estável { background: var(--papel-2); color: var(--suave); }
+.nivel { font: 650 0.75rem var(--sans); padding: 3px 8px; border-radius: 999px; text-transform: uppercase; }
+.nivel-erro { background: #fae3e1; color: var(--neg); } .nivel-aviso { background: #f6ead0; color: #6d5115; } .nivel-info { background: var(--papel-2); color: var(--suave); }
+.grafico-ctrl { margin-bottom: 12px; }
+.grafico-base { min-height: 120px; }
+.graf-svg { width: 100%; height: auto; display: block; background: var(--branco); }
+.graf-svg .grade { stroke: var(--linha); } .graf-svg .zero { stroke: var(--tinta-2); }
+.graf-svg .eixo { font: 12px var(--sans); fill: var(--suave); } .graf-svg .eixo-2 { fill: var(--a-analise-tecnica); }
+.graf-svg .barra { fill: var(--a-fundamentalista); opacity: .85; } .graf-svg .barra-neg { fill: var(--neg); opacity: .8; }
+.graf-svg .serie-1 { fill: none; stroke: var(--a-fundamentalista); stroke-width: 2.5; } .graf-svg .serie-1-p { fill: var(--a-fundamentalista); }
+.graf-svg .serie-2 { fill: none; stroke: var(--a-analise-tecnica); stroke-width: 2; stroke-dasharray: 6 4; } .graf-svg .serie-2-p { fill: var(--a-analise-tecnica); }
+.graf-legenda { font-size: 0.85rem; color: var(--suave); margin: 0 0 6px; }
+.lg { display: inline-block; width: 18px; height: 3px; vertical-align: middle; margin-right: 6px; }
+.lg-1 { background: var(--a-fundamentalista); } .lg-2 { background: var(--a-analise-tecnica); }
+.dicionario { margin: 0; }
+.dicionario > div { padding: 14px 0; border-bottom: 1px solid var(--linha); }
+.dicionario dt { font-weight: 700; color: var(--tinta); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.dicionario dd { margin: 6px 0 0; }
+.dicionario dd p { margin: 0.35em 0; }
+td.regra { font-size: 0.85rem; overflow-wrap: anywhere; }
+.lista-fontes li { margin: 0.35em 0; }
+@media (max-width: 720px) { .controles-base { position: static; } .controles-base .botao { margin-left: 0; } .tabela-num tbody th { min-width: 170px; } }

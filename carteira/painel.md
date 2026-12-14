@@ -25,6 +25,9 @@ Atualize a cada semana. PDFs em `boletins/<PERÍODO>/`; os 3T26 com selo *EM REV
 | SBSP3 | [Sabesp](../empresas/SBSP3/README.md) | Saneamento | Gabriel Henrique e Ana Beatriz Laurentino | 3T26 (05/11/2026) |  | [2T26](../boletins/2T26/SBSP3_2T26.pdf) · [3T26](../boletins/3T26/SBSP3_3T26.pdf) | revisão | lucro ajustado R$ 1,11 bi; JCP R$ 2,64 bi; capex R$ 4,5 bi no tri |
 | CSMG3 | [Copasa](../empresas/CSMG3/README.md) | Saneamento | Ana Beatriz Laurentino (provisório) | 3T26 (09/11/2026) |  | [3T26](../boletins/3T26/CSMG3_3T26.pdf) | revisão | 2º tri pós-privatização (Equatorial 30% a R$ 49,03); alavancagem 2,8x |
 
+## Base fundamentalista (CVM)
+Piloto em validação: SBSP3 (`dados/base/SBSP3/`, metodologia em `docs/base-fundamentalista.md`). As 20 ações já têm CNPJ e código CVM em `dados/cvm/empresas.csv`; as outras 19 serão processadas depois do OK no piloto. Atualização automática toda segunda-feira (GitHub Actions, PR "Atualização da base CVM").
+
 ## Agenda
 
 | Data | Empresa | Evento | Responsável |

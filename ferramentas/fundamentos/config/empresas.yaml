@@ -1,0 +1,25 @@
+# Configuração por empresa da base fundamentalista (ferramentas/fundamentos).
+# Atenção: escreva "ON" e "PN" entre aspas (sem aspas o YAML lê ON como verdadeiro).
+# Só registre aqui o que NÃO vem da CVM: qual ticker cota cada classe de ação e particularidades do setor.
+#
+# _processar: empresas processadas (piloto). Remova a linha para processar as 20 da carteira.
+_processar: [SBSP3]
+# _carteira: as 5 empresas escolhidas pelo setor (pesos iguais desde 31/12/2025)
+_carteira: [KLBN11, CSMG3, SBSP3, PRIO3, RECV3]
+
+SBSP3:
+  classes: {"ON": SBSP3}   # a única ação PN é a ação especial do Estado (sem negociação)
+  segmento: saneamento
+  observacoes_setor:
+    receita_construcao: >-
+      Concessão de saneamento (ICPC 01/IFRIC 12): a receita e o custo de construção da infraestrutura
+      entram na DRE com margem próxima de zero. Margens e prazos calculados sobre a receita total ficam
+      menores do que os do release, que costuma excluir a construção. O valor da receita de construção
+      está nas notas explicativas (não é conta padronizada da CVM).
+
+# Tickers que não aparecem no FCA (valores mobiliários) da CVM: CNPJ informado aqui e aceito só
+# se existir no cadastro oficial (cad_cia_aberta.csv); confira a denominação em dados/cvm/empresas.csv.
+CSNA3:
+  cnpj: "33.042.730/0001-04"
+CMIN3:
+  cnpj: "08.902.291/0001-15"

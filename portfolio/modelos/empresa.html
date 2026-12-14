@@ -24,6 +24,8 @@
   {% endif %}
 </header>
 
+{% if e.tem_base %}<div class="aviso-base"><p><strong>Base fundamentalista (CVM):</strong> balanço, DRE, fluxo de caixa e indicadores de 2023 a 2026 com a origem de cada número. <a href="{{ rel }}fundamentalista/base/{{ e.ticker }}/">Abrir a base de {{ e.nome }}</a></p></div>{% endif %}
+
 <nav class="sumario" aria-label="Nesta página">
   <a href="#empresa">1. Empresa</a><a href="#setor">2. Setor</a><a href="#financeira">3. Análise financeira</a><a href="#valuation">4. Valuation</a><a href="#conclusao">5. Conclusão</a><a href="#documentos">Documentos e fontes</a>
 </nav>

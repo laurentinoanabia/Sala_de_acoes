@@ -13,6 +13,7 @@ Fontes de conteúdo (nada é duplicado; o site só lê):
   portfolio/conteudo/educacao-financeira.yaml
   portfolio/conteudo/documentos.yaml        metadados extras da biblioteca
   boletins/executivo/dados/*.yaml           uma página por empresa (todos os períodos)
+  dados/base/<TICKER>/empresa.json          base fundamentalista CVM (ferramentas/base_fundamentalista.py)
   carteira/basico.csv, carteira/painel.md   composição e status
   empresas/<TICKER>/README.md               fontes e pontos em aberto
   boletins/, materiais/                     documentos da biblioteca (varredura automática)
@@ -417,6 +418,7 @@ class Site:
                 emp[t]["cotacao_data"] = ult.get("cotacao", {}).get("data")
                 emp[t]["var_entrada"] = (preco / emp[t]["entrada"] - 1) * 100 if preco and emp[t]["entrada"] else None
                 emp[t]["multiplos"] = self._multiplos(ult)
+            emp[t]["tem_base"] = (RAIZ / "dados" / "base" / t / "empresa.json").exists()
             ind = RAIZ / "empresas" / t / "indicadores.yaml"
             emp[t]["indicadores"] = self._indicadores(ind) if ind.exists() else None
         return emp
@@ -639,6 +641,7 @@ class Site:
         (self.destino / ".nojekyll").write_text("")
 
         self.pag_empresas()
+        self.pag_base()
         self.pag_setores()
         self.pag_tecnica()
         self.pag_educacao()
@@ -684,6 +687,13 @@ class Site:
                       grupos=self.subsetores(), n_bol=n_bol)
         self.indexar("Análise Fundamentalista", "fundamentalista/", "fundamentalista", "Seção",
                      "boletins executivos empresas setor básico")
+
+    def pag_base(self):
+        """Base fundamentalista (dados abertos da CVM): ferramentas/fundamentos/site_base.py."""
+        from fundamentos import site_base
+        from fundamentos.calcular import INDICADORES
+        self.n_indicadores = len(INDICADORES)
+        site_base.construir(self)
 
     def pag_setores(self):
         for sid, s in self.setores.items():

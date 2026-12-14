@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('fundamentalista/', 'Fundamentalista'), (None, 'Base CVM')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Análise Fundamentalista · Base de dados</p>
+  <h1>Base fundamentalista do Setor Básico</h1>
+  <p class="lead">Demonstrações financeiras e indicadores das empresas acompanhadas, extraídos dos dados abertos da CVM (DFP e ITR), de 2023 ao último trimestre publicado. Cada número leva à conta e ao documento de origem.</p>
+  <p class="selos"><span class="selo selo-em-andamento">Piloto: Sabesp (SBSP3)</span> <span class="selo">Fonte contábil: CVM</span> <span class="selo">Cotações: fonte complementar</span></p>
+</header>
+
+<div class="aviso-base">
+  <p><strong>Situação.</strong> A metodologia está sendo validada com uma empresa antes de ser aplicada às demais. A identificação (CNPJ e código CVM) das {{ linhas|length }} ações já vem do cadastro oficial da CVM; as demonstrações e indicadores aparecem aqui à medida que cada empresa é processada e conferida.</p>
+  {% if ultima %}<p class="nota">Última atualização: {{ ultima|replace('\n', ' · ') }} (UTC).</p>{% endif %}
+</div>
+
+<div class="filtros" data-filtro-alvo="#tabela-base tbody tr">
+  <label>Subsetor <select data-filtro="subsetor"><option value="">Todos</option>{% for nome, emps in grupos %}<option>{{ nome }}</option>{% endfor %}</select></label>
+  <label>Carteira <select data-filtro="carteira"><option value="">Todas</option><option value="sim">Só as 5 da carteira</option></select></label>
+  <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Empresa, ticker ou CNPJ"></label>
+  <p class="filtro-cont" aria-live="polite"></p>
+</div>
+
+<div class="tabela-rolagem">
+<table class="tabela tabela-empresas" id="tabela-base">
+  <caption class="vh">Empresas do Setor Básico: identificação na CVM e indicadores dos últimos 12 meses</caption>
+  <thead><tr><th scope="col">Ação</th><th scope="col">Companhia (cadastro CVM)</th><th scope="col">CNPJ</th><th scope="col" class="n">Cód. CVM</th><th scope="col">Subsetor</th><th scope="col" class="n">Margem EBITDA</th><th scope="col" class="n">ROE</th><th scope="col" class="n">DL/EBITDA</th><th scope="col" class="n">Receita (12m)</th><th scope="col">Base</th></tr></thead>
+  <tbody>
+  {% for l in linhas %}
+  <tr data-subsetor="{{ l.subsetor }}" data-carteira="{{ 'sim' if l.carteira else 'nao' }}" data-texto="{{ l.nome }} {{ l.ticker }} {{ l.cad.cnpj }} {{ l.cad.denominacao_social }}">
+    <th scope="row">{% if l.tem_base %}<a href="{{ rel }}fundamentalista/base/{{ l.ticker }}/">{% endif %}<span class="ticker">{{ l.ticker }}</span>{% if l.tem_base %}</a>{% endif %}{% if l.carteira %} <span class="selo selo-carteira" title="Uma das 5 empresas da carteira">Carteira</span>{% endif %}</th>
+    <td>{{ l.cad.denominacao_social or l.nome }}{% if l.mesmo_cnpj %}<small>mesma companhia que {{ l.mesmo_cnpj|join(', ') }}</small>{% endif %}</td>
+    <td class="mono">{{ l.cad.cnpj or '—' }}</td>
+    <td class="n">{{ l.cad.cd_cvm or '—' }}</td>
+    <td>{{ l.subsetor }}</td>
+    {% if l.tem_base %}
+    <td class="n">{{ l.k.margem_ebitda }}</td><td class="n">{{ l.k.roe }}</td><td class="n">{{ l.k.dl_ebitda }}</td><td class="n">{{ l.k.cresc_receita }}</td>
+    <td><a class="selo selo-concluída" href="{{ rel }}fundamentalista/base/{{ l.ticker }}/">Dados CVM · LTM {{ l.k.ref }}</a></td>
+    {% else %}
+    <td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td>
+    <td>{% if l.cad.cnpj %}<span class="selo selo-aguardando-material">Aguardando piloto</span>{% else %}<span class="selo selo-em-revisão">Sem CNPJ</span>{% endif %}</td>
+    {% endif %}
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="nota">{{ linhas|length }} ações de {{ n_cnpj }} companhias (PETR3 e PETR4 são a mesma Petrobras). CNPJ e código CVM: Formulário Cadastral (FCA, valores mobiliários) e cadastro de companhias abertas da CVM, conferidos automaticamente a cada atualização. Receita (12m): crescimento da receita líquida dos últimos 12 meses contra os 12 meses anteriores. Exercício acadêmico, sem recomendação de investimento.</p>
+
+<section class="secao">
+  <h2>Como a base funciona</h2>
+  <ol class="etapas">
+    <li><strong>Coleta</strong> — toda segunda-feira um robô (GitHub Actions) baixa os arquivos da CVM, guarda só as linhas das empresas do setor e registra o SHA-256 de cada arquivo. Documento novo ou reapresentado gera um pull request para revisão.</li>
+    <li><strong>Padronização</strong> — as contas do plano padronizado da CVM viram linhas comparáveis (receita, EBIT, dívida bruta…). Cada valor guarda a conta, o documento e a versão de origem.</li>
+    <li><strong>Indicadores</strong> — {{ site.n_indicadores }} indicadores com fórmula documentada, saldos médios para rentabilidade e alertas para prejuízo, PL negativo e dados ausentes.</li>
+    <li><strong>Conferência</strong> — ativo = passivo + PL, fluxos de caixa somam a variação do caixa, trilha de cada valor fecha com as contas de origem, reapresentações e versões são registradas.</li>
+  </ol>
+  <p><a href="{{ rel }}fundamentalista/base/dicionario/">Dicionário de indicadores</a> · <a href="{{ rel }}metodologia/base-fundamentalista/">Metodologia completa</a> · <a href="{{ gh('dados/') }}">Dados brutos e processados no GitHub</a></p>
+</section>
+</div>
+{% endblock %}
