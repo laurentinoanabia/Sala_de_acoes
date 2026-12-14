@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Ordinárias",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-14T23:05:10Z",
+  "data_extracao": "2026-12-14T23:17:30Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-14T23:17:00Z",
+ "gerado_em": "2026-12-14T23:19:33Z",
  "anos": [
   2023,
   2024,
@@ -40873,7 +40873,7 @@
       "Receita Líquida (1T23)": 5698369.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -40882,7 +40882,7 @@
       "EBITDA (1T23)": 2049618.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -40891,7 +40891,7 @@
       "EBIT (1T23)": 1392473.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -40900,7 +40900,7 @@
       "Lucro dos Controladores (1T23)": 747212.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      null,
@@ -40909,7 +40909,7 @@
       "Patrimônio Líquido (1T23)": 28080745.0,
       "Patrimônio Líquido (—)": null
      },
-     "Não calculável: falta Patrimônio Líquido (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ativo": [
      null,
@@ -40918,7 +40918,7 @@
       "Ativo Total (1T23)": 56926791.0,
       "Ativo Total (—)": null
      },
-     "Não calculável: falta Ativo Total (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_dl": [
      null,
@@ -40927,7 +40927,7 @@
       "Dívida Líquida (1T23)": 15810160.0,
       "Dívida Líquida (—)": null
      },
-     "Não calculável: falta Dívida Líquida (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ]
    }
   },
@@ -41094,7 +41094,7 @@
       "Receita Líquida (2T23)": 6154537.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -41103,7 +41103,7 @@
       "EBITDA (2T23)": 1741652.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -41112,7 +41112,7 @@
       "EBIT (2T23)": 1070881.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -41121,7 +41121,7 @@
       "Lucro dos Controladores (2T23)": 743743.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      null,
@@ -41130,7 +41130,7 @@
       "Patrimônio Líquido (2T23)": 28747561.0,
       "Patrimônio Líquido (—)": null
      },
-     "Não calculável: falta Patrimônio Líquido (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ativo": [
      null,
@@ -41139,7 +41139,7 @@
       "Ativo Total (2T23)": 57453621.0,
       "Ativo Total (—)": null
      },
-     "Não calculável: falta Ativo Total (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_dl": [
      null,
@@ -41148,7 +41148,7 @@
       "Dívida Líquida (2T23)": 16448838.0,
       "Dívida Líquida (—)": null
      },
-     "Não calculável: falta Dívida Líquida (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ]
    }
   },
@@ -41315,7 +41315,7 @@
       "Receita Líquida (3T23)": 6453246.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -41324,7 +41324,7 @@
       "EBITDA (3T23)": 2422106.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -41333,7 +41333,7 @@
       "EBIT (3T23)": 1708645.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -41342,7 +41342,7 @@
       "Lucro dos Controladores (3T23)": 846295.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      null,
@@ -41351,7 +41351,7 @@
       "Patrimônio Líquido (3T23)": 29593856.0,
       "Patrimônio Líquido (—)": null
      },
-     "Não calculável: falta Patrimônio Líquido (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ativo": [
      null,
@@ -41360,7 +41360,7 @@
       "Ativo Total (3T23)": 59054629.0,
       "Ativo Total (—)": null
      },
-     "Não calculável: falta Ativo Total (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_dl": [
      null,
@@ -41369,7 +41369,7 @@
       "Dívida Líquida (3T23)": 16027621.0,
       "Dívida Líquida (—)": null
      },
-     "Não calculável: falta Dívida Líquida (—)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ]
    }
   },
@@ -41536,7 +41536,7 @@
       "Receita Líquida (4T23)": 7265904.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -41545,7 +41545,7 @@
       "EBITDA (4T23)": 2923190.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -41554,7 +41554,7 @@
       "EBIT (4T23)": 2173981.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -41563,7 +41563,7 @@
       "Lucro dos Controladores (4T23)": 1186281.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      0.092335,
@@ -41864,7 +41864,7 @@
       "Receita Líquida (LTM 4T23)": 25572056.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -41873,7 +41873,7 @@
       "EBITDA (LTM 4T23)": 9136566.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -41882,7 +41882,7 @@
       "EBIT (LTM 4T23)": 6345980.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -41891,7 +41891,7 @@
       "Lucro dos Controladores (LTM 4T23)": 3523531.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      0.092335,
@@ -42559,7 +42559,7 @@
       "Receita Líquida (LTM 1T24)": 26433933.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -42568,7 +42568,7 @@
       "EBITDA (LTM 1T24)": 9522788.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -42577,7 +42577,7 @@
       "EBIT (LTM 1T24)": 6615562.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -42586,7 +42586,7 @@
       "Lucro dos Controladores (LTM 1T24)": 3599614.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      0.092588,
@@ -42749,7 +42749,7 @@
      ""
     ],
     "retorno_12m": [
-     0.721192,
+     0.721193,
      0,
      {
       "Fechamento ajustado em 31/03/2023": 8.6064,
@@ -43254,7 +43254,7 @@
       "Receita Líquida (LTM 2T24)": 27028889.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -43263,7 +43263,7 @@
       "EBITDA (LTM 2T24)": 10787184.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -43272,7 +43272,7 @@
       "EBIT (LTM 2T24)": 7761289.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -43281,7 +43281,7 @@
       "Lucro dos Controladores (LTM 2T24)": 4065336.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      0.10608,
@@ -43949,7 +43949,7 @@
       "Receita Líquida (LTM 3T24)": 35572485.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -43958,7 +43958,7 @@
       "EBITDA (LTM 3T24)": 18816169.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -43967,7 +43967,7 @@
       "EBIT (LTM 3T24)": 15910847.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -43976,7 +43976,7 @@
       "Lucro dos Controladores (LTM 3T24)": 9330924.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      0.280974,
@@ -46227,7 +46227,7 @@
      ""
     ],
     "beta": [
-     0.820627,
+     0.820626,
      0,
      {
       "Semanas usadas": 104,
@@ -46935,7 +46935,7 @@
      ""
     ],
     "retorno_12m": [
-     0.51111,
+     0.511111,
      0,
      {
       "Fechamento ajustado em 30/09/2024": 16.0909,
@@ -48324,7 +48324,7 @@
      ""
     ],
     "beta": [
-     1.064703,
+     1.064702,
      0,
      {
       "Semanas usadas": 104,
@@ -49722,7 +49722,7 @@
      ""
     ],
     "beta": [
-     1.234623,
+     1.234622,
      0,
      {
       "Semanas usadas": 104,
@@ -50008,7 +50008,7 @@
       "Receita Líquida (Atual (14/12/2026))": 41591014.0,
       "Receita Líquida (None)": null
      },
-     "Não calculável: falta Receita Líquida (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebitda": [
      null,
@@ -50017,7 +50017,7 @@
       "EBITDA (Atual (14/12/2026))": 16390970.0,
       "EBITDA (None)": null
      },
-     "Não calculável: falta EBITDA (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_ebit": [
      null,
@@ -50026,7 +50026,7 @@
       "EBIT (Atual (14/12/2026))": 13672992.0,
       "EBIT (None)": null
      },
-     "Não calculável: falta EBIT (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_lucro": [
      null,
@@ -50035,7 +50035,7 @@
       "Lucro dos Controladores (Atual (14/12/2026))": 7265443.0,
       "Lucro dos Controladores (None)": null
      },
-     "Não calculável: falta Lucro dos Controladores (None)"
+     "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
     ],
     "cresc_pl": [
      0.093871,
