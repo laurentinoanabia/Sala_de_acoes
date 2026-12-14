@@ -7,22 +7,19 @@
 <meta name="description" content="{{ (descricao or cfg.perfil.apresentacao)|striptags|truncate(180) }}">
 <meta property="og:title" content="{{ titulo }}">
 <meta property="og:description" content="{{ (descricao or cfg.perfil.apresentacao)|striptags|truncate(180) }}">
-<meta name="theme-color" content="#10292c">
-<link rel="preload" href="{{ rel }}estatico/fontes/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#4b0f2c">
+<link rel="preload" href="{{ rel }}estatico/fontes/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="{{ rel }}estatico/marca.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{{ rel }}estatico/site.css">
 <script defer src="{{ rel }}estatico/site.js"></script>
 </head>
-<body data-rel="{{ rel }}">
+<body data-rel="{{ rel }}" class="sec-{{ secao or 'inicio' }}">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
   <div class="topo-in">
-    <a class="marca" href="{{ rel }}" aria-label="Início">
-      <img src="{{ rel }}estatico/marca.svg" alt="" width="34" height="34">
-      <span><strong>{{ cfg.perfil.nome }}</strong><small>Sala de Ações · UFPB</small></span>
-    </a>
+    <a class="marca" href="{{ rel }}" aria-label="Início: {{ cfg.perfil.nome }}">{{ cfg.perfil.nome }}</a>
     <nav class="nav" aria-label="Seções">
-      {% set itens = [('fundamentalista/','Fundamentalista','fundamentalista'),('setorial/','Setorial','setorial'),('analise-tecnica/','Técnica','analise-tecnica'),('educacao-financeira/','Educação financeira','educacao-financeira'),('atividades/','Atividades','atividades'),('biblioteca/','Biblioteca','biblioteca'),('sobre/','Sobre','sobre')] %}
+      {% set itens = [('fundamentalista/','Empresas','fundamentalista'),('setorial/','Setores','setorial'),('analise-tecnica/','Análise técnica','analise-tecnica'),('educacao-financeira/','Educação financeira','educacao-financeira'),('atividades/','Atividades','atividades'),('biblioteca/','Biblioteca','biblioteca'),('sobre/','Sobre','sobre')] %}
       <ul id="menu">
       {% for href, nome, sid in itens %}
         <li><a href="{{ rel }}{{ href }}"{% if secao == sid %} aria-current="page"{% endif %}>{{ nome }}</a></li>

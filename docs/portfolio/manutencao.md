@@ -82,6 +82,8 @@ _site/                    saída gerada (não vai para o Git)
 ## Visual do site (dezembro de 2026)
 
 - Cores e fontes ficam no começo de `portfolio/estatico/site.css`. Cada área tem uma cor própria (`--a-fundamentalista`, `--a-setorial`, `--a-analise-tecnica`, `--a-educacao-financeira`, `--a-atividades`, `--a-metodologia`), usada nos cartões, na biblioteca e na linha do tempo.
-- Fontes: Schibsted Grotesk (títulos, interface e números) e Newsreader (textos de leitura), servidas do próprio site em `portfolio/estatico/fontes/` (licença SIL OFL, arquivos ao lado).
+- Paleta vinho e rosé (`--vinho`, `--rose`, `--papel`). Nas páginas internas o cabeçalho ganha uma faixa na cor da área.
+- Fontes: Instrument Serif (títulos e nome) e Hanken Grotesk (textos e interface), servidas do próprio site em `portfolio/estatico/fontes/` (licença SIL OFL, arquivos ao lado).
+- O nome aparece uma vez, no topo, como texto. `marca.svg` é só o ícone da aba do navegador.
 - A biblioteca agrupa os documentos por área e por projeto. Para mudar o grupo de um documento, preencha `projeto:` em `portfolio/conteudo/documentos.yaml`. Projetos com até 6 documentos abrem já expandidos.
-- O gráfico da capa usa a série real da ALOS3 em `materiais/analise-tecnica/macd-alos3-tims3/serie.csv`.
+- A faixa de cotações da capa usa o retorno desde 31/12/2025 (`var_entrada`) das 20 empresas, tirado dos boletins.
