@@ -1,0 +1,30 @@
+titulo: Base fundamentalista do Setor Básico com dados da CVM
+area: fundamentalista
+tipo: Ferramenta
+data: 2026-12-14
+destaque: true
+status: em andamento
+resumo: >-
+  Base de dados padronizada e auditável das 20 ações do Setor Básico, construída a partir dos dados
+  abertos da CVM (DFP e ITR, 2023 a 2026): balanço, DRE, fluxo de caixa e 48 indicadores, com a conta
+  e o documento de origem de cada número. Piloto com a Sabesp.
+participacao:
+  modalidade: individual
+  papel: >-
+    Definição do escopo, dos indicadores e dos critérios de qualidade (fonte oficial, rastreabilidade,
+    nenhum dado estimado); validação do piloto com a Sabesp.
+secoes:
+  - titulo: O que a base faz
+    texto: |
+      - Coleta semanal automática dos arquivos da CVM, com registro de versões e reapresentações.
+      - Padronização das contas entre empresas e separação de dados anuais, trimestrais e de 12 meses.
+      - Indicadores de liquidez, endividamento, rentabilidade, eficiência, crescimento e mercado, com fórmula documentada.
+      - Conferências automáticas (ativo = passivo + PL, fluxo de caixa, trilha de cada valor) e alertas.
+  - titulo: Onde ver
+    texto: "[Painel da base](../../fundamentalista/base/) · [Sabesp (piloto)](../../fundamentalista/base/SBSP3/) · [Dicionário de indicadores](../../fundamentalista/base/dicionario/)"
+documentos:
+  - docs/base-fundamentalista.md
+links:
+  - {rotulo: "Dados abertos da CVM", url: "https://dados.cvm.gov.br/"}
+fontes:
+  - "CVM — Portal de Dados Abertos: DFP, ITR, FCA e cadastro de companhias abertas."

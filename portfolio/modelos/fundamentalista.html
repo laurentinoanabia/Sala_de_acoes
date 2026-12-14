@@ -9,6 +9,10 @@
   <p class="lead">{{ n_bol }} boletins de orientação acadêmica sobre as 20 empresas acompanhadas no Monitor 2026. Cada página reúne o boletim em texto, os dados financeiros, o gráfico, os múltiplos, as fontes e o PDF original.</p>
 </header>
 
+<div class="aviso-base">
+  <p><strong>Novo: base fundamentalista com dados da CVM.</strong> Balanço, DRE, fluxo de caixa e indicadores de 2023 a 2026, extraídos dos arquivos oficiais (DFP e ITR), com a origem de cada número. <a href="{{ rel }}fundamentalista/base/">Abrir a base</a> · <a href="{{ rel }}fundamentalista/base/dicionario/">Dicionário de indicadores</a></p>
+</div>
+
 <div class="filtros" data-filtro-alvo="#tabela-empresas tbody tr">
   <label>Subsetor <select data-filtro="subsetor"><option value="">Todos</option>{% for nome, emps in grupos %}<option>{{ nome }}</option>{% endfor %}</select></label>
   <label>Situação <select data-filtro="status"><option value="">Todas</option><option value="revisao">Em revisão</option><option value="release">Release lido</option></select></label>

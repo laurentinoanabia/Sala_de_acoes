@@ -4,6 +4,8 @@
 #
 # _processar: empresas processadas (piloto). Remova a linha para processar as 20 da carteira.
 _processar: [SBSP3]
+# _carteira: as 5 empresas escolhidas pelo setor (pesos iguais desde 31/12/2025)
+_carteira: [KLBN11, CSMG3, SBSP3, PRIO3, RECV3]
 
 SBSP3:
   classes: {"ON": SBSP3}   # a única ação PN é a ação especial do Estado (sem negociação)

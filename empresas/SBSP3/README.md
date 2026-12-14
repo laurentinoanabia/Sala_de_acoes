@@ -34,6 +34,12 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - Pontos de atenção: margem, alavancagem, metodologia da ARSESP, incorporação da EMAE; interesse declarado na Copasa.
 - Boletins: [2T26](../../boletins/executivo/dados/SBSP3_2T26.yaml) · [3T26](../../boletins/executivo/dados/SBSP3_3T26.yaml) · modelos em `materiais/modelos/`.
 
+## Base fundamentalista (CVM)
+Piloto da base: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/SBSP3/`
+(página no portfólio: fundamentalista/base/SBSP3/). Metodologia em `docs/base-fundamentalista.md`.
+Conferência com o boletim 2T26: receita, EBITDA e lucro reportados, dívida bruta, caixa e dívida
+líquida conferem; capex difere por critério (DFC = caixa; release = competência).
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
