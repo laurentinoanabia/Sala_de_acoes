@@ -32,6 +32,7 @@ materiais/estudos/Analise_de_balanco.pdf:
   publicar: false
   data: 2026-11-30
 materiais/apresentacoes/KLBN11_apresentacao_2025_3T26.pptx:
+  projeto: "Apresentação da Klabin"
   titulo: "Klabin: plano de negócios — produção, florestas e projetos (apresentação)"
   autoria: Ana Beatriz Laurentino
   data: 2026-11-30
@@ -147,15 +148,18 @@ materiais/estudos/klabin/KLBN11_Balanco_Vertical_2023-2025.xlsx:
   projeto: Leitura de DFP
   ticker: KLBN11
 materiais/apresentacoes/Klabin_x_Suzano_plano_de_negocios.pptx:
+  projeto: "Klabin x Suzano"
   titulo: "Klabin x Suzano: plano de negócios comparado (apresentação)"
   autoria: Ana Beatriz Laurentino
   data: 2026-11-27
 materiais/apresentacoes/SUZB3_plano_de_negocios_2025_3T26.pptx:
+  projeto: "Klabin x Suzano"
   titulo: "Suzano: plano de negócios — produção e alocação de capital (apresentação)"
   autoria: Ana Beatriz Laurentino
   data: 2026-11-27
   ticker: SUZB3
 materiais/apresentacoes/Roteiro_de_falas_Suzano_e_Klabin.pdf:
+  projeto: "Klabin x Suzano"
   titulo: Roteiro de falas — Suzano e Klabin
   autoria: Ana Beatriz Laurentino
   data: 2026-10-29

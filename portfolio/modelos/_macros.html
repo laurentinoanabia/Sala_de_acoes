@@ -7,7 +7,7 @@
 {%- endmacro %}
 
 {% macro cartao(c, rel, areas_nomes) -%}
-<article class="cartao" data-area="{{ c.area }}" data-tipo="{{ c.tipo }}" data-ano="{{ c.data.year if c.data else '' }}">
+<article class="cartao area-{{ c.area }}" data-area="{{ c.area }}" data-tipo="{{ c.tipo }}" data-ano="{{ c.data.year if c.data else '' }}">
   <p class="sobretitulo">{{ areas_nomes.get(c.area, c.area) }}{% if c.tipo|lower not in areas_nomes.get(c.area, c.area)|lower %} · {{ c.tipo }}{% endif %}</p>
   <h3><a href="{{ rel }}{{ c.url }}">{{ c.titulo }}</a></h3>
   {% if c.resumo %}<p>{{ c.resumo|truncate(190) }}</p>{% endif %}

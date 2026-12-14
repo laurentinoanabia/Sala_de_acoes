@@ -1,9 +1,10 @@
 {% extends "base.html" %}
 {% from "_macros.html" import cartao %}
 {% block conteudo %}
-<section class="capa">
+<section class="capa-faixa">
+<div class="capa">
   <div class="capa-in">
-    <p class="sobretitulo">{{ cfg.perfil.papel }}</p>
+    <p class="capa-quem">{{ cfg.perfil.papel }}</p>
     <h1>Economia, mercado de capitais e pesquisa aplicada.</h1>
     <p class="capa-lead">{{ cfg.perfil.apresentacao }}</p>
     <p class="capa-acoes">
@@ -18,6 +19,16 @@
       <div><dt>Interesses</dt><dd>{{ cfg.perfil.interesses|join(' · ') }}</dd></div>
     </dl>
   </aside>
+</div>
+{% if assinatura %}
+<figure class="assinatura" aria-label="Gráfico de preço da ALOS3">
+  <svg viewBox="0 0 {{ assinatura.w }} {{ assinatura.h }}" preserveAspectRatio="none" aria-hidden="true">
+    <path class="ass-area" d="{{ assinatura.area }}"/>
+    <path class="ass-linha" d="{{ assinatura.d }}" pathLength="1" vector-effect="non-scaling-stroke"/>
+  </svg>
+  <figcaption class="largura">ALOS3, fechamento diário de {{ assinatura.ini }} a {{ assinatura.fim }}, da <a href="{{ rel }}analise-tecnica/macd-alos3-tims3/">atividade de MACD</a>. Máxima de R$ {{ assinatura.topo.v }} em {{ assinatura.topo.data }}.</figcaption>
+</figure>
+{% endif %}
 </section>
 
 <section class="faixa numeros" aria-label="Indicadores do portfólio">
@@ -33,24 +44,23 @@
 
 <section class="largura secao">
   <header class="secao-cab">
-    <p class="sobretitulo">Áreas de atuação</p>
-    <h2>Do macro à empresa, com fonte em cada número</h2>
+    <h2>Áreas de atuação</h2>
+    <p class="secao-sub">Do macro à empresa, com a fonte de cada número.</p>
   </header>
-  <ol class="areas">
-  {% for a in cfg.areas %}
-    <li><a href="{{ rel }}{% if a.id == 'setorial' %}setorial/basico/{% else %}{{ a.id }}/{% endif %}">
-      <span class="areas-n">{{ '%02d'|format(loop.index) }}</span>
+  <ul class="areas">
+  {% for a in cfg.areas %}{% set s = stats.get(a.id, {}) %}
+    <li class="area-{{ a.id }}"><a href="{{ rel }}{% if a.id == 'setorial' %}setorial/basico/{% else %}{{ a.id }}/{% endif %}">
       <span class="areas-t">{{ a.nome }}</span>
       <span class="areas-r">{{ a.resumo }}</span>
+      <span class="areas-c">{{ s.ativ }} {{ 'atividade' if s.ativ == 1 else 'atividades' }}, {{ s.docs }} {{ 'documento' if s.docs == 1 else 'documentos' }}</span>
     </a></li>
   {% endfor %}
-  </ol>
+  </ul>
 </section>
 
 <section class="largura secao">
   <header class="secao-cab">
-    <p class="sobretitulo">Trabalhos em destaque</p>
-    <h2>Entregas recentes</h2>
+    <h2>Trabalhos em destaque</h2>
   </header>
   <div class="grade-3">
   {% for c in destaques %}{{ cartao(c, rel, areas_nomes) }}{% endfor %}
@@ -60,13 +70,12 @@
 <section class="faixa faixa-escura">
   <div class="largura duas-colunas">
     <div>
-      <p class="sobretitulo">A instituição</p>
-      <h2>{{ cfg.sala_de_acoes.nome }}</h2>
+            <h2>{{ cfg.sala_de_acoes.nome }}</h2>
       <p>{{ cfg.sala_de_acoes.descricao }}</p>
       <p><a class="link-seta" href="{{ rel }}sobre/">Sobre a Sala de Ações e esta trajetória</a></p>
     </div>
     <div>
-      <p class="sobretitulo">Linha do tempo</p>
+      <h2 class="h-menor">Linha do tempo</h2>
       <ol class="tempo tempo-compacto">
       {% for i in linha|reverse %}
         <li><time>{{ i.rotulo }}</time>{% if i.link %}<a href="{{ rel }}{{ i.link }}">{{ i.titulo }}</a>{% else %}<span>{{ i.titulo }}</span>{% endif %}</li>

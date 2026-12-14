@@ -470,7 +470,7 @@ class Site:
             elif c.startswith("materiais/setor-basico/notas/"):
                 d.update(tipo="Nota de preparação", area="setorial", projeto="Sínteses do Setor Básico")
             elif c.startswith("materiais/modelos/"):
-                d.update(tipo="Modelo", area="fundamentalista", projeto="Boletins executivos")
+                d.update(tipo="Modelo", area="fundamentalista", projeto="Modelos do boletim executivo")
             elif c.startswith("materiais/apresentacoes/"):
                 d.update(tipo="Apresentação", area="fundamentalista", projeto="Apresentações")
             elif c.startswith("materiais/monitor-renda-fixa/"):
@@ -634,9 +634,8 @@ class Site:
     def construir(self):
         if self.destino.exists():
             shutil.rmtree(self.destino)
-        (self.destino / "estatico").mkdir(parents=True)
-        for p in (PORT / "estatico").iterdir():
-            shutil.copy2(p, self.destino / "estatico" / p.name)
+        self.destino.mkdir(parents=True)
+        shutil.copytree(PORT / "estatico", self.destino / "estatico")
         (self.destino / ".nojekyll").write_text("")
 
         self.pag_empresas()
@@ -825,8 +824,16 @@ class Site:
         projetos = sorted({d.get("projeto", "") for d in self.documentos if d.get("projeto")})
         formatos = sorted({d["formato"] for d in self.documentos})
         areas = sorted({d.get("area") for d in self.documentos}, key=lambda a: list(AREAS_NOMES).index(a) if a in AREAS_NOMES else 99)
+        grupos = []
+        for a in areas:
+            da = [d for d in self.documentos if d.get("area") == a]
+            por_proj = {}
+            for d in da:
+                por_proj.setdefault(d.get("projeto") or "Outros", []).append(d)
+            projs = sorted(por_proj.items(), key=lambda kv: max((d.get("data") or date(1900, 1, 1)) for d in kv[1]), reverse=True)
+            grupos.append({"area": a, "nome": AREAS_NOMES.get(a, a), "n": len(da), "projetos": projs})
         self.escrever("biblioteca/", "biblioteca.html", "Biblioteca", "biblioteca",
-                      "Todos os documentos do portfólio, com filtros e busca.", docs=self.documentos,
+                      "Todos os documentos do portfólio, com filtros e busca.", docs=self.documentos, grupos=grupos,
                       tipos=tipos, anos=anos, projetos=projetos, formatos=formatos, areas=areas)
 
     def pag_sobre(self):
@@ -853,8 +860,30 @@ class Site:
                                                  "area": "setorial", "tipo": "Estudo setorial", "data": None,
                                                  "resumo": self.setores.get("basico", {}).get("subtitulo", ""),
                                                  "modalidade": "individual", "status": "em andamento"})
+        cards = self.cartoes_atividades()
+        stats = {a["id"]: {"docs": len([d for d in self.documentos if d.get("area") == a["id"]]),
+                           "ativ": len([c for c in cards if c["area"] == a["id"]])} for a in self.cfg["areas"]}
         self.escrever("", "inicio.html", self.cfg["titulo"], "inicio", self.cfg["perfil"]["apresentacao"],
-                      numeros=self.numeros(), destaques=destaques[:3], linha=self.linha_do_tempo()[-6:])
+                      numeros=self.numeros(), destaques=destaques[:3], linha=self.linha_do_tempo()[-6:],
+                      stats=stats, assinatura=self.assinatura())
+
+    def assinatura(self) -> dict | None:
+        """Linha de preço real (ALOS3, atividade de MACD) desenhada na capa, com a fonte."""
+        p = RAIZ / "materiais/analise-tecnica/macd-alos3-tims3/serie.csv"
+        if not p.exists():
+            return None
+        with p.open(encoding="utf-8") as f:
+            pts = [(r["data"], float(r["fechamento"])) for r in csv.DictReader(f) if r["ticker"] == "ALOS3"]
+        if len(pts) < 10:
+            return None
+        lo, hi = min(v for _, v in pts), max(v for _, v in pts)
+        W, H = 1200, 220
+        xy = [(i * W / (len(pts) - 1), H - 12 - (v - lo) / (hi - lo) * (H - 40)) for i, (_, v) in enumerate(pts)]
+        linha = "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in xy)
+        imax = max(range(len(pts)), key=lambda i: pts[i][1])
+        return {"d": linha, "area": linha + f" L{W},{H} L0,{H} Z", "w": W, "h": H,
+                "topo": {"x": xy[imax][0], "y": xy[imax][1], "v": f"{pts[imax][1]:.2f}".replace(".", ","), "data": data_br(para_data(pts[imax][0]))},
+                "ini": data_br(para_data(pts[0][0])), "fim": data_br(para_data(pts[-1][0]))}
 
 
 # --------------------------------------------------------------------------- verificação

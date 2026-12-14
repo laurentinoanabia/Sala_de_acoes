@@ -87,6 +87,9 @@
     var itens = document.querySelectorAll(f.getAttribute("data-filtro-alvo"));
     var ctrls = f.querySelectorAll("[data-filtro]"), cont = f.querySelector(".filtro-cont");
     var params = new URLSearchParams(location.search);
+    var mais = f.querySelector(".mais-filtros");
+    if (mais && window.matchMedia("(max-width: 899px)").matches &&
+        !["tipo", "ano", "projeto", "formato"].some(function (k) { return params.get(k); })) mais.open = false;
     ctrls.forEach(function (c) { var v = params.get(c.getAttribute("data-filtro")); if (v) c.value = v; });
     function aplicar() {
       var n = 0;
@@ -101,6 +104,14 @@
         it.hidden = !ok; if (ok) n++;
       });
       if (cont) cont.textContent = n + (n === 1 ? " item" : " itens");
+      var ativo = Array.prototype.some.call(ctrls, function (c) { return c.value.trim(); });
+      /* esconde grupos (área, projeto) que ficaram vazios */
+      var alvo = f.getAttribute("data-filtro-alvo"), raiz = document.querySelector(alvo.split(" ")[0]);
+      if (raiz) raiz.querySelectorAll("[data-grupo]").forEach(function (g) {
+        var algum = Array.prototype.some.call(g.querySelectorAll(alvo.split(" ").slice(1).join(" ") || "*"), function (el) { return !el.hidden; });
+        g.hidden = !algum;
+        if (g.tagName === "DETAILS") g.open = ativo || g.getAttribute("data-aberto") === "1";
+      });
       var p = new URLSearchParams();
       ctrls.forEach(function (c) { if (c.value.trim()) p.set(c.getAttribute("data-filtro"), c.value.trim()); });
       history.replaceState(null, "", p.toString() ? "?" + p.toString() : location.pathname);
