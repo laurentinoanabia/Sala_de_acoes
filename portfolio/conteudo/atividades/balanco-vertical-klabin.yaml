@@ -1,0 +1,20 @@
+titulo: "Klabin: análise vertical do balanço (2023 a 2025)"
+area: fundamentalista
+tipo: Estudo
+data: 2026-09-11
+periodo: exercícios de 2023 a 2025
+destaque: false
+status: concluída
+resumo: >-
+  Balanço patrimonial e demonstração de resultado consolidados da Klabin (KLBN11) de 2023 a 2025,
+  lançados a partir do DFP na planilha modelo do Sala de Ações, com a análise vertical de cada conta.
+participacao:
+  modalidade: individual
+  papel: Lançamento do balanço e da DRE a partir do DFP 2025 e conferência da análise vertical.
+documentos:
+  - materiais/estudos/klabin/KLBN11_Balanco_Vertical_2023-2025.xlsx
+links:
+  - {rotulo: Página da Klabin (KLBN11), url: ../../fundamentalista/KLBN11/}
+fontes:
+  - Klabin S.A., Demonstrações Financeiras Padronizadas (DFP) de 31/12/2025 (CVM).
+  - Planilha modelo de análise vertical do Sala de Ações UFPB.

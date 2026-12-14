@@ -48,6 +48,14 @@ areas:
     resumo: Monitor de Renda Fixa, estudos, apresentações e ferramentas.
 
 linha_do_tempo:
+  - data: 2026-09-11
+    titulo: "Klabin: análise vertical do balanço (2023 a 2025)"
+    area: fundamentalista
+    link: atividades/balanco-vertical-klabin/
+  - data: 2026-09-18
+    titulo: "Braskem: leitura do DFP 2025 e guia de indicadores"
+    area: fundamentalista
+    link: atividades/analise-dfp-braskem-2025/
   - data: 2026-10-17
     titulo: Roteiro de apresentação sobre reserva de emergência
     area: educacao-financeira
@@ -99,6 +107,14 @@ linha_do_tempo:
     link: atividades/boletins-setoriais-semanais/
   - data: 2026-11-26
     titulo: Boletim Setorial semanal — Básico, semana 48
+    area: setorial
+    link: atividades/boletins-setoriais-semanais/
+  - data: 2026-11-27
+    titulo: "Klabin x Suzano: plano de negócios comparado"
+    area: fundamentalista
+    link: atividades/klabin-x-suzano/
+  - data: 2026-12-03
+    titulo: Boletim Setorial semanal — Básico, semana 49, e apresentação de 5 minutos
     area: setorial
     link: atividades/boletins-setoriais-semanais/
   - data: 2026-11-30

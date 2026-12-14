@@ -1,0 +1,31 @@
+titulo: "Klabin x Suzano: plano de negócios comparado"
+area: fundamentalista
+tipo: Apresentação
+data: 2026-11-27
+periodo: dados de 2025 e do 3T26
+destaque: false
+status: concluída
+resumo: >-
+  Apresentação comparativa das duas empresas de papel e celulose do Setor Básico: perfil, modelo de
+  negócio, florestas, projetos, plano financeiro, riscos e conclusões. Inclui a apresentação completa
+  da Suzano (25 slides) e o roteiro de falas.
+participacao:
+  modalidade: individual
+  papel: Analista acadêmica responsável pela pesquisa, pelos slides e pelo roteiro de falas.
+secoes:
+  - titulo: Fio condutor
+    texto: |
+      - Suzano: fez as alocações de capital e agora o plano é caixa e desalavancagem.
+      - Klabin: o ciclo de expansão terminou e o plano agora é caixa e desalavancagem.
+  - titulo: Roteiro
+    texto: Perfil e mercado; estratégia, florestas e inovação; projetos e alocação de capital; plano financeiro e perspectivas; riscos e conclusões.
+documentos:
+  - materiais/apresentacoes/Klabin_x_Suzano_plano_de_negocios.pptx
+  - materiais/apresentacoes/SUZB3_plano_de_negocios_2025_3T26.pptx
+  - materiais/apresentacoes/Roteiro_de_falas_Suzano_e_Klabin.pdf
+links:
+  - {rotulo: Página da Suzano (SUZB3), url: ../../fundamentalista/SUZB3/}
+  - {rotulo: Página da Klabin (KLBN11), url: ../../fundamentalista/KLBN11/}
+  - {rotulo: "Apresentação da Klabin (25 slides)", url: ../apresentacao-klabin/}
+fontes:
+  - Apresentações e releases da Suzano e da Klabin (dados de 2025 e do 3T26); planilhas do Sala de Ações.
