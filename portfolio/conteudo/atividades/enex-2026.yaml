@@ -1,0 +1,17 @@
+titulo: "ENEX 2026: apresentação do projeto Sala de Ações"
+area: atividades
+tipo: Evento
+data: 2026-11-03
+destaque: false
+status: concluída
+resumo: >-
+  Roteiro de 7 a 8 minutos para apresentar o banner do projeto de extensão Sala de Ações no ENEX
+  2026: abertura, objetivo, metodologia, resultados de 2025/2026 e conclusão.
+participacao:
+  modalidade: coletivo
+  papel: Roteiro para apresentar o banner do projeto em nome da equipe.
+secoes:
+  - titulo: Roteiro
+    texto: Abertura; introdução e objetivo; metodologia (equipe multidisciplinar em células temáticas, base em Graham, Dow e Markowitz, aplicação em ativos reais); resultados de 2025/2026; conclusão e encerramento; versão curta caso o tempo aperte.
+documentos:
+  - materiais/projeto/Roteiro_ENEX_2026_Sala_de_Acoes.md

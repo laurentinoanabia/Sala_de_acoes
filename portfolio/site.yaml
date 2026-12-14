@@ -48,6 +48,26 @@ areas:
     resumo: Monitor de Renda Fixa, estudos, apresentações e ferramentas.
 
 linha_do_tempo:
+  - data: 2026-10-19
+    titulo: Mercado brasileiro de celulose e embalagens (estudo e roteiro)
+    area: setorial
+    link: atividades/mercado-celulose-embalagens/
+  - data: 2026-10-29
+    titulo: "Sabesp (SBSP3): guia e roteiro dos boletins do 2T26 (em dupla)"
+    area: fundamentalista
+    link: atividades/sabesp-boletins-2t26/
+  - data: 2026-10-30
+    titulo: Setor de consumo no Monitor, semana 44
+    area: setorial
+    link: atividades/setor-consumo-semana-44/
+  - data: 2026-11-03
+    titulo: Roteiro de apresentação do projeto Sala de Ações no ENEX 2026
+    area: atividades
+    link: atividades/enex-2026/
+  - data: 2026-11-05
+    titulo: "Setor de saúde na B3: cinco empresas, market share e P/VPA"
+    area: setorial
+    link: atividades/setor-saude-b3/
   - data: 2026-09-11
     titulo: "Klabin: análise vertical do balanço (2023 a 2025)"
     area: fundamentalista

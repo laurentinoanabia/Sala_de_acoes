@@ -1,0 +1,28 @@
+titulo: "Sabesp (SBSP3): boletins do 2T26, guia e roteiro de apresentação"
+area: fundamentalista
+tipo: Apresentação
+data: 2026-10-29
+periodo: 2T26 e 2026 até o 2º trimestre
+destaque: false
+status: concluída
+resumo: >-
+  Guia explicativo e roteiro de falas dos boletins trimestral (2T26) e anual da Sabesp, com
+  conferência dos números nos ITRs do 1T26 e do 2T26, perguntas prováveis e glossário. Os dois
+  boletins viraram o modelo visual e editorial dos boletins executivos.
+participacao:
+  modalidade: coletivo
+  papel: Conferência dos boletins com os ITRs, guia explicativo e roteiro de falas para a apresentação em dupla.
+secoes:
+  - titulo: Principais conclusões
+    texto: |
+      - A Sabesp cresce receita e investe forte, mas o 2T26 mostrou margem menor e dívida maior.
+      - Receita ajustada de R$ 6,01 bilhões (+6,7%), EBITDA ajustado de R$ 3,50 bilhões (−3,2%) e lucro ajustado de R$ 1,15 bilhão (−41,2%) no 2T26.
+documentos:
+  - materiais/setorial/saneamento/Sabesp_guia_explicativo_dos_boletins.md
+  - materiais/setorial/saneamento/Sabesp_roteiro_e_falas.md
+  - materiais/modelos/Boletim_Trimestral_SBSP3_2T26_modelo.pdf
+  - materiais/modelos/Boletim_Anual_SBSP3_2026_modelo.pdf
+links:
+  - {rotulo: Página da Sabesp (SBSP3), url: ../../fundamentalista/SBSP3/}
+fontes:
+  - ITRs do 1T26 e do 2T26 da Sabesp (CVM), com o release de 12/08/2026; 6-K do exercício 2025 (SEC); relatórios da Genial e da Monte Bravo sobre o 2T26.

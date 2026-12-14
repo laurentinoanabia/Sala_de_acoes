@@ -1,0 +1,27 @@
+titulo: "Mercado brasileiro de celulose e embalagens: visão de analista"
+area: setorial
+tipo: Apresentação
+data: 2026-10-19
+periodo: dados de 2025
+destaque: false
+status: concluída
+resumo: >-
+  Estudo e roteiro de apresentação (13 slides, cerca de 16 minutos) sobre o mercado de celulose e de
+  papel e embalagens no Brasil: tamanho, quem domina cada fibra, exportação, planos e capex das
+  empresas, riscos e tendências.
+participacao:
+  modalidade: individual
+  papel: Pesquisa setorial, quadro comparativo das empresas e roteiro de falas.
+secoes:
+  - titulo: Principais conclusões
+    texto: |
+      - O Brasil produziu 29,4 Mt de celulose em 2025 (recorde, +6,9%), das quais 20,7 Mt exportadas; a fibra curta é dominada pela Suzano.
+      - Papel e embalagem formam um mercado maduro e doméstico (11,3 Mt de papel), liderado na embalagem pela Klabin.
+      - A nova oferta de fibra curta a partir de 2027 e 2028 é o principal ponto de atenção para os preços.
+documentos:
+  - materiais/estudos/celulose/Mercado_de_celulose_e_embalagens.md
+  - materiais/estudos/celulose/Roteiro_mercado_de_celulose.md
+links:
+  - {rotulo: "Klabin x Suzano: plano de negócios comparado", url: ../klabin-x-suzano/}
+fontes:
+  - Relatórios setoriais, releases das empresas e imprensa citados no documento (seção "Fontes, metodologia e ressalvas").
