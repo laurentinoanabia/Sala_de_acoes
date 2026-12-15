@@ -930,6 +930,7 @@ def checar(destino: Path) -> int:
 
 
 ENDERECOS = RAIZ / "portfolio" / "urls.txt"
+ARQUIVOS = RAIZ / "portfolio" / "arquivos.txt"
 
 
 def checar_enderecos(destino: Path) -> int:
@@ -957,6 +958,11 @@ def checar_enderecos(destino: Path) -> int:
               "# Atualizado por ferramentas/site.py. Remover um endereço daqui só com redirecionamento no lugar.",
               "(raiz)"] + sorted((antigos | atuais) - {""})
     ENDERECOS.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    # Arquivos copiados para arquivos/ nesta geração (o Hub confere os links de documentos contra esta lista).
+    # Sem histórico: um arquivo pode sair do site de propósito (por exemplo, publicar: false).
+    copiados = sorted(a.relative_to(destino).as_posix() for a in (destino / "arquivos").rglob("*") if a.is_file())
+    ARQUIVOS.write_text("# Arquivos publicados em arquivos/ na última geração (gerado por ferramentas/site.py).\n"
+                        + "\n".join(copiados) + "\n", encoding="utf-8")
     return len(sumiram)
 
 
