@@ -46,6 +46,8 @@ class Base:
         self.emp = EmpresaCVM(cad["cnpj"])
         self.alertas: list[dict] = []
         self.reapres: list[dict] = []
+        self.anos_reap: dict[int, str] = {}     # exercício -> documentos que forneceram os valores reapresentados
+        self._dre_tri_reap: dict[str, dict] = {}  # fim do trimestre -> DRE do trimestre reapresentada
         self.saldos: dict[str, dict] = {}
         self.ytd: dict[str, dict] = {}
         self.tri: dict[str, dict] = {}      # rótulo -> fluxos isolados
@@ -101,6 +103,7 @@ class Base:
             self.saldos[dt] = s
             f = extrair(e, t, dt, "fluxo", dt_ini=dt[:4] + "-01-01")
             self.ytd[dt] = f
+        self._reapresentar()
         # trimestres isolados
         anos = sorted({int(d[:4]) for d in self.ytd})
         for a in anos:
@@ -119,7 +122,12 @@ class Base:
                     prev = self.ytd.get(ant)
                     rot_a = "DFP " + str(a) if q == 4 else f"ITR {rot_tri(a, q)} acumulado"
                     rot_b = f"ITR {rot_tri(a, q - 1)} acumulado"
-                    direto = {} if q == 4 else extrair(self.emp, "ITR", dt, "fluxo", dt_ini=f"{a}-{INI_TRI[q]}")
+                    if q == 4:
+                        direto = {}
+                    elif dt in self._dre_tri_reap:
+                        direto = self._dre_tri_reap[dt]
+                    else:
+                        direto = extrair(self.emp, "ITR", dt, "fluxo", dt_ini=f"{a}-{INI_TRI[q]}")
                     for k, v in base_ytd.items():
                         if DEMONSTRACAO.get(k) == "DRE" and q != 4 and k in direto and direto[k].v is not None:
                             iso[k] = direto[k]
@@ -153,6 +161,105 @@ class Base:
             for k in self.tri[r]:
                 ltm[k] = somar([self.tri[x].get(k) for x in ult4], "soma de " + " + ".join(ult4))
             self.ltm[r] = ltm
+
+
+    # ------------------------------------------------------------------ reapresentações
+    def _reapresentar(self) -> None:
+        """Política da base: valor reapresentado (decisão da líder do setor, 14/12/2026).
+
+        Um exercício passa inteiro para os valores reapresentados quando já saiu a DFP do ano seguinte
+        e cada ITR do exercício tem o ITR correspondente no ano seguinte, no mesmo escopo
+        (consolidado/individual). Os valores vêm da coluna comparativa (PENÚLTIMO) desses documentos:
+        fluxos acumulados, DRE de cada trimestre e o balanço de 31/12. O exercício é trocado em bloco
+        para que o 4º trimestre (DFP − ITR de 9 meses) não misture versões. Balanços de 31/03, 30/06 e
+        30/09 não têm coluna comparativa e ficam como no documento original. Exercícios ainda sem DFP
+        seguinte ficam com o original, e as diferenças já conhecidas vão para reapresentacoes.csv."""
+        e = self.emp
+        anos = sorted({int(d[:4]) for d in self.ytd if d.endswith("12-31")})
+        for a in anos:
+            dfp_seg = ("DFP", f"{a + 1}-12-31")
+            if dfp_seg not in e.docs or not any(k[:2] == dfp_seg for k in e.linhas):
+                continue
+            pares = []
+            for dt in sorted(d for d in self.ytd if d.startswith(f"{a}-")):
+                t = "DFP" if dt.endswith("12-31") else "ITR"
+                dt2 = f"{a + 1}{dt[4:]}"
+                pares.append((t, dt, dt2))
+            falta = [f"{t} {data_br(dt2)}" for t, dt, dt2 in pares
+                     if (t, dt2) not in e.docs or not any(k[:2] == (t, dt2) for k in e.linhas)]
+            mudou = [f"{t} {data_br(dt)}" for t, dt, dt2 in pares
+                     if (t, dt2) in e.docs and e.escopo(t, dt) != e.escopo(t, dt2, "PENÚLTIMO")]
+            if falta or mudou:
+                motivo = ("faltam " + ", ".join(falta)) if falta else (
+                    "o escopo (consolidado ou individual) difere entre o original e o comparativo em " + ", ".join(mudou))
+                self.alerta("info", str(a), "reapresentação",
+                            f"Exercício {a} mantido como no documento original: {motivo}. "
+                            "A troca para o reapresentado é feita só com o exercício inteiro.")
+                continue
+            novos_ytd, novos_dre = {}, {}
+            for t, dt, dt2 in pares:
+                novos_ytd[dt] = self._marcar(extrair(e, t, dt2, "fluxo", ordem="PENÚLTIMO", dt_ini=f"{a}-01-01"))
+                q = [k for k, v in FIM_TRI.items() if dt.endswith(v)][0]
+                if t == "ITR" and q > 1:
+                    novos_dre[dt] = self._marcar(extrair(e, t, dt2, "fluxo", ordem="PENÚLTIMO", dt_ini=f"{a}-{INI_TRI[q]}"))
+            saldo_dez = self._marcar(extrair(e, "DFP", dfp_seg[1], "saldo", ordem="PENÚLTIMO"))
+            derivar(saldo_dez, "saldo")
+            # completa linhas ausentes na coluna comparativa com o original (registrado na regra)
+            dif = []
+            for dt, novo in novos_ytd.items():
+                dif += self._trocar(self.ytd[dt], novo, f"{'exercício' if dt.endswith('12-31') else 'acumulado até'} "
+                                    f"{a if dt.endswith('12-31') else data_br(dt)}", dt)
+            for dt, novo in novos_dre.items():
+                q = [k for k, v in FIM_TRI.items() if dt.endswith(v)][0]
+                orig = extrair(e, "ITR", dt, "fluxo", dt_ini=f"{a}-{INI_TRI[q]}")
+                self._completar(novo, orig)
+                self._dre_tri_reap[dt] = novo
+            dez = f"{a}-12-31"
+            dif += self._trocar(self.saldos[dez], saldo_dez, f"saldo em {data_br(dez)}", dez, saldo=True)
+            fontes = sorted({f"{t} {data_br(dt2)}" for t, _dt, dt2 in pares})
+            self.anos_reap[a] = ", ".join(fontes)
+            if dif:
+                self.alerta("aviso", str(a), "reapresentação",
+                            f"Exercício {a}: a base usa os valores reapresentados nas colunas comparativas de "
+                            f"{self.anos_reap[a]} ({len(dif)} diferença(s) nas linhas conferidas; ver reapresentacoes.csv).")
+
+    @staticmethod
+    def _marcar(vals: dict) -> dict:
+        vistos = set()
+        for v in vals.values():
+            for o in v.origens:
+                if id(o) not in vistos and "comparativa" not in o["documento"]:
+                    o["documento"] += " (coluna comparativa: reapresentado)"
+                    vistos.add(id(o))
+        return vals
+
+    @staticmethod
+    def _completar(novo: dict, orig: dict) -> None:
+        for k, o in orig.items():
+            n = novo.get(k)
+            if (n is None or n.v is None) and o.v is not None:
+                novo[k] = Valor(o.v, (o.regra or "") + " (ausente na coluna comparativa: mantido o original)", list(o.origens))
+
+    def _trocar(self, alvo: dict, novo: dict, periodo: str, dt: str, saldo: bool = False) -> list:
+        self._completar(novo, alvo)
+        difs = []
+        for k in CHAVES_CONFERENCIA:
+            o, c = alvo.get(k), novo.get(k)
+            if not o or not c or o.v is None or c.v is None:
+                continue
+            if abs(o.v - c.v) > max(2.0, abs(o.v) * 0.001):
+                difs.append(k)
+                self.reapres.append({"ticker": self.ticker, "periodo": periodo, "linha": NOMES[k],
+                                     "valor_original": round(o.v, 2),
+                                     "documento_original": o.origens[0]["documento"] if o.origens else "",
+                                     "valor_reapresentado": round(c.v, 2),
+                                     "documento_comparativo": c.origens[0]["documento"] if c.origens else "",
+                                     "diferenca": round(c.v - o.v, 2),
+                                     "diferenca_pct": round((c.v / o.v - 1) * 100, 2) if o.v else "",
+                                     "valor_na_base": "reapresentado"})
+        alvo.clear()
+        alvo.update(novo)
+        return difs
 
     # ------------------------------------------------------------------ conferências
     def conferir(self) -> None:
@@ -191,7 +298,9 @@ class Base:
                             f"D&A da DVA ({da.v:,.0f}) difere da D&A identificada na DFC ({dad.v:,.0f}) em "
                             f"{(da.v / dad.v - 1) * 100:+.1f}%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas.")
             cx = f.get("capex")
-            if cx and cx.v in (0, None):
+            if cx and cx.v in (0, None) and self.cfg.get("holding"):
+                self.alerta("info", rot, "CAPEX", "Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.")
+            elif cx and cx.v in (0, None):
                 self.alerta("aviso", rot, "CAPEX", "Nenhuma conta de CAPEX identificada em 6.02: FCL não confiável; ajustar a regra em config/empresas.yaml.")
         for (t, dt), d in self.emp.docs.items():
             if len(d.versoes) > 1:
@@ -203,18 +312,19 @@ class Base:
         self._acoes()
 
     def _comparativos(self) -> None:
-        """Compara o valor original de cada período com o comparativo (PENÚLTIMO) de documentos posteriores."""
+        """Exercícios que ainda estão com o valor original: compara com as colunas comparativas
+        (PENÚLTIMO) dos documentos posteriores já entregues e registra as diferenças."""
         e = self.emp
         for (t, dt) in e.docs:
             if (t == "DFP") != dt.endswith("12-31") or (t, dt, "BPA", e.escopo(t, dt)) not in e.linhas:
                 continue
             a = int(dt[:4])
-            # saldos: comparativo é sempre o 31/12 anterior
+            if (a - 1) in self.anos_reap:
+                continue  # o exercício anterior já usa o reapresentado da DFP seguinte
             ref = f"{a - 1}-12-31"
-            if ref in self.saldos:
+            if ref in self.saldos and (a - 1) in self.anual:  # 31/12 anterior à série vem da DFP seguinte
                 comp = extrair(e, t, dt, "saldo", ordem="PENÚLTIMO")
                 self._compara(self.saldos[ref], comp, f"saldo em {data_br(ref)}", f"{t} {data_br(dt)}")
-            # fluxos
             if t == "DFP" and (a - 1) in self.anual:
                 comp = extrair(e, t, dt, "fluxo", ordem="PENÚLTIMO", dt_ini=f"{a - 1}-01-01")
                 self._compara(self.anual[a - 1], comp, f"exercício {a - 1}", f"DFP {a}")
@@ -228,6 +338,7 @@ class Base:
                                   f"trimestre {r_ant}", f"ITR {rot_tri(a, q)}")
 
     def _compara(self, orig: dict, comp: dict, periodo: str, doc_novo: str) -> None:
+        n0 = len(self.reapres)
         for k in CHAVES_CONFERENCIA:
             o, c = orig.get(k), comp.get(k)
             if not o or not c or o.v is None or c.v is None or not o.origens or not c.origens:
@@ -240,10 +351,12 @@ class Base:
                                      "valor_original": round(o.v, 2), "documento_original": doc_orig,
                                      "valor_reapresentado": round(c.v, 2), "documento_comparativo": doc_novo,
                                      "diferenca": round(c.v - o.v, 2),
-                                     "diferenca_pct": round((c.v / o.v - 1) * 100, 2) if o.v else ""})
-        if any(r["periodo"] == periodo and r["documento_comparativo"] == doc_novo for r in self.reapres):
+                                     "diferenca_pct": round((c.v / o.v - 1) * 100, 2) if o.v else "",
+                                     "valor_na_base": "original"})
+        if len(self.reapres) > n0:
             self.alerta("aviso", periodo, "reapresentação",
-                        f"{doc_novo} reapresenta valores de {periodo} (ver reapresentacoes.csv). A base mantém o valor do documento original do período.")
+                        f"{doc_novo} reapresenta valores de {periodo} (ver reapresentacoes.csv). O exercício passa "
+                        "para o reapresentado quando sair a DFP seguinte; até lá a base mostra o original.")
 
     # ------------------------------------------------------------------ ações e mercado
     def _acoes(self) -> None:
@@ -255,6 +368,7 @@ class Base:
                               "pn": int(r["QT_ACAO_PREF_CAP_INTEGR"] or 0) - int(r["QT_ACAO_PREF_TESOURO"] or 0),
                               "total": tot, "tesouraria": tes, "circulacao": tot - tes, "arquivo": r["_arquivo"],
                               "versao": r["VERSAO"]}
+        self._escala_acoes()
         self.precos, self.eventos = {}, []
         classes = self.cfg.get("classes") or {"ON" if self.ticker[-1] == "3" else "PN": self.ticker}
         self.classes = classes
@@ -262,7 +376,11 @@ class Base:
             p = MERCADO / "precos" / f"{tk}.csv"
             if p.exists():
                 self.precos[cls] = [(r["data"], float(r["fechamento"]), float(r["fechamento_ajustado"] or 0)) for r in ler_csv(p)]
-        tk0 = list(classes.values())[0]
+        # cotação de referência (preço exibido, beta, retorno, eventos): o próprio ticker da base
+        pr = MERCADO / "precos" / f"{self.ticker}.csv"
+        self.ref = [(r["data"], float(r["fechamento"]), float(r["fechamento_ajustado"] or 0)) for r in ler_csv(pr)] if pr.exists() else []
+        self.unit = (self.cfg.get("unit") or {}).get("acoes")  # ações por unit (Klabin: 1 ON + 4 PN = 5)
+        tk0 = self.ticker
         pe = MERCADO / "eventos" / f"{tk0}.csv"
         if pe.exists():
             for r in ler_csv(pe):
@@ -287,11 +405,47 @@ class Base:
                 self.alerta("info", data_br(d1), "ações",
                             f"Desdobramento/bonificação entre {data_br(d0)} e {data_br(d1)} (fator {fat:.6g}) confirmado pela composição do capital na CVM.")
 
+    def _escala_acoes(self) -> None:
+        """Algumas companhias informam a composição do capital em milhares de ações (o arquivo da CVM não
+        traz a escala). Conferência objetiva com a própria CVM: ações implícitas = lucro dos controladores
+        / lucro básico por ação (DRE 3.99). Razão perto de 1.000 = quantidade informada em milhares."""
+        razoes = []
+        for (t, dt) in self.emp.docs:
+            if t != "DFP" or dt not in self.acoes or not self.acoes[dt]["circulacao"]:
+                continue
+            lpa = ll = None
+            # o LPA é o mesmo na DRE consolidada e na individual; há empresas que só o preenchem na individual
+            for esc in dict.fromkeys([self.emp.escopo(t, dt), "ind"]):
+                dre = {l.cd: l for l in self.emp.contas(t, dt, "DRE", esc, dt_ini=dt[:4] + "-01-01")}
+                lpa = next((l.valor for cd, l in sorted(dre.items()) if cd.startswith("3.99.01.") and l.valor), None)
+                ll = dre.get("3.11.01")
+                ll = ll.valor if ll and ll.valor else (dre["3.11"].valor if "3.11" in dre else None)
+                if lpa and ll:
+                    break
+            if lpa and ll:
+                razoes.append((dt, ll * 1000 / lpa / self.acoes[dt]["circulacao"]))
+        if not razoes:
+            self.alerta("aviso", "—", "ações", "Sem lucro por ação na DRE para conferir a escala da quantidade de ações.")
+            return
+        med = sorted(r for _d, r in razoes)[len(razoes) // 2]
+        txt = "; ".join(f"{data_br(d)}: {r:,.2f}" for d, r in razoes)
+        if 300 < med < 3000:
+            for a in self.acoes.values():
+                for k in ("on", "pn", "total", "tesouraria", "circulacao"):
+                    a[k] *= 1000
+                a["escala"] = "informada em milhares (multiplicada por 1.000)"
+            self.alerta("info", "—", "ações",
+                        "A composição do capital na CVM está em milhares de ações: quantidades multiplicadas por 1.000. "
+                        f"Conferência (lucro dos controladores / LPA básico ÷ ações informadas): {txt}.")
+        elif not 0.5 < med < 2:
+            self.alerta("aviso", "—", "ações",
+                        f"Quantidade de ações não bate com o LPA da DRE (razão {med:,.2f}); indicadores por ação e de mercado em dúvida. {txt}.")
+
     def _fator_apos(self, d: str) -> float:
         return math.prod(f for (de, f) in self.eventos if de > d)
 
     def _preco_em(self, cls: str, d: str):
-        serie = self.precos.get(cls) or []
+        serie = self.ref if cls == "REF" else (self.precos.get(cls) or [])
         ult = None
         for x in serie:
             if x[0] <= d:
@@ -319,18 +473,26 @@ class Base:
             insumos[f"Ações {cls} em circulação (CVM, {data_br(dt_acoes)})"] = q
             if fator != 1:
                 obs.append(f"Cotação da fonte ({px[1]:.4f}) já vinha ajustada por eventos posteriores; multiplicada por {fator:.6g} para voltar ao preço negociado na data.")
-            data_preco, preco_ref = data_br(px[0]), preco_negociado
+            data_preco = data_br(px[0])
         outras = {"ON", "PN"} - set(self.classes)
         for cls in outras:
             q = ac["on"] if cls == "ON" else ac["pn"]
             if q:
                 obs.append(f"{q:,} ação(ões) {cls} sem negociação/cotação na base (ex.: ação especial do Estado) ficaram fora do valor de mercado.")
+        pref = self._preco_em("REF", d)
+        preco_ref = pref[1] * self._fator_apos(pref[0]) if pref else None
+        if pref:
+            data_preco = data_br(pref[0])
         dl = fim.get("divida_liquida").v if fim.get("divida_liquida") else None
         nc = fim.get("nao_controladores").v if fim.get("nao_controladores") and fim["nao_controladores"].v is not None else 0.0
         ev = None if dl is None else vm + dl + nc
         fator_ac = self._fator_apos(dt_acoes)
-        m = {"data_preco": data_preco, "preco": preco_ref, "acoes": sum(ac[c.lower()] for c in self.classes),
-             "acoes_base_atual": sum(ac[c.lower()] for c in self.classes) * fator_ac, "fator_eventos": fator_ac,
+        n_acoes = sum(ac[c.lower()] for c in self.classes)
+        div_unit = self.unit or 1  # units: indicadores por ação passam a ser por unit, comparáveis à cotação da unit
+        if self.unit:
+            obs.append(f"LPA e VPA por unit ({self.unit} ações por unit): ações em circulação ÷ {self.unit}.")
+        m = {"data_preco": data_preco, "preco": preco_ref, "acoes": n_acoes,
+             "acoes_base_atual": n_acoes * fator_ac / div_unit, "fator_eventos": fator_ac, "unit": self.unit,
              "valor_mercado": vm, "ev": ev,
              "insumos_preco": insumos, "obs_preco": obs,
              "insumos_valor_mercado": dict(insumos), "obs_valor_mercado": obs,
@@ -354,8 +516,7 @@ class Base:
         return [out[k] for k in sorted(out)]
 
     def _beta(self, d):
-        cls = list(self.classes)[0]
-        a = self._semanal([(x[0], x[2]) for x in self.precos.get(cls, [])], d)
+        a = self._semanal([(x[0], x[2]) for x in self.ref], d)
         b = self._semanal(self.ibov, d)
         n = min(len(a), len(b), 105)
         if n < 10:
@@ -369,11 +530,10 @@ class Base:
         return (cov / var if var else None), len(ra)
 
     def _retorno(self, d):
-        cls = list(self.classes)[0]
-        s = self.precos.get(cls, [])
-        fim = self._preco_em(cls, d)
+        s = self.ref
+        fim = self._preco_em("REF", d)
         ini_d = (date.fromisoformat(d) - timedelta(days=365)).isoformat()
-        ini = self._preco_em(cls, ini_d)
+        ini = self._preco_em("REF", ini_d)
         if not fim or not ini or ini[0] < s[0][0] or not ini[2]:
             return None, {}
         return fim[2] / ini[2] - 1, {f"Fechamento ajustado em {data_br(ini[0])}": round(ini[2], 4),
@@ -480,7 +640,7 @@ def salvar(b: Base, quando: str) -> dict:
     escrever_csv(pasta / "indicadores.csv", ind_linhas, list(ind_linhas[0].keys()) if ind_linhas else [])
     escrever_csv(pasta / "alertas.csv", b.alertas, ["ticker", "nivel", "periodo", "tema", "mensagem"])
     escrever_csv(pasta / "reapresentacoes.csv", b.reapres,
-                 ["ticker", "periodo", "linha", "valor_original", "documento_original", "valor_reapresentado",
+                 ["ticker", "periodo", "linha", "valor_na_base", "valor_original", "documento_original", "valor_reapresentado",
                   "documento_comparativo", "diferenca", "diferenca_pct"])
     docs = []
     for (t, dt), d in sorted(b.emp.docs.items(), key=lambda k: k[0][1]):
@@ -520,7 +680,10 @@ def _comparar_ind_con(b: Base, pasta: Path) -> None:
         ind_s = extrair(b.emp, t, dt, "saldo", esc="ind")
         con_f = extrair(b.emp, t, dt, "fluxo", dt_ini=dt[:4] + "-01-01", esc="con")
         ind_f = extrair(b.emp, t, dt, "fluxo", dt_ini=dt[:4] + "-01-01", esc="ind")
-        for k in ("ativo_total", "patrimonio_liquido", "receita_liquida", "ebit", "lucro_liquido", "lucro_controladores"):
+        for x, nat in ((con_s, "saldo"), (ind_s, "saldo"), (con_f, "fluxo"), (ind_f, "fluxo")):
+            derivar(x, nat)
+        for k in ("ativo_total", "patrimonio_liquido", "divida_bruta", "caixa_aplicacoes", "divida_liquida",
+                  "receita_liquida", "ebit", "lucro_liquido", "lucro_controladores", "fco"):
             c = (con_s.get(k) or con_f.get(k))
             i = (ind_s.get(k) or ind_f.get(k))
             if not c or not i or c.v is None or i.v is None:
@@ -529,6 +692,7 @@ def _comparar_ind_con(b: Base, pasta: Path) -> None:
                         "diferenca": c.v - i.v, "diferenca_pct": round((c.v / i.v - 1) * 100, 2) if i.v else ""})
     escrever_csv(pasta / "individual_x_consolidado.csv", out,
                  ["ticker", "exercicio", "linha", "consolidado", "individual", "diferenca", "diferenca_pct"])
+    b.ind_con = out
 
 
 def _json_site(b: Base, resultados, docs, quando) -> dict:
@@ -557,6 +721,8 @@ def _json_site(b: Base, resultados, docs, quando) -> dict:
             "trimestres_fim": b.tri_fim, "ltm": sorted(b.ltm, key=lambda r: b.tri_fim[r]),
             "saldos": sorted(b.saldos), "periodos": periodos, "indicadores": ind,
             "alertas": b.alertas, "reapresentacoes": b.reapres, "documentos": docs,
+            "exercicios_reapresentados": {str(k): v for k, v in b.anos_reap.items()},
+            "holding": bool(b.cfg.get("holding")), "individual_x_consolidado": getattr(b, "ind_con", []),
             "acoes": getattr(b, "acoes", {}), "classes": getattr(b, "classes", {}),
             "config": b.cfg}
 

@@ -1,6 +1,7 @@
 ticker;nivel;periodo;tema;mensagem
 SBSP3;aviso;31/03/2023;escopo;"ITR 31/03/2023: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
 SBSP3;aviso;30/06/2023;escopo;"ITR 30/06/2023: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+SBSP3;info;2023;reapresentação;Exercício 2023 mantido como no documento original: o escopo (consolidado ou individual) difere entre o original e o comparativo em ITR 31/03/2023, ITR 30/06/2023. A troca para o reapresentado é feita só com o exercício inteiro.
 SBSP3;aviso;3T23;escopo;Trimestre isolado por diferença entre documento consolidado e individual (Aumento (Redução) de Caixa e Equivalentes, CAPEX (aquisições de imobilizado, intangível e ativos de contrato), Depreciação e amortização informada na DFC (conferência), Depreciação, Amortização e Exaustão (DVA)…): valor aproximado.
 SBSP3;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 3 versões entregues à CVM (v1 em 24/03/2025, v2 em 25/03/2025, v3 em 27/03/2025). A base usa a v3.
 SBSP3;info;31/12/2025;reapresentação;DFP 31/12/2025 tem 2 versões entregues à CVM (v1 em 16/03/2026, v2 em 30/03/2026). A base usa a v2.
