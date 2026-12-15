@@ -20,7 +20,7 @@ secoes:
       - Roteiro em [Metodologia › Boletim semanal](../../metodologia/boletim-semanal/).
   - titulo: Destaques da semana 50 (fechamento de 11/12/2026)
     texto: |
-      O Setor Básico caiu −5,94% na semana de 04/12 a 11/12, 2,94 p.p. pior que o Ibovespa (−3,00%), com 3 altas e 17 quedas em 20 papéis; CSN (−16,91%), Cosan (−15,32%) e Braskem (−14,36%) puxaram a média. No ano, o Básico voltou ao negativo (−3,97%, contra +2,89% do Ibovespa). Como o Monitor parou em 03/12, os preços da semana vieram do stockanalysis.com (conferidos com o Monitor em 30/11 e 03/12) e a posição entre os setores não foi calculada.
+      O Setor Básico caiu −5,94% na semana de 04/12 a 11/12, 2,94 p.p. pior que o Ibovespa (−3,00%), com 3 altas e 17 quedas em 20 papéis; CSN (−16,91%), Cosan (−15,32%) e Braskem (−14,36%) puxaram a média. No ano, o Básico voltou ao negativo (−3,97%, contra +2,89% do Ibovespa). Como o Monitor parou em 03/12, os preços da semana vieram do stockanalysis.com (conferidos com o Monitor em 30/11 e 03/12) e a posição entre os setores não foi calculada. A edição tem também uma apresentação de 5 minutos, com roteiro: as 5 escolhidas caíram −7,02% na semana e, com +6,95% no ano, ficaram abaixo do CDI estimado.
   - titulo: Destaques da semana 49 (fechamento de 03/12/2026)
     texto: |
       O Setor Básico caiu −3,85% na semana, 0,53 p.p. pior que o Ibovespa (−3,32%), com 17 quedas em 20 papéis; só CSMG3, VALE3 e SUZB3 subiram, e a maior baixa foi da CSN (−10,80%). No ano, o Básico acumulava +0,74% (Ibovespa +6,33%), em 2º entre os setores atualizados do Monitor. A edição tem também uma apresentação de 5 minutos com o momento do mercado, os retornos e as 5 empresas escolhidas.
@@ -34,6 +34,9 @@ documentos:
   - materiais/boletins-semanais/2026-S50_Boletim_Setorial_Basico.pdf
   - materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pptx
   - materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pdf
+  - materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pptx
+  - materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pdf
+  - materiais/apresentacoes/2026-S50_Roteiro_5min.docx
   - boletins/semanal/dados/2026-11-26_BASICO.csv
   - boletins/semanal/dados/2026-12-03_BASICO.csv
   - boletins/semanal/dados/2026-12-11_BASICO.csv

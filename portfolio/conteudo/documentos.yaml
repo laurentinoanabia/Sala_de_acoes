@@ -184,6 +184,24 @@ materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pdf:
   data: 2026-12-04
   area: setorial
   projeto: Boletim Setorial semanal
+materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pptx:
+  titulo: "Setor Básico: resumo da semana 50 (apresentação de 5 minutos)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-14
+  area: setorial
+  projeto: Boletim Setorial semanal
+materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pdf:
+  titulo: "Setor Básico: resumo da semana 50 (apresentação de 5 minutos, PDF)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-14
+  area: setorial
+  projeto: Boletim Setorial semanal
+materiais/apresentacoes/2026-S50_Roteiro_5min.docx:
+  titulo: "Setor Básico: roteiro da apresentação de 5 minutos da semana 50"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-14
+  area: setorial
+  projeto: Boletim Setorial semanal
 # --- Trabalhos incluídos em 14/12/2026 (setores de saúde e consumo, Sabesp, ENEX, celulose, Klabin, Braskem)
 materiais/projeto/Roteiro_ENEX_2026_Sala_de_Acoes.md:
   titulo: "Roteiro de apresentação do projeto Sala de Ações no ENEX 2026"
