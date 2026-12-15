@@ -1,0 +1,9 @@
+ticker;periodo;linha;valor_na_base;valor_original;documento_original;valor_reapresentado;documento_comparativo;diferenca;diferenca_pct
+KLBN11;acumulado até 31/03/2023;Fluxo de Caixa Operacional;reapresentado;1970270.0;ITR 31/03/2023 v1;1701335.0;ITR 31/03/2024 v1 (coluna comparativa: reapresentado);-268935.0;-13.65
+KLBN11;acumulado até 30/06/2023;Fluxo de Caixa Operacional;reapresentado;3886746.0;ITR 30/06/2023 v1;3551394.0;ITR 30/06/2024 v1 (coluna comparativa: reapresentado);-335352.0;-8.63
+KLBN11;acumulado até 30/09/2023;Fluxo de Caixa Operacional;reapresentado;4951374.0;ITR 30/09/2023 v1;5181410.0;ITR 30/09/2024 v2 (coluna comparativa: reapresentado);230036.0;4.65
+KLBN11;exercício 2023;Fluxo de Caixa Operacional;reapresentado;7592726.0;DFP 31/12/2023 v1;6745314.0;DFP 31/12/2024 v1 (coluna comparativa: reapresentado);-847412.0;-11.16
+KLBN11;acumulado até 31/03/2024;Fluxo de Caixa Operacional;reapresentado;1928398.0;ITR 31/03/2024 v1;1521783.0;ITR 31/03/2025 v1 (coluna comparativa: reapresentado);-406615.0;-21.09
+KLBN11;acumulado até 30/06/2024;Fluxo de Caixa Operacional;reapresentado;4712414.0;ITR 30/06/2024 v1;4262310.0;ITR 30/06/2025 v1 (coluna comparativa: reapresentado);-450104.0;-9.55
+KLBN11;acumulado até 30/09/2024;Fluxo de Caixa Operacional;reapresentado;6861844.0;ITR 30/09/2024 v2;6006959.0;ITR 30/09/2025 v1 (coluna comparativa: reapresentado);-854885.0;-12.46
+KLBN11;exercício 2024;Fluxo de Caixa Operacional;reapresentado;7425327.0;DFP 31/12/2024 v1;7540941.0;DFP 31/12/2025 v1 (coluna comparativa: reapresentado);115614.0;1.56

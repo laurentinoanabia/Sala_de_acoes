@@ -151,7 +151,7 @@ obrigações financeiras das notas explicativas, porque isso exigiria leitura ma
 trilha automática. Por isso a dívida pode ficar abaixo da divulgada no release quando a empresa inclui essas obrigações. Dívida líquida = dívida
 bruta − caixa e equivalentes (1.01.01) − aplicações financeiras circulantes (1.01.02).
 
-**CAPEX e FCL.** CAPEX = aquisições de imobilizado, intangível e ativos de contrato identificadas na DFC
+**CAPEX e FCL.** CAPEX = aquisições de imobilizado, intangível, ativos de contrato e, nas florestais, plantio e compra de madeira em pé, identificadas na DFC
 (regime de caixa). FCL = FCO − CAPEX. O CAPEX do release costuma ser por competência e difere.
 
 **Proventos (decidido em 14/12/2026).** O **DY padrão é pelo caixa**: dividendos + JCP **pagos** aos
