@@ -26,7 +26,7 @@ Atualize a cada semana. PDFs em `boletins/<PERÍODO>/`; os 3T26 com selo *EM REV
 | CSMG3 | [Copasa](../empresas/CSMG3/README.md) | Saneamento | Ana Beatriz Laurentino (provisório) | 3T26 (09/11/2026) |  | [3T26](../boletins/3T26/CSMG3_3T26.pdf) | revisão | 2º tri pós-privatização (Equatorial 30% a R$ 49,03); alavancagem 2,8x |
 
 ## Base fundamentalista (CVM)
-Piloto em validação: SBSP3 (`dados/base/SBSP3/`, metodologia em `docs/base-fundamentalista.md`). As 20 ações já têm CNPJ e código CVM em `dados/cvm/empresas.csv`; as outras 19 serão processadas depois do OK no piloto. Atualização automática toda segunda-feira (GitHub Actions, PR "Atualização da base CVM").
+Uma empresa por dia, carteira primeiro (decisão de 14/12/2026). Na base: SBSP3 (14/12), KLBN11 (15/12). Próximas: CSMG3, PRIO3, RECV3 e depois as outras 15. Dados em `dados/base/<TICKER>/`, metodologia em `docs/base-fundamentalista.md`. Atualização automática toda segunda-feira (GitHub Actions).
 
 ## Agenda
 

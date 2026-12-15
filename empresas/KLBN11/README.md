@@ -34,6 +34,15 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - Atenção: payout de 132% em 2025 (dividendos acima do lucro); 3T26 com EBITDA −12% a/a; parada da caldeira de Otacílio Costa (18/11/2026).
 - Comparação com Suzano (SUZB3) já feita no trabalho de análise de balanços.
 
+## Base fundamentalista (CVM)
+Na base desde 15/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/KLBN11/`
+(página no portfólio: fundamentalista/base/KLBN11/). Metodologia em `docs/base-fundamentalista.md`.
+- Valor de mercado por KLBN3 e KLBN4 (CVM: ON e PN em circulação); LPA e VPA por unit (5 ações), comparáveis à KLBN11.
+- 2023 e 2024 usam os valores reapresentados: a Klabin reclassificou o FCO (2023: R$ 7,59 bi → R$ 6,75 bi; 2024: R$ 7,43 bi → R$ 7,54 bi).
+- Bonificações de 10% (2T24) e 1% (4T25) conferidas na composição do capital.
+- Conferência 3T26 com a imprensa (Times Brasil, 28/10/2026; Investidor10): receita R$ 5,57 bi e lucro R$ 393 mi conferem; CAPEX R$ 754 mi confere (DFC, com plantio e compra de madeira em pé).
+- Divergências de critério: EBITDA CVM R$ 2,04 bi x EBITDA ajustado R$ 1,86 bi (o ajustado da companhia costuma excluir a variação do valor justo dos ativos biológicos e itens não recorrentes); dívida líquida da base R$ 25,52 bi (empréstimos − caixa − aplicações) x R$ 23,98 bi divulgada (critério da companhia, a conferir no release).
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

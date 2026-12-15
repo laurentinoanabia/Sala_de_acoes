@@ -97,7 +97,8 @@ LINHAS = [
     ("capex", "CAPEX (aquisições de imobilizado, intangível e ativos de contrato)", "DFC_MI", "fluxo",
      {"busca": {"pai": "6.02",
                 "inclui": r"(aquisi|adi[cç]|compra|investimento|aplica[cç])\w*.*(imobilizad|intang|ativos? de contrato|ativo financeiro|explora|desenvolvimento|propriedade|biol[oó]gic|ativo fixo|infraestrutura|po[cç]os)"
-                          r"|^(imobilizado|intang[ií]vel|ativo imobilizado)$|^capex",
+                          r"|^(imobilizado|intang[ií]vel|ativo imobilizado)$|^capex"
+                          r"|(aquisi|compra|investimento)\w*.*(plantio|madeira em p[eé]|floresta|reflorestamento)",
                 "exclui": r"venda|aliena|recebimento|resgate|baixa|^aplica[cç][oõ]es financeiras",
                 "sinal": -1}}),
     # pagos aos acionistas da companhia: exclui linhas de não controladores / minoritários das controladas
