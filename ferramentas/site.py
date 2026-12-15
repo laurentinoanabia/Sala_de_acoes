@@ -924,8 +924,40 @@ def checar(destino: Path) -> int:
         for img in re.findall(r"<img(?![^>]*alt=)[^>]*>", t):
             print(f"  imagem sem alt em {pag.relative_to(destino)}: {img[:60]}")
             erros += 1
+    erros += checar_enderecos(destino)
     print("Checagem: " + ("nenhum problema encontrado." if not erros else f"{erros} problema(s)."))
     return erros
+
+
+ENDERECOS = RAIZ / "portfolio" / "urls.txt"
+
+
+def checar_enderecos(destino: Path) -> int:
+    """Garante que nenhum endereço já publicado deixe de existir (links externos e o Hub apontam para eles).
+
+    portfolio/urls.txt guarda todos os endereços de página já publicados. Página nova entra na lista
+    sozinha; página que sumiu é erro (renomeie com cuidado ou crie um redirecionamento).
+    """
+    atuais = set()
+    for pag in destino.rglob("*.html"):
+        rel = pag.relative_to(destino)
+        if rel.parts[0] == "arquivos":
+            continue
+        atuais.add(rel.parent.as_posix() + "/" if pag.name == "index.html" else rel.as_posix())
+    atuais = {"" if u == "./" else u for u in atuais}
+    antigos = set()
+    if ENDERECOS.exists():
+        antigos = {l.strip() for l in ENDERECOS.read_text(encoding="utf-8").splitlines()
+                   if l.strip() and not l.startswith("#")}
+        antigos.discard("(raiz)")
+    sumiram = sorted(antigos - atuais - {""})
+    for u in sumiram:
+        print(f"  endereço publicado que deixou de existir: {u}")
+    linhas = ["# Endereços de página já publicados (relativos a https://laurentinoanabia.github.io/Sala_de_acoes/).",
+              "# Atualizado por ferramentas/site.py. Remover um endereço daqui só com redirecionamento no lugar.",
+              "(raiz)"] + sorted((antigos | atuais) - {""})
+    ENDERECOS.write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    return len(sumiram)
 
 
 def main():
