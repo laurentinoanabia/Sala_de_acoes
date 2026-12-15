@@ -13,10 +13,10 @@
   "valor_mobiliario": "Units",
   "composicao_unit": "1 KLBN3 + 4 KLBN4",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-14T23:59:12Z",
+  "data_extracao": "2026-12-15T11:26:00Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-15T11:25:00Z",
+ "gerado_em": "2026-12-15T11:28:02Z",
  "anos": [
   2023,
   2024,
@@ -43584,7 +43584,7 @@
      ""
     ],
     "beta": [
-     0.418533,
+     0.418534,
      0,
      {
       "Semanas usadas": 104,
@@ -44070,7 +44070,7 @@
      ""
     ],
     "beta": [
-     0.560742,
+     0.560741,
      0,
      {
       "Semanas usadas": 104,
@@ -48283,7 +48283,7 @@
      ""
     ],
     "beta": [
-     0.418533,
+     0.418534,
      0,
      {
       "Semanas usadas": 104,
@@ -49711,7 +49711,7 @@
      ""
     ],
     "beta": [
-     0.503261,
+     0.50326,
      0,
      {
       "Semanas usadas": 104,
@@ -50434,7 +50434,7 @@
      ""
     ],
     "retorno_12m": [
-     -0.089099,
+     -0.089098,
      0,
      {
       "Fechamento ajustado em 30/09/2024": 18.41,
@@ -51139,7 +51139,7 @@
      ""
     ],
     "beta": [
-     0.560742,
+     0.560741,
      0,
      {
       "Semanas usadas": 104,
@@ -52567,7 +52567,7 @@
      ""
     ],
     "beta": [
-     0.522259,
+     0.522258,
      0,
      {
       "Semanas usadas": 104,
@@ -53281,7 +53281,7 @@
      ""
     ],
     "beta": [
-     0.60908,
+     0.609079,
      0,
      {
       "Semanas usadas": 104,
@@ -53763,7 +53763,7 @@
      ""
     ],
     "beta": [
-     0.470489,
+     0.47049,
      0,
      {
       "Semanas usadas": 104,
