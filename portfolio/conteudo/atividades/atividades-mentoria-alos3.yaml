@@ -1,0 +1,97 @@
+# Fonte: fichas Trade001–Trade006 preenchidas à mão (ALOS3) e revisão de 15/12/2026, conferida com as
+# cotações diárias do Yahoo Finance (fechamento sem ajuste). Material também em
+# github.com/laurentinoanabia/AnaliseGrafica (indice.md, atividades/, temas/).
+titulo: "Atividades 1 a 6 da mentoria de análise técnica: as seis fichas da ALOS3, corrigidas"
+area: analise-tecnica
+tipo: Curso
+data: 2026-12-15
+periodo: nov–dez/2026 · janela de 30/10/2025 a 30/10/2026
+destaque: true
+status: em andamento
+resumo: >-
+  As seis boletas da mentoria (Trade001 a Trade006) na ALOS3: suporte e resistência, Teoria de Dow,
+  médias móveis, MACD, IFR/OBV/Bollinger e padrões gráficos, com as contas conferidas nas cotações,
+  correções, pontos a conferir, perguntas de treino e gabarito, organizadas por tema.
+participacao:
+  modalidade: individual
+  papel: >-
+    Preenchi as fichas no TradingView, conferi preços e contas nas cotações diárias, corrigi os erros,
+    organizei a teoria por tema e escrevi perguntas de treino com gabarito.
+  nota: Programa de Trainee 2026 da Sala de Ações UFPB · Mentoria de Análise Técnica (Prof. Dr. Sinézio Fernandes Maia).
+secoes:
+  - titulo: As seis atividades
+    texto: |
+      Ativo ALOS3 (Allos), 1 ação por operação, até 5 operações por estratégia, resultado = lucro somado ÷ soma dos preços de compra (pay off). Resultados já corrigidos.
+
+      | # | Atividade | Estratégia e resultado | Página |
+      | --- | --- | --- | --- |
+      | 1 | Suporte e resistência (Trade001) | S&R **+17,57%** | [ficha corrigida](../../biblioteca/atividade-01-suporte-e-resistencia/) |
+      | 2 | Teoria de Dow (Trade002) | Dow **+9,83%** | [ficha corrigida](../../biblioteca/atividade-02-teoria-de-dow/) |
+      | 3 | Médias móveis 9 e 21 (Trade003) | M&P **+2,20%** · M&M **−0,10%** | [ficha corrigida](../../biblioteca/atividade-03-medias-moveis/) |
+      | 4 | MACD e linha de sinal (Trade004) | MACD **−1,41%** · MACDS **+2,41%** | [ficha corrigida](../../biblioteca/atividade-04-macd/) |
+      | 5 | IFR, OBV e Bollinger (Trade005) | IFR **+5,86%** · OBV **+4,90%** · Bollinger **+12,48%** | [ficha corrigida](../../biblioteca/atividade-05-ifr-obv-bollinger/) |
+      | 6 | Padrões gráficos com projeção (Trade006) | ficha em branco, a preencher | [roteiro](../../biblioteca/atividade-06-padroes-graficos/) |
+
+      Referências de todas as fichas: Buy and Hold **−4,97%** (R$ 24,73 → R$ 23,50) e Teórica **+46,62%** (R$ 24,73 → máxima de R$ 36,26 em 21/10/2026).
+  - titulo: O que as correções mostraram
+    texto: |
+      - **Erro mais comum:** o percentual do pay off. Quatro totais estavam errados (S&R 14,57% → 17,57%; MACD −6,13% → −1,41%; MACDS 10% → 2,41%; OBV 4,20% → 4,90%), e a Teórica aparecia como 49,62% em vez de 46,62%.
+      - **Datas trocadas:** no IFR e no OBV, operações anotadas em nov/dez caíam em sábados; pelos preços, eram de jan/fev de 2026. O lucro não muda.
+      - **Sinal perdido:** a última operação de M&P foi prejuízo (−8,97%), anotado sem o sinal.
+      - **Preços copiados:** a maioria bate com o fechamento do dia; três casos ficaram marcados para conferir no TradingView.
+  - titulo: Observações, hipóteses e conclusões
+    texto: |
+      - **Observação:** as estratégias de tendência (Dow, médias, MACD) ganharam na alta de nov/2025 a mar/2026 e perderam na lateralização de abr a jul/2026.
+      - **Observação:** o gap de baixa de 26/10/2026 (R$ 35,14 → R$ 26,19) pegou M&P, M&M e MACD posicionados; Dow e S&R já tinham vendido.
+      - **Hipótese:** Bollinger, que compra na volta da banda inferior, foi a melhor regra com indicador porque boa parte da janela foi lateral. Com uma só ação e uma só janela, não dá para generalizar.
+      - **Conclusão:** todas as estratégias ficaram acima do Buy and Hold (−4,97%), mas nenhuma perto da Teórica. Nenhuma ferramenta decide sozinha: vale o peso da evidência.
+  - titulo: Pontos ainda a conferir
+    texto: |
+      1. **Janela:** 30/10/2025 (ficha 1) ou 01/10/2025 (fichas 2 e 4)? Define se valem as compras de 27/10/2025 (MACDS) e 14/10/2025 (Bollinger).
+      2. **MACD op. 3:** compra em 17/07 a R$ 28,11, mas R$ 28,11 é o fechamento de 13/07.
+      3. **OBV op. 5:** venda a R$ 34,04 em 15/10, mas o fechamento foi R$ 34,64.
+      4. **Bollinger op. 2:** venda a R$ 31,07 em 28/01, mas o fechamento foi R$ 31,17.
+      5. **Regras não anotadas:** a do IFR (30/70 ou 20/80) e a da estratégia "MACD" (linha zero?).
+
+      A [atividade de MACD calculada](../../analise-tecnica/macd-alos3-tims3/) aplica a regra pregão a pregão desde 01/10/2025 e encontra 11 operações de MACDS (+33,81%); a ficha da atividade 4 registra só as 5 primeiras, por isso os números diferem.
+  - titulo: Teoria por tema
+    texto: |
+      Cada tema junta caderno, slides, fichas e resumos impressos, com a fonte marcada em cada ponto ([caderno], [slide], [ficha], [acréscimo], [CONFERIR]):
+      [Suporte e resistência](../../biblioteca/tema-suporte-e-resistencia/) ·
+      [Teoria de Dow](../../biblioteca/tema-teoria-de-dow/) ·
+      [Volume e OBV](../../biblioteca/tema-volume-e-obv/) ·
+      [Médias móveis e MACD](../../biblioteca/tema-medias-moveis-e-macd/) ·
+      [IFR](../../biblioteca/tema-ifr/) ·
+      [Bollinger](../../biblioteca/tema-bollinger/) ·
+      [Padrões gráficos](../../biblioteca/tema-padroes-graficos/)
+graficos:
+  - titulo: Resultado por estratégia nas fichas da ALOS3 (%)
+    apos: As seis atividades
+    casas: 2
+    itens: [[Teórica, 46.62], [Suporte e resistência, 17.57], [Bollinger, 12.48], [Teoria de Dow, 9.83], [IFR, 5.86], [OBV, 4.90], [MACDS, 2.41], [M&P (preço × MM), 2.20], [M&M (9 × 21), -0.10], [MACD (zero), -1.41], [Buy and Hold, -4.97]]
+    nota: "Fonte: fichas Trade001–Trade005 corrigidas; cotações diárias do Yahoo Finance (ALOS3.SA), fechamento sem ajuste de proventos."
+documentos:
+  - materiais/analise-tecnica/curso/atividades/Indice_pontos_a_conferir_e_gabarito.md
+  - materiais/analise-tecnica/curso/atividades/Atividade_01_Suporte_e_Resistencia.md
+  - materiais/analise-tecnica/curso/atividades/Atividade_02_Teoria_de_Dow.md
+  - materiais/analise-tecnica/curso/atividades/Atividade_03_Medias_Moveis.md
+  - materiais/analise-tecnica/curso/atividades/Atividade_04_MACD.md
+  - materiais/analise-tecnica/curso/atividades/Atividade_05_IFR_OBV_Bollinger.md
+  - materiais/analise-tecnica/curso/atividades/Atividade_06_Padroes_Graficos.md
+  - materiais/analise-tecnica/curso/temas/Tema_Suporte_e_Resistencia.md
+  - materiais/analise-tecnica/curso/temas/Tema_Teoria_de_Dow.md
+  - materiais/analise-tecnica/curso/temas/Tema_Volume_e_OBV.md
+  - materiais/analise-tecnica/curso/temas/Tema_Medias_Moveis_e_MACD.md
+  - materiais/analise-tecnica/curso/temas/Tema_IFR.md
+  - materiais/analise-tecnica/curso/temas/Tema_Bollinger.md
+  - materiais/analise-tecnica/curso/temas/Tema_Padroes_Graficos.md
+links:
+  - {rotulo: "Curso de Análise Técnica: relatórios de Dow e médias em ALOS3 e TIMS3", url: ../curso-analise-tecnica/}
+  - {rotulo: "MACD e MACDS em ALOS3 e TIMS3 (cálculo pregão a pregão)", url: ../../analise-tecnica/macd-alos3-tims3/}
+  - {rotulo: "OBV, IFR e Bandas de Bollinger em ALOS3 e TIMS3", url: ../obv-ifr-bollinger-alos3-tims3/}
+  - {rotulo: "Resumos de estudo (caps. 3, 5, 6, 7 e 11)", url: ../resumos-analise-tecnica/}
+  - {rotulo: "Repositório de estudos AnaliseGrafica (fotos das fichas)", url: "https://github.com/laurentinoanabia/AnaliseGrafica"}
+fontes:
+  - PRING, Martin J. Análise Técnica Explicada. 5. ed. McGraw-Hill, 2014.
+  - Fichas e slides da Mentoria de Análise Técnica (Sala de Ações UFPB, 2026).
+  - Yahoo Finance, histórico diário de ALOS3.SA.

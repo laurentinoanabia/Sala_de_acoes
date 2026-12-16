@@ -34,6 +34,13 @@ arquivos/materiais/analise-tecnica/curso/Guia_de_estudos_Analise_Tecnica.md
 arquivos/materiais/analise-tecnica/curso/Relatorio_ALOS3_Analise_Tecnica.md
 arquivos/materiais/analise-tecnica/curso/Relatorio_TIMS3_Analise_Tecnica.md
 arquivos/materiais/analise-tecnica/curso/TIMS3_medias_moveis_9_21.html
+arquivos/materiais/analise-tecnica/curso/atividades/Atividade_01_Suporte_e_Resistencia.md
+arquivos/materiais/analise-tecnica/curso/atividades/Atividade_02_Teoria_de_Dow.md
+arquivos/materiais/analise-tecnica/curso/atividades/Atividade_03_Medias_Moveis.md
+arquivos/materiais/analise-tecnica/curso/atividades/Atividade_04_MACD.md
+arquivos/materiais/analise-tecnica/curso/atividades/Atividade_05_IFR_OBV_Bollinger.md
+arquivos/materiais/analise-tecnica/curso/atividades/Atividade_06_Padroes_Graficos.md
+arquivos/materiais/analise-tecnica/curso/atividades/Indice_pontos_a_conferir_e_gabarito.md
 arquivos/materiais/analise-tecnica/curso/exercicios/ALOS3_medias_moveis_9_21.pdf
 arquivos/materiais/analise-tecnica/curso/exercicios/Boletas_ALOS3_TIMS3_Dow.xlsx
 arquivos/materiais/analise-tecnica/curso/exercicios/Exercicio_01_ALOS3_boleta.md
@@ -54,6 +61,13 @@ arquivos/materiais/analise-tecnica/curso/resumos/Resumo_1_pagina_topicos.pdf
 arquivos/materiais/analise-tecnica/curso/resumos/Resumo_Cap11_Medias_Moveis.docx
 arquivos/materiais/analise-tecnica/curso/resumos/Resumo_Cap3_Teoria_de_Dow.docx
 arquivos/materiais/analise-tecnica/curso/resumos/Resumo_capitulos_3_5_6_7.html
+arquivos/materiais/analise-tecnica/curso/temas/Tema_Bollinger.md
+arquivos/materiais/analise-tecnica/curso/temas/Tema_IFR.md
+arquivos/materiais/analise-tecnica/curso/temas/Tema_Medias_Moveis_e_MACD.md
+arquivos/materiais/analise-tecnica/curso/temas/Tema_Padroes_Graficos.md
+arquivos/materiais/analise-tecnica/curso/temas/Tema_Suporte_e_Resistencia.md
+arquivos/materiais/analise-tecnica/curso/temas/Tema_Teoria_de_Dow.md
+arquivos/materiais/analise-tecnica/curso/temas/Tema_Volume_e_OBV.md
 arquivos/materiais/analise-tecnica/macd-alos3-tims3/leituras.csv
 arquivos/materiais/analise-tecnica/macd-alos3-tims3/serie.csv
 arquivos/materiais/analise-tecnica/obv-ifr-bollinger/Resumo_M05_OBV_IFR_Bollinger.html
@@ -64,6 +78,9 @@ arquivos/materiais/analise-tecnica/obv-ifr-bollinger/indicadores.csv
 arquivos/materiais/analise-tecnica/obv-ifr-bollinger/painel_pagina.html
 arquivos/materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pdf
 arquivos/materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pptx
+arquivos/materiais/apresentacoes/2026-S50_Roteiro_5min.docx
+arquivos/materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pdf
+arquivos/materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pptx
 arquivos/materiais/apresentacoes/KLBN11_apresentacao_2025_3T26.pptx
 arquivos/materiais/apresentacoes/Klabin_x_Suzano_plano_de_negocios.pptx
 arquivos/materiais/apresentacoes/Roteiro_de_falas_Suzano_e_Klabin.pdf

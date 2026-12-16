@@ -32,6 +32,7 @@ documentos:
   - materiais/analise-tecnica/obv-ifr-bollinger/episodios.csv
   - materiais/analise-tecnica/obv-ifr-bollinger/calcula.py
 links:
+  - {rotulo: "Atividades 1 a 6 da mentoria (fichas corrigidas, temas e gabarito)", url: ../atividades-mentoria-alos3/}
   - {rotulo: "Atividade de MACD em ALOS3 e TIMS3", url: ../../analise-tecnica/macd-alos3-tims3/}
   - {rotulo: "Resumos de estudo de análise técnica", url: ../resumos-analise-tecnica/}
 fontes:

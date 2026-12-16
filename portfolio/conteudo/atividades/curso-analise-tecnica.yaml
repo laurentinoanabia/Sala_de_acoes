@@ -68,6 +68,7 @@ documentos:
   - materiais/analise-tecnica/curso/TIMS3_medias_moveis_9_21.html
   - materiais/analise-tecnica/curso/Folha_MACD_ALOS3_TIMS3.html
 links:
+  - {rotulo: "Atividades 1 a 6 da mentoria (fichas corrigidas, temas e gabarito)", url: ../atividades-mentoria-alos3/}
   - {rotulo: "Resumos de estudo do curso (caps. 3, 5, 6, 7 e 11)", url: ../resumos-analise-tecnica/}
   - {rotulo: "Atividade de MACD e MACDS em ALOS3 e TIMS3 (janela de 01/10/2025)", url: ../../analise-tecnica/macd-alos3-tims3/}
 fontes:
