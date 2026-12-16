@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 16/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/CSMG3/`
+(página no portfólio: fundamentalista/base/CSMG3/). Metodologia em `docs/base-fundamentalista.md`.
+- A composição do capital na CVM vem em milhares de ações: a base multiplica por 1.000, conferido com o LPA da DRE (razão 999,4 em 2023).
+- Nenhuma reapresentação nas linhas conferidas; nenhuma inconsistência.
+- Conferência 3T26 com a imprensa (InfoMoney e Times Brasil, 09/11/2026): lucro líquido R$ 335,7 mi confere; EBITDA CVM R$ 823 mi = ajustado R$ 828 mi menos o não recorrente de R$ 5,1 mi.
+- Diferenças de critério: receita da base R$ 2,40 bi inclui a receita de construção (divulgada sem ela: R$ 2,03 bi); dívida bruta da base R$ 9,01 bi x R$ 9,37 bi divulgada (a companhia soma derivativos e arrendamentos, R$ 0,36 bi; dívida líquida R$ 8,09 bi x R$ 8,45 bi); CAPEX 9M R$ 2,47 bi pela DFC (caixa) x R$ 2,33 bi divulgado.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
