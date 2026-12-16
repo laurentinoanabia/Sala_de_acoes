@@ -7,6 +7,7 @@ analise-tecnica/macd-alos3-tims3/
 atividades/
 atividades/analise-dfp-braskem-2025/
 atividades/apresentacao-klabin/
+atividades/atividades-mentoria-alos3/
 atividades/aula-tesouro-direto-cdb/
 atividades/balanco-vertical-klabin/
 atividades/base-fundamentalista-cvm/
@@ -32,9 +33,17 @@ biblioteca/2026-s48-boletim-setorial-basico/
 biblioteca/2026-s49-boletim-setorial-basico/
 biblioteca/2026-s49-setor-basico-resumo/
 biblioteca/2026-s50-boletim-setorial-basico/
+biblioteca/2026-s50-roteiro-5min/
+biblioteca/2026-s50-setor-basico-resumo/
 biblioteca/alos3-medias-moveis-9-21/
 biblioteca/analise-de-balanco/
 biblioteca/analise-dos-dados-pesquisa-ufpb/
+biblioteca/atividade-01-suporte-e-resistencia/
+biblioteca/atividade-02-teoria-de-dow/
+biblioteca/atividade-03-medias-moveis/
+biblioteca/atividade-04-macd/
+biblioteca/atividade-05-ifr-obv-bollinger/
+biblioteca/atividade-06-padroes-graficos/
 biblioteca/aula-tendencias-fases-e-volume/
 biblioteca/aula2-tesouro-direto-na-pratica-slides/
 biblioteca/boletas-alos3-tims3-dow/
@@ -67,6 +76,7 @@ biblioteca/guia-consolidado-indicadores/
 biblioteca/guia-da-apresentacao-klabin/
 biblioteca/guia-de-estudos-analise-tecnica/
 biblioteca/guia-de-estudos-indices-de-mercado/
+biblioteca/indice-pontos-a-conferir-e-gabarito/
 biblioteca/klabin-x-suzano-plano-de-negocios/
 biblioteca/klbn11-3t26/
 biblioteca/klbn11-apresentacao-2025-3t26/
@@ -75,6 +85,7 @@ biblioteca/materiais-analise-tecnica-curso-exercicios-alos3-medias-moveis-9-21-p
 biblioteca/materiais-analise-tecnica-curso-exercicios-exercicio-02-alos3-dow-xlsx/
 biblioteca/materiais-analise-tecnica-curso-exercicios-tims3-medias-moveis-9-21-pdf/
 biblioteca/materiais-apresentacoes-2026-s49-setor-basico-resumo-pptx/
+biblioteca/materiais-apresentacoes-2026-s50-setor-basico-resumo-pptx/
 biblioteca/materiais-estudos-analise-tecnica-resumo-cap11-medias-moveis-pdf/
 biblioteca/mercado-de-celulose-e-embalagens/
 biblioteca/monitor-rf-rv-semana44-final/
@@ -126,6 +137,13 @@ biblioteca/sintese-setor-basico-2026-11-05/
 biblioteca/sintese-setor-basico-2026-11-09/
 biblioteca/suzb3-3t26/
 biblioteca/suzb3-plano-de-negocios-2025-3t26/
+biblioteca/tema-bollinger/
+biblioteca/tema-ifr/
+biblioteca/tema-medias-moveis-e-macd/
+biblioteca/tema-padroes-graficos/
+biblioteca/tema-suporte-e-resistencia/
+biblioteca/tema-teoria-de-dow/
+biblioteca/tema-volume-e-obv/
 biblioteca/tims3-medias-moveis-9-21/
 biblioteca/tribunal-poupanca-x-tesouro/
 biblioteca/ugpa3-3t26/

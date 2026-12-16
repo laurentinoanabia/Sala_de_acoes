@@ -619,8 +619,15 @@ class Site:
                          site=self, arq=arq, gh=self.link_repo, gh_rotulo=("Ver no GitHub" if self.repo_publico else "Ver no GitHub (acesso restrito)"),
                          areas_nomes=AREAS_NOMES, hoje=date.today(), **ctx)
         # só materiais/ e boletins/ viram cópia no site; arquivos de trabalho (carteira/, empresas/...) apontam para o GitHub
-        out = re.sub(r'"@REPO@([^"]+)"', lambda m: '"' + ((arq(m.group(1)) if m.group(1).startswith(("materiais/", "boletins/")) else None)
-                                                          or self.link_repo(m.group(1))) + '"', out)
+        def repo(alvo):
+            caminho, _, ancora = alvo.partition("#")
+            d = doc_by_path.get(caminho)
+            if d is not None and d["ext"] == ".md" and d.get("publicar", True):
+                # outro .md da biblioteca: abre a página do documento, não o arquivo cru
+                return f"{rel}biblioteca/{d['id']}/" + (f"#{ancora}" if ancora else "")
+            return ((arq(caminho) if caminho.startswith(("materiais/", "boletins/")) else None)
+                    or self.link_repo(caminho)) + (f"#{ancora}" if ancora else "")
+        out = re.sub(r'"@REPO@([^"]+)"', lambda m: '"' + repo(m.group(1)) + '"', out)
         dest = self.destino / rota / "index.html" if rota else self.destino / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(out, encoding="utf-8")
@@ -741,9 +748,12 @@ class Site:
             self.indexar(a["titulo"], f"analise-tecnica/{a['id']}/", "analise-tecnica", "Análise técnica", txt,
                          a["data"].year if a["data"] else None)
         ativs = [x for x in self.atividades if x.get("area") == "analise-tecnica"]
+        roteiro = ler_yaml(CONTEUDO / "mentoria-analise-tecnica.yaml") if (CONTEUDO / "mentoria-analise-tecnica.yaml").exists() else {}
+        for e in roteiro.get("etapas", []):
+            e["data"] = para_data(e.get("data"))
         self.escrever("analise-tecnica/", "tecnica_indice.html", "Análise Técnica", "analise-tecnica",
                       "Análises gráficas de ativos: indicadores, sinais, hipóteses e resultados.",
-                      tecnicas=self.tecnicas, ativs=ativs)
+                      tecnicas=self.tecnicas, ativs=ativs, roteiro=roteiro)
 
     def pag_educacao(self):
         e = self.educ

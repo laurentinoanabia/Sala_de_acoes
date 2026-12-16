@@ -511,3 +511,110 @@ materiais/analise-tecnica/curso/resumos/Resumo_Cap11_Medias_Moveis.docx:
   tipo: Resumo de estudo
   area: analise-tecnica
   projeto: "Resumos de análise técnica"
+
+# --- Análise técnica: atividades 1 a 6 (fichas Trade001–Trade006) e temas, incluídos em 16/12/2026
+materiais/analise-tecnica/curso/atividades/Atividade_01_Suporte_e_Resistencia.md:
+  titulo: "Atividade 1 (Trade001) — suporte e resistência na ALOS3, ficha corrigida"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "S&R +17,57% em 5 operações (corrigido de 14,57%)."
+materiais/analise-tecnica/curso/atividades/Atividade_02_Teoria_de_Dow.md:
+  titulo: "Atividade 2 (Trade002) — Teoria de Dow na ALOS3, ficha corrigida"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "Dow +9,83% em 5 operações e 145 dias posicionada."
+materiais/analise-tecnica/curso/atividades/Atividade_03_Medias_Moveis.md:
+  titulo: "Atividade 3 (Trade003) — médias móveis 9 e 21 na ALOS3, ficha corrigida"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "M&P (preço × média) +2,20% · M&M (9 × 21) −0,10%."
+materiais/analise-tecnica/curso/atividades/Atividade_04_MACD.md:
+  titulo: "Atividade 4 (Trade004) — MACD e linha de sinal na ALOS3, ficha corrigida"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "MACD −1,41% · MACDS +2,41% (pay offs corrigidos)."
+materiais/analise-tecnica/curso/atividades/Atividade_05_IFR_OBV_Bollinger.md:
+  titulo: "Atividade 5 (Trade005) — IFR, OBV e Bollinger na ALOS3, ficha corrigida"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "IFR +5,86% · OBV +4,90% · Bollinger +12,48%."
+materiais/analise-tecnica/curso/atividades/Atividade_06_Padroes_Graficos.md:
+  titulo: "Atividade 6 (Trade006) — padrões gráficos com projeção (roteiro)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Exercício
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "Ficha entregue em branco; passo a passo e modelo para preencher."
+materiais/analise-tecnica/curso/atividades/Indice_pontos_a_conferir_e_gabarito.md:
+  titulo: "Atividades 1 a 6 — índice, pontos a conferir e gabarito"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Índice
+  area: analise-tecnica
+  projeto: "Atividades da mentoria (Trade001–Trade006)"
+  descricao: "Resultados corrigidos das 6 fichas, 8 pontos a conferir e gabarito das perguntas de treino."
+materiais/analise-tecnica/curso/temas/Tema_Suporte_e_Resistencia.md:
+  titulo: "Tema — suporte e resistência"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"
+materiais/analise-tecnica/curso/temas/Tema_Teoria_de_Dow.md:
+  titulo: "Tema — Teoria de Dow"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"
+materiais/analise-tecnica/curso/temas/Tema_Volume_e_OBV.md:
+  titulo: "Tema — volume e OBV"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"
+materiais/analise-tecnica/curso/temas/Tema_Medias_Moveis_e_MACD.md:
+  titulo: "Tema — médias móveis e MACD"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"
+materiais/analise-tecnica/curso/temas/Tema_IFR.md:
+  titulo: "Tema — IFR (Índice de Força Relativa)"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"
+materiais/analise-tecnica/curso/temas/Tema_Bollinger.md:
+  titulo: "Tema — Bandas de Bollinger"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"
+materiais/analise-tecnica/curso/temas/Tema_Padroes_Graficos.md:
+  titulo: "Tema — padrões gráficos e projeção de objetivos"
+  autoria: Ana Beatriz Laurentino
+  data: 2026-12-15
+  tipo: Resumo de estudo
+  area: analise-tecnica
+  projeto: "Temas de análise técnica"

@@ -9,6 +9,22 @@
   <p class="lead">Trabalhos da Mentoria de Análise Técnica. Cada análise separa o que o gráfico mostra (observação), a leitura que se faz dele (hipótese) e o que os números confirmaram (conclusão). Nenhuma projeção é apresentada como certeza.</p>
 </header>
 
+{% if roteiro and roteiro.etapas %}
+<section class="secao">
+  <h2>{{ roteiro.titulo }}</h2>
+  {% if roteiro.texto %}<p>{{ roteiro.texto }}</p>{% endif %}
+  <div class="tabela-rolagem"><table class="tabela">
+    <caption class="vh">Etapas da mentoria de análise técnica</caption>
+    <thead><tr><th scope="col">Data</th><th scope="col">Etapa</th><th scope="col">Tema</th><th scope="col">Resultado</th></tr></thead>
+    <tbody>{% for e in roteiro.etapas %}
+    <tr><td>{{ e.data|data }}</td><th scope="row"><a href="{{ rel }}{{ e.link }}">{{ e.etapa }}</a></th><td>{{ e.tema }}</td><td>{{ e.resultado or '—' }}</td></tr>{% endfor %}
+    </tbody>
+  </table></div>
+  <p class="nota">Pay off de 1 ação por operação, só com o preço (sem proventos). Fichas conferidas nas cotações diárias do Yahoo Finance; detalhes e pontos a conferir em cada página.</p>
+</section>
+{% endif %}
+
+<h2>Análises calculadas</h2>
 <div class="tabela-rolagem"><table class="tabela">
   <caption class="vh">Análises por ativo, período e indicador</caption>
   <thead><tr><th scope="col">Análise</th><th scope="col">Ativos</th><th scope="col">Janela</th><th scope="col">Timeframe</th><th scope="col">Indicadores</th><th scope="col">Data</th></tr></thead>

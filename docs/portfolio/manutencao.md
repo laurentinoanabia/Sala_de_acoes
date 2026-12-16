@@ -18,6 +18,7 @@ CSV ou adiciona PDFs, e o site se refaz sozinho a cada push no `main`.
 |---|---|
 | Nova atividade ou projeto | `portfolio/conteudo/atividades/<id>.yaml` (copie `_modelo.yaml`). O nome do arquivo vira o endereço |
 | Nova análise técnica | `portfolio/conteudo/analise-tecnica/<id>.yaml` + série em CSV (`ticker,data,fechamento,macd,sinal,histograma`) |
+| Nova etapa da mentoria de análise técnica | Linha em `portfolio/conteudo/mentoria-analise-tecnica.yaml` (tabela "Todas as atividades da mentoria" no topo da página Análise técnica) |
 | Novo setor | `portfolio/conteudo/setores/<id>.yaml` (modelo: `basico.yaml`) |
 | Educação Financeira | `portfolio/conteudo/educacao-financeira.yaml` (pesquisa com o CORECON-PB: blocos, gráficos, achados) + arquivos em `materiais/educacao-financeira/`. Aulas e dinâmicas são atividades com `area: educacao-financeira` e aparecem no fim da página |
 | Gráfico de barras numa atividade | Campo `graficos` no YAML: `titulo`, `itens: [[rótulo, valor], ...]`, `sufixo`, `casas`, `sinal: false` para contagens, `apos: <título da seção>` para posicionar |

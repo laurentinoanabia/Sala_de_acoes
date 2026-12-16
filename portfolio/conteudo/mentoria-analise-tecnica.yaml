@@ -1,0 +1,20 @@
+# Roteiro da Mentoria de Análise Técnica, mostrado no topo da página "Análise técnica".
+# Uma linha por etapa, em ordem de data. "link" é relativo à raiz do site. Resultados já corrigidos.
+titulo: Todas as atividades da mentoria
+texto: >-
+  Mentoria de Análise Técnica do Programa de Trainee 2026 da Sala de Ações UFPB, com o Prof. Dr. Sinézio
+  Fernandes Maia. Cada etapa junta a teoria do livro (Pring) e uma boleta na ALOS3 (e, em parte, na TIMS3),
+  1 ação por operação, na janela de 30/10/2025 a 30/10/2026. Referências: Buy and Hold −4,97% e Teórica +46,62% (ALOS3).
+etapas:
+  - {data: 2026-11-16, etapa: Guia de estudos, tema: "Dow, candles, tendência, S&R, volume, indicadores, padrões, risco", resultado: "", link: atividades/curso-analise-tecnica/}
+  - {data: 2026-11-23, etapa: "Resumos dos caps. 3, 5, 6, 7 e 11", tema: "Dow, suportes e resistências, linhas de tendência, volume, médias móveis", resultado: "", link: atividades/resumos-analise-tecnica/}
+  - {data: 2026-11-23, etapa: Atividade 1 (Trade001), tema: Suporte e resistência, resultado: "S&R +17,57%", link: biblioteca/atividade-01-suporte-e-resistencia/}
+  - {data: 2026-11-25, etapa: Atividade 2 (Trade002), tema: Teoria de Dow, resultado: "Dow +9,83%", link: biblioteca/atividade-02-teoria-de-dow/}
+  - {data: 2026-11-26, etapa: Relatórios de ALOS3 e TIMS3, tema: "Tendências, fases, volume, congestões e boleta de Dow", resultado: "Dow +9,83% (ALOS3) · +2,34% (TIMS3)", link: atividades/curso-analise-tecnica/}
+  - {data: 2026-12-03, etapa: Atividade 3 (Trade003), tema: Médias móveis 9 e 21, resultado: "M&P +2,20% · M&M −0,10%", link: biblioteca/atividade-03-medias-moveis/}
+  - {data: 2026-12-10, etapa: Atividade 4 (Trade004), tema: MACD e linha de sinal, resultado: "MACD −1,41% · MACDS +2,41%", link: biblioteca/atividade-04-macd/}
+  - {data: 2026-12-10, etapa: MACD calculado pregão a pregão, tema: "MACD 12/26/9 em ALOS3 e TIMS3", resultado: "MACDS +33,81% (ALOS3) · +10,66% (TIMS3)", link: analise-tecnica/macd-alos3-tims3/}
+  - {data: 2026-12-14, etapa: Atividade 5 (Trade005), tema: "IFR, OBV e Bandas de Bollinger", resultado: "IFR +5,86% · OBV +4,90% · Bollinger +12,48%", link: biblioteca/atividade-05-ifr-obv-bollinger/}
+  - {data: 2026-12-14, etapa: "Estudo de OBV, IFR e Bollinger", tema: "Os três indicadores em ALOS3 e TIMS3, comparados com o MACD", resultado: "", link: atividades/obv-ifr-bollinger-alos3-tims3/}
+  - {data: 2026-12-15, etapa: Atividade 6 (Trade006), tema: Padrões gráficos com projeção, resultado: "a preencher", link: biblioteca/atividade-06-padroes-graficos/}
+  - {data: 2026-12-15, etapa: "Índice, pontos a conferir e gabarito", tema: "Teoria organizada em 7 temas e perguntas de treino", resultado: "", link: atividades/atividades-mentoria-alos3/}
