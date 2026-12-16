@@ -4,7 +4,7 @@
 #
 # _processar: empresas já liberadas na base (ritmo pedido pela líder: carteira primeiro, uma empresa por dia).
 # Ordem: SBSP3, KLBN11, CSMG3, PRIO3, RECV3 e depois as outras 15 na ordem de carteira/basico.csv.
-_processar: [SBSP3, KLBN11]
+_processar: [SBSP3, KLBN11, CSMG3]
 # _carteira: as 5 empresas escolhidas pelo setor (pesos iguais desde 31/12/2025)
 _carteira: [KLBN11, CSMG3, SBSP3, PRIO3, RECV3]
 
@@ -17,6 +17,19 @@ SBSP3:
       entram na DRE com margem próxima de zero. Margens e prazos calculados sobre a receita total ficam
       menores do que os do release, que costuma excluir a construção. O valor da receita de construção
       está nas notas explicativas (não é conta padronizada da CVM).
+
+CSMG3:
+  segmento: saneamento
+  observacoes_setor:
+    receita_construcao: >-
+      Concessão de saneamento (ICPC 01/IFRIC 12): a receita de construção da infraestrutura entra na
+      receita líquida da DRE, com custo equivalente. No 3T26 a base mostra R$ 2,40 bilhões e a companhia
+      divulga R$ 2,03 bilhões de receita de água, esgoto e resíduos, sem a construção. Margens sobre a
+      receita total ficam menores que as do release.
+    divida: >-
+      A dívida divulgada pela companhia (R$ 9,37 bilhões no 3T26) soma às contas de empréstimos e
+      debêntures os derivativos (2.01.05.02.10 e 2.02.02.02.11) e os arrendamentos (2.01.05.02.09 e
+      2.02.02.02.08), cerca de R$ 0,36 bilhão. A base segue só 2.01.04 + 2.02.01 (decisão de 14/12/2026).
 
 # Tickers que não aparecem no FCA (valores mobiliários) da CVM: CNPJ informado aqui e aceito só
 # se existir no cadastro oficial (cad_cia_aberta.csv); confira a denominação em dados/cvm/empresas.csv.

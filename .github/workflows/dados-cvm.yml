@@ -64,5 +64,9 @@ jobs:
               || echo "Não foi possível abrir o PR automaticamente; o branch $RAMO foi enviado."
           else
             git commit -m "Base CVM: dados coletados em ${DATA}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+            # o branch pode ter recebido commits durante a coleta: integra antes de enviar
+            for t in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
+              sleep 10
+            done
           fi
