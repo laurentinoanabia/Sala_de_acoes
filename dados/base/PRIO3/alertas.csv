@@ -1,0 +1,4 @@
+ticker;nivel;periodo;tema;mensagem
+PRIO3;aviso;2024;reapresentação;"Exercício 2024: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2025, ITR 30/06/2025, ITR 30/09/2025, ITR 31/03/2025 (1 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
+PRIO3;info;31/03/2024;ações;Total de ações mudou de 887,229,147 para 892,059,934 (+0.54%) entre 31/12/2023 e 31/03/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+PRIO3;info;31/12/2025;ações;Total de ações mudou de 896,346,173 para 869,455,788 (-3.00%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
