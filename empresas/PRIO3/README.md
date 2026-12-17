@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 17/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/PRIO3/`
+(página no portfólio: fundamentalista/base/PRIO3/). Metodologia em `docs/base-fundamentalista.md`.
+- A PRIO informou a D&A da DVA (7.04.01) com sinal trocado no ITR 1T23; a base passou a usar o valor absoluto nesse caso (EBITDA 1T23 de R$ 1,22 bi para R$ 1,82 bi, conferido com a DFC). Regra geral, vale para todas.
+- 2024 usa valores reapresentados (lucro 6M24 de R$ 2,47 bi para R$ 2,52 bi).
+- Ações: +0,54% no 1T24 e −3,0% no 4T25 (total com tesouraria); a queda é compatível com cancelamento de ações em tesouraria, a conferir no fato relevante.
+- Conferência 3T26: o release é em dólar (Times Brasil, 05/11/2026: receita US$ 1,37 bi, EBITDA US$ 1,135 bi, lucro US$ 521 mi, dívida líquida US$ 3,46 bi). A base (CVM, em reais) traz receita R$ 8,37 bi, EBITDA R$ 5,99 bi, lucro R$ 2,64 bi e dívida líquida R$ 18,53 bi. Câmbios implícitos: lucro 5,06, EBITDA 5,28, dívida 5,36 e receita 6,11. A receita destoa e deve ser conferida no ITR/release em reais.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

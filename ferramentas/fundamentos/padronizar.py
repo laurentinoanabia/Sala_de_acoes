@@ -85,7 +85,8 @@ LINHAS = [
      {"conta": "3.11.01", "se_zero": "3.11"}),
     # DVA (fonte da depreciação, amortização e exaustão e da receita bruta)
     ("depreciacao_amortizacao", "Depreciação, Amortização e Exaustão (DVA)", "DVA", "fluxo",
-     {"conta": "7.04.01", "sinal": -1}),
+     # D&A é sempre redução: algumas empresas preenchem 7.04.01 com sinal trocado em alguns documentos
+     {"conta": "7.04.01", "sinal": -1, "nao_negativo": True}),
     ("receitas_dva", "Receitas (DVA 7.01; referência, não é a receita bruta)", "DVA", "fluxo",
      {"conta": "7.01"}),
     # DFC
@@ -200,6 +201,10 @@ def extrair(emp: EmpresaCVM, tipo: str, dt: str, natureza: str, ordem: str = "Ú
                                      f"{regra['se_zero']} (a empresa não preenche {regra['conta']}; sem segregação de não controladores)",
                                      [_origem(doc, dem, esc, l2, sinal)])
                     continue
+            if regra.get("nao_negativo") and l.valor * sinal < 0:
+                out[lid] = Valor(l.valor * -sinal, f"CVM {regra['conta']} (informada com sinal trocado no documento; usado o valor absoluto)",
+                                 [_origem(doc, dem, esc, l, -sinal)])
+                continue
             out[lid] = Valor(l.valor * sinal, f"CVM {regra['conta']}", [_origem(doc, dem, esc, l, sinal)])
         else:
             b = regra["busca"]
