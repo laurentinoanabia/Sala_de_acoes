@@ -2,6 +2,7 @@
 arquivos/base/CSMG3_base_fundamentalista.xlsx
 arquivos/base/KLBN11_base_fundamentalista.xlsx
 arquivos/base/PRIO3_base_fundamentalista.xlsx
+arquivos/base/RECV3_base_fundamentalista.xlsx
 arquivos/base/SBSP3_base_fundamentalista.xlsx
 arquivos/boletins/2T26/SBSP3_2T26.pdf
 arquivos/boletins/3T26/BRAP4_3T26.pdf

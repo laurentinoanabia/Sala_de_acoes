@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+RECV3;2023;Ativo Total;6829184.0;6784328.0;44856.0;0.66
+RECV3;2023;Patrimônio Líquido (total, inclui não controladores);4517883.0;4517883.0;0.0;0.0
+RECV3;2023;Dívida Bruta;902980.0;902980.0;0.0;0.0
+RECV3;2023;Caixa e Aplicações Financeiras (circulante);507356.0;421006.0;86350.0;20.51
+RECV3;2023;Dívida Líquida;395624.0;481974.0;-86350.0;-17.92
+RECV3;2023;Receita Líquida;2814361.0;765317.0;2049044.0;267.74
+RECV3;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);679817.0;649290.0;30527.0;4.7
+RECV3;2023;Lucro Líquido Consolidado do Período;708938.0;708938.0;0.0;0.0
+RECV3;2023;Lucro Líquido Atribuído aos Controladores;708938.0;708938.0;0.0;0.0
+RECV3;2023;Fluxo de Caixa Operacional;1391806.0;309194.0;1082612.0;350.14
+RECV3;2024;Ativo Total;7437571.0;7337876.0;99695.0;1.36
+RECV3;2024;Patrimônio Líquido (total, inclui não controladores);4235277.0;4235277.0;0.0;0.0
+RECV3;2024;Dívida Bruta;1792321.0;1792321.0;0.0;0.0
+RECV3;2024;Caixa e Aplicações Financeiras (circulante);1057487.0;765787.0;291700.0;38.09
+RECV3;2024;Dívida Líquida;734834.0;1026534.0;-291700.0;-28.42
+RECV3;2024;Receita Líquida;3264554.0;2884640.0;379914.0;13.17
+RECV3;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);948220.0;957580.0;-9360.0;-0.98
+RECV3;2024;Lucro Líquido Consolidado do Período;437498.0;437498.0;0.0;0.0
+RECV3;2024;Lucro Líquido Atribuído aos Controladores;437498.0;437498.0;0.0;0.0
+RECV3;2024;Fluxo de Caixa Operacional;2219127.0;1866803.0;352324.0;18.87
+RECV3;2025;Ativo Total;8668015.0;8597497.0;70518.0;0.82
+RECV3;2025;Patrimônio Líquido (total, inclui não controladores);4330716.0;4330716.0;0.0;0.0
+RECV3;2025;Dívida Bruta;3105016.0;3105016.0;0.0;0.0
+RECV3;2025;Caixa e Aplicações Financeiras (circulante);1625018.0;1367861.0;257157.0;18.8
+RECV3;2025;Dívida Líquida;1479998.0;1737155.0;-257157.0;-14.8
+RECV3;2025;Receita Líquida;3157609.0;2712778.0;444831.0;16.4
+RECV3;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);721579.0;685104.0;36475.0;5.32
+RECV3;2025;Lucro Líquido Consolidado do Período;638352.0;638352.0;0.0;0.0
+RECV3;2025;Lucro Líquido Atribuído aos Controladores;638352.0;638352.0;0.0;0.0
+RECV3;2025;Fluxo de Caixa Operacional;1504449.0;1208265.0;296184.0;24.51

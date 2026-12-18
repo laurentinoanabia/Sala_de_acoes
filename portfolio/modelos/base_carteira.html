@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "_macros.html" import migalhas %}
+{% block conteudo %}
+<div class="largura">
+{{ migalhas([('fundamentalista/', 'Fundamentalista'), ('fundamentalista/base/', 'Base CVM'), (None, 'Carteira')], rel) }}
+<header class="pagina-cab">
+  <p class="sobretitulo">Base fundamentalista · Carteira</p>
+  <h1>Carteira do Setor Básico: comparativo</h1>
+  <p class="lead">As cinco empresas da carteira lado a lado, com os mesmos critérios: dados contábeis da CVM nos últimos 12 meses (LTM) e indicadores de mercado na data atual (cotações de fonte complementar).</p>
+  <p class="selos"><span class="selo">Fonte contábil: CVM</span> <span class="selo">Cotações: fonte complementar</span></p>
+</header>
+
+<section class="bloco">
+  <h2>Valores em R$ bilhões</h2>
+  <div class="tabela-rolagem"><table class="tabela tabela-comparativo">
+    <thead><tr><th scope="col">Linha</th>{% for c in cols %}<th scope="col" class="n"><a href="{{ rel }}fundamentalista/base/{{ c.ticker }}/">{{ c.ticker }}</a></th>{% endfor %}</tr></thead>
+    <tbody>{% for v in valores %}<tr><th scope="row">{{ v.nome }}</th>{% for x in v.cel %}<td class="n">{{ x if x is not none else '—' }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  <p class="nota">Receita, EBITDA e lucro: últimos 12 meses até o {{ cols[0].q }}. Dívida líquida no fim do último trimestre, pelo critério da base (empréstimos e debêntures − caixa − aplicações). Cada empresa tem diferenças de critério com o próprio release, registradas na sua página.</p>
+</section>
+
+{% for b in blocos %}
+<section class="bloco">
+  <h2>{{ b.titulo }}</h2>
+  <div class="tabela-rolagem"><table class="tabela tabela-comparativo">
+    <thead><tr><th scope="col">Indicador</th>{% for c in cols %}<th scope="col">{{ c.ticker }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for l in b.linhas %}<tr>
+      <th scope="row"><a href="{{ rel }}fundamentalista/base/dicionario/">{{ l.d.nome }}</a><br><span class="nota">{{ l.d.leitura }}</span></th>
+      {% for x in l.cel %}<td class="celula-barra{% if x.melhor %} melhor{% endif %}"><span class="barra{% if x.neg %} barra-neg{% endif %}" style="width: {{ x.w }}%"></span><span class="valor">{{ x.t }}</span></td>{% endfor %}
+    </tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+{% endfor %}
+
+<section class="bloco">
+  <h2>Como ler</h2>
+  <ul>
+    <li>A célula destacada é a melhor da linha pela leitura do indicador ("maior, melhor" ou "menor, melhor"); indicadores de contexto não têm destaque.</li>
+    <li>As barras são proporcionais ao maior valor absoluto da linha; valores negativos aparecem em outra cor.</li>
+    <li>Saneamento (Sabesp e Copasa) tem receita de construção na DRE, o que reduz as margens sobre a receita total; Klabin tem ativos biológicos; PRIO publica o release em dólar. Compare com essas diferenças em mente.</li>
+  </ul>
+  <p class="nota">Exercício acadêmico, sem recomendação de investimento.</p>
+</section>
+</div>
+{% endblock %}

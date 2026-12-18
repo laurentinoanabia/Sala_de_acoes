@@ -254,8 +254,8 @@ dos valores.
 ## 10. Próximos passos
 
 Uma empresa por dia (seção 9): acrescentar o ticker em `_processar` de `config/empresas.yaml`,
-revisar os alertas, ajustar as regras de busca onde o CAPEX ou os dividendos não forem
-identificados, e montar o painel comparativo das cinco empresas da carteira, com leitura por segmento
-(saneamento, petróleo onshore e offshore, papel e embalagens).
+revisar os alertas e ajustar as regras de busca onde o CAPEX ou os dividendos não forem
+identificados. O comparativo das cinco empresas da carteira está em `fundamentalista/base/carteira/`
+(gerado por `ferramentas/fundamentos/site_base.py` quando as cinco estão na base).
 
 *Exercício acadêmico, sem recomendação de investimento.*

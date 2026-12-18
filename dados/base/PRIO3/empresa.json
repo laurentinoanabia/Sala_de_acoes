@@ -16,7 +16,7 @@
   "data_extracao": "2026-12-17T11:26:17Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-17T11:28:27Z",
+ "gerado_em": "2026-12-18T11:26:01Z",
  "anos": [
   2023,
   2024,
@@ -37263,26 +37263,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2024, R$)": 40.150001525878906,
       "Ações em circulação (CVM)": 817001392,
       "Valor de mercado (R$ mil) (30/12/2024)": 32802607.13544519,
       "Dividendos e JCP pagos 12m (2024)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2024, R$)": 40.150001525878906,
       "Ações em circulação (CVM)": 817001392,
       "Valor de mercado (R$ mil) (30/12/2024)": 32802607.13544519,
       "Proventos declarados 12m (2024)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -37745,26 +37745,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2025, R$)": 41.41999816894531,
       "Ações em circulação (CVM)": 809922731,
       "Valor de mercado (R$ mil) (30/12/2025)": 33546998.035007186,
       "Dividendos e JCP pagos 12m (2025)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2025, R$)": 41.41999816894531,
       "Ações em circulação (CVM)": 809922731,
       "Valor de mercado (R$ mil) (30/12/2025)": 33546998.035007186,
       "Proventos declarados 12m (2025)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -41938,26 +41938,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2024, R$)": 40.150001525878906,
       "Ações em circulação (CVM)": 817001392,
       "Valor de mercado (R$ mil) (30/12/2024)": 32802607.13544519,
       "Dividendos e JCP pagos 12m (LTM 4T24)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2024, R$)": 40.150001525878906,
       "Ações em circulação (CVM)": 817001392,
       "Valor de mercado (R$ mil) (30/12/2024)": 32802607.13544519,
       "Proventos declarados 12m (LTM 4T24)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -42648,26 +42648,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (31/03/2025, R$)": 39.79999923706055,
       "Ações em circulação (CVM)": 815148231,
       "Valor de mercado (R$ mil) (31/03/2025)": 32442898.971891254,
       "Dividendos e JCP pagos 12m (LTM 1T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (31/03/2025, R$)": 39.79999923706055,
       "Ações em circulação (CVM)": 815148231,
       "Valor de mercado (R$ mil) (31/03/2025)": 32442898.971891254,
       "Proventos declarados 12m (LTM 1T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -43358,26 +43358,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/06/2025, R$)": 42.400001525878906,
       "Ações em circulação (CVM)": 811348231,
       "Valor de mercado (R$ mil) (30/06/2025)": 34401166.23241915,
       "Dividendos e JCP pagos 12m (LTM 2T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/06/2025, R$)": 42.400001525878906,
       "Ações em circulação (CVM)": 811348231,
       "Valor de mercado (R$ mil) (30/06/2025)": 34401166.23241915,
       "Proventos declarados 12m (LTM 2T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -44068,26 +44068,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/09/2025, R$)": 38.130001068115234,
       "Ações em circulação (CVM)": 810348231,
       "Valor de mercado (R$ mil) (30/09/2025)": 30898578.91357529,
       "Dividendos e JCP pagos 12m (LTM 3T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/09/2025, R$)": 38.130001068115234,
       "Ações em circulação (CVM)": 810348231,
       "Valor de mercado (R$ mil) (30/09/2025)": 30898578.91357529,
       "Proventos declarados 12m (LTM 3T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -44778,26 +44778,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2025, R$)": 41.41999816894531,
       "Ações em circulação (CVM)": 809922731,
       "Valor de mercado (R$ mil) (30/12/2025)": 33546998.035007186,
       "Dividendos e JCP pagos 12m (LTM 4T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/12/2025, R$)": 41.41999816894531,
       "Ações em circulação (CVM)": 809922731,
       "Valor de mercado (R$ mil) (30/12/2025)": 33546998.035007186,
       "Proventos declarados 12m (LTM 4T25)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -45488,26 +45488,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (31/03/2026, R$)": 66.20999908447266,
       "Ações em circulação (CVM)": 807478706,
       "Valor de mercado (R$ mil) (31/03/2026)": 53463164.38499116,
       "Dividendos e JCP pagos 12m (LTM 1T26)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (31/03/2026, R$)": 66.20999908447266,
       "Ações em circulação (CVM)": 807478706,
       "Valor de mercado (R$ mil) (31/03/2026)": 53463164.38499116,
       "Proventos declarados 12m (LTM 1T26)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -46198,26 +46198,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/06/2026, R$)": 52.150001525878906,
       "Ações em circulação (CVM)": 798178706,
       "Valor de mercado (R$ mil) (30/06/2026)": 41625020.73582405,
       "Dividendos e JCP pagos 12m (LTM 2T26)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/06/2026, R$)": 52.150001525878906,
       "Ações em circulação (CVM)": 798178706,
       "Valor de mercado (R$ mil) (30/06/2026)": 41625020.73582405,
       "Proventos declarados 12m (LTM 2T26)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -46908,26 +46908,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/09/2026, R$)": 60.900001525878906,
       "Ações em circulação (CVM)": 792111206,
       "Valor de mercado (R$ mil) (30/09/2026)": 48239573.65406578,
       "Dividendos e JCP pagos 12m (LTM 3T26)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (30/09/2026, R$)": 60.900001525878906,
       "Ações em circulação (CVM)": 792111206,
       "Valor de mercado (R$ mil) (30/09/2026)": 48239573.65406578,
       "Proventos declarados 12m (LTM 3T26)": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
@@ -47386,26 +47386,26 @@
      ""
     ],
     "dy": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (16/12/2026, R$)": 54.5,
       "Ações em circulação (CVM)": 792111206,
       "Valor de mercado (R$ mil) (16/12/2026)": 43170060.727,
       "Dividendos e JCP pagos 12m (Atual (16/12/2026))": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "dy_declarado": [
-     null,
-     1,
+     0.0,
+     0,
      {
       "Cotação (16/12/2026, R$)": 54.5,
       "Ações em circulação (CVM)": 792111206,
       "Valor de mercado (R$ mil) (16/12/2026)": 43170060.727,
       "Proventos declarados 12m (Atual (16/12/2026))": 0.0
      },
-     "Não calculável."
+     "Nenhum provento no período (DY zero)."
     ],
     "payout": [
      0.0,
