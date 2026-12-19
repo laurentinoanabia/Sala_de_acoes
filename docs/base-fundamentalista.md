@@ -164,7 +164,7 @@ dos controladores.
 mesmo documento. Algumas companhias informam essa composição **em milhares de ações** e o arquivo da CVM
 não traz a escala. A base confere com a própria CVM: ações implícitas = lucro dos controladores ÷ lucro
 básico por ação (DRE 3.99, consolidada ou individual). Razão perto de 1.000 = quantidades multiplicadas por
-1.000, com alerta informativo; razão fora de 0,5–2 = alerta de dúvida. **Mais de uma classe:** valor de
+1.000, com alerta informativo; razão fora de 0,5–2 = alerta de dúvida. **Capital já líquido da tesouraria (Vale, 2026):** quando as ações implícitas no LPA do ano batem com o campo de capital integralizado (até 1%) e não com total − tesouraria (diferença acima de 2%), o campo é tratado como ações em circulação e a tesouraria é somada para obter o total, com aviso; uma data sem LPA herda a correção da data vizinha do mesmo ano se o total variou menos de 1%. **Mais de uma classe:** valor de
 mercado = ações ON × cotação ON + ações PN × cotação PN (classes em `config/empresas.yaml`). Quando há PNA
 e PNB (Usiminas, Braskem), a CVM só informa o total de PN, cotado pelo ticker PN mais líquido. A cotação
 exibida, o beta e o retorno usam o ticker da própria linha. **Units (Klabin, decidido em 14/12/2026):**
@@ -254,8 +254,8 @@ dos valores.
 ## 10. Próximos passos
 
 Uma empresa por dia (seção 9): acrescentar o ticker em `_processar` de `config/empresas.yaml`,
-revisar os alertas, ajustar as regras de busca onde o CAPEX ou os dividendos não forem
-identificados, e montar o painel comparativo das cinco empresas da carteira, com leitura por segmento
-(saneamento, petróleo onshore e offshore, papel e embalagens).
+revisar os alertas e ajustar as regras de busca onde o CAPEX ou os dividendos não forem
+identificados. O comparativo das cinco empresas da carteira está em `fundamentalista/base/carteira/`
+(gerado por `ferramentas/fundamentos/site_base.py` quando as cinco estão na base).
 
 *Exercício acadêmico, sem recomendação de investimento.*

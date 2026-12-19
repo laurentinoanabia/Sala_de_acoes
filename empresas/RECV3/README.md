@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 18/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/RECV3/`
+(página no portfólio: fundamentalista/base/RECV3/). Metodologia em `docs/base-fundamentalista.md`.
+- O LPA só é preenchido na DRE individual; a conferência da quantidade de ações usa a individual (razão perto de 1, ações em unidades).
+- Nenhuma reapresentação nas linhas conferidas; nenhuma inconsistência.
+- Conferência 3T26 com a imprensa (DGABC/Estadão, 05/11/2026): receita R$ 786,3 mi, EBITDA R$ 359,6 mi e lucro R$ 236,1 mi conferem exatamente.
+- Divergência de critério: dívida líquida da base R$ 1,56 bi (debêntures R$ 3,21 bi − caixa e aplicações R$ 1,66 bi) x R$ 1,2 bi divulgado. A diferença não se explica pelas contas padronizadas; conferir no release (possível efeito de hedge das debêntures em dólar).
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

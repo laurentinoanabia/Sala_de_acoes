@@ -176,7 +176,10 @@ fundamentalista/base/
 fundamentalista/base/CSMG3/
 fundamentalista/base/KLBN11/
 fundamentalista/base/PRIO3/
+fundamentalista/base/RECV3/
 fundamentalista/base/SBSP3/
+fundamentalista/base/VALE3/
+fundamentalista/base/carteira/
 fundamentalista/base/dicionario/
 metodologia/
 metodologia/base-fundamentalista/

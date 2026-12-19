@@ -369,6 +369,7 @@ class Base:
                               "total": tot, "tesouraria": tes, "circulacao": tot - tes, "arquivo": r["_arquivo"],
                               "versao": r["VERSAO"]}
         self._escala_acoes()
+        self._acoes_total_liquido()
         self.precos, self.eventos = {}, []
         classes = self.cfg.get("classes") or {"ON" if self.ticker[-1] == "3" else "PN": self.ticker}
         self.classes = classes
@@ -440,6 +441,61 @@ class Base:
         elif not 0.5 < med < 2:
             self.alerta("aviso", "—", "ações",
                         f"Quantidade de ações não bate com o LPA da DRE (razão {med:,.2f}); indicadores por ação e de mercado em dúvida. {txt}.")
+
+    def _lpa_implicito(self, t: str, dt: str):
+        """Ações implícitas no LPA básico acumulado do ano (lucro dos controladores / LPA), ou None."""
+        for esc in dict.fromkeys([self.emp.escopo(t, dt), "ind"]):
+            dre = {l.cd: l for l in self.emp.contas(t, dt, "DRE", esc, dt_ini=dt[:4] + "-01-01")}
+            lpa = next((l.valor for cd, l in sorted(dre.items()) if cd.startswith("3.99.01.") and l.valor), None)
+            ll = dre.get("3.11.01")
+            ll = ll.valor if ll and ll.valor else (dre["3.11"].valor if "3.11" in dre else None)
+            if lpa and ll:
+                return ll * 1000 / lpa
+        return None
+
+    def _acoes_total_liquido(self) -> None:
+        """Há companhias que preenchem o campo de capital integralizado já líquido das ações em tesouraria
+        (Vale em 2026). A base subtrairia a tesouraria duas vezes. Conferência objetiva com a própria CVM:
+        quando as ações implícitas no LPA batem com o campo 'total' (até 1%) e não com total − tesouraria
+        (diferença acima de 2%), o campo informado é tratado como ações em circulação. Uma data sem LPA
+        herda a correção da data vizinha do mesmo ano se o total informado variou menos de 1%."""
+        datas = sorted(self.acoes)
+        corrigidas, conf = set(), {}
+        for (t, dt) in self.emp.docs:
+            a = self.acoes.get(dt)
+            if not a or not a["tesouraria"] or not a["total"]:
+                continue
+            imp = self._lpa_implicito(t, dt)
+            if not imp:
+                continue
+            if abs(a["total"] / imp - 1) <= 0.01 and abs(a["circulacao"] / imp - 1) > 0.02:
+                corrigidas.add(dt)
+                conf[dt] = imp
+        for dt in list(corrigidas):
+            i = datas.index(dt)
+            for j in (i - 1, i + 1):
+                if 0 <= j < len(datas):
+                    v = datas[j]
+                    if v[:4] == dt[:4] and v not in corrigidas and self.acoes[v]["tesouraria"] \
+                            and abs(self.acoes[v]["total"] / self.acoes[dt]["total"] - 1) < 0.01 \
+                            and not self._lpa_implicito("ITR" if ("ITR", v) in self.emp.docs else "DFP", v):
+                        corrigidas.add(v)
+        if not corrigidas:
+            return
+        for dt in sorted(corrigidas):
+            a = self.acoes[dt]
+            a["on"] = a["on"] + (a["tesouraria"] if a["pn"] == 0 else 0)
+            a["circulacao"] = a["total"]
+            a["total"] = a["total"] + a["tesouraria"]
+            a["ajuste"] = ("campo de capital integralizado informado já líquido da tesouraria "
+                           + (f"(conferido pelo LPA: {conf[dt]:,.0f} ações implícitas)" if dt in conf
+                              else "(sem LPA nesta data; mesma situação da data vizinha conferida pelo LPA)"))
+        self.alerta("aviso", "—", "ações",
+                    "A composição do capital na CVM traz o capital integralizado já líquido das ações em tesouraria em "
+                    + ", ".join(data_br(d) for d in sorted(corrigidas))
+                    + ". A base usa o número informado como ações em circulação e soma a tesouraria para o total. "
+                    "Conferência (lucro dos controladores / LPA básico do ano): "
+                    + "; ".join(f"{data_br(d)}: {v:,.0f} ações implícitas" for d, v in sorted(conf.items())) + ".")
 
     def _fator_apos(self, d: str) -> float:
         return math.prod(f for (de, f) in self.eventos if de > d)

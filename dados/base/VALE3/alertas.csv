@@ -1,0 +1,9 @@
+ticker;nivel;periodo;tema;mensagem
+VALE3;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 3 versões entregues à CVM (v1 em 19/02/2025, v2 em 21/02/2025, v3 em 17/03/2025). A base usa a v3.
+VALE3;info;31/12/2025;reapresentação;DFP 31/12/2025 tem 2 versões entregues à CVM (v1 em 12/02/2026, v2 em 12/03/2026). A base usa a v2.
+VALE3;info;31/03/2025;reapresentação;ITR 31/03/2025 tem 2 versões entregues à CVM (v1 em 24/04/2025, v2 em 25/04/2025). A base usa a v2.
+VALE3;info;30/06/2026;reapresentação;ITR 30/06/2026 tem 3 versões entregues à CVM (v1 em 30/07/2026, v2 em 30/07/2026, v3 em 31/07/2026). A base usa a v3.
+VALE3;info;30/09/2026;reapresentação;ITR 30/09/2026 tem 2 versões entregues à CVM (v1 em 29/10/2026, v2 em 29/10/2026). A base usa a v2.
+VALE3;info;—;ações;"A composição do capital na CVM está em milhares de ações: quantidades multiplicadas por 1.000. Conferência (lucro dos controladores / LPA básico ÷ ações informadas): 31/12/2023: 1,015.16; 31/12/2024: 1,001.46; 31/12/2025: 998.78."
+VALE3;aviso;—;ações;"A composição do capital na CVM traz o capital integralizado já líquido das ações em tesouraria em 31/03/2026, 30/06/2026, 30/09/2026. A base usa o número informado como ações em circulação e soma a tesouraria para o total. Conferência (lucro dos controladores / LPA básico do ano): 31/03/2026: 4,271,673,820 ações implícitas; 30/06/2026: 4,264,002,680 ações implícitas; 30/09/2026: 4,261,156,285 ações implícitas."
+VALE3;info;31/03/2026;ações;Total de ações mudou de 4,539,007,000 para 4,437,160,000 (-2.24%) entre 31/12/2025 e 31/03/2026. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
