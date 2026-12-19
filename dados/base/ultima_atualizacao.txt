@@ -1,3 +1,3 @@
-processado: 2026-12-19T11:26:35Z
-coleta CVM: 2026-12-18T11:28:21Z
-cotações: 2026-12-18T11:29:30Z
+processado: 2026-12-19T11:29:39Z
+coleta CVM: 2026-12-19T11:28:02Z
+cotações: 2026-12-19T11:29:02Z
