@@ -1,8 +1,8 @@
 titulo: Boletim Setorial semanal — Setor Básico
 area: setorial
 tipo: Boletim
-data: 2026-12-11
-periodo: semanas 47 a 50 de 2026
+data: 2026-12-18
+periodo: semanas 47 a 51 de 2026
 destaque: false
 status: concluída
 resumo: >-
@@ -18,6 +18,9 @@ secoes:
       - Retorno do setor: média simples dos papéis; subsetores conforme `carteira/basico.csv`.
       - Pontos de atenção do Monitor (semanas curtas, feriados, base do "mês") registrados em cada edição.
       - Roteiro em [Metodologia › Boletim semanal](../../metodologia/boletim-semanal/).
+  - titulo: Destaques da semana 51 (fechamento de 18/12/2026)
+    texto: |
+      O Setor Básico caiu −0,89% na semana de 11/12 a 18/12, 0,82 p.p. pior que o Ibovespa (−0,07%), com 10 altas e 10 quedas em 20 papéis; CSN (−7,07%), Suzano (−6,81%, ex-JCP em 14/12), Bradespar (−5,27%) e Vale (−5,19%) puxaram a média, com o minério na menor cotação desde 2022, enquanto Petróleo & Gás (+1,00%) subiu com o petróleo. No ano, o Básico faz −4,57%, contra +2,82% do Ibovespa. Os preços vieram do stockanalysis.com, que revisou o fechamento de 11/12 depois da S50; a posição entre os setores não foi calculada, porque o Monitor parou em 03/12.
   - titulo: Destaques da semana 50 (fechamento de 11/12/2026)
     texto: |
       O Setor Básico caiu −5,94% na semana de 04/12 a 11/12, 2,94 p.p. pior que o Ibovespa (−3,00%), com 3 altas e 17 quedas em 20 papéis; CSN (−16,91%), Cosan (−15,32%) e Braskem (−14,36%) puxaram a média. No ano, o Básico voltou ao negativo (−3,97%, contra +2,89% do Ibovespa). Como o Monitor parou em 03/12, os preços da semana vieram do stockanalysis.com (conferidos com o Monitor em 30/11 e 03/12) e a posição entre os setores não foi calculada. A edição tem também uma apresentação de 5 minutos, com roteiro: as 5 escolhidas caíram −7,02% na semana e, com +6,95% no ano, ficaram abaixo do CDI estimado.
@@ -32,6 +35,7 @@ documentos:
   - materiais/boletins-semanais/2026-S48_Boletim_Setorial_Basico.pdf
   - materiais/boletins-semanais/2026-S49_Boletim_Setorial_Basico.pdf
   - materiais/boletins-semanais/2026-S50_Boletim_Setorial_Basico.pdf
+  - materiais/boletins-semanais/2026-S51_Boletim_Setorial_Basico.pdf
   - materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pptx
   - materiais/apresentacoes/2026-S49_Setor_Basico_Resumo.pdf
   - materiais/apresentacoes/2026-S50_Setor_Basico_Resumo.pptx
@@ -40,7 +44,9 @@ documentos:
   - boletins/semanal/dados/2026-11-26_BASICO.csv
   - boletins/semanal/dados/2026-12-03_BASICO.csv
   - boletins/semanal/dados/2026-12-11_BASICO.csv
+  - boletins/semanal/dados/2026-12-18_BASICO.csv
   - materiais/setor-basico/notas/boletim-setorial-basico-2026-11-26.md
 fontes:
   - Monitor 2026 (Google Sheets, aba BASICO), Sala de Ações UFPB.
   - stockanalysis.com (preços de 04/12 a 11/12/2026, semana 50).
+  - stockanalysis.com (preços de 11/12 a 18/12/2026, semana 51; fechamento de 11/12 revisado pela fonte).
