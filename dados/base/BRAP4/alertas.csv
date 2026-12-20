@@ -1,0 +1,24 @@
+ticker;nivel;periodo;tema;mensagem
+BRAP4;aviso;31/03/2024;escopo;"ITR 31/03/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/06/2024;escopo;"ITR 30/06/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/09/2024;escopo;"ITR 30/09/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/12/2024;escopo;"DFP 31/12/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/03/2025;escopo;"ITR 31/03/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/06/2025;escopo;"ITR 30/06/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/09/2025;escopo;"ITR 30/09/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/12/2025;escopo;"DFP 31/12/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/03/2026;escopo;"ITR 31/03/2026: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/06/2026;escopo;"ITR 30/06/2026: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/09/2026;escopo;"ITR 30/09/2026: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;info;2023;reapresentação;Exercício 2023 mantido como no documento original: o escopo (consolidado ou individual) difere entre o original e o comparativo em ITR 31/03/2023, ITR 30/06/2023, ITR 30/09/2023, DFP 31/12/2023. A troca para o reapresentado é feita só com o exercício inteiro.
+BRAP4;info;31/03/2023;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/06/2023;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/09/2023;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;31/03/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/06/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/09/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;31/12/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;31/03/2026;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/06/2026;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/09/2026;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;—;ações;"A composição do capital na CVM está em milhares de ações: quantidades multiplicadas por 1.000. Conferência (lucro dos controladores / LPA básico ÷ ações informadas): 31/12/2023: 1,064.90; 31/12/2024: 1,064.90; 31/12/2025: 1,064.89."

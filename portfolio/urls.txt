@@ -173,6 +173,7 @@ fundamentalista/USIM5/
 fundamentalista/VALE3/
 fundamentalista/VBBR3/
 fundamentalista/base/
+fundamentalista/base/BRAP4/
 fundamentalista/base/CSMG3/
 fundamentalista/base/KLBN11/
 fundamentalista/base/PRIO3/

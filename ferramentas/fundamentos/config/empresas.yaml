@@ -4,7 +4,7 @@
 #
 # _processar: empresas já liberadas na base (ritmo pedido pela líder: carteira primeiro, uma empresa por dia).
 # Ordem: SBSP3, KLBN11, CSMG3, PRIO3, RECV3 e depois as outras 15 na ordem de carteira/basico.csv.
-_processar: [SBSP3, KLBN11, CSMG3, PRIO3, RECV3, VALE3]
+_processar: [SBSP3, KLBN11, CSMG3, PRIO3, RECV3, VALE3, BRAP4]
 # _carteira: as 5 empresas escolhidas pelo setor (pesos iguais desde 31/12/2025)
 _carteira: [KLBN11, CSMG3, SBSP3, PRIO3, RECV3]
 

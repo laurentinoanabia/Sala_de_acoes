@@ -1,4 +1,5 @@
 # Arquivos publicados em arquivos/ na última geração (gerado por ferramentas/site.py).
+arquivos/base/BRAP4_base_fundamentalista.xlsx
 arquivos/base/CSMG3_base_fundamentalista.xlsx
 arquivos/base/KLBN11_base_fundamentalista.xlsx
 arquivos/base/PRIO3_base_fundamentalista.xlsx

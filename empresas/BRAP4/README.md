@@ -27,6 +27,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 20/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/BRAP4/`
+(página no portfólio: fundamentalista/base/BRAP4/). Metodologia em `docs/base-fundamentalista.md`.
+- Holding (decisão de 14/12/2026: consolidado + tabela da controladora). Desde 2024 a Bradespar só entrega a demonstração individual; em 2023 consolidado e individual coincidem nas linhas comparadas. 2023 fica no original (o escopo muda entre o original e o comparativo).
+- Sem receita líquida: o resultado vem da equivalência patrimonial e dos JCP da Vale. Margens não se aplicam; CAPEX zero e FCL = FCO.
+- Valor de mercado por BRAP3 + BRAP4; composição do capital informada em milhares de ações (corrigida pela conferência com o LPA).
+- Conferência 3T26 com o resumo da divulgação (Quartr, 12/11/2026): lucro R$ 173,1 mi (−61,4% sobre R$ 448,0 mi do 3T25), lucro de 9M26 R$ 978,9 mi e caixa R$ 515,2 mi conferem. Caixa líquido divulgado R$ 511,7 mi x R$ 515,2 mi na base (sem empréstimos); a diferença de R$ 3,4 mi é compatível com o passivo não circulante de R$ 3,4 mi (provável arrendamento, fora da dívida pela regra de 14/12/2026).
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
