@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Ordinárias",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-19T11:28:02Z",
+  "data_extracao": "2026-12-20T11:25:47Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-20T11:23:59Z",
+ "gerado_em": "2026-12-20T11:28:02Z",
  "anos": [
   2023,
   2024,
@@ -46822,7 +46822,7 @@
      0,
      {
       "Fechamento ajustado em 30/12/2024": 18.9894,
-      "Fechamento ajustado em 30/12/2025": 43.0724
+      "Fechamento ajustado em 30/12/2025": 43.0723
      },
      ""
     ]
@@ -48880,7 +48880,7 @@
      ""
     ],
     "beta": [
-     0.54311,
+     0.543111,
      0,
      {
       "Semanas usadas": 69,
@@ -48889,7 +48889,7 @@
      ""
     ],
     "retorno_12m": [
-     0.587408,
+     0.587409,
      0,
      {
       "Fechamento ajustado em 31/03/2023": 11.4741,
@@ -49586,7 +49586,7 @@
      ""
     ],
     "beta": [
-     0.544684,
+     0.544685,
      0,
      {
       "Semanas usadas": 82,
@@ -50292,7 +50292,7 @@
      ""
     ],
     "beta": [
-     0.533343,
+     0.533344,
      0,
      {
       "Semanas usadas": 96,
@@ -51712,7 +51712,7 @@
      ""
     ],
     "beta": [
-     0.793582,
+     0.793583,
      0,
      {
       "Semanas usadas": 104,
@@ -51721,7 +51721,7 @@
      ""
     ],
     "retorno_12m": [
-     0.011417,
+     0.011416,
      0,
      {
       "Fechamento ajustado em 28/03/2024": 18.2141,
@@ -52431,7 +52431,7 @@
      ""
     ],
     "retorno_12m": [
-     0.435428,
+     0.435427,
      0,
      {
       "Fechamento ajustado em 28/06/2024": 18.4643,
@@ -53855,7 +53855,7 @@
      0,
      {
       "Fechamento ajustado em 30/12/2024": 18.9894,
-      "Fechamento ajustado em 30/12/2025": 43.0724
+      "Fechamento ajustado em 30/12/2025": 43.0723
      },
      ""
     ]
@@ -54552,7 +54552,7 @@
      ""
     ],
     "beta": [
-     1.023337,
+     1.023338,
      0,
      {
       "Semanas usadas": 104,
@@ -55972,7 +55972,7 @@
      ""
     ],
     "beta": [
-     1.037349,
+     1.037348,
      0,
      {
       "Semanas usadas": 104,
