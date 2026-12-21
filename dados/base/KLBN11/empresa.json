@@ -13,10 +13,10 @@
   "valor_mobiliario": "Units",
   "composicao_unit": "1 KLBN3 + 4 KLBN4",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-20T11:25:47Z",
+  "data_extracao": "2026-12-21T11:26:31Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-21T11:25:01Z",
+ "gerado_em": "2026-12-21T11:28:33Z",
  "anos": [
   2023,
   2024,
@@ -43098,7 +43098,7 @@
      ""
     ],
     "beta": [
-     0.221238,
+     0.221237,
      0,
      {
       "Semanas usadas": 56,
@@ -43584,7 +43584,7 @@
      ""
     ],
     "beta": [
-     0.418535,
+     0.418534,
      0,
      {
       "Semanas usadas": 104,
@@ -44070,7 +44070,7 @@
      ""
     ],
     "beta": [
-     0.560742,
+     0.560741,
      0,
      {
       "Semanas usadas": 104,
@@ -45439,7 +45439,7 @@
      ""
     ],
     "beta": [
-     0.221238,
+     0.221237,
      0,
      {
       "Semanas usadas": 56,
@@ -46149,7 +46149,7 @@
      ""
     ],
     "beta": [
-     0.274219,
+     0.274217,
      0,
      {
       "Semanas usadas": 69,
@@ -46158,7 +46158,7 @@
      ""
     ],
     "retorno_12m": [
-     0.477883,
+     0.477882,
      0,
      {
       "Fechamento ajustado em 31/03/2023": 13.3057,
@@ -46859,7 +46859,7 @@
      ""
     ],
     "beta": [
-     0.305651,
+     0.305649,
      0,
      {
       "Semanas usadas": 82,
@@ -46872,7 +46872,7 @@
      0,
      {
       "Fechamento ajustado em 30/06/2023": 16.3012,
-      "Fechamento ajustado em 28/06/2024": 18.5975
+      "Fechamento ajustado em 28/06/2024": 18.5974
      },
      ""
     ]
@@ -47569,7 +47569,7 @@
      ""
     ],
     "beta": [
-     0.267615,
+     0.267613,
      0,
      {
       "Semanas usadas": 96,
@@ -48283,7 +48283,7 @@
      ""
     ],
     "beta": [
-     0.418535,
+     0.418534,
      0,
      {
       "Semanas usadas": 104,
@@ -49711,7 +49711,7 @@
      ""
     ],
     "beta": [
-     0.50326,
+     0.503261,
      0,
      {
       "Semanas usadas": 104,
@@ -49723,7 +49723,7 @@
      -0.090003,
      0,
      {
-      "Fechamento ajustado em 28/06/2024": 18.5975,
+      "Fechamento ajustado em 28/06/2024": 18.5974,
       "Fechamento ajustado em 30/06/2025": 16.9236
      },
      ""
@@ -51139,7 +51139,7 @@
      ""
     ],
     "beta": [
-     0.560742,
+     0.560741,
      0,
      {
       "Semanas usadas": 104,
@@ -52567,7 +52567,7 @@
      ""
     ],
     "beta": [
-     0.522258,
+     0.522259,
      0,
      {
       "Semanas usadas": 104,

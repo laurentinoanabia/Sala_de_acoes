@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Ordinárias",
   "composicao_unit": "",
   "fonte": "CNPJ de config/empresas.yaml conferido no cad_cia_aberta.csv (ticker ausente do FCA)",
-  "data_extracao": "2026-12-20T11:25:47Z",
+  "data_extracao": "2026-12-21T11:26:31Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-21T11:25:01Z",
+ "gerado_em": "2026-12-21T11:28:33Z",
  "anos": [
   2023,
   2024,
@@ -39587,7 +39587,7 @@
      ""
     ],
     "beta": [
-     1.105704,
+     1.105705,
      0,
      {
       "Semanas usadas": 56,
@@ -41916,7 +41916,7 @@
      ""
     ],
     "beta": [
-     1.105704,
+     1.105705,
      0,
      {
       "Semanas usadas": 56,
