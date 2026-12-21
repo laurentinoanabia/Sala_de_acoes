@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+CMIN3;2023;Ativo Total;29690605.0;29509130.0;181475.0;0.61
+CMIN3;2023;Patrimônio Líquido (total, inclui não controladores);10698697.0;10698697.0;0.0;0.0
+CMIN3;2023;Dívida Bruta;8178981.0;8178981.0;0.0;0.0
+CMIN3;2023;Caixa e Aplicações Financeiras (circulante);9808330.0;9746342.0;61988.0;0.64
+CMIN3;2023;Dívida Líquida;-1629349.0;-1567361.0;-61988.0;3.95
+CMIN3;2023;Receita Líquida;18880426.0;18868483.0;11943.0;0.06
+CMIN3;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);6036375.0;5995662.0;40713.0;0.68
+CMIN3;2023;Lucro Líquido Consolidado do Período;3568737.0;3568737.0;0.0;0.0
+CMIN3;2023;Lucro Líquido Atribuído aos Controladores;3568737.0;3568737.0;0.0;0.0
+CMIN3;2023;Fluxo de Caixa Operacional;8246363.0;8258747.0;-12384.0;-0.15
+CMIN3;2024;Ativo Total;36390919.0;28056661.0;8334258.0;29.71
+CMIN3;2024;Patrimônio Líquido (total, inclui não controladores);10269114.0;10269114.0;0.0;0.0
+CMIN3;2024;Dívida Bruta;10128720.0;10128720.0;0.0;0.0
+CMIN3;2024;Caixa e Aplicações Financeiras (circulante);15199819.0;5448539.0;9751280.0;178.97
+CMIN3;2024;Dívida Líquida;-5071099.0;4680181.0;-9751280.0;-208.35
+CMIN3;2024;Receita Líquida;16496317.0;12833331.0;3662986.0;28.54
+CMIN3;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);4967308.0;5580965.0;-613657.0;-11.0
+CMIN3;2024;Lucro Líquido Consolidado do Período;4527718.0;4527719.0;-1.0;-0.0
+CMIN3;2024;Lucro Líquido Atribuído aos Controladores;4527718.0;4527719.0;-1.0;-0.0
+CMIN3;2024;Fluxo de Caixa Operacional;11756687.0;2066473.0;9690214.0;468.93
+CMIN3;2025;Ativo Total;33553574.0;32474601.0;1078973.0;3.32
+CMIN3;2025;Patrimônio Líquido (total, inclui não controladores);6680808.0;6680126.0;682.0;0.01
+CMIN3;2025;Dívida Bruta;9186417.0;9186417.0;0.0;0.0
+CMIN3;2025;Caixa e Aplicações Financeiras (circulante);8889966.0;6214125.0;2675841.0;43.06
+CMIN3;2025;Dívida Líquida;296451.0;2972292.0;-2675841.0;-90.03
+CMIN3;2025;Receita Líquida;18025121.0;14912928.0;3112193.0;20.87
+CMIN3;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);5011143.0;3639070.0;1372073.0;37.7
+CMIN3;2025;Lucro Líquido Consolidado do Período;1649159.0;1649647.0;-488.0;-0.03
+CMIN3;2025;Lucro Líquido Atribuído aos Controladores;1649647.0;1649647.0;0.0;0.0
+CMIN3;2025;Fluxo de Caixa Operacional;1894347.0;8946572.0;-7052225.0;-78.83

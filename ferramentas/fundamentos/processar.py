@@ -369,6 +369,7 @@ class Base:
                               "total": tot, "tesouraria": tes, "circulacao": tot - tes, "arquivo": r["_arquivo"],
                               "versao": r["VERSAO"]}
         self._escala_acoes()
+        self._acoes_saltos()
         self._acoes_total_liquido()
         self.precos, self.eventos = {}, []
         classes = self.cfg.get("classes") or {"ON" if self.ticker[-1] == "3" else "PN": self.ticker}
@@ -452,6 +453,45 @@ class Base:
             if lpa and ll:
                 return ll * 1000 / lpa
         return None
+
+    def _acoes_saltos(self) -> None:
+        """Erro de digitação na composição do capital (CSN Mineração, DFP 2025: um zero a mais). Uma data cujo
+        capital integralizado é cerca de 10 vezes (ou um décimo) o das duas datas vizinhas é corrigida por
+        potência de 10, com aviso. Se houver LPA na data, a circulação fica com o candidato (total ou
+        total − tesouraria) mais próximo das ações implícitas (lucro dos controladores / LPA)."""
+        datas = sorted(self.acoes)
+        for i in range(1, len(datas) - 1):
+            a, ant, pos = self.acoes[datas[i]], self.acoes[datas[i - 1]], self.acoes[datas[i + 1]]
+            if not (a["total"] and ant["total"] and pos["total"]):
+                continue
+            q1, q2 = a["total"] / ant["total"], a["total"] / pos["total"]
+            fator = 10 if (8 < q1 < 12 and 8 < q2 < 12) else (0.1 if (1 / 12 < q1 < 1 / 8 and 1 / 12 < q2 < 1 / 8) else None)
+            if not fator:
+                continue
+            dt = datas[i]
+            antes = a["total"]
+            for k in ("on", "pn", "total"):
+                a[k] = round(a[k] / fator)
+            a["circulacao"] = a["total"] - a["tesouraria"]
+            a["on"] = a["circulacao"] if a["pn"] == 0 else a["on"]
+            imp = None
+            for t in ("DFP", "ITR"):
+                if (t, dt) in self.emp.docs:
+                    imp = self._lpa_implicito(t, dt)
+                    break
+            nota = ""
+            if imp and a["tesouraria"] and abs(a["total"] / imp - 1) < abs(a["circulacao"] / imp - 1):
+                a["circulacao"] = a["total"]
+                if a["pn"] == 0:
+                    a["on"] = a["total"]
+                nota = (f" As ações implícitas no LPA ({imp:,.0f}) batem com o total, e não com total − tesouraria: "
+                        "a tesouraria informada nessa data não foi descontada.")
+            elif imp:
+                nota = f" Conferência com o LPA: {imp:,.0f} ações implícitas."
+            a["ajuste"] = f"capital integralizado informado como {antes:,} (dividido por {fator:g})"
+            self.alerta("aviso", data_br(dt), "ações",
+                        f"Composição do capital em {data_br(dt)} informada como {antes:,} ações, cerca de {fator:g} vezes as datas "
+                        f"vizinhas ({ant['total']:,} e {pos['total']:,}): tratada como erro de digitação e dividida por {fator:g}.{nota}")
 
     def _acoes_total_liquido(self) -> None:
         """Há companhias que preenchem o campo de capital integralizado já líquido das ações em tesouraria

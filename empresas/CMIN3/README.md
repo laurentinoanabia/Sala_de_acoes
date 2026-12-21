@@ -28,6 +28,15 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 21/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/CMIN3/`
+(página no portfólio: fundamentalista/base/CMIN3/). Metodologia em `docs/base-fundamentalista.md`.
+- O FCA traz o código CVM no lugar do ticker: CNPJ informado em `config/empresas.yaml` e conferido no cadastro.
+- A DFP 2025 informa o capital com um zero a mais (54,3 bilhões de ações). A base divide por 10 e usa 5,43 bilhões, conferido pelo LPA da DRE individual (R$ 0,30369). Sem isso, LPA e valor de mercado de 2025 ficariam 10 vezes errados.
+- Nenhuma reapresentação nas linhas conferidas.
+- Conferência 3T26 (Visno Invest e resumo Quartr, 13/11/2026): prejuízo de R$ 356,3 mi, caixa de R$ 6,33 bi e CAPEX de R$ 639 mi conferem.
+- Em aberto: receita da DRE R$ 3,32 bi x receita ajustada R$ 2,34 bi divulgada; EBITDA da base −R$ 214 mi x EBITDA ajustado R$ 414 mi (o trimestre tem provisão de arbitragem de R$ 777 mi, que o ajustado exclui; hipótese, não reconciliada); dívida líquida R$ 2,52 bi x R$ 2,9 bi (provável efeito de arrendamentos e derivativos, fora da regra de 14/12/2026). Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
