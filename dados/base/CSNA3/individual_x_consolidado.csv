@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+CSNA3;2023;Ativo Total;91529720.0;60462818.0;31066902.0;51.38
+CSNA3;2023;Patrimônio Líquido (total, inclui não controladores);19684838.0;17500675.0;2184163.0;12.48
+CSNA3;2023;Dívida Bruta;44859075.0;23691305.0;21167770.0;89.35
+CSNA3;2023;Caixa e Aplicações Financeiras (circulante);17579222.0;3794779.0;13784443.0;363.25
+CSNA3;2023;Dívida Líquida;27279853.0;19896526.0;7383327.0;37.11
+CSNA3;2023;Receita Líquida;45437950.0;18412184.0;27025766.0;146.78
+CSNA3;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);5186749.0;851146.0;4335603.0;509.38
+CSNA3;2023;Lucro Líquido Consolidado do Período;402649.0;-318206.0;720855.0;-226.54
+CSNA3;2023;Lucro Líquido Atribuído aos Controladores;-318206.0;-318206.0;0.0;0.0
+CSNA3;2023;Fluxo de Caixa Operacional;7292608.0;1899519.0;5393089.0;283.92
+CSNA3;2024;Ativo Total;103906654.0;64753895.0;39152759.0;60.46
+CSNA3;2024;Patrimônio Líquido (total, inclui não controladores);15459116.0;12271438.0;3187678.0;25.98
+CSNA3;2024;Dívida Bruta;56914621.0;30245640.0;26668981.0;88.17
+CSNA3;2024;Caixa e Aplicações Financeiras (circulante);24221575.0;6562191.0;17659384.0;269.11
+CSNA3;2024;Dívida Líquida;32693046.0;23683449.0;9009597.0;38.04
+CSNA3;2024;Receita Líquida;43687460.0;18688306.0;24999154.0;133.77
+CSNA3;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);4270022.0;-1135957.0;5405979.0;-475.9
+CSNA3;2024;Lucro Líquido Consolidado do Período;-1538141.0;-2591851.0;1053710.0;-40.65
+CSNA3;2024;Lucro Líquido Atribuído aos Controladores;-2591851.0;-2591851.0;0.0;0.0
+CSNA3;2024;Fluxo de Caixa Operacional;8650505.0;1706282.0;6944223.0;406.98
+CSNA3;2025;Ativo Total;100575369.0;62231866.0;38343503.0;61.61
+CSNA3;2025;Patrimônio Líquido (total, inclui não controladores);15736350.0;12876059.0;2860291.0;22.21
+CSNA3;2025;Dívida Bruta;52924547.0;27476420.0;25448127.0;92.62
+CSNA3;2025;Caixa e Aplicações Financeiras (circulante);15063737.0;3910427.0;11153310.0;285.22
+CSNA3;2025;Dívida Líquida;37860810.0;23565993.0;14294817.0;60.66
+CSNA3;2025;Receita Líquida;44797946.0;16581495.0;28216451.0;170.17
+CSNA3;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);4816674.0;-437199.0;5253873.0;-1201.71
+CSNA3;2025;Lucro Líquido Consolidado do Período;-1506726.0;-2002374.0;495648.0;-24.75
+CSNA3;2025;Lucro Líquido Atribuído aos Controladores;-2002374.0;-2002374.0;0.0;0.0
+CSNA3;2025;Fluxo de Caixa Operacional;-973179.0;-1480815.0;507636.0;-34.28

@@ -58,3 +58,6 @@ CMIN3;info;31/12/2025;reapresentação;DFP 31/12/2025 tem 2 versões entregues �
 CMIN3;info;30/09/2024;reapresentação;ITR 30/09/2024 tem 2 versões entregues à CVM (v1 em 12/11/2024, v2 em 13/01/2025). A base usa a v2.
 CMIN3;aviso;31/12/2025;ações;Composição do capital em 31/12/2025 informada como 54,320,445,380 ações, cerca de 10 vezes as datas vizinhas (5,485,338,835 e 5,432,044,538): tratada como erro de digitação e dividida por 10. As ações implícitas no LPA (5,432,009,615) batem com o total, e não com total − tesouraria: a tesouraria informada nessa data não foi descontada.
 CMIN3;info;31/12/2025;ações;Total de ações mudou de 5,485,338,835 para 5,432,044,538 (-0.97%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+CSNA3;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 02/08/2023, v2 em 03/08/2023). A base usa a v2.
+CSNA3;info;30/06/2024;reapresentação;ITR 30/06/2024 tem 2 versões entregues à CVM (v1 em 12/08/2024, v2 em 12/08/2024). A base usa a v2.
+CSNA3;info;30/09/2024;reapresentação;ITR 30/09/2024 tem 2 versões entregues à CVM (v1 em 12/11/2024, v2 em 27/11/2024). A base usa a v2.
