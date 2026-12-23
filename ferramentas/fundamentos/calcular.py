@@ -529,6 +529,12 @@ POR_ID = {i["id"]: i for i in INDICADORES}
 
 def _inverso(r: Resultado) -> Resultado:
     # DY = proventos / VM: a função genérica calcula VM / proventos
+    prov = [v for k, v in r.insumos.items() if k.startswith(("Dividendos", "Proventos"))]
+    if not r.valor and prov and prov[0] == 0 and any(k.startswith("Valor de mercado") and v for k, v in r.insumos.items()):
+        r.valor = 0.0  # nenhum provento no período (ex.: empresa que só recompra ações)
+        r.alerta = False
+        r.obs.append("Nenhum provento no período (DY zero).")
+        return r
     r.valor = None if not r.valor else 1 / r.valor
     return r
 

@@ -7,11 +7,12 @@
   <p class="sobretitulo">Análise Fundamentalista · Base de dados</p>
   <h1>Base fundamentalista do Setor Básico</h1>
   <p class="lead">Demonstrações financeiras e indicadores das empresas acompanhadas, extraídos dos dados abertos da CVM (DFP e ITR), de 2023 ao último trimestre publicado. Cada número leva à conta e ao documento de origem.</p>
-  <p class="selos"><span class="selo selo-em-andamento">Piloto: Sabesp (SBSP3)</span> <span class="selo">Fonte contábil: CVM</span> <span class="selo">Cotações: fonte complementar</span></p>
+  <p class="selos"><span class="selo selo-em-andamento">{{ linhas|selectattr("tem_base")|list|length }} de {{ linhas|length }} empresas na base</span> <span class="selo">Fonte contábil: CVM</span> <span class="selo">Cotações: fonte complementar</span></p>
 </header>
 
 <div class="aviso-base">
-  <p><strong>Situação.</strong> A metodologia está sendo validada com uma empresa antes de ser aplicada às demais. A identificação (CNPJ e código CVM) das {{ linhas|length }} ações já vem do cadastro oficial da CVM; as demonstrações e indicadores aparecem aqui à medida que cada empresa é processada e conferida.</p>
+  <p><strong>Situação.</strong> As empresas entram uma por dia, a carteira primeiro, cada uma conferida com o último resultado divulgado. A identificação (CNPJ e código CVM) das {{ linhas|length }} ações já vem do cadastro oficial da CVM; as demonstrações e indicadores aparecem aqui à medida que cada empresa é processada.</p>
+  {% if linhas|selectattr("carteira")|selectattr("tem_base")|list|length == linhas|selectattr("carteira")|list|length %}<p><a href="{{ rel }}fundamentalista/base/carteira/">Comparativo das 5 empresas da carteira →</a></p>{% endif %}
   {% if ultima %}<p class="nota">Última atualização: {{ ultima|replace('\n', ' · ') }} (UTC).</p>{% endif %}
 </div>
 

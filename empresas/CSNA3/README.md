@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 22/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/CSNA3/`
+(página no portfólio: fundamentalista/base/CSNA3/). Metodologia em `docs/base-fundamentalista.md`.
+- O FCA traz o código CVM no lugar do ticker: CNPJ informado em `config/empresas.yaml` e conferido no cadastro.
+- Composição do capital sem anomalias; nenhuma reapresentação nas linhas conferidas.
+- Conferência 3T26 com a imprensa (Análise de Ações e Acionista, 13/11/2026): receita R$ 10,49 bi e prejuízo líquido R$ 1,25 bi conferem (dos controladores: −R$ 1,12 bi, só na base).
+- Em aberto: EBITDA da base R$ 0,51 bi x EBITDA ajustado R$ 1,88 bi (o ajustado da CSN soma a participação proporcional em controladas em conjunto, como a MRS, e exclui itens não recorrentes, como a provisão de arbitragem de R$ 777 mi da CSN Mineração; hipótese, não reconciliada). Dívida líquida da base R$ 41,69 bi (empréstimos R$ 52,39 bi − caixa R$ 10,70 bi) x R$ 44,9 bi divulgados (Times Brasil); diferença provável de arrendamentos e outras obrigações fora da regra de 14/12/2026. Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

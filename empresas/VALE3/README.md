@@ -28,6 +28,15 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 19/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/VALE3/`
+(página no portfólio: fundamentalista/base/VALE3/). Metodologia em `docs/base-fundamentalista.md`.
+- Composição do capital informada em milhares de ações (2023–2025): corrigida automaticamente pela conferência com o LPA.
+- Em 2026 a Vale passou a preencher o capital integralizado já líquido da tesouraria. A base trata o número como ações em circulação (4,26 bilhões, confirmado pelo LPA) e soma a tesouraria para o total. O total cai 2,2% entre 31/12/2025 e 31/03/2026, compatível com o cancelamento de cerca de 99,8 milhões de ações em tesouraria noticiado em março de 2026.
+- 2023 e 2024 no reapresentado (regra de 14/12/2026), sem diferença nas linhas conferidas; várias versões de DFP/ITR entregues (a base usa a última).
+- Conferência 3T26 com a imprensa (Seu Dinheiro e InfoMoney, 29/10/2026; release em US$): lucro dos controladores R$ 6,44 bi x US$ 1,255 bi e receita R$ 54,46 bi x US$ 10,60 bi. As duas linhas dão o mesmo câmbio implícito (5,13), coerente.
+- Em aberto: EBITDA da base R$ 11,93 bi (≈ US$ 2,3 bi pelo mesmo câmbio) x EBITDA pro forma US$ 3,51 bi e ajustado US$ 3,32 bi. Hipótese, não reconciliada: o pro forma exclui provisões (Brumadinho/Samarco) e impairment e soma dividendos recebidos. Dívida líquida da base R$ 67,85 bi (empréstimos R$ 93,94 bi − caixa R$ 26,09 bi); a imprensa só traz a dívida líquida expandida (US$ 16,4 bi), que inclui as provisões. Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

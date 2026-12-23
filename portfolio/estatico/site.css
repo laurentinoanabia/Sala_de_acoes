@@ -704,3 +704,10 @@ main:has(> .faixa-escura:last-child) + .rodape { border-top: 1px solid rgba(255,
 td.regra { font-size: 0.85rem; overflow-wrap: anywhere; }
 .lista-fontes li { margin: 0.35em 0; }
 @media (max-width: 720px) { .controles-base { position: static; } .controles-base .botao { margin-left: 0; } .tabela-num tbody th { min-width: 170px; } }
+
+/* Comparativo da carteira (base fundamentalista) */
+.tabela-comparativo td.celula-barra { position: relative; min-width: 7.5rem; text-align: right; }
+.tabela-comparativo .barra { position: absolute; left: 0.4rem; top: 50%; height: 0.45rem; transform: translateY(-50%); max-width: calc(100% - 0.8rem); background: rgba(75, 15, 44, 0.22); border-radius: 4px; }
+.tabela-comparativo .barra-neg { background: #9aa3ad; }
+.tabela-comparativo .valor { position: relative; font-variant-numeric: tabular-nums; }
+.tabela-comparativo td.melhor { font-weight: 700; color: var(--vinho); }

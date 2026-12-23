@@ -20,3 +20,44 @@ CSMG3;info;—;ações;"A composição do capital na CVM está em milhares de a�
 PRIO3;aviso;2024;reapresentação;"Exercício 2024: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2025, ITR 30/06/2025, ITR 30/09/2025, ITR 31/03/2025 (1 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
 PRIO3;info;31/03/2024;ações;Total de ações mudou de 887,229,147 para 892,059,934 (+0.54%) entre 31/12/2023 e 31/03/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
 PRIO3;info;31/12/2025;ações;Total de ações mudou de 896,346,173 para 869,455,788 (-3.00%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+RECV3;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 2 versões entregues à CVM (v1 em 19/03/2025, v2 em 19/03/2025). A base usa a v2.
+VALE3;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 3 versões entregues à CVM (v1 em 19/02/2025, v2 em 21/02/2025, v3 em 17/03/2025). A base usa a v3.
+VALE3;info;31/12/2025;reapresentação;DFP 31/12/2025 tem 2 versões entregues à CVM (v1 em 12/02/2026, v2 em 12/03/2026). A base usa a v2.
+VALE3;info;31/03/2025;reapresentação;ITR 31/03/2025 tem 2 versões entregues à CVM (v1 em 24/04/2025, v2 em 25/04/2025). A base usa a v2.
+VALE3;info;30/06/2026;reapresentação;ITR 30/06/2026 tem 3 versões entregues à CVM (v1 em 30/07/2026, v2 em 30/07/2026, v3 em 31/07/2026). A base usa a v3.
+VALE3;info;30/09/2026;reapresentação;ITR 30/09/2026 tem 2 versões entregues à CVM (v1 em 29/10/2026, v2 em 29/10/2026). A base usa a v2.
+VALE3;info;—;ações;"A composição do capital na CVM está em milhares de ações: quantidades multiplicadas por 1.000. Conferência (lucro dos controladores / LPA básico ÷ ações informadas): 31/12/2023: 1,015.16; 31/12/2024: 1,001.46; 31/12/2025: 998.78."
+VALE3;aviso;—;ações;"A composição do capital na CVM traz o capital integralizado já líquido das ações em tesouraria em 31/03/2026, 30/06/2026, 30/09/2026. A base usa o número informado como ações em circulação e soma a tesouraria para o total. Conferência (lucro dos controladores / LPA básico do ano): 31/03/2026: 4,271,673,820 ações implícitas; 30/06/2026: 4,264,002,680 ações implícitas; 30/09/2026: 4,261,156,285 ações implícitas."
+VALE3;info;31/03/2026;ações;Total de ações mudou de 4,539,007,000 para 4,437,160,000 (-2.24%) entre 31/12/2025 e 31/03/2026. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+BRAP4;aviso;31/03/2024;escopo;"ITR 31/03/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/06/2024;escopo;"ITR 30/06/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/09/2024;escopo;"ITR 30/09/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/12/2024;escopo;"DFP 31/12/2024: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/03/2025;escopo;"ITR 31/03/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/06/2025;escopo;"ITR 30/06/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/09/2025;escopo;"ITR 30/09/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/12/2025;escopo;"DFP 31/12/2025: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;31/03/2026;escopo;"ITR 31/03/2026: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/06/2026;escopo;"ITR 30/06/2026: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;aviso;30/09/2026;escopo;"ITR 30/09/2026: sem demonstrações consolidadas com valores; usada a individual. Compare com cuidado com períodos consolidados."
+BRAP4;info;2023;reapresentação;Exercício 2023 mantido como no documento original: o escopo (consolidado ou individual) difere entre o original e o comparativo em ITR 31/03/2023, ITR 30/06/2023, ITR 30/09/2023, DFP 31/12/2023. A troca para o reapresentado é feita só com o exercício inteiro.
+BRAP4;info;31/03/2023;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/06/2023;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/09/2023;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;31/03/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/06/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/09/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;31/12/2025;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;31/03/2026;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/06/2026;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;30/09/2026;CAPEX;Holding sem investimento em imobilizado/intangível na demonstração usada: CAPEX zero e FCL = FCO.
+BRAP4;info;—;ações;"A composição do capital na CVM está em milhares de ações: quantidades multiplicadas por 1.000. Conferência (lucro dos controladores / LPA básico ÷ ações informadas): 31/12/2023: 1,064.90; 31/12/2024: 1,064.90; 31/12/2025: 1,064.89."
+CMIN3;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 2 versões entregues à CVM (v1 em 06/03/2024, v2 em 06/03/2024). A base usa a v2.
+CMIN3;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 2 versões entregues à CVM (v1 em 12/03/2025, v2 em 01/04/2025). A base usa a v2.
+CMIN3;info;31/12/2025;reapresentação;DFP 31/12/2025 tem 2 versões entregues à CVM (v1 em 11/03/2026, v2 em 12/03/2026). A base usa a v2.
+CMIN3;info;30/09/2024;reapresentação;ITR 30/09/2024 tem 2 versões entregues à CVM (v1 em 12/11/2024, v2 em 13/01/2025). A base usa a v2.
+CMIN3;aviso;31/12/2025;ações;Composição do capital em 31/12/2025 informada como 54,320,445,380 ações, cerca de 10 vezes as datas vizinhas (5,485,338,835 e 5,432,044,538): tratada como erro de digitação e dividida por 10. As ações implícitas no LPA (5,432,009,615) batem com o total, e não com total − tesouraria: a tesouraria informada nessa data não foi descontada.
+CMIN3;info;31/12/2025;ações;Total de ações mudou de 5,485,338,835 para 5,432,044,538 (-0.97%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+CSNA3;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 02/08/2023, v2 em 03/08/2023). A base usa a v2.
+CSNA3;info;30/06/2024;reapresentação;ITR 30/06/2024 tem 2 versões entregues à CVM (v1 em 12/08/2024, v2 em 12/08/2024). A base usa a v2.
+CSNA3;info;30/09/2024;reapresentação;ITR 30/09/2024 tem 2 versões entregues à CVM (v1 em 12/11/2024, v2 em 27/11/2024). A base usa a v2.

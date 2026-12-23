@@ -173,10 +173,16 @@ fundamentalista/USIM5/
 fundamentalista/VALE3/
 fundamentalista/VBBR3/
 fundamentalista/base/
+fundamentalista/base/BRAP4/
+fundamentalista/base/CMIN3/
 fundamentalista/base/CSMG3/
+fundamentalista/base/CSNA3/
 fundamentalista/base/KLBN11/
 fundamentalista/base/PRIO3/
+fundamentalista/base/RECV3/
 fundamentalista/base/SBSP3/
+fundamentalista/base/VALE3/
+fundamentalista/base/carteira/
 fundamentalista/base/dicionario/
 metodologia/
 metodologia/base-fundamentalista/
