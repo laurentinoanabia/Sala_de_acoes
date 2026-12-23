@@ -3,6 +3,7 @@ arquivos/base/BRAP4_base_fundamentalista.xlsx
 arquivos/base/CMIN3_base_fundamentalista.xlsx
 arquivos/base/CSMG3_base_fundamentalista.xlsx
 arquivos/base/CSNA3_base_fundamentalista.xlsx
+arquivos/base/GGBR4_base_fundamentalista.xlsx
 arquivos/base/KLBN11_base_fundamentalista.xlsx
 arquivos/base/PRIO3_base_fundamentalista.xlsx
 arquivos/base/RECV3_base_fundamentalista.xlsx
@@ -33,6 +34,7 @@ arquivos/boletins/resumos/3T26.md
 arquivos/boletins/semanal/dados/2026-11-26_BASICO.csv
 arquivos/boletins/semanal/dados/2026-12-03_BASICO.csv
 arquivos/boletins/semanal/dados/2026-12-11_BASICO.csv
+arquivos/boletins/semanal/dados/2026-12-18_BASICO.csv
 arquivos/carteira/basico.csv
 arquivos/docs/base-fundamentalista.md
 arquivos/materiais/analise-tecnica/curso/ALOS3_medias_moveis_9_21.html
@@ -96,6 +98,7 @@ arquivos/materiais/boletins-semanais/2026-S47_Boletim_Setorial_Basico.pdf
 arquivos/materiais/boletins-semanais/2026-S48_Boletim_Setorial_Basico.pdf
 arquivos/materiais/boletins-semanais/2026-S49_Boletim_Setorial_Basico.pdf
 arquivos/materiais/boletins-semanais/2026-S50_Boletim_Setorial_Basico.pdf
+arquivos/materiais/boletins-semanais/2026-S51_Boletim_Setorial_Basico.pdf
 arquivos/materiais/educacao-financeira/ensino-medio/Aula2_Tesouro_Direto_na_pratica_slides.html
 arquivos/materiais/educacao-financeira/ensino-medio/Roteiro_Reserva_de_Emergencia.md
 arquivos/materiais/educacao-financeira/ensino-medio/Tribunal_Poupanca_x_Tesouro.md

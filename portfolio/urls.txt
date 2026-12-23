@@ -35,6 +35,7 @@ biblioteca/2026-s49-setor-basico-resumo/
 biblioteca/2026-s50-boletim-setorial-basico/
 biblioteca/2026-s50-roteiro-5min/
 biblioteca/2026-s50-setor-basico-resumo/
+biblioteca/2026-s51-boletim-setorial-basico/
 biblioteca/alos3-medias-moveis-9-21/
 biblioteca/analise-de-balanco/
 biblioteca/analise-dos-dados-pesquisa-ufpb/
@@ -177,6 +178,7 @@ fundamentalista/base/BRAP4/
 fundamentalista/base/CMIN3/
 fundamentalista/base/CSMG3/
 fundamentalista/base/CSNA3/
+fundamentalista/base/GGBR4/
 fundamentalista/base/KLBN11/
 fundamentalista/base/PRIO3/
 fundamentalista/base/RECV3/

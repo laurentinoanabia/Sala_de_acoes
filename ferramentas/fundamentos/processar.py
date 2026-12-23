@@ -497,7 +497,7 @@ class Base:
         """Há companhias que preenchem o campo de capital integralizado já líquido das ações em tesouraria
         (Vale em 2026). A base subtrairia a tesouraria duas vezes. Conferência objetiva com a própria CVM:
         quando as ações implícitas no LPA batem com o campo 'total' (até 1%) e não com total − tesouraria
-        (diferença acima de 2%), o campo informado é tratado como ações em circulação. Uma data sem LPA
+        (diferença acima de 3%), o campo informado é tratado como ações em circulação. Uma data sem LPA
         herda a correção da data vizinha do mesmo ano se o total informado variou menos de 1%."""
         datas = sorted(self.acoes)
         corrigidas, conf = set(), {}
@@ -508,7 +508,9 @@ class Base:
             imp = self._lpa_implicito(t, dt)
             if not imp:
                 continue
-            if abs(a["total"] / imp - 1) <= 0.01 and abs(a["circulacao"] / imp - 1) > 0.02:
+            # limite de 3%: recompras ao longo do ano afastam o LPA (média ponderada) das ações do fim do período
+            # em até ~2,5% (Gerdau 2024), sem erro no arquivo; só classe única (a tesouraria por classe não é guardada)
+            if a["pn"] == 0 and abs(a["total"] / imp - 1) <= 0.01 and abs(a["circulacao"] / imp - 1) > 0.03:
                 corrigidas.add(dt)
                 conf[dt] = imp
         for dt in list(corrigidas):
