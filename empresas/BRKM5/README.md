@@ -45,7 +45,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`BRKM5_3T26.yaml`](../../boletins/executivo/dados/BRKM5_3T26.yaml) → [PDF](../../boletins/3T26/BRKM5_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/BRKM5_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release não foi lido; os números vêm de matérias e relatórios que o citam.
@@ -62,3 +62,12 @@ Atualização de 07/12/2026:
 - InvestNews (pedido de RE com 39,6% de adesão, 24/08): https://investnews.com.br/negocios/braskem-adesao-credores-re1/
 - SBT News (deferimento do processamento, 28/08): https://sbtnews.sbt.com.br/noticia/economia/braskem-recebe-aval-da-justica-para-recuperacao-extrajudicial
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/BRKM5_Relatorio_Anual_2026.pdf) (modelo, 24/12/2026, em revisão da líder). Os releases do 1T26, 2T26 e 3T26 foram
+lidos e resolvem pontos em aberto do boletim 3T26:
+- Segmentos x consolidado: a diferença são "outros segmentos", corporativo e eliminações (R$ 503 mi no 3T26).
+- Dívida: US$ 9.898 mi líquida ajustada (sem Braskem Idesa, com arrendamentos) sobre EBITDA de US$ 1.556 mi = 6,36x.
+- Linha da Petrobras: a atual vai até 31/12/2026; a extensão até 2031 é termo do acordo preliminar.
+- Homologação: em 15/12 a Justiça deu 30 dias para o plano definitivo e proteção até 20/06/2027.
+- ITR do 2T26: rótulos do capex trocados no DFC, por isso o capex trimestral da base (1T26 e 2T26) não serve; usar o release.

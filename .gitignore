@@ -5,3 +5,4 @@ __pycache__/
 boletins/executivo/saida/.pdf.cjs
 ~$*
 _site/
+relatorios/anual/*/saida/
