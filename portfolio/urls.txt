@@ -19,6 +19,7 @@ atividades/klabin-x-suzano/
 atividades/mercado-celulose-embalagens/
 atividades/monitor-renda-fixa-2026-10/
 atividades/obv-ifr-bollinger-alos3-tims3/
+atividades/painel-analise-grafica/
 atividades/repositorio-setor-basico/
 atividades/resumos-analise-tecnica/
 atividades/roteiro-reserva-emergencia/
@@ -91,6 +92,7 @@ biblioteca/materiais-estudos-analise-tecnica-resumo-cap11-medias-moveis-pdf/
 biblioteca/mercado-de-celulose-e-embalagens/
 biblioteca/monitor-rf-rv-semana44-final/
 biblioteca/noticias-renda-fixa-outubro-2026/
+biblioteca/painel-analise-grafica/
 biblioteca/painel-pagina/
 biblioteca/petr3-3t26/
 biblioteca/petr4-3t26/

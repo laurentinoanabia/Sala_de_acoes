@@ -157,3 +157,7 @@ linha_do_tempo:
     titulo: "Mentoria de análise técnica — atividades 1 a 6 (Trade001–Trade006) corrigidas e teoria por tema"
     area: analise-tecnica
     link: atividades/atividades-mentoria-alos3/
+  - data: 2026-12-24
+    titulo: "Painel interativo de análise gráfica: ALOS3 e TIMS3"
+    area: analise-tecnica
+    link: atividades/painel-analise-grafica/
