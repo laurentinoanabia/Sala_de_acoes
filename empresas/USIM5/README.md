@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/USIM5/`
+(página no portfólio: fundamentalista/base/USIM5/). Metodologia em `docs/base-fundamentalista.md`.
+- Valor de mercado por USIM3 + USIM5 (a CVM informa PNA e PNB juntas; todas as PN cotadas pela USIM5).
+- Nenhuma reapresentação nas linhas conferidas; nenhum alerta de ações.
+- Conferência 3T26 com a imprensa (DGABC e investidor10, 30/10/2026): lucro líquido R$ 243 mi, receita R$ 6,20 bi e caixa R$ 6,75 bi conferem.
+- Em aberto: dívida bruta da base R$ 6,18 bi x R$ 6,28 bi divulgada, logo caixa líquido R$ 566 mi x R$ 471 mi (diferença de R$ 96 mi, provável derivativos ou arrendamentos, fora da regra de 14/12/2026). CAPEX R$ 263 mi (DFC) x R$ 285 mi divulgado. EBITDA da base R$ 588 mi x ajustado R$ 558 mi. Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

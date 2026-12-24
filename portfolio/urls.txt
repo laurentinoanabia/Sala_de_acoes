@@ -179,10 +179,12 @@ fundamentalista/base/CMIN3/
 fundamentalista/base/CSMG3/
 fundamentalista/base/CSNA3/
 fundamentalista/base/GGBR4/
+fundamentalista/base/GOAU4/
 fundamentalista/base/KLBN11/
 fundamentalista/base/PRIO3/
 fundamentalista/base/RECV3/
 fundamentalista/base/SBSP3/
+fundamentalista/base/USIM5/
 fundamentalista/base/VALE3/
 fundamentalista/base/carteira/
 fundamentalista/base/dicionario/
