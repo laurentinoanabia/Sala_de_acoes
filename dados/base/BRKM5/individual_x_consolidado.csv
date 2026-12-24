@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+BRKM5;2023;Ativo Total;91741000.0;78111000.0;13630000.0;17.45
+BRKM5;2023;Patrimônio Líquido (total, inclui não controladores);3279000.0;3992000.0;-713000.0;-17.86
+BRKM5;2023;Dívida Bruta;42236000.0;9680000.0;32556000.0;336.32
+BRKM5;2023;Caixa e Aplicações Financeiras (circulante);19143000.0;13470000.0;5673000.0;42.12
+BRKM5;2023;Dívida Líquida;23093000.0;-3790000.0;26883000.0;-709.31
+BRKM5;2023;Receita Líquida;70569000.0;48647000.0;21922000.0;45.06
+BRKM5;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);-2792000.0;-2186000.0;-606000.0;27.72
+BRKM5;2023;Lucro Líquido Consolidado do Período;-4890000.0;-4759000.0;-131000.0;2.75
+BRKM5;2023;Lucro Líquido Atribuído aos Controladores;-4579000.0;-4759000.0;180000.0;-3.78
+BRKM5;2023;Fluxo de Caixa Operacional;-2272000.0;-1934000.0;-338000.0;17.48
+BRKM5;2024;Ativo Total;101575000.0;86095000.0;15480000.0;17.98
+BRKM5;2024;Patrimônio Líquido (total, inclui não controladores);-4278000.0;-4782000.0;504000.0;-10.54
+BRKM5;2024;Dívida Bruta;53232000.0;9203000.0;44029000.0;478.42
+BRKM5;2024;Caixa e Aplicações Financeiras (circulante);16772000.0;7031000.0;9741000.0;138.54
+BRKM5;2024;Dívida Líquida;36460000.0;2172000.0;34288000.0;1578.64
+BRKM5;2024;Receita Líquida;77411000.0;53014000.0;24397000.0;46.02
+BRKM5;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);-1079000.0;-1737000.0;658000.0;-37.88
+BRKM5;2024;Lucro Líquido Consolidado do Período;-12052000.0;-11320000.0;-732000.0;6.47
+BRKM5;2024;Lucro Líquido Atribuído aos Controladores;-11320000.0;-11320000.0;0.0;0.0
+BRKM5;2024;Fluxo de Caixa Operacional;2435000.0;948000.0;1487000.0;156.86
+BRKM5;2025;Ativo Total;81879000.0;63605000.0;18274000.0;28.73
+BRKM5;2025;Patrimônio Líquido (total, inclui não controladores);-16502000.0;-16147000.0;-355000.0;2.2
+BRKM5;2025;Dívida Bruta;51821000.0;7755000.0;44066000.0;568.23
+BRKM5;2025;Caixa e Aplicações Financeiras (circulante);11837000.0;5084000.0;6753000.0;132.83
+BRKM5;2025;Dívida Líquida;39984000.0;2671000.0;37313000.0;1396.97
+BRKM5;2025;Receita Líquida;70717000.0;50687000.0;20030000.0;39.52
+BRKM5;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);-1807000.0;1059000.0;-2866000.0;-270.63
+BRKM5;2025;Lucro Líquido Consolidado do Período;-10961000.0;-9880000.0;-1081000.0;10.94
+BRKM5;2025;Lucro Líquido Atribuído aos Controladores;-9880000.0;-9880000.0;0.0;0.0
+BRKM5;2025;Fluxo de Caixa Operacional;-4200000.0;-575000.0;-3625000.0;630.43

@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Preferenciais",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-23T11:27:04Z",
+  "data_extracao": "2026-12-24T01:28:43Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-24T01:15:50Z",
+ "gerado_em": "2026-12-24T01:30:36Z",
  "anos": [
   2023,
   2024,
@@ -48351,7 +48351,7 @@
     ]
    }
   },
-  "Atual (22/12/2026)": {
+  "Atual (23/12/2026)": {
    "tipo": "ltm",
    "base": "LTM 3T26",
    "v": {
@@ -48359,8 +48359,8 @@
      5.165425,
      0,
      {
-      "Ativo Circulante (Atual (22/12/2026))": 16594884.0,
-      "Passivo Circulante (Atual (22/12/2026))": 3212685.0
+      "Ativo Circulante (Atual (23/12/2026))": 16594884.0,
+      "Passivo Circulante (Atual (23/12/2026))": 3212685.0
      },
      ""
     ],
@@ -48368,8 +48368,8 @@
      3.292543,
      0,
      {
-      "Ativo Circulante − Estoques (Atual (22/12/2026))": 10577905.0,
-      "Passivo Circulante (Atual (22/12/2026))": 3212685.0
+      "Ativo Circulante − Estoques (Atual (23/12/2026))": 10577905.0,
+      "Passivo Circulante (Atual (23/12/2026))": 3212685.0
      },
      ""
     ],
@@ -48377,8 +48377,8 @@
      1.943485,
      0,
      {
-      "AC + Realizável LP (Atual (22/12/2026))": 21116738.0,
-      "Passivo Exigível (Atual (22/12/2026))": 10865400.0
+      "AC + Realizável LP (Atual (23/12/2026))": 21116738.0,
+      "Passivo Exigível (Atual (23/12/2026))": 10865400.0
      },
      ""
     ],
@@ -48386,8 +48386,8 @@
      2.100165,
      0,
      {
-      "Caixa e Aplicações (Atual (22/12/2026))": 6747169.0,
-      "Passivo Circulante (Atual (22/12/2026))": 3212685.0
+      "Caixa e Aplicações (Atual (23/12/2026))": 6747169.0,
+      "Passivo Circulante (Atual (23/12/2026))": 3212685.0
      },
      ""
     ],
@@ -48395,8 +48395,8 @@
      0.311901,
      0,
      {
-      "Passivo Exigível (Atual (22/12/2026))": 10865400.0,
-      "Ativo Total (Atual (22/12/2026))": 34836026.0
+      "Passivo Exigível (Atual (23/12/2026))": 10865400.0,
+      "Ativo Total (Atual (23/12/2026))": 34836026.0
      },
      ""
     ],
@@ -48404,8 +48404,8 @@
      0.45328,
      0,
      {
-      "Passivo Exigível (Atual (22/12/2026))": 10865400.0,
-      "Patrimônio Líquido (Atual (22/12/2026))": 23970626.0
+      "Passivo Exigível (Atual (23/12/2026))": 10865400.0,
+      "Patrimônio Líquido (Atual (23/12/2026))": 23970626.0
      },
      ""
     ],
@@ -48413,8 +48413,8 @@
      0.29568,
      0,
      {
-      "Passivo Circulante (Atual (22/12/2026))": 3212685.0,
-      "Passivo Exigível (Atual (22/12/2026))": 10865400.0
+      "Passivo Circulante (Atual (23/12/2026))": 3212685.0,
+      "Passivo Exigível (Atual (23/12/2026))": 10865400.0
      },
      ""
     ],
@@ -48422,7 +48422,7 @@
      6181166.0,
      0,
      {
-      "Dívida Bruta (Atual (22/12/2026))": 6181166.0
+      "Dívida Bruta (Atual (23/12/2026))": 6181166.0
      },
      ""
     ],
@@ -48430,8 +48430,8 @@
      -566003.0,
      0,
      {
-      "Dívida Bruta (Atual (22/12/2026))": 6181166.0,
-      "Caixa e Aplicações (Atual (22/12/2026))": 6747169.0
+      "Dívida Bruta (Atual (23/12/2026))": 6181166.0,
+      "Caixa e Aplicações (Atual (23/12/2026))": 6747169.0
      },
      ""
     ],
@@ -48439,8 +48439,8 @@
      -0.226383,
      0,
      {
-      "Dívida Líquida (Atual (22/12/2026))": -566003.0,
-      "EBITDA 12 meses (Atual (22/12/2026))": 2500198.0
+      "Dívida Líquida (Atual (23/12/2026))": -566003.0,
+      "EBITDA 12 meses (Atual (23/12/2026))": 2500198.0
      },
      ""
     ],
@@ -48448,8 +48448,8 @@
      0.020612,
      0,
      {
-      "Empréstimos CP (Atual (22/12/2026))": 127408.0,
-      "Dívida Bruta (Atual (22/12/2026))": 6181166.0
+      "Empréstimos CP (Atual (23/12/2026))": 127408.0,
+      "Dívida Bruta (Atual (23/12/2026))": 6181166.0
      },
      ""
     ],
@@ -48457,8 +48457,8 @@
      0.572337,
      0,
      {
-      "Ativo Permanente (Atual (22/12/2026))": 13719288.0,
-      "Patrimônio Líquido (Atual (22/12/2026))": 23970626.0
+      "Ativo Permanente (Atual (23/12/2026))": 13719288.0,
+      "Patrimônio Líquido (Atual (23/12/2026))": 23970626.0
      },
      ""
     ],
@@ -48466,8 +48466,8 @@
      0.433834,
      0,
      {
-      "Ativo Permanente (Atual (22/12/2026))": 13719288.0,
-      "PL + Passivo Não Circulante (Atual (22/12/2026))": 31623341.0
+      "Ativo Permanente (Atual (23/12/2026))": 13719288.0,
+      "PL + Passivo Não Circulante (Atual (23/12/2026))": 31623341.0
      },
      ""
     ],
@@ -48475,9 +48475,9 @@
      0.069309,
      0,
      {
-      "Lucro Líquido dos Controladores (Atual (22/12/2026))": 1448756.0,
+      "Lucro Líquido dos Controladores (Atual (23/12/2026))": 1448756.0,
       "PL dos Controladores (início, 30/09/2025)": 20751327.0,
-      "PL dos Controladores (fim, Atual (22/12/2026))": 21054251.0
+      "PL dos Controladores (fim, Atual (23/12/2026))": 21054251.0
      },
      ""
     ],
@@ -48485,9 +48485,9 @@
      0.048369,
      0,
      {
-      "Lucro Líquido (Atual (22/12/2026))": 1696455.0,
+      "Lucro Líquido (Atual (23/12/2026))": 1696455.0,
       "Ativo Total (início, 30/09/2025)": 35309875.0,
-      "Ativo Total (fim, Atual (22/12/2026))": 34836026.0
+      "Ativo Total (fim, Atual (23/12/2026))": 34836026.0
      },
      ""
     ],
@@ -48495,14 +48495,14 @@
      0.040221,
      0,
      {
-      "EBIT (Atual (22/12/2026))": 1439925.0,
-      "LAIR (Atual (22/12/2026))": 1474526.0,
-      "IR/CS (Atual (22/12/2026))": 221929.0,
+      "EBIT (Atual (23/12/2026))": 1439925.0,
+      "LAIR (Atual (23/12/2026))": 1474526.0,
+      "IR/CS (Atual (23/12/2026))": 221929.0,
       "Alíquota efetiva usada": 0.34,
       "Dívida Líquida (início, 30/09/2025)": 214190.0,
-      "Dívida Líquida (fim, Atual (22/12/2026))": -566003.0,
+      "Dívida Líquida (fim, Atual (23/12/2026))": -566003.0,
       "PL total (início, 30/09/2025)": 23637327.0,
-      "PL total (fim, Atual (22/12/2026))": 23970626.0
+      "PL total (fim, Atual (23/12/2026))": 23970626.0
      },
      "Alíquota efetiva fora de 0–60% ou LAIR ≤ 0: usada a alíquota nominal de 34%."
     ],
@@ -48510,8 +48510,8 @@
      0.107832,
      0,
      {
-      "Lucro Bruto (Atual (22/12/2026))": 2628926.0,
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0
+      "Lucro Bruto (Atual (23/12/2026))": 2628926.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0
      },
      ""
     ],
@@ -48519,8 +48519,8 @@
      0.102552,
      0,
      {
-      "EBITDA (Atual (22/12/2026))": 2500198.0,
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0
+      "EBITDA (Atual (23/12/2026))": 2500198.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0
      },
      ""
     ],
@@ -48528,8 +48528,8 @@
      0.059062,
      0,
      {
-      "EBIT (Atual (22/12/2026))": 1439925.0,
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0
+      "EBIT (Atual (23/12/2026))": 1439925.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0
      },
      ""
     ],
@@ -48537,8 +48537,8 @@
      0.069584,
      0,
      {
-      "Lucro Líquido (Atual (22/12/2026))": 1696455.0,
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0
+      "Lucro Líquido (Atual (23/12/2026))": 1696455.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0
      },
      ""
     ],
@@ -48546,9 +48546,9 @@
      0.695119,
      0,
      {
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0,
       "Ativo Total (início, 30/09/2025)": 35309875.0,
-      "Ativo Total (fim, Atual (22/12/2026))": 34836026.0
+      "Ativo Total (fim, Atual (23/12/2026))": 34836026.0
      },
      ""
     ],
@@ -48556,9 +48556,9 @@
      3.593268,
      0,
      {
-      "Custo dos Bens/Serviços (em módulo) (Atual (22/12/2026))": 21750950.0,
+      "Custo dos Bens/Serviços (em módulo) (Atual (23/12/2026))": 21750950.0,
       "Estoques (início, 30/09/2025)": 6089520.0,
-      "Estoques (fim, Atual (22/12/2026))": 6016979.0
+      "Estoques (fim, Atual (23/12/2026))": 6016979.0
      },
      ""
     ],
@@ -48566,9 +48566,9 @@
      101.578831,
      0,
      {
-      "Custo dos Bens/Serviços (em módulo) (Atual (22/12/2026))": 21750950.0,
+      "Custo dos Bens/Serviços (em módulo) (Atual (23/12/2026))": 21750950.0,
       "Estoques (início, 30/09/2025)": 6089520.0,
-      "Estoques (fim, Atual (22/12/2026))": 6016979.0
+      "Estoques (fim, Atual (23/12/2026))": 6016979.0
      },
      ""
     ],
@@ -48577,8 +48577,8 @@
      0,
      {
       "Contas a Receber (início, 30/09/2025)": 3307415.0,
-      "Contas a Receber (fim, Atual (22/12/2026))": 2907498.0,
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0
+      "Contas a Receber (fim, Atual (23/12/2026))": 2907498.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0
      },
      ""
     ],
@@ -48587,8 +48587,8 @@
      0,
      {
       "Fornecedores (início, 30/09/2025)": 2246795.0,
-      "Fornecedores (fim, Atual (22/12/2026))": 2370116.0,
-      "Custo (Atual (22/12/2026))": -21750950.0
+      "Fornecedores (fim, Atual (23/12/2026))": 2370116.0,
+      "Custo (Atual (23/12/2026))": -21750950.0
      },
      ""
     ],
@@ -48615,7 +48615,7 @@
      null,
      0,
      {
-      "Receita Líquida (Atual (22/12/2026))": 24379876.0,
+      "Receita Líquida (Atual (23/12/2026))": 24379876.0,
       "Receita Líquida (None)": null
      },
      "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
@@ -48624,7 +48624,7 @@
      null,
      0,
      {
-      "EBITDA (Atual (22/12/2026))": 2500198.0,
+      "EBITDA (Atual (23/12/2026))": 2500198.0,
       "EBITDA (None)": null
      },
      "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
@@ -48633,7 +48633,7 @@
      null,
      0,
      {
-      "EBIT (Atual (22/12/2026))": 1439925.0,
+      "EBIT (Atual (23/12/2026))": 1439925.0,
       "EBIT (None)": null
      },
      "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
@@ -48642,7 +48642,7 @@
      null,
      0,
      {
-      "Lucro dos Controladores (Atual (22/12/2026))": 1448756.0,
+      "Lucro dos Controladores (Atual (23/12/2026))": 1448756.0,
       "Lucro dos Controladores (None)": null
      },
      "Sem o período comparável de 12 meses antes na base (a série começa em 2023)."
@@ -48651,7 +48651,7 @@
      0.014101,
      0,
      {
-      "Patrimônio Líquido (Atual (22/12/2026))": 23970626.0,
+      "Patrimônio Líquido (Atual (23/12/2026))": 23970626.0,
       "Patrimônio Líquido (30/09/2025)": 23637327.0,
       "Variação nominal (R$ mil)": 333299.0
      },
@@ -48661,7 +48661,7 @@
      -0.01342,
      0,
      {
-      "Ativo Total (Atual (22/12/2026))": 34836026.0,
+      "Ativo Total (Atual (23/12/2026))": 34836026.0,
       "Ativo Total (30/09/2025)": 35309875.0,
       "Variação nominal (R$ mil)": -473849.0
      },
@@ -48671,39 +48671,39 @@
      -3.642528,
      0,
      {
-      "Dívida Líquida (Atual (22/12/2026))": -566003.0,
+      "Dívida Líquida (Atual (23/12/2026))": -566003.0,
       "Dívida Líquida (30/09/2025)": 214190.0,
       "Variação nominal (R$ mil)": -780193.0
      },
      ""
     ],
     "preco": [
-     4.56,
+     4.57,
      0,
      {
-      "Cotação USIM3 em 22/12/2026 (R$, como negociado)": 4.35,
+      "Cotação USIM3 em 23/12/2026 (R$, como negociado)": 4.36,
       "Ações ON em circulação (CVM, 30/09/2026)": 702734028,
-      "Cotação USIM5 em 22/12/2026 (R$, como negociado)": 4.56,
+      "Cotação USIM5 em 23/12/2026 (R$, como negociado)": 4.57,
       "Ações PN em circulação (CVM, 30/09/2026)": 528208632
      },
      ""
     ],
     "valor_mercado": [
-     5465524.286478,
+     5477833.994818,
      0,
      {
-      "Cotação USIM3 em 22/12/2026 (R$, como negociado)": 4.35,
+      "Cotação USIM3 em 23/12/2026 (R$, como negociado)": 4.36,
       "Ações ON em circulação (CVM, 30/09/2026)": 702734028,
-      "Cotação USIM5 em 22/12/2026 (R$, como negociado)": 4.56,
+      "Cotação USIM5 em 23/12/2026 (R$, como negociado)": 4.57,
       "Ações PN em circulação (CVM, 30/09/2026)": 528208632
      },
      ""
     ],
     "ev": [
-     7815896.286478,
+     7828205.994818,
      0,
      {
-      "Valor de mercado (R$ mil)": 5465524.28647772,
+      "Valor de mercado (R$ mil)": 5477833.994818136,
       "Dívida Líquida (R$ mil)": -566003.0,
       "Não controladores (R$ mil)": 2916375.0
      },
@@ -48713,7 +48713,7 @@
      1.176948,
      0,
      {
-      "Lucro dos Controladores 12m (R$ mil) (Atual (22/12/2026))": 1448756.0,
+      "Lucro dos Controladores 12m (R$ mil) (Atual (23/12/2026))": 1448756.0,
       "Ações em circulação na base atual (após desdobramentos)": 1230942660.0
      },
      ""
@@ -48722,74 +48722,74 @@
      17.104169,
      0,
      {
-      "PL dos Controladores (R$ mil) (Atual (22/12/2026))": 21054251.0,
+      "PL dos Controladores (R$ mil) (Atual (23/12/2026))": 21054251.0,
       "Ações em circulação na base atual (após desdobramentos)": 1230942660.0
      },
      ""
     ],
     "p_l": [
-     3.772564,
+     3.78106,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Valor de mercado (R$ mil) (22/12/2026)": 5465524.28647772,
-      "Lucro dos Controladores 12m (Atual (22/12/2026))": 1448756.0
+      "Valor de mercado (R$ mil) (23/12/2026)": 5477833.994818136,
+      "Lucro dos Controladores 12m (Atual (23/12/2026))": 1448756.0
      },
      ""
     ],
     "p_vp": [
-     0.259592,
+     0.260177,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Valor de mercado (R$ mil) (22/12/2026)": 5465524.28647772,
-      "PL dos Controladores (Atual (22/12/2026))": 21054251.0
+      "Valor de mercado (R$ mil) (23/12/2026)": 5477833.994818136,
+      "PL dos Controladores (Atual (23/12/2026))": 21054251.0
      },
      ""
     ],
     "ev_ebitda": [
-     3.126111,
+     3.131034,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Enterprise Value (R$ mil) (22/12/2026)": 7815896.28647772,
-      "EBITDA 12m (Atual (22/12/2026))": 2500198.0
+      "Enterprise Value (R$ mil) (23/12/2026)": 7828205.994818136,
+      "EBITDA 12m (Atual (23/12/2026))": 2500198.0
      },
      ""
     ],
     "ev_ebit": [
-     5.427988,
+     5.436537,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Enterprise Value (R$ mil) (22/12/2026)": 7815896.28647772,
-      "EBIT 12m (Atual (22/12/2026))": 1439925.0
+      "Enterprise Value (R$ mil) (23/12/2026)": 7828205.994818136,
+      "EBIT 12m (Atual (23/12/2026))": 1439925.0
      },
      ""
     ],
     "p_sr": [
-     0.224182,
+     0.224687,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Valor de mercado (R$ mil) (22/12/2026)": 5465524.28647772,
-      "Receita Líquida 12m (Atual (22/12/2026))": 24379876.0
+      "Valor de mercado (R$ mil) (23/12/2026)": 5477833.994818136,
+      "Receita Líquida 12m (Atual (23/12/2026))": 24379876.0
      },
      ""
     ],
     "dy": [
-     0.014312,
+     0.01428,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Valor de mercado (R$ mil) (22/12/2026)": 5465524.28647772,
-      "Dividendos e JCP pagos 12m (Atual (22/12/2026))": 78225.0
+      "Valor de mercado (R$ mil) (23/12/2026)": 5477833.994818136,
+      "Dividendos e JCP pagos 12m (Atual (23/12/2026))": 78225.0
      },
      ""
     ],
@@ -48797,10 +48797,10 @@
      0.0,
      0,
      {
-      "Cotação (22/12/2026, R$)": 4.559999942779541,
+      "Cotação (23/12/2026, R$)": 4.570000171661377,
       "Ações em circulação (CVM)": 1230942660,
-      "Valor de mercado (R$ mil) (22/12/2026)": 5465524.28647772,
-      "Proventos declarados 12m (Atual (22/12/2026))": 0.0
+      "Valor de mercado (R$ mil) (23/12/2026)": 5477833.994818136,
+      "Proventos declarados 12m (Atual (23/12/2026))": 0.0
      },
      "Nenhum provento no período (DY zero)."
     ],
@@ -48808,13 +48808,13 @@
      0.0,
      0,
      {
-      "Proventos declarados 12m (Atual (22/12/2026))": 0.0,
-      "Lucro dos Controladores 12m (Atual (22/12/2026))": 1448756.0
+      "Proventos declarados 12m (Atual (23/12/2026))": 0.0,
+      "Lucro dos Controladores 12m (Atual (23/12/2026))": 1448756.0
      },
      ""
     ],
     "beta": [
-     0.830071,
+     0.830258,
      0,
      {
       "Semanas usadas": 104,
@@ -48823,11 +48823,11 @@
      ""
     ],
     "retorno_12m": [
-     -0.22449,
+     -0.225424,
      0,
      {
-      "Fechamento ajustado em 22/12/2025": 5.88,
-      "Fechamento ajustado em 22/12/2026": 4.56
+      "Fechamento ajustado em 23/12/2025": 5.9,
+      "Fechamento ajustado em 23/12/2026": 4.57
      },
      ""
     ]

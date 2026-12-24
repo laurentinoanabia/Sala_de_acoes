@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/SUZB3/`
+(página no portfólio: fundamentalista/base/SUZB3/). Metodologia em `docs/base-fundamentalista.md`.
+- A composição do capital do 2T25 e do 3T25 vem em milhares de ações, e as outras datas em unidades: a base multiplica essas duas datas por 1.000 (conferido pelo LPA, 1,24 bilhão de ações implícitas). Quedas de 2024 = cancelamento de ações em tesouraria.
+- Nenhuma reapresentação nas linhas conferidas.
+- Conferência 3T26 com a imprensa (CNN Brasil, 05/11/2026): receita R$ 16,5 bi e lucro R$ 2,08 bi conferem. EBITDA da base R$ 5,34 bi x ajustado R$ 5,6–5,7 bi.
+- Em aberto: a dívida é divulgada em US$ (líquida US$ 14,7 bi, com a Arbex); a base mostra R$ 76,65 bi líquida (empréstimos R$ 97,84 bi − caixa R$ 21,19 bi). Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

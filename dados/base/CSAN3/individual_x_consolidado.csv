@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+CSAN3;2023;Ativo Total;139865382.0;44197573.0;95667809.0;216.45
+CSAN3;2023;Patrimônio Líquido (total, inclui não controladores);50981180.0;20955307.0;30025873.0;143.29
+CSAN3;2023;Dívida Bruta;62180448.0;13525867.0;48654581.0;359.72
+CSAN3;2023;Caixa e Aplicações Financeiras (circulante);14658481.0;1769976.0;12888505.0;728.17
+CSAN3;2023;Dívida Líquida;47521967.0;11755891.0;35766076.0;304.24
+CSAN3;2023;Receita Líquida;39468497.0;0.0;39468497.0;
+CSAN3;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);13010778.0;1921895.0;11088883.0;576.98
+CSAN3;2023;Lucro Líquido Consolidado do Período;4884744.0;1094391.0;3790353.0;346.34
+CSAN3;2023;Lucro Líquido Atribuído aos Controladores;1094391.0;1094391.0;0.0;0.0
+CSAN3;2023;Fluxo de Caixa Operacional;10276444.0;-282647.0;10559091.0;-3735.79
+CSAN3;2024;Ativo Total;141265902.0;42237334.0;99028568.0;234.46
+CSAN3;2024;Patrimônio Líquido (total, inclui não controladores);39398362.0;10903764.0;28494598.0;261.33
+CSAN3;2024;Dívida Bruta;72965179.0;21375014.0;51590165.0;241.36
+CSAN3;2024;Caixa e Aplicações Financeiras (circulante);16903542.0;2201267.0;14702275.0;667.9
+CSAN3;2024;Dívida Líquida;56061637.0;19173747.0;36887890.0;192.39
+CSAN3;2024;Receita Líquida;43950742.0;0.0;43950742.0;
+CSAN3;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);3504598.0;-3597134.0;7101732.0;-197.43
+CSAN3;2024;Lucro Líquido Consolidado do Período;-8161766.0;-9423795.0;1262029.0;-13.39
+CSAN3;2024;Lucro Líquido Atribuído aos Controladores;-9423795.0;-9423795.0;0.0;0.0
+CSAN3;2024;Fluxo de Caixa Operacional;13081286.0;-275723.0;13357009.0;-4844.36
+CSAN3;2025;Ativo Total;135117518.0;36083097.0;99034421.0;274.46
+CSAN3;2025;Patrimônio Líquido (total, inclui não controladores);31009632.0;5304228.0;25705404.0;484.62
+CSAN3;2025;Dívida Bruta;70639931.0;16406536.0;54233395.0;330.56
+CSAN3;2025;Caixa e Aplicações Financeiras (circulante);27243683.0;15383305.0;11860378.0;77.1
+CSAN3;2025;Dívida Líquida;43396248.0;1023231.0;42373017.0;4141.1
+CSAN3;2025;Receita Líquida;40418596.0;0.0;40418596.0;
+CSAN3;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);-199864.0;-6386989.0;6187125.0;-96.87
+CSAN3;2025;Lucro Líquido Consolidado do Período;-10194401.0;-9722125.0;-472276.0;4.86
+CSAN3;2025;Lucro Líquido Atribuído aos Controladores;-9722125.0;-9722125.0;0.0;0.0
+CSAN3;2025;Fluxo de Caixa Operacional;13026784.0;353266.0;12673518.0;3587.53

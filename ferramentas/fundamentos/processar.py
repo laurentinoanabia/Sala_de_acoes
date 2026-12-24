@@ -455,22 +455,30 @@ class Base:
         return None
 
     def _acoes_saltos(self) -> None:
-        """Erro de digitação na composição do capital (CSN Mineração, DFP 2025: um zero a mais). Uma data cujo
-        capital integralizado é cerca de 10 vezes (ou um décimo) o das duas datas vizinhas é corrigida por
-        potência de 10, com aviso. Se houver LPA na data, a circulação fica com o candidato (total ou
+        """Erros de escala pontuais na composição do capital, comparados com a mediana das datas da empresa:
+        - cerca de 10 vezes (ou um décimo): erro de digitação no capital (CSN Mineração, DFP 2025: um zero a
+          mais); corrige-se só o capital integralizado, por potência de 10;
+        - cerca de um milésimo (ou 1.000 vezes): datas informadas em milhares quando as demais estão em
+          unidades (Suzano, 2T25 e 3T25); multiplicam-se capital e tesouraria.
+        Sempre com aviso. Se houver LPA na data, a circulação fica com o candidato (total ou
         total − tesouraria) mais próximo das ações implícitas (lucro dos controladores / LPA)."""
         datas = sorted(self.acoes)
-        for i in range(1, len(datas) - 1):
-            a, ant, pos = self.acoes[datas[i]], self.acoes[datas[i - 1]], self.acoes[datas[i + 1]]
-            if not (a["total"] and ant["total"] and pos["total"]):
+        tots = sorted(self.acoes[d]["total"] for d in datas if self.acoes[d]["total"])
+        if len(tots) < 3:
+            return
+        ref = tots[len(tots) // 2]
+        for i in range(len(datas)):
+            a = self.acoes[datas[i]]
+            if not a["total"]:
                 continue
-            q1, q2 = a["total"] / ant["total"], a["total"] / pos["total"]
-            fator = 10 if (8 < q1 < 12 and 8 < q2 < 12) else (0.1 if (1 / 12 < q1 < 1 / 8 and 1 / 12 < q2 < 1 / 8) else None)
+            q = a["total"] / ref
+            fator = next((f for f in (10, 0.1, 1000, 0.001) if 0.8 * f < q < 1.25 * f), None)
             if not fator:
                 continue
             dt = datas[i]
             antes = a["total"]
-            for k in ("on", "pn", "total"):
+            campos = ("on", "pn", "total") if fator in (10, 0.1) else ("on", "pn", "total", "tesouraria")
+            for k in campos:
                 a[k] = round(a[k] / fator)
             a["circulacao"] = a["total"] - a["tesouraria"]
             a["on"] = a["circulacao"] if a["pn"] == 0 else a["on"]
@@ -488,10 +496,13 @@ class Base:
                         "a tesouraria informada nessa data não foi descontada.")
             elif imp:
                 nota = f" Conferência com o LPA: {imp:,.0f} ações implícitas."
-            a["ajuste"] = f"capital integralizado informado como {antes:,} (dividido por {fator:g})"
+            a["ajuste"] = f"capital integralizado informado como {antes:,} (dividido por {fator:g})" if fator in (10, 0.1) else f"informado em milhares (multiplicado por {1 / fator:g})"
             self.alerta("aviso", data_br(dt), "ações",
-                        f"Composição do capital em {data_br(dt)} informada como {antes:,} ações, cerca de {fator:g} vezes as datas "
-                        f"vizinhas ({ant['total']:,} e {pos['total']:,}): tratada como erro de digitação e dividida por {fator:g}.{nota}")
+                        f"Composição do capital em {data_br(dt)} informada como {antes:,} ações, cerca de {fator:g} vezes a mediana "
+                        f"das outras datas ({ref:,}): "
+                        + ("tratada como erro de digitação e dividida por 10." if fator in (10, 0.1) else
+                           f"quantidades em escala diferente das outras datas; capital e tesouraria multiplicados por {1 / fator:g}.")
+                        + nota)
 
     def _acoes_total_liquido(self) -> None:
         """Há companhias que preenchem o campo de capital integralizado já líquido das ações em tesouraria

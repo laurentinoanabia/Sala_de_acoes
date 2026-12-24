@@ -1,0 +1,3 @@
+ticker;periodo;linha;valor_na_base;valor_original;documento_original;valor_reapresentado;documento_comparativo;diferenca;diferenca_pct
+BRKM5;acumulado até 31/03/2023;Lucro Líquido Consolidado do Período;reapresentado;242448.0;ITR 31/03/2023 v1;242000.0;ITR 31/03/2024 v2 (coluna comparativa: reapresentado);-448.0;-0.18
+BRKM5;acumulado até 30/06/2023;Fluxo de Caixa Operacional;reapresentado;-822467.0;ITR 30/06/2023 v2;-821000.0;ITR 30/06/2024 v1 (coluna comparativa: reapresentado);1467.0;-0.18

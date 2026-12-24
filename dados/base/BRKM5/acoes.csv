@@ -1,0 +1,16 @@
+data_referencia;on;pn;total;tesouraria;circulacao;versao;arquivo
+2023-03-31;451668652;344394984;796729044;665408;796063636;1;dados/cvm/brutos/itr/2023/itr_cia_aberta_composicao_capital_2023.csv
+2023-06-30;451668652;345060365;796729044;27;796729017;2;dados/cvm/brutos/itr/2023/itr_cia_aberta_composicao_capital_2023.csv
+2023-09-30;451668652;345060338;796729017;27;796728990;1;dados/cvm/brutos/itr/2023/itr_cia_aberta_composicao_capital_2023.csv
+2023-12-31;451668652;345539155;797207834;27;797207807;3;dados/cvm/brutos/dfp/2023/dfp_cia_aberta_composicao_capital_2023.csv
+2024-03-31;451668652;345060338;796729017;27;796728990;2;dados/cvm/brutos/itr/2024/itr_cia_aberta_composicao_capital_2024.csv
+2024-06-30;451668652;345539155;797207834;27;797207807;1;dados/cvm/brutos/itr/2024/itr_cia_aberta_composicao_capital_2024.csv
+2024-09-30;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/itr/2024/itr_cia_aberta_composicao_capital_2024.csv
+2024-12-31;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/dfp/2024/dfp_cia_aberta_composicao_capital_2024.csv
+2025-03-31;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/itr/2025/itr_cia_aberta_composicao_capital_2025.csv
+2025-06-30;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/itr/2025/itr_cia_aberta_composicao_capital_2025.csv
+2025-09-30;451668652;345539128;797207807;27;797207780;2;dados/cvm/brutos/itr/2025/itr_cia_aberta_composicao_capital_2025.csv
+2025-12-31;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/dfp/2025/dfp_cia_aberta_composicao_capital_2025.csv
+2026-03-31;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/itr/2026/itr_cia_aberta_composicao_capital_2026.csv
+2026-06-30;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/itr/2026/itr_cia_aberta_composicao_capital_2026.csv
+2026-09-30;451668652;345539128;797207807;27;797207780;1;dados/cvm/brutos/itr/2026/itr_cia_aberta_composicao_capital_2026.csv

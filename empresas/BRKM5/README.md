@@ -31,6 +31,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - PL negativo desde 2024 (passivo a descoberto) e prejuízo em 2023–2025: VPA, P/VPA, LPA, P/L sem leitura tradicional; usar PSR (ver `indicadores.yaml` e o Guia de Estudos).
 - Semana 48/2026: −25,43% com volume +66% após acordo preliminar com credores (oferta de ações de US$ 2,25 bi e conversão de até US$ 3,6 bi de dívida) — diluição dos atuais acionistas (Suno, 25/11/2026).
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/BRKM5/`
+(página no portfólio: fundamentalista/base/BRKM5/). Metodologia em `docs/base-fundamentalista.md`.
+- Valor de mercado por BRKM3 + BRKM5 (a CVM informa PNA e PNB juntas; todas as PN cotadas pela BRKM5).
+- PL negativo desde o 2T24: índices sobre o PL marcados com ‡. 2023 no reapresentado (2 diferenças pequenas).
+- Conferência 3T26 com a imprensa (DGABC, 12/11/2026, e brapi, 13/11/2026): receita R$ 19,58 bi, prejuízo dos controladores R$ 1,07 bi e prejuízo consolidado R$ 1,20 bi conferem.
+- Em aberto: a dívida é divulgada em US$ (líquida ajustada US$ 9,9 bi); a base mostra R$ 44,55 bi líquida (empréstimos R$ 52,41 bi − caixa R$ 7,86 bi). EBITDA da base R$ 1,85 bi x recorrente R$ 1,96 bi.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

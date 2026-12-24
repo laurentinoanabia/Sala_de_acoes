@@ -1,0 +1,4 @@
+ticker;periodo;linha;valor_na_base;valor_original;documento_original;valor_reapresentado;documento_comparativo;diferenca;diferenca_pct
+UGPA3;acumulado até 31/03/2024;Fluxo de Caixa Operacional;reapresentado;-573237.0;ITR 31/03/2024 v1;-579920.0;ITR 31/03/2025 v1 (coluna comparativa: reapresentado);-6683.0;1.17
+UGPA3;saldo em 31/12/2024;Empréstimos e Financiamentos (circulante);reapresentado;3869220.0;DFP 31/12/2024 v1;3795133.0;DFP 31/12/2025 v1 (coluna comparativa: reapresentado);-74087.0;-1.91
+UGPA3;saldo em 31/12/2024;Empréstimos e Financiamentos (não circulante);reapresentado;11918042.0;DFP 31/12/2024 v1;11550529.0;DFP 31/12/2025 v1 (coluna comparativa: reapresentado);-367513.0;-3.08

@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/UGPA3/`
+(página no portfólio: fundamentalista/base/UGPA3/). Metodologia em `docs/base-fundamentalista.md`.
+- Holding (decisão de 14/12/2026: consolidado + tabela da controladora). 2024 no reapresentado: a DFP 2025 reapresenta a dívida de 31/12/2024 (−R$ 0,44 bi) e o FCO do 1T24.
+- A D&A da DFC difere da DVA em até 35% (alerta informativo: a Ultrapar amortiza bonificações a revendedores fora da linha de D&A da DFC). A base usa a DVA.
+- Conferência 3T26 com a imprensa (DGABC, 11/11/2026): lucro líquido R$ 2,70 bi confere (inclui créditos fiscais extraordinários). EBITDA da base R$ 4,55 bi x ajustado R$ 4,63 bi (recorrente R$ 3,10 bi).
+- Em aberto: receita não divulgada na matéria; dívida líquida da base R$ 13,63 bi x R$ 11,0 bi divulgada (a empresa desconta derivativos e outros ativos financeiros). Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

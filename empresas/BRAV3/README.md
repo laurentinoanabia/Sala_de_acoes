@@ -28,6 +28,13 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/BRAV3/`
+(página no portfólio: fundamentalista/base/BRAV3/). Metodologia em `docs/base-fundamentalista.md`.
+- Fusão 3R + Enauta: ações +18% no 2T23 e +93% no 3T24 (emissões da incorporação). A D&A da DFC fica abaixo da DVA em 2023 (alerta informativo; a base usa a DVA).
+- Conferência 3T26 com a imprensa (DGABC, 09/11/2026): receita R$ 3,39 bi, EBITDA reportado R$ 1,64 bi e prejuízo R$ 156 mi conferem (o prejuízo vem da marcação a mercado do hedge de petróleo, R$ 1,2 bi).
+- Em aberto: dívida líquida da base R$ 10,59 bi x R$ 8,49 bi divulgada; caixa R$ 4,44 bi x R$ 4,8 bi. Diferença de critério não reconciliada (possível efeito de derivativos, depósitos ou moeda). Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

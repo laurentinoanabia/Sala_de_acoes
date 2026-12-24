@@ -28,6 +28,12 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/VBBR3/`
+(página no portfólio: fundamentalista/base/VBBR3/). Metodologia em `docs/base-fundamentalista.md`.
+- Composição do capital informada em milhares de ações (corrigida pela conferência com o LPA). Bonificação de 7,1% no 4T25 confirmada; queda de 4% no 2T24 por cancelamento.
+- Conferência 3T26 com a imprensa (DGABC, 04/11/2026): lucro R$ 2,46 bi confere. Receita da base R$ 56,65 bi x R$ 56,93 bi "ajustada"; dívida líquida R$ 14,72 bi x R$ 14,4 bi (diferenças de 0,5% e 2%, critérios de ajuste). EBITDA da base R$ 3,98 bi x ajustado R$ 4,29 bi (recorrente R$ 3,84 bi, Safra).
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

@@ -29,6 +29,15 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 ## Notas já levantadas
 - Semana 48/2026: +22,29%; holding contratou o BTG para vender fatias minoritárias de Rumo, Compass e Moove e reduzir dívida; conversas preliminares (Money Times, 25/11/2026).
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/CSAN3/`
+(página no portfólio: fundamentalista/base/CSAN3/). Metodologia em `docs/base-fundamentalista.md`.
+- Holding (decisão de 14/12/2026: consolidado + tabela da controladora). 2023 no reapresentado (5 diferenças pequenas em receita e EBIT).
+- Ações +112% no 4T25: as duas ofertas primárias de 2025 (cerca de 2,1 bilhões de ações novas, R$ 10,4 bi). Como o lucro dos controladores dos 12 meses é negativo, P/L não se aplica.
+- Proventos pagos: a DFC da Cosan traz "dividendos pagos a acionistas preferencialistas", que são das ações preferenciais de controladas em poder de bancos. A Cosan só tem ações ON, então a base exclui essa linha (regra geral: empresa sem PN). Também fica fora o imposto retido sobre dividendos.
+- Conferência 3T26 com a imprensa (Acionista e Análise de Ações, 13–16/11/2026): receita R$ 11,29 bi, EBITDA sem ajustes R$ 4,19 bi e lucro dos controladores R$ 190 mi conferem.
+- Em aberto: a empresa divulga a dívida líquida expandida da holding (R$ 9,5 bi); a base mostra a consolidada (R$ 49,1 bi, inclui Rumo, Compass e Moove). Não são comparáveis.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

@@ -1,16 +1,24 @@
 # Arquivos publicados em arquivos/ na última geração (gerado por ferramentas/site.py).
 arquivos/base/BRAP4_base_fundamentalista.xlsx
+arquivos/base/BRAV3_base_fundamentalista.xlsx
+arquivos/base/BRKM5_base_fundamentalista.xlsx
 arquivos/base/CMIN3_base_fundamentalista.xlsx
+arquivos/base/CSAN3_base_fundamentalista.xlsx
 arquivos/base/CSMG3_base_fundamentalista.xlsx
 arquivos/base/CSNA3_base_fundamentalista.xlsx
 arquivos/base/GGBR4_base_fundamentalista.xlsx
 arquivos/base/GOAU4_base_fundamentalista.xlsx
 arquivos/base/KLBN11_base_fundamentalista.xlsx
+arquivos/base/PETR3_base_fundamentalista.xlsx
+arquivos/base/PETR4_base_fundamentalista.xlsx
 arquivos/base/PRIO3_base_fundamentalista.xlsx
 arquivos/base/RECV3_base_fundamentalista.xlsx
 arquivos/base/SBSP3_base_fundamentalista.xlsx
+arquivos/base/SUZB3_base_fundamentalista.xlsx
+arquivos/base/UGPA3_base_fundamentalista.xlsx
 arquivos/base/USIM5_base_fundamentalista.xlsx
 arquivos/base/VALE3_base_fundamentalista.xlsx
+arquivos/base/VBBR3_base_fundamentalista.xlsx
 arquivos/boletins/2T26/SBSP3_2T26.pdf
 arquivos/boletins/3T26/BRAP4_3T26.pdf
 arquivos/boletins/3T26/BRAV3_3T26.pdf

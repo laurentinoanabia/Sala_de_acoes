@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+SUZB3;2023;Ativo Total;143593025.0;138743327.0;4849698.0;3.5
+SUZB3;2023;Patrimônio Líquido (total, inclui não controladores);44810300.0;44692770.0;117530.0;0.26
+SUZB3;2023;Dívida Bruta;77172692.0;19445329.0;57727363.0;296.87
+SUZB3;2023;Caixa e Aplicações Financeiras (circulante);21169757.0;7097884.0;14071873.0;198.25
+SUZB3;2023;Dívida Líquida;56002935.0;12347445.0;43655490.0;353.56
+SUZB3;2023;Receita Líquida;39755575.0;28447291.0;11308284.0;39.75
+SUZB3;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);12216288.0;11420898.0;795390.0;6.96
+SUZB3;2023;Lucro Líquido Consolidado do Período;14106381.0;14084848.0;21533.0;0.15
+SUZB3;2023;Lucro Líquido Atribuído aos Controladores;14084848.0;14084848.0;0.0;0.0
+SUZB3;2023;Fluxo de Caixa Operacional;17315478.0;3778218.0;13537260.0;358.3
+SUZB3;2024;Ativo Total;165936105.0;161535684.0;4400421.0;2.72
+SUZB3;2024;Patrimônio Líquido (total, inclui não controladores);32415575.0;32284269.0;131306.0;0.41
+SUZB3;2024;Dívida Bruta;101435531.0;26118574.0;75316957.0;288.37
+SUZB3;2024;Caixa e Aplicações Financeiras (circulante);21990365.0;15260731.0;6729634.0;44.1
+SUZB3;2024;Dívida Líquida;79445166.0;10857843.0;68587323.0;631.68
+SUZB3;2024;Receita Líquida;47403282.0;43585214.0;3818068.0;8.76
+SUZB3;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);15691092.0;16409861.0;-718769.0;-4.38
+SUZB3;2024;Lucro Líquido Consolidado do Período;-7044706.0;-7074198.0;29492.0;-0.42
+SUZB3;2024;Lucro Líquido Atribuído aos Controladores;-7074198.0;-7074198.0;0.0;0.0
+SUZB3;2024;Fluxo de Caixa Operacional;20604427.0;19441416.0;1163011.0;5.98
+SUZB3;2025;Ativo Total;167935519.0;163908054.0;4027465.0;2.46
+SUZB3;2025;Patrimônio Líquido (total, inclui não controladores);43952173.0;43812045.0;140128.0;0.32
+SUZB3;2025;Dívida Bruta;94801257.0;31879738.0;62921519.0;197.37
+SUZB3;2025;Caixa e Aplicações Financeiras (circulante);25112527.0;13480018.0;11632509.0;86.29
+SUZB3;2025;Dívida Líquida;69688730.0;18399720.0;51289010.0;278.75
+SUZB3;2025;Receita Líquida;50115679.0;41834893.0;8280786.0;19.79
+SUZB3;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);10649009.0;10141266.0;507743.0;5.01
+SUZB3;2025;Lucro Líquido Consolidado do Período;13437687.0;13408189.0;29498.0;0.22
+SUZB3;2025;Lucro Líquido Atribuído aos Controladores;13408189.0;13408189.0;0.0;0.0
+SUZB3;2025;Fluxo de Caixa Operacional;18152175.0;10408495.0;7743680.0;74.4

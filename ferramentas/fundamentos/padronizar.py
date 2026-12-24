@@ -105,7 +105,10 @@ LINHAS = [
     # pagos aos acionistas da companhia: exclui linhas de não controladores / minoritários das controladas
     ("dividendos_pagos", "Dividendos e JCP pagos aos acionistas (DFC)", "DFC_MI", "fluxo",
      {"busca": {"pai": "6.03", "inclui": r"dividend|juros s(obre|/)\s*(o\s)?capital|\bjcp\b",
-                "exclui": r"receb|n[ãa]o[ -]?controlador|minorit", "sinal": -1}}),
+                "exclui": r"receb|n[ãa]o[ -]?controlador|minorit|imposto|retido", "sinal": -1,
+                # companhia sem ações PN: dividendos a "preferencialistas" são de ações preferenciais de controladas
+                # (Cosan: preferenciais de subsidiárias em poder de bancos), isto é, de não controladores
+                "exclui_sem_pn": r"preferencialist|preferenciais"}}),
     ("da_dfc", "Depreciação e amortização informada na DFC (conferência)", "DFC_MI", "fluxo",
      {"busca": {"pai": "6.01", "inclui": r"deprecia|amortiza|exaust",
                 "exclui": r"custo[s]? de (transa|capta)|amortiza[cç][aã]o de (empr|financ|d[ií]vida|debent|capta|custo|ágio|agio|deságio|desagio|pr[eê]mio)|juros|encargos|direito de uso|arrendamento|ativo financeiro",
@@ -215,6 +218,9 @@ def extrair(emp: EmpresaCVM, tipo: str, dt: str, natureza: str, ordem: str = "Ú
             inc, exc = re.compile(b["inclui"], re.I), re.compile(b["exclui"], re.I)
             achadas = [l for l in cand if l.cd.startswith(b["pai"]) and l.cd != b["pai"]
                        and inc.search(l.ds) and not exc.search(l.ds) and l.valor != 0]
+            if b.get("exclui_sem_pn") and not any(int(r.get("QT_ACAO_PREF_CAP_INTEGR") or 0) for r in emp.acoes.values()):
+                xp = re.compile(b["exclui_sem_pn"], re.I)
+                achadas = [l for l in achadas if not xp.search(l.ds)]
             achadas = _hierarquia_sem_duplicar(achadas)
             sinal = b.get("sinal", 1)
             if not achadas:
