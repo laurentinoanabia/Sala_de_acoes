@@ -44,7 +44,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`CSAN3_3T26.yaml`](../../boletins/executivo/dados/CSAN3_3T26.yaml) → [PDF](../../boletins/3T26/CSAN3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/CSAN3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release não foi lido; os números vêm de matérias e relatórios que o citam.
@@ -58,3 +58,6 @@ Pontos a conferir: EBITDA consolidado x ajustado, resultado da holding, capex co
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/CSAN3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: dívida da holding em R$ 9,5 bi; dividendos cobrem 0,3x do serviço da dívida. Conferir: aval do Cade à COFCO e ênfase do auditor sobre ICMS.

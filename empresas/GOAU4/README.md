@@ -41,7 +41,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`GOAU4_3T26.yaml`](../../boletins/executivo/dados/GOAU4_3T26.yaml) → [PDF](../../boletins/3T26/GOAU4_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/GOAU4_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 Os números da holding não foram encontrados; o boletim usa o resultado da Gerdau (ver empresas/GGBR4/README.md).
@@ -56,3 +56,6 @@ Gerdau (para o desconto de holding).
 Atualização de 07/12/2026:
 - Nova busca em 07/12/2026: o ITR da Metalúrgica Gerdau segue sem fonte acessível (Visno Invest não carrega; Investidor10 só traz os proventos de R$ 0,16/ação, data-com 10/11 e pagamento em 15/12 x 16/12 no O Petróleo).
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/GOAU4_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: mesmo balanço da Gerdau; o ganho extra de 2026 veio da PN, não de desconto menor. Conferir: caixa e dívida da holding em separado.

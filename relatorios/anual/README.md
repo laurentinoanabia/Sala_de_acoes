@@ -9,4 +9,7 @@ comparativo com as melhores e as piores.
 - Resultado: `2026/<TICKER>_Relatorio_Anual_2026.pdf`. O HTML intermediário fica em `2026/saida/` (não versionado).
 - Números contábeis vêm de `v(...)` e `ind(...)`; indicadores ajustados vêm do release, com a fonte na nota.
 - Régua de comparação: terço de cima da carteira = Forte; do meio = Regular; de baixo = Fraco. Igual para as 20.
-- Estado: BRKM5 é o modelo, aguardando aprovação da líder (24/12/2026).
+- Comparativo: `python ferramentas/relatorio_anual.py COMPARATIVO 2026`, depois dos individuais → `2026/Melhores_e_Piores_2026.pdf`. As notas numéricas saem da base; a de governança é lida de cada texto.
+- Blocos comuns (tabelas, gráficos, régua): `ferramentas/templates/relatorio_blocos.md`.
+- Estado: modelo (BRKM5) e régua aprovados pela líder em 24/12/2026; os outros 18 relatórios e o comparativo estão em revisão.
+- Fechamento de 2026: processar a base com o 4T26, completar a ficha da seção 10, trocar os períodos `3T26`/`9M26` e reler governança.

@@ -40,7 +40,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`VBBR3_3T26.yaml`](../../boletins/executivo/dados/VBBR3_3T26.yaml) → [PDF](../../boletins/3T26/VBBR3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/VBBR3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release não foi lido; os números vêm de relatórios e matérias que o citam.
@@ -54,3 +54,6 @@ Pontos a conferir: EBITDA ajustado x recorrente, R$/m³ (381 x 427), capex, data
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/VBBR3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: margem de R$ 381/m³ e dívida em 1,0x. Conferir: desfecho do processo da Senacon e análise do Cade.

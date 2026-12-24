@@ -58,3 +58,6 @@ O release não foi lido; os números vêm de matérias e relatórios que o citam
 - Indicadores (17/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/SBSP3/statistics/
 
 Pontos a conferir: EBITDA ajustado (+13,8% x +15,2%), capex de 2026, datas do JCP de R$ 2,64 bi, alavancagem do 3T26.
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/SBSP3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: release do 3T26 lido: EBITDA ajustado +13,8% (não +15,2%) e ponte do lucro reportado (R$ 1.388 mi) ao ajustado (R$ 1.107 mi). Conferir: saldo do Fausp.

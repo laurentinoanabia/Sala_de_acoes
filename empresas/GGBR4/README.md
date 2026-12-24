@@ -41,7 +41,7 @@ Na base desde 23/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`GGBR4_3T26.yaml`](../../boletins/executivo/dados/GGBR4_3T26.yaml) → [PDF](../../boletins/3T26/GGBR4_3T26.pdf) | revisão (líder); gerado em 01/12/2026 (selo EM REVISÃO em 07/12/2026) |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/GGBR4_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release da Gerdau não foi lido; os números vêm de matérias e relatórios que o citam.
@@ -55,3 +55,6 @@ O release da Gerdau não foi lido; os números vêm de matérias e relatórios q
 
 Pontos a conferir no release: lucro reportado e o que o ajuste exclui, resultado financeiro, volumes por unidade,
 dados do 2T26, LPA e PL de 30/09.
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/GGBR4_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: 76% do EBITDA na América do Norte; encerramento da aciaria de Divinópolis. Conferir: número de demissões e prazo.

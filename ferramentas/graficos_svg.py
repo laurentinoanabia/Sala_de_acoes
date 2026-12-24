@@ -152,13 +152,17 @@ def linhas_tempo(series, eventos=(), w=520, h=230, casas=0):
         s = f"{ano}-{m:02d}-01"
         if x0 <= d(s) <= x1:
             c.append(_t(X(s) + (dirt - esq) / 24, h - 4, nome, 8.5, TINTA2, "middle"))
+    # rótulos finais afastados quando as séries terminam próximas
+    yr = {}
+    for nome, s, _ in sorted(series, key=lambda z: -z[1][-1][1]):
+        yr[nome] = max(Y(s[-1][1]), max(yr.values(), default=-99) + 25)
     for nome, s, cor in reversed(series):
         c.append('<polyline fill="none" stroke="%s" stroke-width="1.8" stroke-linejoin="round" points="%s"/>' % (
             cor, " ".join(f"{X(a):.1f},{Y(b):.1f}" for a, b in s)))
         ult = s[-1]
         c.append(f'<circle cx="{X(ult[0]):.1f}" cy="{Y(ult[1]):.1f}" r="3.5" fill="{cor}" stroke="#fff" stroke-width="1.5"/>')
-        c.append(_t(dirt + 8, Y(ult[1]) + 3, nome, 9, TINTA, "start", 600))
-        c.append(_t(dirt + 8, Y(ult[1]) + 14, num(ult[1], 0), 9, TINTA2))
+        c.append(_t(dirt + 8, yr[nome] + 3, nome, 9, TINTA, "start", 600))
+        c.append(_t(dirt + 8, yr[nome] + 14, num(ult[1], 0), 9, TINTA2))
     mapa = dict(series[0][1])
     datas = [a for a, _ in series[0][1]]
     for data, n in eventos:
@@ -193,7 +197,7 @@ def paineis(rotulos, series, casas=0, w=520, h=120, colunas_=4):
     return _svg(w, alt * lin, c)
 
 
-def barras_h(itens, destaque, casas=1, sufixo="%", w=520, passo=13):
+def barras_h(itens, destaque, casas=1, sufixo="%", w=520, passo=13, sinal=True):
     """itens: [(rótulo, valor)] já ordenados; destaque: rótulo em laranja."""
     vals = [v for _, v in itens]
     lo, hi = min(0, min(vals)), max(0, max(vals))
@@ -205,7 +209,25 @@ def barras_h(itens, destaque, casas=1, sufixo="%", w=520, passo=13):
         a, b = sorted((X(0), X(v)))
         c.append(f'<rect x="{a:.1f}" y="{y + 2}" width="{max(b - a, 1):.1f}" height="{passo - 4}" rx="2" fill="{LARANJA if alvo else CINZA}"/>')
         c.append(_t(0, y + passo - 4, r, 8.8, TINTA if alvo else TINTA2, "start", 700 if alvo else 400))
-        c.append(_t(X(v) + (4 if v >= 0 else -4), y + passo - 4, num(v, casas, True) + sufixo, 8.8, TINTA,
+        c.append(_t(X(v) + (4 if v >= 0 else -4), y + passo - 4, num(v, casas, sinal) + sufixo, 8.8, TINTA,
                     "start" if v >= 0 else "end", 700 if alvo else 400))
     c.append(f'<line x1="{X(0):.1f}" x2="{X(0):.1f}" y1="0" y2="{len(itens) * passo}" stroke="{TINTA2}" stroke-width=".8"/>')
     return _svg(w, len(itens) * passo + 2, c)
+
+
+def dispersao(pontos, eixo_x, eixo_y, w=520, h=300, ajuste=None):
+    """pontos: [(rótulo, x, y, cor)]; ajuste: {rótulo: (dx, dy, âncora)} para desfazer sobreposição de rótulos."""
+    esq, base, topo, dirt = 34, h - 30, 16, w - 24
+    tx, ty = _ticks(min(p[1] for p in pontos), max(p[1] for p in pontos), 5), _ticks(min(0, *(p[2] for p in pontos)), max(p[2] for p in pontos), 5)
+    X = lambda v: esq + (v - tx[0]) / (tx[-1] - tx[0]) * (dirt - esq)
+    Y = lambda v: base - (v - ty[0]) / (ty[-1] - ty[0]) * (base - topo)
+    c = [f'<line x1="{esq}" x2="{dirt}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" stroke="{TINTA2 if t == 0 else GRADE}" stroke-width=".8"/>' for t in ty]
+    c += [_t(esq - 5, Y(t) + 3, num(t, 0), 8.8, TINTA2, "end") for t in ty] + [_t(X(t), base + 13, num(t, 0), 8.8, TINTA2, "middle") for t in tx]
+    if tx[0] < 0 < tx[-1]:
+        c.append(f'<line x1="{X(0):.1f}" x2="{X(0):.1f}" y1="{topo}" y2="{base}" stroke="{TINTA2}" stroke-width=".8"/>')
+    c += [_t(0, 8, eixo_y, 8.8), _t(dirt, h - 3, eixo_x, 8.8, TINTA2, "end")]
+    for r, x, y, cor in pontos:
+        dx, dy, a = (ajuste or {}).get(r, (7, 3, "start"))
+        c.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="4.5" fill="{cor}" stroke="#fff" stroke-width="1.5"/>')
+        c.append(_t(X(x) + dx, Y(y) + dy, r, 8.6, TINTA, a))
+    return _svg(w, h, c)

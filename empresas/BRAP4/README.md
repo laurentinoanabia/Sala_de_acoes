@@ -41,7 +41,7 @@ Na base desde 20/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`BRAP4_3T26.yaml`](../../boletins/executivo/dados/BRAP4_3T26.yaml) → [PDF](../../boletins/3T26/BRAP4_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/BRAP4_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release e o ITR da Bradespar não foram lidos; os números vêm de matérias que citam o ITR.
@@ -56,3 +56,6 @@ Pontos a conferir: lucro do 2T26 (R$ 252,3 mi pela Quartr) e 9M26 no ITR, partic
 Atualização de 07/12/2026:
 - Quartr, resumo do 2T26 (13/08/2026; resumo gerado por IA, conferir no ITR): https://quartr.com/events/bradespar-s-a-brap3-q2-2026_FVL9yZwH
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/BRAP4_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: holding sem dívida e com processos sem provisão (Litel, Carf). Conferir: valores das causas na nota explicativa; situação do Carf.

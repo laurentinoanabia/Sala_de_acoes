@@ -64,7 +64,7 @@ Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
 
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/BRKM5_Relatorio_Anual_2026.pdf) (modelo, 24/12/2026, em revisão da líder). Os releases do 1T26, 2T26 e 3T26 foram
+[PDF](../../relatorios/anual/2026/BRKM5_Relatorio_Anual_2026.pdf) (modelo aprovado pela líder em 24/12/2026). Os releases do 1T26, 2T26 e 3T26 foram
 lidos e resolvem pontos em aberto do boletim 3T26:
 - Segmentos x consolidado: a diferença são "outros segmentos", corporativo e eliminações (R$ 503 mi no 3T26).
 - Dívida: US$ 9.898 mi líquida ajustada (sem Braskem Idesa, com arrendamentos) sobre EBITDA de US$ 1.556 mi = 6,36x.
