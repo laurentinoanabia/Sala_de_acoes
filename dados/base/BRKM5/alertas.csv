@@ -1,0 +1,16 @@
+ticker;nivel;periodo;tema;mensagem
+BRKM5;aviso;2023;reapresentação;"Exercício 2023: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2024, ITR 30/06/2024, ITR 30/09/2024, ITR 31/03/2024 (2 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
+BRKM5;aviso;30/06/2024;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/09/2024;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/12/2024;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/03/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/06/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/09/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/12/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/03/2026;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/06/2026;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/09/2026;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 3 versões entregues à CVM (v1 em 19/03/2024, v2 em 14/05/2024, v3 em 01/07/2024). A base usa a v3.
+BRKM5;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 08/08/2023, v2 em 09/08/2023). A base usa a v2.
+BRKM5;info;31/03/2024;reapresentação;ITR 31/03/2024 tem 2 versões entregues à CVM (v1 em 08/05/2024, v2 em 14/05/2024). A base usa a v2.
+BRKM5;info;30/09/2025;reapresentação;ITR 30/09/2025 tem 2 versões entregues à CVM (v1 em 11/11/2025, v2 em 14/11/2025). A base usa a v2.

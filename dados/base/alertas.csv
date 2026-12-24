@@ -56,7 +56,7 @@ CMIN3;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 2 versões entregues �
 CMIN3;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 2 versões entregues à CVM (v1 em 12/03/2025, v2 em 01/04/2025). A base usa a v2.
 CMIN3;info;31/12/2025;reapresentação;DFP 31/12/2025 tem 2 versões entregues à CVM (v1 em 11/03/2026, v2 em 12/03/2026). A base usa a v2.
 CMIN3;info;30/09/2024;reapresentação;ITR 30/09/2024 tem 2 versões entregues à CVM (v1 em 12/11/2024, v2 em 13/01/2025). A base usa a v2.
-CMIN3;aviso;31/12/2025;ações;Composição do capital em 31/12/2025 informada como 54,320,445,380 ações, cerca de 10 vezes as datas vizinhas (5,485,338,835 e 5,432,044,538): tratada como erro de digitação e dividida por 10. As ações implícitas no LPA (5,432,009,615) batem com o total, e não com total − tesouraria: a tesouraria informada nessa data não foi descontada.
+CMIN3;aviso;31/12/2025;ações;Composição do capital em 31/12/2025 informada como 54,320,445,380 ações, cerca de 10 vezes a mediana das outras datas (5,485,338,838): tratada como erro de digitação e dividida por 10. As ações implícitas no LPA (5,432,009,615) batem com o total, e não com total − tesouraria: a tesouraria informada nessa data não foi descontada.
 CMIN3;info;31/12/2025;ações;Total de ações mudou de 5,485,338,835 para 5,432,044,538 (-0.97%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
 CSNA3;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 02/08/2023, v2 em 03/08/2023). A base usa a v2.
 CSNA3;info;30/06/2024;reapresentação;ITR 30/06/2024 tem 2 versões entregues à CVM (v1 em 12/08/2024, v2 em 12/08/2024). A base usa a v2.
@@ -78,3 +78,62 @@ GOAU4;info;31/03/2025;ações;Total de ações mudou de 1,014,349,504 para 999,7
 GOAU4;info;30/06/2025;ações;Total de ações mudou de 999,705,804 para 993,705,804 (-0.60%) entre 31/03/2025 e 30/06/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
 GOAU4;info;31/12/2025;ações;Desdobramento/bonificação entre 30/09/2025 e 31/12/2025 (fator 1.3333) confirmado pela composição do capital na CVM.
 USIM5;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 2 versões entregues à CVM (v1 em 09/02/2024, v2 em 16/01/2025). A base usa a v2.
+PETR3;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 2 versões entregues à CVM (v1 em 08/03/2024, v2 em 25/03/2024). A base usa a v2.
+PETR3;info;30/06/2025;reapresentação;ITR 30/06/2025 tem 2 versões entregues à CVM (v1 em 07/08/2025, v2 em 07/08/2025). A base usa a v2.
+PETR3;info;31/03/2026;reapresentação;ITR 31/03/2026 tem 2 versões entregues à CVM (v1 em 11/05/2026, v2 em 11/05/2026). A base usa a v2.
+PETR3;info;31/03/2025;ações;Total de ações mudou de 13,044,496,930 para 12,888,732,761 (-1.19%) entre 31/12/2024 e 31/03/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+PETR4;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 2 versões entregues à CVM (v1 em 08/03/2024, v2 em 25/03/2024). A base usa a v2.
+PETR4;info;30/06/2025;reapresentação;ITR 30/06/2025 tem 2 versões entregues à CVM (v1 em 07/08/2025, v2 em 07/08/2025). A base usa a v2.
+PETR4;info;31/03/2026;reapresentação;ITR 31/03/2026 tem 2 versões entregues à CVM (v1 em 11/05/2026, v2 em 11/05/2026). A base usa a v2.
+PETR4;info;31/03/2025;ações;Total de ações mudou de 13,044,496,930 para 12,888,732,761 (-1.19%) entre 31/12/2024 e 31/03/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+BRAV3;info;31/03/2023;EBITDA;"D&A da DVA (82,926) difere da D&A identificada na DFC (79,901) em +3.8%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+BRAV3;info;30/06/2023;EBITDA;"D&A da DVA (191,732) difere da D&A identificada na DFC (90,929) em +110.9%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+BRAV3;info;30/09/2023;EBITDA;"D&A da DVA (413,111) difere da D&A identificada na DFC (205,157) em +101.4%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+BRAV3;info;31/12/2024;EBITDA;"D&A da DVA (1,246,206) difere da D&A identificada na DFC (1,139,597) em +9.4%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+BRAV3;info;31/12/2025;EBITDA;"D&A da DVA (2,435,759) difere da D&A identificada na DFC (2,328,715) em +4.6%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+BRAV3;info;30/06/2023;ações;Total de ações mudou de 203,087,632 para 239,897,447 (+18.13%) entre 31/03/2023 e 30/06/2023. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+BRAV3;info;30/09/2024;ações;Total de ações mudou de 240,429,043 para 464,179,128 (+93.06%) entre 30/06/2024 e 30/09/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+UGPA3;aviso;2024;reapresentação;"Exercício 2024: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2025, ITR 30/06/2025, ITR 30/09/2025, ITR 31/03/2025 (3 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
+UGPA3;info;31/03/2023;EBITDA;"D&A da DVA (271,409) difere da D&A identificada na DFC (328,257) em -17.3%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/06/2023;EBITDA;"D&A da DVA (548,367) difere da D&A identificada na DFC (402,484) em +36.2%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/09/2023;EBITDA;"D&A da DVA (827,858) difere da D&A identificada na DFC (612,853) em +35.1%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;31/12/2023;EBITDA;"D&A da DVA (1,146,277) difere da D&A identificada na DFC (848,894) em +35.0%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;31/03/2024;EBITDA;"D&A da DVA (279,775) difere da D&A identificada na DFC (341,362) em -18.0%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/06/2024;EBITDA;"D&A da DVA (603,725) difere da D&A identificada na DFC (453,800) em +33.0%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/09/2024;EBITDA;"D&A da DVA (903,963) difere da D&A identificada na DFC (673,806) em +34.2%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;31/12/2024;EBITDA;"D&A da DVA (1,212,733) difere da D&A identificada na DFC (900,673) em +34.6%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;31/03/2025;EBITDA;"D&A da DVA (304,071) difere da D&A identificada na DFC (331,173) em -8.2%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/06/2025;EBITDA;"D&A da DVA (697,945) difere da D&A identificada na DFC (526,211) em +32.6%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/09/2025;EBITDA;"D&A da DVA (1,150,419) difere da D&A identificada na DFC (883,638) em +30.2%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;31/12/2025;EBITDA;"D&A da DVA (1,586,163) difere da D&A identificada na DFC (1,219,034) em +30.1%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;31/03/2026;EBITDA;"D&A da DVA (437,880) difere da D&A identificada na DFC (496,157) em -11.7%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/06/2026;EBITDA;"D&A da DVA (869,182) difere da D&A identificada na DFC (693,644) em +25.3%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+UGPA3;info;30/09/2026;EBITDA;"D&A da DVA (1,324,160) difere da D&A identificada na DFC (1,040,967) em +27.2%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+VBBR3;info;31/03/2026;reapresentação;ITR 31/03/2026 tem 2 versões entregues à CVM (v1 em 06/05/2026, v2 em 08/05/2026). A base usa a v2.
+VBBR3;info;—;ações;"A composição do capital na CVM está em milhares de ações: quantidades multiplicadas por 1.000. Conferência (lucro dos controladores / LPA básico ÷ ações informadas): 31/12/2023: 1,004.35; 31/12/2024: 1,000.42; 31/12/2025: 941.82."
+VBBR3;info;30/06/2024;ações;Total de ações mudou de 1,165,000,000 para 1,119,000,000 (-3.95%) entre 31/03/2024 e 30/06/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+VBBR3;info;31/12/2025;ações;Desdobramento/bonificação entre 30/09/2025 e 31/12/2025 (fator 1.0711) confirmado pela composição do capital na CVM.
+CSAN3;aviso;2023;reapresentação;"Exercício 2023: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2024, ITR 30/06/2024, ITR 30/09/2024, ITR 31/03/2024 (5 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
+CSAN3;info;31/12/2024;EBITDA;"D&A da DVA (7,023,983) difere da D&A identificada na DFC (3,868,583) em +81.6%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+CSAN3;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 3 versões entregues à CVM (v1 em 26/04/2024, v2 em 28/05/2024, v3 em 29/05/2024). A base usa a v3.
+CSAN3;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 14/08/2023, v2 em 15/08/2023). A base usa a v2.
+CSAN3;info;31/12/2025;ações;Total de ações mudou de 1,866,570,932 para 3,966,570,932 (+112.51%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+BRKM5;aviso;2023;reapresentação;"Exercício 2023: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2024, ITR 30/06/2024, ITR 30/09/2024, ITR 31/03/2024 (2 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
+BRKM5;aviso;30/06/2024;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/09/2024;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/12/2024;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/03/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/06/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/09/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/12/2025;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;31/03/2026;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/06/2026;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;aviso;30/09/2026;leitura;PL negativo (passivo a descoberto): índices sobre o PL marcados com ‡.
+BRKM5;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 3 versões entregues à CVM (v1 em 19/03/2024, v2 em 14/05/2024, v3 em 01/07/2024). A base usa a v3.
+BRKM5;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 08/08/2023, v2 em 09/08/2023). A base usa a v2.
+BRKM5;info;31/03/2024;reapresentação;ITR 31/03/2024 tem 2 versões entregues à CVM (v1 em 08/05/2024, v2 em 14/05/2024). A base usa a v2.
+BRKM5;info;30/09/2025;reapresentação;ITR 30/09/2025 tem 2 versões entregues à CVM (v1 em 11/11/2025, v2 em 14/11/2025). A base usa a v2.
+SUZB3;aviso;30/06/2025;ações;"Composição do capital em 30/06/2025 informada como 1,264,118 ações, cerca de 0.001 vezes a mediana das outras datas (1,264,117,615): quantidades em escala diferente das outras datas; capital e tesouraria multiplicados por 1000. Conferência com o LPA: 1,237,507,349 ações implícitas."
+SUZB3;aviso;30/09/2025;ações;"Composição do capital em 30/09/2025 informada como 1,264,118 ações, cerca de 0.001 vezes a mediana das outras datas (1,264,117,615): quantidades em escala diferente das outras datas; capital e tesouraria multiplicados por 1000. Conferência com o LPA: 1,236,968,597 ações implícitas."
+SUZB3;info;31/03/2024;ações;Total de ações mudou de 1,324,117,615 para 1,304,117,615 (-1.51%) entre 31/12/2023 e 31/03/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+SUZB3;info;30/09/2024;ações;Total de ações mudou de 1,304,117,615 para 1,264,117,615 (-3.07%) entre 30/06/2024 e 30/09/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.

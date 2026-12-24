@@ -1,0 +1,6 @@
+ticker;periodo;linha;valor_na_base;valor_original;documento_original;valor_reapresentado;documento_comparativo;diferenca;diferenca_pct
+CSAN3;acumulado até 31/03/2023;Receita Líquida;reapresentado;9631327.0;ITR 31/03/2023 v1;9618154.0;ITR 31/03/2024 v1 (coluna comparativa: reapresentado);-13173.0;-0.14
+CSAN3;acumulado até 30/06/2023;Receita Líquida;reapresentado;19641783.0;ITR 30/06/2023 v2;19669159.0;ITR 30/06/2024 v1 (coluna comparativa: reapresentado);27376.0;0.14
+CSAN3;acumulado até 30/06/2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);reapresentado;5384120.0;ITR 30/06/2023 v2;5368213.0;ITR 30/06/2024 v1 (coluna comparativa: reapresentado);-15907.0;-0.3
+CSAN3;acumulado até 30/09/2023;Receita Líquida;reapresentado;29895353.0;ITR 30/09/2023 v1;29964872.0;ITR 30/09/2024 v1 (coluna comparativa: reapresentado);69519.0;0.23
+CSAN3;acumulado até 30/09/2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);reapresentado;9085596.0;ITR 30/09/2023 v1;9040177.0;ITR 30/09/2024 v1 (coluna comparativa: reapresentado);-45419.0;-0.5

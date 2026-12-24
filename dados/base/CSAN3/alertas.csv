@@ -1,0 +1,6 @@
+ticker;nivel;periodo;tema;mensagem
+CSAN3;aviso;2023;reapresentação;"Exercício 2023: a base usa os valores reapresentados nas colunas comparativas de DFP 31/12/2024, ITR 30/06/2024, ITR 30/09/2024, ITR 31/03/2024 (5 diferença(s) nas linhas conferidas; ver reapresentacoes.csv)."
+CSAN3;info;31/12/2024;EBITDA;"D&A da DVA (7,023,983) difere da D&A identificada na DFC (3,868,583) em +81.6%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+CSAN3;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 3 versões entregues à CVM (v1 em 26/04/2024, v2 em 28/05/2024, v3 em 29/05/2024). A base usa a v3.
+CSAN3;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 14/08/2023, v2 em 15/08/2023). A base usa a v2.
+CSAN3;info;31/12/2025;ações;Total de ações mudou de 1,866,570,932 para 3,966,570,932 (+112.51%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.

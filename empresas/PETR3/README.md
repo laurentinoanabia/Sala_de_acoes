@@ -28,6 +28,14 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/PETR3/`
+(página no portfólio: fundamentalista/base/PETR3/). Metodologia em `docs/base-fundamentalista.md`.
+- PETR3 e PETR4 usam os mesmos dados da Petrobras; valor de mercado = ON × PETR3 + PN × PETR4 (igual nas duas linhas); a cotação exibida, o beta e o retorno são os do próprio ticker.
+- Ações: queda de 1,2% no 1T25 (cancelamento de ações em tesouraria). Nenhuma reapresentação nas linhas conferidas.
+- Conferência 3T26 com a imprensa (CNN Brasil, 10/11/2026): lucro dos controladores R$ 39,75 bi confere.
+- Em aberto: a imprensa não traz a receita da DRE; EBITDA da base R$ 82,5 bi x ajustado R$ 85,8 bi (CNN) ou R$ 94,5 bi recorrente (Cenário Energia), definições diferentes. Dívida líquida da base R$ 299,9 bi (só empréstimos, regra de 14/12/2026) x US$ 57,8 bi divulgados, que incluem arrendamentos. Conferir no release.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

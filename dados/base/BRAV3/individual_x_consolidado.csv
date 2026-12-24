@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+BRAV3;2023;Ativo Total;20119858.0;7782672.0;12337186.0;158.52
+BRAV3;2023;Patrimônio Líquido (total, inclui não controladores);5565090.0;5492437.0;72653.0;1.32
+BRAV3;2023;Dívida Bruta;9262167.0;1993041.0;7269126.0;364.73
+BRAV3;2023;Caixa e Aplicações Financeiras (circulante);1908665.0;876332.0;1032333.0;117.8
+BRAV3;2023;Dívida Líquida;7353502.0;1116709.0;6236793.0;558.5
+BRAV3;2023;Receita Líquida;5619989.0;0.0;5619989.0;
+BRAV3;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);1265870.0;434191.0;831679.0;191.55
+BRAV3;2023;Lucro Líquido Consolidado do Período;425215.0;405234.0;19981.0;4.93
+BRAV3;2023;Lucro Líquido Atribuído aos Controladores;405234.0;405234.0;0.0;0.0
+BRAV3;2023;Fluxo de Caixa Operacional;1008698.0;-169922.0;1178620.0;-693.62
+BRAV3;2024;Ativo Total;44463747.0;18362083.0;26101664.0;142.15
+BRAV3;2024;Patrimônio Líquido (total, inclui não controladores);10523671.0;10691070.0;-167399.0;-1.57
+BRAV3;2024;Dívida Bruta;18944060.0;7531173.0;11412887.0;151.54
+BRAV3;2024;Caixa e Aplicações Financeiras (circulante);5650687.0;567337.0;5083350.0;896.0
+BRAV3;2024;Dívida Líquida;13293373.0;6963836.0;6329537.0;90.89
+BRAV3;2024;Receita Líquida;8726361.0;0.0;8726361.0;
+BRAV3;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);2497268.0;-408604.0;2905872.0;-711.17
+BRAV3;2024;Lucro Líquido Consolidado do Período;-909691.0;-909691.0;0.0;0.0
+BRAV3;2024;Lucro Líquido Atribuído aos Controladores;-909691.0;-909691.0;0.0;0.0
+BRAV3;2024;Fluxo de Caixa Operacional;1854060.0;-254347.0;2108407.0;-828.95
+BRAV3;2025;Ativo Total;42708275.0;32397677.0;10310598.0;31.83
+BRAV3;2025;Patrimônio Líquido (total, inclui não controladores);11774188.0;11774188.0;0.0;0.0
+BRAV3;2025;Dívida Bruta;16448057.0;13437441.0;3010616.0;22.4
+BRAV3;2025;Caixa e Aplicações Financeiras (circulante);5604012.0;2951330.0;2652682.0;89.88
+BRAV3;2025;Dívida Líquida;10844045.0;10486111.0;357934.0;3.41
+BRAV3;2025;Receita Líquida;11622991.0;1342261.0;10280730.0;765.93
+BRAV3;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);2216183.0;1735489.0;480694.0;27.7
+BRAV3;2025;Lucro Líquido Consolidado do Período;1411225.0;1411225.0;0.0;0.0
+BRAV3;2025;Lucro Líquido Atribuído aos Controladores;1411225.0;1411225.0;0.0;0.0
+BRAV3;2025;Fluxo de Caixa Operacional;4871974.0;1136560.0;3735414.0;328.66
