@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Ordinárias",
   "composicao_unit": "",
   "fonte": "CNPJ de config/empresas.yaml conferido no cad_cia_aberta.csv (ticker ausente do FCA)",
-  "data_extracao": "2026-12-24T01:18:30Z",
+  "data_extracao": "2026-12-24T01:28:43Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-24T01:26:40Z",
+ "gerado_em": "2026-12-24T01:30:36Z",
  "anos": [
   2023,
   2024,
@@ -40069,7 +40069,7 @@
      ""
     ],
     "beta": [
-     1.363984,
+     1.363982,
      0,
      {
       "Semanas usadas": 104,
@@ -40551,7 +40551,7 @@
      ""
     ],
     "beta": [
-     1.394812,
+     1.394811,
      0,
      {
       "Semanas usadas": 104,
@@ -42622,7 +42622,7 @@
      ""
     ],
     "beta": [
-     1.181253,
+     1.181254,
      0,
      {
       "Semanas usadas": 69,
@@ -42631,7 +42631,7 @@
      ""
     ],
     "retorno_12m": [
-     0.26367,
+     0.263669,
      0,
      {
       "Fechamento ajustado em 31/03/2023": 3.3089,
@@ -44744,7 +44744,7 @@
      ""
     ],
     "beta": [
-     1.363984,
+     1.363982,
      0,
      {
       "Semanas usadas": 104,
@@ -45454,7 +45454,7 @@
      ""
     ],
     "beta": [
-     1.496871,
+     1.49687,
      0,
      {
       "Semanas usadas": 104,
@@ -46164,7 +46164,7 @@
      ""
     ],
     "beta": [
-     1.746034,
+     1.746033,
      0,
      {
       "Semanas usadas": 104,
@@ -46874,7 +46874,7 @@
      ""
     ],
     "beta": [
-     1.72772,
+     1.727719,
      0,
      {
       "Semanas usadas": 104,
@@ -47584,7 +47584,7 @@
      ""
     ],
     "beta": [
-     1.394812,
+     1.394811,
      0,
      {
       "Semanas usadas": 104,
@@ -48294,7 +48294,7 @@
      ""
     ],
     "beta": [
-     1.166514,
+     1.166513,
      0,
      {
       "Semanas usadas": 104,
@@ -49004,7 +49004,7 @@
      ""
     ],
     "beta": [
-     1.063206,
+     1.063205,
      0,
      {
       "Semanas usadas": 104,

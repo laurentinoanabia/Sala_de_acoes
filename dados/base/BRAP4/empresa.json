@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Preferenciais",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-24T01:18:30Z",
+  "data_extracao": "2026-12-24T01:28:43Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-24T01:26:40Z",
+ "gerado_em": "2026-12-24T01:30:36Z",
  "anos": [
   2023,
   2024,
@@ -37202,7 +37202,7 @@
      ""
     ],
     "retorno_12m": [
-     -0.272422,
+     -0.272421,
      0,
      {
       "Fechamento ajustado em 28/12/2023": 18.3766,
@@ -39755,7 +39755,7 @@
      ""
     ],
     "beta": [
-     0.956439,
+     0.956438,
      0,
      {
       "Semanas usadas": 69,
@@ -40464,7 +40464,7 @@
      ""
     ],
     "beta": [
-     0.9417,
+     0.941699,
      0,
      {
       "Semanas usadas": 82,
@@ -41895,7 +41895,7 @@
      ""
     ],
     "retorno_12m": [
-     -0.272422,
+     -0.272421,
      0,
      {
       "Fechamento ajustado em 28/12/2023": 18.3766,
@@ -43312,7 +43312,7 @@
      ""
     ],
     "beta": [
-     1.273546,
+     1.273545,
      0,
      {
       "Semanas usadas": 104,
@@ -44025,7 +44025,7 @@
      ""
     ],
     "beta": [
-     1.151733,
+     1.151732,
      0,
      {
       "Semanas usadas": 104,
@@ -44034,7 +44034,7 @@
      ""
     ],
     "retorno_12m": [
-     -0.059983,
+     -0.059984,
      0,
      {
       "Fechamento ajustado em 30/09/2024": 15.3252,

@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Ordinárias",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-24T01:18:30Z",
+  "data_extracao": "2026-12-24T01:28:43Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-24T01:26:40Z",
+ "gerado_em": "2026-12-24T01:30:36Z",
  "anos": [
   2023,
   2024,
@@ -38258,7 +38258,7 @@
      ""
     ],
     "beta": [
-     1.235605,
+     1.235604,
      0,
      {
       "Semanas usadas": 56,
@@ -38740,7 +38740,7 @@
      ""
     ],
     "beta": [
-     1.235103,
+     1.235102,
      0,
      {
       "Semanas usadas": 104,
@@ -40587,7 +40587,7 @@
      ""
     ],
     "beta": [
-     1.235605,
+     1.235604,
      0,
      {
       "Semanas usadas": 56,
@@ -41293,7 +41293,7 @@
      ""
     ],
     "beta": [
-     1.163591,
+     1.16359,
      0,
      {
       "Semanas usadas": 69,
@@ -41305,7 +41305,7 @@
      0.218034,
      0,
      {
-      "Fechamento ajustado em 31/03/2023": 13.3996,
+      "Fechamento ajustado em 31/03/2023": 13.3997,
       "Fechamento ajustado em 28/03/2024": 16.3212
      },
      ""
@@ -43415,7 +43415,7 @@
      ""
     ],
     "beta": [
-     1.235103,
+     1.235102,
      0,
      {
       "Semanas usadas": 104,
@@ -44835,7 +44835,7 @@
      ""
     ],
     "beta": [
-     1.088189,
+     1.08819,
      0,
      {
       "Semanas usadas": 104,
@@ -45545,7 +45545,7 @@
      ""
     ],
     "beta": [
-     0.881134,
+     0.881135,
      0,
      {
       "Semanas usadas": 104,

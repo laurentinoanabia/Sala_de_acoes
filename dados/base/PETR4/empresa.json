@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Preferenciais",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-24T01:18:30Z",
+  "data_extracao": "2026-12-24T01:28:43Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-24T01:26:40Z",
+ "gerado_em": "2026-12-24T01:30:36Z",
  "anos": [
   2023,
   2024,
@@ -38598,7 +38598,7 @@
      ""
     ],
     "beta": [
-     1.261091,
+     1.261089,
      0,
      {
       "Semanas usadas": 56,
@@ -39084,7 +39084,7 @@
      ""
     ],
     "beta": [
-     0.915984,
+     0.915982,
      0,
      {
       "Semanas usadas": 104,
@@ -40939,7 +40939,7 @@
      ""
     ],
     "beta": [
-     1.261091,
+     1.261089,
      0,
      {
       "Semanas usadas": 56,
@@ -41649,7 +41649,7 @@
      ""
     ],
     "beta": [
-     1.272827,
+     1.272825,
      0,
      {
       "Semanas usadas": 69,
@@ -41658,11 +41658,11 @@
      ""
     ],
     "retorno_12m": [
-     1.062867,
+     1.062866,
      0,
      {
       "Fechamento ajustado em 31/03/2023": 11.774,
-      "Fechamento ajustado em 28/03/2024": 24.2883
+      "Fechamento ajustado em 28/03/2024": 24.2882
      },
      ""
     ]
@@ -42359,7 +42359,7 @@
      ""
     ],
     "beta": [
-     1.195567,
+     1.195565,
      0,
      {
       "Semanas usadas": 82,
@@ -43069,7 +43069,7 @@
      ""
     ],
     "beta": [
-     1.148409,
+     1.148406,
      0,
      {
       "Semanas usadas": 96,
@@ -43783,7 +43783,7 @@
      ""
     ],
     "beta": [
-     0.915984,
+     0.915982,
      0,
      {
       "Semanas usadas": 104,
@@ -44497,7 +44497,7 @@
      ""
     ],
     "beta": [
-     0.841064,
+     0.841063,
      0,
      {
       "Semanas usadas": 104,
@@ -44509,7 +44509,7 @@
      0.21885,
      0,
      {
-      "Fechamento ajustado em 28/03/2024": 24.2883,
+      "Fechamento ajustado em 28/03/2024": 24.2882,
       "Fechamento ajustado em 31/03/2025": 29.6037
      },
      ""
@@ -45211,7 +45211,7 @@
      ""
     ],
     "beta": [
-     0.66716,
+     0.667159,
      0,
      {
       "Semanas usadas": 104,
@@ -45925,7 +45925,7 @@
      ""
     ],
     "beta": [
-     0.633805,
+     0.633804,
      0,
      {
       "Semanas usadas": 104,

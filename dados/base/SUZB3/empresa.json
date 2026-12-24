@@ -13,10 +13,10 @@
   "valor_mobiliario": "Ações Ordinárias",
   "composicao_unit": "",
   "fonte": "CVM: FCA 2026 (valor mobiliário) + cad_cia_aberta.csv",
-  "data_extracao": "2026-12-24T01:18:30Z",
+  "data_extracao": "2026-12-24T01:28:43Z",
   "observacao": ""
  },
- "gerado_em": "2026-12-24T01:26:40Z",
+ "gerado_em": "2026-12-24T01:30:36Z",
  "anos": [
   2023,
   2024,
@@ -42865,7 +42865,7 @@
      ""
     ],
     "beta": [
-     0.048245,
+     0.048243,
      0,
      {
       "Semanas usadas": 56,
@@ -43347,7 +43347,7 @@
      ""
     ],
     "beta": [
-     0.41643,
+     0.416428,
      0,
      {
       "Semanas usadas": 104,
@@ -43829,7 +43829,7 @@
      ""
     ],
     "beta": [
-     0.345568,
+     0.345569,
      0,
      {
       "Semanas usadas": 104,
@@ -45194,7 +45194,7 @@
      ""
     ],
     "beta": [
-     0.048245,
+     0.048243,
      0,
      {
       "Semanas usadas": 56,
@@ -45900,7 +45900,7 @@
      ""
     ],
     "beta": [
-     0.109859,
+     0.109857,
      0,
      {
       "Semanas usadas": 69,
@@ -46606,7 +46606,7 @@
      ""
     ],
     "beta": [
-     0.280193,
+     0.280192,
      0,
      {
       "Semanas usadas": 82,
@@ -46615,7 +46615,7 @@
      ""
     ],
     "retorno_12m": [
-     0.319386,
+     0.319385,
      0,
      {
       "Fechamento ajustado em 30/06/2023": 40.2328,
@@ -47312,7 +47312,7 @@
      ""
     ],
     "beta": [
-     0.268557,
+     0.268555,
      0,
      {
       "Semanas usadas": 96,
@@ -48022,7 +48022,7 @@
      ""
     ],
     "beta": [
-     0.41643,
+     0.416428,
      0,
      {
       "Semanas usadas": 104,
@@ -48732,7 +48732,7 @@
      ""
     ],
     "beta": [
-     0.429983,
+     0.429982,
      0,
      {
       "Semanas usadas": 104,
@@ -50165,7 +50165,7 @@
      0,
      {
       "Fechamento ajustado em 30/09/2024": 50.6896,
-      "Fechamento ajustado em 30/09/2025": 47.9777
+      "Fechamento ajustado em 30/09/2025": 47.9778
      },
      ""
     ]
@@ -50862,7 +50862,7 @@
      ""
     ],
     "beta": [
-     0.345568,
+     0.345569,
      0,
      {
       "Semanas usadas": 104,
@@ -51572,7 +51572,7 @@
      ""
     ],
     "beta": [
-     0.392049,
+     0.39205,
      0,
      {
       "Semanas usadas": 104,
@@ -53004,7 +53004,7 @@
      -0.094944,
      0,
      {
-      "Fechamento ajustado em 30/09/2025": 47.9777,
+      "Fechamento ajustado em 30/09/2025": 47.9778,
       "Fechamento ajustado em 30/09/2026": 43.4225
      },
      ""
