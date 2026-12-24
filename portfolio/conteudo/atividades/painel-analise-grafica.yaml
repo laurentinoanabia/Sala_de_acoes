@@ -1,0 +1,40 @@
+titulo: "Painel interativo de análise gráfica: ALOS3 e TIMS3"
+area: analise-tecnica
+tipo: Ferramenta
+data: 2026-12-24
+periodo: janela de 30/10/2025 a 30/10/2026
+destaque: true
+status: concluída
+resumo: >-
+  Painel que reúne o curso de análise técnica: gráfico com indicadores e operações, atividades
+  corrigidas, laboratório de estratégias, teoria por tema, calculadoras e treino com 36 perguntas.
+participacao:
+  modalidade: individual
+  papel: >-
+    Reuni no painel as fichas corrigidas, a teoria e as cotações da mentoria, e comparei as minhas
+    operações com o que cada regra teria feito sozinha.
+  nota: Programa de Trainee 2026 da Sala de Ações UFPB · Mentoria de Análise Técnica (Prof. Dr. Sinézio Fernandes Maia). Programação do painel feita com apoio do Claude (IA).
+secoes:
+  - titulo: O que tem no painel
+    texto: |
+      **[Abrir o painel](../../biblioteca/painel-analise-grafica/)** (funciona no celular; use "Abrir em tela cheia" para salvar o progresso do treino).
+
+      - **Gráfico:** ALOS3 e TIMS3 com médias, Bollinger, MACD, IFR, OBV e volume, e as operações de cada ficha.
+      - **Atividades:** as fichas corrigidas, com o que mudou em cada conta e por quê.
+      - **Análises:** cada regra aplicada a todos os pregões, em outros períodos e com outros parâmetros.
+      - **Teoria, calculadoras e treino:** resumo por tema, glossário, contas de risco e projeção, perguntas com gabarito.
+  - titulo: Observações e conclusões
+    texto: |
+      - **Régua:** o pay off das fichas (lucro ÷ soma das compras) não se compara direto com o Buy and Hold. Para comparar, o painel mostra o retorno reinvestindo de uma operação na outra.
+      - **Um dia pesou mais que a regra:** a ALOS3 subia 42,09% até 23/10/2026 e terminou a janela em −4,97% (sem proventos), depois do gap de 26/10.
+      - **Escolher no gráfico pronto é mais fácil:** a mesma ideia de Dow rendeu +9,83% com pontos escolhidos no olho e +1,18% na regra mecânica.
+      - **Limite:** são duas ações e uma janela. Os resultados não incluem corretagem e impostos, salvo no laboratório, e não provam que uma regra funciona.
+documentos:
+  - materiais/analise-tecnica/curso/Painel_analise_grafica.html
+links:
+  - {rotulo: "Atividades 1 a 6 da mentoria (fichas corrigidas, temas e gabarito)", url: ../atividades-mentoria-alos3/}
+  - {rotulo: "MACD e MACDS em ALOS3 e TIMS3 (cálculo pregão a pregão)", url: ../../analise-tecnica/macd-alos3-tims3/}
+  - {rotulo: "OBV, IFR e Bandas de Bollinger em ALOS3 e TIMS3", url: ../obv-ifr-bollinger-alos3-tims3/}
+fontes:
+  - PRING, Martin J. Análise Técnica Explicada. 5. ed. McGraw-Hill, 2014.
+  - Yahoo Finance, histórico diário de ALOS3.SA e TIMS3.SA, 02/01/2024 a 30/10/2026.

@@ -50,6 +50,7 @@ arquivos/docs/base-fundamentalista.md
 arquivos/materiais/analise-tecnica/curso/ALOS3_medias_moveis_9_21.html
 arquivos/materiais/analise-tecnica/curso/Folha_MACD_ALOS3_TIMS3.html
 arquivos/materiais/analise-tecnica/curso/Guia_de_estudos_Analise_Tecnica.md
+arquivos/materiais/analise-tecnica/curso/Painel_analise_grafica.html
 arquivos/materiais/analise-tecnica/curso/Relatorio_ALOS3_Analise_Tecnica.md
 arquivos/materiais/analise-tecnica/curso/Relatorio_TIMS3_Analise_Tecnica.md
 arquivos/materiais/analise-tecnica/curso/TIMS3_medias_moveis_9_21.html

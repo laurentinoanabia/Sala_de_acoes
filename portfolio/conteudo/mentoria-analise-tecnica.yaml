@@ -18,3 +18,4 @@ etapas:
   - {data: 2026-12-14, etapa: "Estudo de OBV, IFR e Bollinger", tema: "Os três indicadores em ALOS3 e TIMS3, comparados com o MACD", resultado: "", link: atividades/obv-ifr-bollinger-alos3-tims3/}
   - {data: 2026-12-15, etapa: Atividade 6 (Trade006), tema: Padrões gráficos com projeção, resultado: "a preencher", link: biblioteca/atividade-06-padroes-graficos/}
   - {data: 2026-12-15, etapa: "Índice, pontos a conferir e gabarito", tema: "Teoria organizada em 7 temas e perguntas de treino", resultado: "", link: atividades/atividades-mentoria-alos3/}
+  - {data: 2026-12-24, etapa: Painel interativo do curso, tema: "Gráfico, atividades, laboratório de estratégias, teoria e treino", resultado: "", link: atividades/painel-analise-grafica/}
