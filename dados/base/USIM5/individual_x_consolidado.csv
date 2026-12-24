@@ -1,0 +1,31 @@
+ticker;exercicio;linha;consolidado;individual;diferenca;diferenca_pct
+USIM5;2023;Ativo Total;40161751.0;36535390.0;3626361.0;9.93
+USIM5;2023;Patrimônio Líquido (total, inclui não controladores);26549437.0;23855650.0;2693787.0;11.29
+USIM5;2023;Dívida Bruta;5916110.0;5917875.0;-1765.0;-0.03
+USIM5;2023;Caixa e Aplicações Financeiras (circulante);6009833.0;3980506.0;2029327.0;50.98
+USIM5;2023;Dívida Líquida;-93723.0;1937369.0;-2031092.0;-104.84
+USIM5;2023;Receita Líquida;27638348.0;23614929.0;4023419.0;17.04
+USIM5;2023;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);799436.0;605209.0;194227.0;32.09
+USIM5;2023;Lucro Líquido Consolidado do Período;1640368.0;1390926.0;249442.0;17.93
+USIM5;2023;Lucro Líquido Atribuído aos Controladores;1390926.0;1390926.0;0.0;0.0
+USIM5;2023;Fluxo de Caixa Operacional;4568077.0;3983496.0;584581.0;14.68
+USIM5;2024;Ativo Total;39871790.0;36049930.0;3821860.0;10.6
+USIM5;2024;Patrimônio Líquido (total, inclui não controladores);26683688.0;23881787.0;2801901.0;11.73
+USIM5;2024;Dívida Bruta;6768334.0;6769689.0;-1355.0;-0.02
+USIM5;2024;Caixa e Aplicações Financeiras (circulante);5953981.0;3448555.0;2505426.0;72.65
+USIM5;2024;Dívida Líquida;814353.0;3321134.0;-2506781.0;-75.48
+USIM5;2024;Receita Líquida;25869799.0;22756852.0;3112947.0;13.68
+USIM5;2024;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);499576.0;596063.0;-96487.0;-16.19
+USIM5;2024;Lucro Líquido Consolidado do Período;3362.0;-145946.0;149308.0;-102.3
+USIM5;2024;Lucro Líquido Atribuído aos Controladores;-145946.0;-145946.0;0.0;0.0
+USIM5;2024;Fluxo de Caixa Operacional;989165.0;245025.0;744140.0;303.7
+USIM5;2025;Ativo Total;35684766.0;31624842.0;4059924.0;12.84
+USIM5;2025;Patrimônio Líquido (total, inclui não controladores);23701381.0;20813879.0;2887502.0;13.87
+USIM5;2025;Dívida Bruta;6390139.0;6390139.0;0.0;0.0
+USIM5;2025;Caixa e Aplicações Financeiras (circulante);6943595.0;4126615.0;2816980.0;68.26
+USIM5;2025;Dívida Líquida;-553456.0;2263524.0;-2816980.0;-124.45
+USIM5;2025;Receita Líquida;26263450.0;22307856.0;3955594.0;17.73
+USIM5;2025;EBIT (Resultado antes do Resultado Financeiro e dos Tributos);-1363886.0;-1478972.0;115086.0;-7.78
+USIM5;2025;Lucro Líquido Consolidado do Período;-2910034.0;-3078192.0;168158.0;-5.46
+USIM5;2025;Lucro Líquido Atribuído aos Controladores;-3078192.0;-3078192.0;0.0;0.0
+USIM5;2025;Fluxo de Caixa Operacional;2179444.0;1502573.0;676871.0;45.05

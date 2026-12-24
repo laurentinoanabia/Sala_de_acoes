@@ -28,6 +28,13 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 23/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/GGBR4/`
+(página no portfólio: fundamentalista/base/GGBR4/). Metodologia em `docs/base-fundamentalista.md`.
+- Valor de mercado por GGBR3 + GGBR4. Bonificação de 20% em 2024 confirmada pela composição do capital; a queda de ações desde 2025 vem das recompras com cancelamento (programa de 2026: até 56,4 milhões de ações).
+- Nenhuma reapresentação nas linhas conferidas.
+- Conferência 3T26 com o release (26/10/2026, Form 6-K na SEC): receita R$ 18,69 bi, lucro líquido R$ 1,56 bi, EBITDA (Instrução CVM 156) R$ 3,65 bi, dívida bruta R$ 13,73 bi, caixa R$ 6,04 bi e dívida líquida R$ 7,69 bi conferem exatamente. CAPEX da base R$ 1,15 bi = imobilizado R$ 1,10 bi + intangível R$ 0,05 bi da DFC (o release cita R$ 955 mi pelo critério gerencial). EBITDA ajustado R$ 3,77 bi e lucro ajustado R$ 1,52 bi excluem itens não recorrentes.
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|

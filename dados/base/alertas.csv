@@ -61,3 +61,20 @@ CMIN3;info;31/12/2025;ações;Total de ações mudou de 5,485,338,835 para 5,432
 CSNA3;info;30/06/2023;reapresentação;ITR 30/06/2023 tem 2 versões entregues à CVM (v1 em 02/08/2023, v2 em 03/08/2023). A base usa a v2.
 CSNA3;info;30/06/2024;reapresentação;ITR 30/06/2024 tem 2 versões entregues à CVM (v1 em 12/08/2024, v2 em 12/08/2024). A base usa a v2.
 CSNA3;info;30/09/2024;reapresentação;ITR 30/09/2024 tem 2 versões entregues à CVM (v1 em 12/11/2024, v2 em 27/11/2024). A base usa a v2.
+GGBR4;info;31/12/2023;EBITDA;"D&A da DVA (3,130,548) difere da D&A identificada na DFC (3,047,212) em +2.7%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+GGBR4;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 2 versões entregues à CVM (v1 em 19/02/2025, v2 em 24/02/2025). A base usa a v2.
+GGBR4;info;31/03/2024;reapresentação;ITR 31/03/2024 tem 2 versões entregues à CVM (v1 em 02/05/2024, v2 em 12/07/2024). A base usa a v2.
+GGBR4;info;30/06/2024;ações;Desdobramento/bonificação entre 31/03/2024 e 30/06/2024 (fator 1.2) confirmado pela composição do capital na CVM.
+GGBR4;info;31/12/2024;ações;Total de ações mudou de 2,108,480,460 para 2,078,805,560 (-1.41%) entre 30/09/2024 e 31/12/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GGBR4;info;31/03/2025;ações;Total de ações mudou de 2,078,805,560 para 2,052,712,549 (-1.26%) entre 31/12/2024 e 31/03/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GGBR4;info;30/06/2025;ações;Total de ações mudou de 2,052,712,549 para 2,028,194,949 (-1.19%) entre 31/03/2025 e 30/06/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GGBR4;info;30/09/2025;ações;Total de ações mudou de 2,028,194,949 para 2,013,813,849 (-0.71%) entre 30/06/2025 e 30/09/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GGBR4;info;31/12/2025;ações;Total de ações mudou de 2,013,813,849 para 2,000,879,949 (-0.64%) entre 30/09/2025 e 31/12/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GOAU4;info;31/12/2023;EBITDA;"D&A da DVA (3,130,548) difere da D&A identificada na DFC (3,047,212) em +2.7%. A base usa a DVA; a diferença costuma vir de amortizações classificadas em outras linhas."
+GOAU4;info;31/12/2024;reapresentação;DFP 31/12/2024 tem 2 versões entregues à CVM (v1 em 19/02/2025, v2 em 24/02/2025). A base usa a v2.
+GOAU4;info;31/03/2024;reapresentação;ITR 31/03/2024 tem 2 versões entregues à CVM (v1 em 02/05/2024, v2 em 12/07/2024). A base usa a v2.
+GOAU4;info;31/12/2024;ações;Total de ações mudou de 1,032,705,804 para 1,014,349,504 (-1.78%) entre 30/09/2024 e 31/12/2024. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GOAU4;info;31/03/2025;ações;Total de ações mudou de 1,014,349,504 para 999,705,804 (-1.44%) entre 31/12/2024 e 31/03/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GOAU4;info;30/06/2025;ações;Total de ações mudou de 999,705,804 para 993,705,804 (-0.60%) entre 31/03/2025 e 30/06/2025. Diferença = emissão, cancelamento ou erro: conferir fato relevante.
+GOAU4;info;31/12/2025;ações;Desdobramento/bonificação entre 30/09/2025 e 31/12/2025 (fator 1.3333) confirmado pela composição do capital na CVM.
+USIM5;info;31/12/2023;reapresentação;DFP 31/12/2023 tem 2 versões entregues à CVM (v1 em 09/02/2024, v2 em 16/01/2025). A base usa a v2.

@@ -28,6 +28,13 @@ TODO — o que vende, para quem, de onde vem a receita, quem é o controlador, C
 - TODO
 
 
+## Base fundamentalista (CVM)
+Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha de auditoria em `dados/base/GOAU4/`
+(página no portfólio: fundamentalista/base/GOAU4/). Metodologia em `docs/base-fundamentalista.md`.
+- Holding da Gerdau (decisão de 14/12/2026: consolidado + tabela da controladora). O consolidado é praticamente o da Gerdau; a diferença está no lucro dos controladores (cerca de 1/3 do lucro consolidado) e no PL dos não controladores (R$ 35,3 bi).
+- Valor de mercado por GOAU3 + GOAU4. Bonificação de 1/3 (fator 1,3333) no 4T25 confirmada pela composição do capital; quedas de 2024–2025 = recompras com cancelamento.
+- Conferência 3T26 com a imprensa (TradeMap e Visno Invest, 26/10/2026): lucro dos controladores R$ 556 mi, receita R$ 18,69 bi, dívida bruta R$ 13,7 bi, caixa R$ 6,1 bi e dívida líquida R$ 7,6 bi conferem. EBITDA da base R$ 3,65 bi x ajustado R$ 3,8 bi (exclui itens não recorrentes, como na Gerdau).
+
 ## Boletins executivos
 | Período | Arquivo | Status |
 |---|---|---|
