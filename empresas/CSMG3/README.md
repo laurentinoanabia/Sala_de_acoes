@@ -58,3 +58,6 @@ Atualização de 07/12/2026:
 - IstoÉ Dinheiro/Reuters (preço de R$ 49,03, R$ 8,4 bi, Estado com 5,03%, 12/06/2026): https://istoedinheiro.com.br/privatizacao-da-copasa-precifica-acao-a-r-49-e-movimenta-r-84-bilhoes
 - Diário do Comércio (Equatorial com 30%, aporte de R$ 5,5 bi, golden share, conclusão em 16/06): https://diariodocomercio.com.br/economia/privatizacao-copasa-equatorial/ · https://diariodocomercio.com.br/negocios/gerais-saneamento-equatorial-controlara-30-copasa/
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/CSMG3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: privatizada em 16/06 a R$ 49,03; tarifa de 2027 +7,74%; Perfin com 19,82%. Conferir: composição do reajuste e se os R$ 300 mi da prefeitura e do acordo do asfalto são a mesma obrigação.

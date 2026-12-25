@@ -42,7 +42,7 @@ Na base desde 17/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`PRIO3_3T26.yaml`](../../boletins/executivo/dados/PRIO3_3T26.yaml) → [PDF](../../boletins/3T26/PRIO3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/PRIO3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release da PRIO não foi lido; os números vêm de relatórios e matérias que o citam.
@@ -57,3 +57,6 @@ Pontos a conferir no release: lucro (US$ 521 x 516,6 mi), capex, caixa, FCL, luc
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/PRIO3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: produção dobrou e custo de extração caiu a US$ 7,9/barril. Conferir: política de dividendos e 20% finais de Peregrino.

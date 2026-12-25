@@ -42,7 +42,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`USIM5_3T26.yaml`](../../boletins/executivo/dados/USIM5_3T26.yaml) → [PDF](../../boletins/3T26/USIM5_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 com selo EM REVISÃO |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/USIM5_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release da Usiminas não foi lido; os números vêm de matérias e relatórios que o citam.
@@ -58,3 +58,6 @@ e PL de 30/09 para P/L e P/VP próprios.
 
 Atualização de 07/12/2026:
 - Cotação do dia do resultado (30/10, R$ 5,00): https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026). O "mês anterior" do Monitor (R$ 5,15) é o fechamento de 03/11.
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/USIM5_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: caixa líquido e ROIC de 4%; controle passa à Ternium. Conferir: data de conclusão da venda das ações da Nippon Steel.

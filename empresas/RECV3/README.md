@@ -57,3 +57,6 @@ Pontos a conferir: valor por ação e datas dos R$ 100 mi de dezembro, DPS de 12
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/RECV3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: receita menor com petróleo mais caro. Correção: os custos de extração do Potiguar e da Bahia estavam trocados no boletim 3T26.

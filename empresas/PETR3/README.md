@@ -58,3 +58,6 @@ eventos exclusivos, produção total (3,10 x 3,51 milhões de boe/dia).
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+Único para PETR3 e PETR4: [PDF](../../relatorios/anual/2026/PETR4_Relatorio_Anual_2026.pdf).

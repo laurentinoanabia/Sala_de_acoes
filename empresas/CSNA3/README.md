@@ -42,7 +42,7 @@ Na base desde 22/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`CSNA3_3T26.yaml`](../../boletins/executivo/dados/CSNA3_3T26.yaml) → [PDF](../../boletins/3T26/CSNA3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 (selo EM REVISÃO em 07/12/2026) |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/CSNA3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release da CSN não foi lido; os números vêm de relatórios e matérias que o citam.
@@ -55,3 +55,6 @@ O release da CSN não foi lido; os números vêm de relatórios e matérias que 
 
 Pontos a conferir no release: EBITDA (R$ 1,67/1,88/1,9 bi) e tratamento dos R$ 211 mi, dívida líquida
 (R$ 42,2 x 44,9 bi), FCL, volume de aço em mil t, receita do 2T26, PL de 30/09 e prejuízo de 12 meses.
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/CSNA3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: DL/EBITDA de 4,23x diante de limite de 4,5x em 31/12. Conferir: escritura dos títulos; "antecipação de dividendos" de R$ 773 mi no DFC do 1T26, que deixa negativo o provento pago na base.

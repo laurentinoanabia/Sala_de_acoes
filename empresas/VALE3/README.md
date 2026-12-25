@@ -43,7 +43,7 @@ Na base desde 19/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`VALE3_3T26.yaml`](../../boletins/executivo/dados/VALE3_3T26.yaml) → [PDF](../../boletins/3T26/VALE3_3T26.pdf) | revisão (líder); regenerado em 07/12/2026 |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/VALE3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 - Release do 3T26 (29/10/2026): https://filemanager-cdn.mziq.com/published/53207d1c-63b4-48f1-96b7-19869fae19fe/d490a890-ba8d-416e-b946-f9d8aa133cb1
@@ -58,3 +58,6 @@ release foi lida por resumo (C1 do 2T26/3T25 e números de 9M).
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/VALE3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: minério a US$ 85,1/t e custo all-in +21%; baixa de níquel do 4T25 distorce os índices de 12 meses (P/L de 107x). Conferir: renúncia no conselho citada por uma só fonte.

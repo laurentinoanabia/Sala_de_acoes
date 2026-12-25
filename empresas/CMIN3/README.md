@@ -43,7 +43,7 @@ Na base desde 21/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`CMIN3_3T26.yaml`](../../boletins/executivo/dados/CMIN3_3T26.yaml) → [PDF](../../boletins/3T26/CMIN3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/CMIN3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 - Release do 3T26 (12/11/2026): https://filemanager-cdn.mziq.com/published/9e56a180-7ba5-412d-ab60-44ca855d1d3d/a2d0d95f-8012-49d1-9e50-034a1dd9d540
@@ -54,3 +54,6 @@ Na base desde 21/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 
 Pontos a conferir: valor da provisão de arbitragem no ITR, guidance de 2026 (só citado pela Monte Bravo),
 comparativos do 3T25/2T26 (calculados pelas variações), lucro de 12 meses e PL para P/L e P/VP próprios.
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/CMIN3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: margem por tonelada em queda e caixa líquido virou dívida. Conferir: valor da provisão de arbitragem (R$ 777 mi é da XP) e laudo da compra da MRS.

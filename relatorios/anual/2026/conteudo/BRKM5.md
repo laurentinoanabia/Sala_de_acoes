@@ -119,13 +119,13 @@ BRKM5 e Ibovespa, com a entrada da carteira = 100
 | 3 | 12/05 | +29,0% | JPMorgan eleva a recomendação; investidores vendidos recompram (*short squeeze*) |
 | 4 | 16/06 | −9,2% | Repercussão da denúncia criminal em Alagoas |
 | 5 | 25 e 26/08 | −13,1% e −14,4% | Pedido de recuperação extrajudicial. No dia 27, +19,9% com o aceite da Justiça |
-| 6 | 26/10 | −23,6% | Divulgação das propostas: mostram o tamanho da conversão em ações |
+| 6 | 26/10 | −23,6% | Queda geral da bolsa: Ibovespa −13,9%, com *circuit breaker*, no pregão seguinte ao 2º turno. A dívida em dólar pesou mais |
 | 7 | 24/11 | −14,1% | Mercado calcula a diluição do acordo, depois de +11,9% na véspera |
 
 <p class="nota">Fontes: Yahoo Finance (preços); InfoMoney, SpaceMoney, Money Times e Bloomberg Línea (gatilhos). A queda de 15,2% em 16/09 ficou sem causa localizada.</p>
 </div>
 
-As datas mostram um padrão: as altas vieram de expectativa, e as quedas, de informação concreta sobre a dívida. Em maio, no topo, o mercado olhava para o spread. Desde junho, olha para o balanço.
+Fora o tombo de 26 de outubro, que foi do mercado inteiro, as datas mostram um padrão: as altas vieram de expectativa, e as quedas, de informação concreta sobre a dívida. Em maio, no topo, o mercado olhava para o spread. Desde junho, olha para o balanço.
 
 <div class="fig" markdown="1">
 Retorno em 2026 das 20 ações do Setor Básico
@@ -423,7 +423,7 @@ A administração espera leve melhora no 4T26, com spreads de PE cerca de 7% e d
 **Indicação.** A Braskem segue como ativo para acompanhamento, com foco no plano definitivo, no preço de conversão e na renovação do crédito da Petrobras. A melhora operacional de 2026 foi real, mas curta, e não alterou a estrutura de capital. A leitura mudaria com três sinais juntos: plano homologado com preço de conversão bem acima do mercado, EBITDA acima de US$ 300 milhões por trimestre sem choque externo e geração de caixa positiva sem o crédito da Petrobras. Exercício acadêmico, sem recomendação de investimento.
 </div>
 
-## 11. Fontes, critérios e divergências {.quebra}
+## 11. Fontes, critérios e divergências
 
 <div class="fontes" markdown="1">
 

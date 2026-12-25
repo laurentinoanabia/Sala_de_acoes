@@ -42,7 +42,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 | 3T26 | [`SUZB3_3T26.yaml`](../../boletins/executivo/dados/SUZB3_3T26.yaml) → [PDF](../../boletins/3T26/SUZB3_3T26.pdf) | revisão (líder); gerado em 01/12/2026 (selo EM REVISÃO em 07/12/2026) |
 
 ## Notícias relevantes
-- (registrar aqui: data — título (fonte), uma linha sobre o efeito)
+- Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/SUZB3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
 O release do 3T26 não foi lido diretamente; os números vêm do release do 4T25 (série 3T25 e 2025) e de
@@ -58,3 +58,6 @@ relatórios e matérias que citam o fato relevante de 05/11/2026. Conferir no re
 
 Pontos a conferir no release: receita e margem do 2T26, lucro ajustado, capex total (R$ 7,3 bi BB x R$ 2,9 bi XP),
 nº de ações e PL de 30/09/2026, preço líquido da celulose (US$ 591 x US$ 588/t).
+
+## Relatório anual 2026
+[PDF](../../relatorios/anual/2026/SUZB3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: Arbex consolidada em 100% com 51% de participação; quase metade do lucro antes de impostos é financeira. Conferir: capex do 3T26 com e sem aquisição.
