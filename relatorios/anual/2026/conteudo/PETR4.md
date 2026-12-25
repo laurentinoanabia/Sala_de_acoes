@@ -2,10 +2,11 @@
 empresa: Petrobras
 titulo: Relatório Anual 2026
 subsetor: Petróleo, gás e biocombustíveis
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
 {% set u = {
+'sec':'https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm',
 'mt':'https://www.moneytimes.com.br/o-ano-em-que-tudo-deu-certo-para-petrobras-petr4-por-que-as-acoes-da-petroleira-saltaram-cerca-de-40-em-2026-bdap/',
 'ac1':'https://acionista.com.br/petrobras-petr4-alta-2026/','op':'https://opetroleo.com.br/petrobras-petr4-despenca-na-bolsa-acoes-ficaram-baratas-ou-ainda-podem-cair-mais/',
 'ce':'https://cenarioenergia.com.br/2026/11/11/petrobras-lucra-r-398-bilhoes-no-3t26-e-eleva-projecao-de-producao-para-ate-34-milhoes-de-boed/',
@@ -87,15 +88,19 @@ A ação reagiu a três coisas: ao barril, à eleição e ao plano de investimen
 
 {{ b.tabela('Indicadores operacionais', ['Indicador','3T25','2T26','3T26'], [
 ['Óleo e LGN (mi de barris/dia)','~2,53','~2,70','2,83'],
-['Produção total (mi de boe/dia)','n.d.','n.d.','3,51'],
+['Produção total (mi de boe/dia)','~3,14','~3,34','3,51'],
 ['Uso da capacidade de refino','n.d.','91%','99%'],
-['Brent médio (US$/barril)','69','~104,5','97'],
+['Brent médio (US$/barril)','69,07','104,52','97,00'],
+['Custo de extração (US$/boe)','6,30','6,33','6,12'],
 ['EBITDA sem eventos exclusivos (R$ bi)','~65,1','~100,6','94,5'],
 ['Fluxo de caixa livre (R$ bi)','~27,0','~38,6','34,0'],
-['Dívida líquida (US$ bi)','n.d.','~60,3','57,8']],
-'Fontes: release do 3T26 conforme InfoMoney, Suno, Cenário Energia e Economic News Brasil. "~": cálculo próprio pelas variações informadas. n.d.: não localizado.') }}
+['Dívida líquida (US$ bi)','59,1','60,4','57,8'],
+['Dívida bruta (US$ bi), teto de 75','70,7','70,8','70,0']],
+'Fontes: relatório da empresa à SEC; InfoMoney, Suno, Cenário Energia e Economic News Brasil. Custo de extração sem arrendamentos nem participação governamental. "~": cálculo próprio pelas variações informadas. n.d.: não localizado.') }}
 
 A produção cresceu com as plataformas P-78 e P-79, em Búzios, e Alexandre de Gusmão, em Mero. O refino operou a 99% da capacidade, com recorde de diesel (769 mil barris por dia). Num ano de combustível caro, produzir diesel em casa em vez de importar vale muito: protege a margem e reduz a pressão por reajuste. A orientação de produção de 2026 subiu para 3,3 a 3,4 milhões de boe por dia ({{ b.fonte('Cenário Energia, 11/11', u.ce) }}).
+
+**O barril custa US$ 6 ou US$ 23?** As duas respostas estão no mesmo relatório. Tirar o óleo do poço custa US$ 6,12, e no pré-sal, US$ 4,48. Somando o aluguel das plataformas e o que vai para o governo em royalties e participação especial, são US$ 23,36. No 2T26, com o petróleo mais caro, eram US$ 26,56. **Boa parte do custo sobe e desce com o preço, e isso amortece a queda** ({{ b.fonte('Petrobras, relatório à SEC', u.sec) }}).
 
 **Quanto vale um dólar no barril.** Com 2,8 milhões de barris por dia, cada US$ 10 a menos no Brent tira cerca de US$ {{ num(2.8*365*10/1000,0) }} bilhões por ano da receita potencial de óleo, antes de impostos, participações e do efeito no refino. É conta própria, bruta, e serve para dimensionar o risco: o plano da empresa supõe US$ 74 em 2027 e US$ 70 depois, contra os US$ 97 do 3T26.
 
@@ -108,6 +113,17 @@ A produção cresceu com as plataformas P-78 e P-79, em Búzios, e Alexandre de 
 A receita de nove meses cresceu {{ num((v('9M26','receita_liquida')/v('9M25','receita_liquida')-1)*100,0) }}%, e o lucro bruto, {{ num((v('9M26','lucro_bruto')/v('9M25','lucro_bruto')-1)*100,0) }}%. Isso se chama **alavancagem operacional**: o custo de tirar um barril do mar quase não muda com o preço, então o aumento cai quase inteiro no lucro. O efeito funciona igual na descida.
 
 O resultado financeiro tirou parte do brilho. Em 2025 a valorização do real havia rendido ganho cambial grande; em 2026 a linha caiu de R$ {{ bi(v('9M25','resultado_financeiro')) }} bilhões para R$ {{ bi(v('9M26','resultado_financeiro')) }} bilhões. Por isso o EBIT subiu {{ num((v('9M26','ebit')/v('9M25','ebit')-1)*100,0) }}% e o lucro, {{ num((v('9M26','lucro_controladores')/v('9M25','lucro_controladores')-1)*100,0) }}%. **O avanço de 2026 é mais operacional do que o de 2025.**
+
+### O refino ganhou mais que o pré-sal em um ano
+
+{{ b.tabela('EBITDA ajustado por segmento, em US$ milhões', ['Segmento','3T25','2T26','3T26','Diferença em um ano'], [
+['Exploração e produção','10.922','15.874','12.686','+1.764'],
+['Refino, transporte e comercialização','1.269','3.562','5.880','**+4.611**'],
+['Gás e energias de baixo carbono','203','419','521','+318'],
+['**Consolidado**','**11.728**','**18.615**','**16.703**','**+4.975**']],
+'Fonte: relatório da empresa à SEC. A soma passa do consolidado por despesas corporativas e eliminações entre segmentos.') }}
+
+Este quadro muda a leitura do trimestre. O Brent foi 40% maior que no 3T25, mas o segmento que mais acrescentou resultado foi o refino. A exploração até recuou em relação ao 2T26, junto com o barril. Refinar a 99% da capacidade, com diesel caro, explica boa parte. **É um ganho menos seguro que o do pré-sal,** porque depende da margem do combustível, que é o preço mais político da empresa. Não separei quanto veio de estoque comprado mais barato, um efeito comum em refino.
 
 ### Os eventos exclusivos do 3T26
 
@@ -125,9 +141,9 @@ O balanço cresceu pelos lados bons: mais imobilizado (plataformas), mais contas
 
 {{ b.caixa() }}
 
-{{ b.divida('A Petrobras tem compromissos relevantes de arrendamento de plataformas, que ficam fora desta conta e dentro da dívida bruta que ela divulga.', 0) }}
+{{ b.divida('A Petrobras tem compromissos relevantes de arrendamento de plataformas, que ficam fora desta conta e dentro da dívida bruta que ela divulga: dos US$ 70,0 bilhões, US$ 44,3 bilhões são arrendamentos.', 0) }}
 
-De cada R$ 100 de caixa operacional em nove meses, R$ {{ num(v('9M26','capex')/v('9M26','fco')*100,0) }} foram para investimento e R$ {{ num(v('9M26','dividendos_pagos')/v('9M26','fco')*100,0) }} para dividendos pagos. A diferença ajudou a reduzir a dívida. A política distribui 45% do caixa livre quando a dívida bruta está abaixo do teto, agora de US$ 75 bilhões. Foi o que gerou os R$ 15,3 bilhões do 3T26 (R$ 1,19 por ação, em fevereiro e março de 2027).
+De cada R$ 100 de caixa operacional em nove meses, R$ {{ num(v('9M26','capex')/v('9M26','fco')*100,0) }} foram para investimento e R$ {{ num(v('9M26','dividendos_pagos')/v('9M26','fco')*100,0) }} para dividendos pagos. A diferença ajudou a reduzir a dívida. A política distribui 45% do caixa livre quando a dívida bruta está abaixo do teto, de US$ 75 bilhões. Em setembro ela era de US$ 70,0 bilhões: há US$ 5 bilhões de folga, pouco para um plano que prevê investir mais. Foi o que gerou os R$ 15,3 bilhões do 3T26 (R$ 1,19 por ação, em fevereiro e março de 2027).
 
 O TCU lembrou, porém, que em 2024 a empresa investiu 39% menos do que planejou e pagou 88% mais dividendos do que previa, e recomendou margens de tolerância e plano de contingência ({{ b.fonte('TCU, 25/05', u.tcu) }}). Para o acionista, a leitura é ambígua: dividendo que nasce de atraso em obra é antecipação, não eficiência.
 
@@ -169,7 +185,7 @@ O P/L de {{ num(hoje('p_l'),1) }}x parece muito baixo. O problema é o denominad
 
 ### Ficha para completar com o 4T26
 
-{{ b.ficha([['Dívida líquida (US$ bi)','n.d.','57,8'],['Produção total no trimestre (mi de boe/dia)','n.d.','3,51 (3T26)']]) }}
+{{ b.ficha([['Dívida líquida (US$ bi)','n.d.','57,8'],['Dívida bruta (US$ bi)','n.d.','70,0'],['EBITDA do refino (US$ bi)','n.d.','5,9 (3T26)'],['Produção total no trimestre (mi de boe/dia)','n.d.','3,51 (3T26)']]) }}
 
 **Perguntas para o fechamento:**
 
@@ -184,12 +200,12 @@ O P/L de {{ num(hoje('p_l'),1) }}x parece muito baixo. O problema é o denominad
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('KPMG, sem ressalva', [
-['Resultado do 3T26',[['Cenário Energia',u.ce],['Economic News Brasil',u.en],['Acionista',u.ac2],['InfoMoney','https://www.infomoney.com.br/mercados/petrobras-petr4-balanco-3t26/'],['Suno','https://www.suno.com.br/noticias/petrobras-registra-alta-no-lucro-liquido-de-215-no-3o-trimestre-2026-go/']]],
+['Resultado do 3T26',[['Petrobras, relatório à SEC',u.sec],['Cenário Energia',u.ce],['Economic News Brasil',u.en],['Acionista',u.ac2],['InfoMoney','https://www.infomoney.com.br/mercados/petrobras-petr4-balanco-3t26/'],['Suno','https://www.suno.com.br/noticias/petrobras-registra-alta-no-lucro-liquido-de-215-no-3o-trimestre-2026-go/']]],
 ['Plano 2027–2031 e dividendos',[['Bloomberg Línea',u.bl],['Diário do Comércio',u.dc],['Acionista',u.ac3],['O Petróleo',u.op]]],
 ['Comando, preços e TCU',[['NovaCana',u.nc],['TCU',u.tcu],['Times Brasil',u.tb],['Correio da Manhã',u.cm]]],
 ['Ação e petróleo',[['Money Times, 24/12',u.mt],['Acionista, 24/12',u.ac1],['InfoMoney, 08/04',u.im8],['InfoMoney, 27/07',u.im27]]]],
-['**Preço de US$ 104,52 e US$ 97.** O Money Times os descreve como preço de venda da Petrobras; as variações informadas no balanço indicam que são o Brent médio do trimestre. Uso como Brent.',
+['**Preço de US$ 104,52 e US$ 97.** O Money Times os descreve como preço de venda da Petrobras. O relatório da empresa confirma que são o Brent médio do trimestre.',
 '**Produção total.** A prévia operacional trazia 3,10 milhões de boe por dia; o resultado, 3,51 milhões. Uso o segundo.',
 '**EBITDA.** R$ 85,8 bilhões aparece como “ajustado” em parte da imprensa; R$ 94,5 bilhões é o valor sem eventos exclusivos. O contábil, pela CVM, foi de R$ ' ~ bi(v('trimestre:3T26','ebitda')) ~ ' bilhões.',
 '**Plano anterior de exploração e produção:** US$ 69,2 bilhões ou US$ 78 bilhões, conforme a fonte. Não uso a comparação.',
-'**Não localizados:** custo de extração, dívida bruta de setembro e resultado por segmento. O release não foi lido diretamente.']) }}
+'**Relatório da empresa:** lido em 25/12/2026, na versão em dólar entregue à SEC. Trouxe custo de extração, dívida bruta e resultado por segmento, que faltavam na primeira edição, e confirmou EBITDA, lucro e dívida líquida.']) }}

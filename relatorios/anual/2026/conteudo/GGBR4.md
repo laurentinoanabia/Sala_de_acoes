@@ -2,10 +2,10 @@
 empresa: Gerdau
 titulo: Relatório Anual 2026
 subsetor: Siderurgia
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'pl':'https://plotos.com.br/gerdau-ggbr4-resultados-3t26/','mm':'https://monitormercantil.com.br/ianalise-gerdau-ggbr4/','op':'https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/','i10':'https://investidor10.com.br/noticias/gerdau-ggbr4-fecha-producao-de-aco-em-cidade-mineira-entenda-os-motivos-123685/','q3':'https://quartr.com/events/gerdau-s-a-ggbr4-q3-2026_ofG2Wj76','bp':'https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/','mt':'https://moneytimes.com.br/retorno-em-dose-dupla-gerdau-e-metalurgica-rnda/','fb':'https://forbes.com.br/forbes-money/2026/08/gerdau-cancela-milhoes-acoes/','br':'https://brapi.dev/news/gerdau-mantem-guidance-aprova-r-667-mi-em-dividendos-e-tem-ebitda-bb006a39','br2':'https://brapi.dev/news/gerdau-reduz-capex-de-2026-para-r-4-4-bilhoes-e-preve-2cc668d3','av':'https://www.ativovirtual.com.br/avnews/artigos/gerdau-76-do-ebitda-vem-dos-eua-e-redefine-o-risco-da-acao','ad':'https://www.analisedeacoes.com/noticias/gerdau-ggbr4-registra-lucro-de-1-52-bilhao-no-3-trimestre-de-2026-alta-de-39-7/','ic':'https://investirecocaresocomecar.com.br/usim5-antidumping-aco-china-laminado-quente/'} %}
+{% set u = {'rel':'https://filemanager-cdn.mziq.com/published/21e1d193-5cab-456d-8bb8-f00a49a43c1c/ad84e33d-7178-4ce5-9e2c-47e44d74261e','pl':'https://plotos.com.br/gerdau-ggbr4-resultados-3t26/','mm':'https://monitormercantil.com.br/ianalise-gerdau-ggbr4/','op':'https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/','i10':'https://investidor10.com.br/noticias/gerdau-ggbr4-fecha-producao-de-aco-em-cidade-mineira-entenda-os-motivos-123685/','q3':'https://quartr.com/events/gerdau-s-a-ggbr4-q3-2026_ofG2Wj76','bp':'https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/','mt':'https://moneytimes.com.br/retorno-em-dose-dupla-gerdau-e-metalurgica-rnda/','fb':'https://forbes.com.br/forbes-money/2026/08/gerdau-cancela-milhoes-acoes/','br':'https://brapi.dev/news/gerdau-mantem-guidance-aprova-r-667-mi-em-dividendos-e-tem-ebitda-bb006a39','br2':'https://brapi.dev/news/gerdau-reduz-capex-de-2026-para-r-4-4-bilhoes-e-preve-2cc668d3','av':'https://www.ativovirtual.com.br/avnews/artigos/gerdau-76-do-ebitda-vem-dos-eua-e-redefine-o-risco-da-acao','ad':'https://www.analisedeacoes.com/noticias/gerdau-ggbr4-registra-lucro-de-1-52-bilhao-no-3-trimestre-de-2026-alta-de-39-7/','ic':'https://investirecocaresocomecar.com.br/usim5-antidumping-aco-china-laminado-quente/'} %}
 {% set P = preco('GGBR4') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 
 # Gerdau em 2026: uma siderúrgica brasileira que ganha dinheiro nos Estados Unidos
@@ -33,8 +33,8 @@ precos_ate: 2026-12-23
 A Gerdau produz sobretudo **aços longos**, como vergalhões e perfis, usados em construção e infraestrutura. Também faz aços especiais para a indústria automotiva. Boa parte sai de **fornos elétricos que derretem sucata**, e não de altos-fornos com minério e carvão. Isso exige menos capital e permite ligar e desligar a produção com mais facilidade.
 
 {{ b.tabela('De onde veio o resultado do 3T26', ['Região','Receita (R$ bi)','EBITDA (R$ mi)','Margem','Margem no 3T25'], [
-['América do Norte','10,51','2.910','27,7%','19,8%'],['Brasil','6,95','741','10,7%','9,9%'],['América do Sul','1,44','160','11,1%','17,0%'],['**Consolidado ajustado**','**18,69**','**3.770**','**20,2%**','**15,2%**']],
-'Fontes: Plotos; O Petróleo; Monitor Mercantil. A soma das regiões difere do consolidado por eliminações e despesas corporativas.') }}
+['América do Norte','10,51','2.912','27,7%','19,8%'],['Brasil','6,95','741','10,7%','9,9%'],['América do Sul','1,44','160','11,1%','17,0%'],['**Consolidado ajustado**','**18,69**','**3.771**','**20,2%**','**15,2%**']],
+'Fonte: release do 3T26. A soma das regiões difere do consolidado por eliminações e despesas corporativas.') }}
 
 ## 2. Linha do tempo de 2026
 
@@ -76,7 +76,7 @@ Margem EBITDA no Brasil, %
 {{ colunas(['3T25','2T26','3T26'], [('Margem', [9.9,10.5,10.7])], casas=1, w=250, h=150, destaque=[2]) }}
 </div>
 </div>
-<p class="nota">Fontes: Plotos; O Petróleo; Monitor Mercantil. Os dois gráficos têm escalas próprias.</p>
+<p class="nota">Fontes: release do 3T26; Plotos; Monitor Mercantil. Os dois gráficos têm escalas próprias.</p>
 
 **Por que a tarifa ajuda.** Os Estados Unidos cobram imposto alto sobre aço estrangeiro. Com menos concorrência de fora, o preço interno sobe. As usinas americanas da Gerdau vendem por esse preço, com custo de sucata local. No 3T26, o preço subiu cerca de US$ 70 por tonelada em um trimestre.
 
@@ -93,6 +93,10 @@ Margem EBITDA no Brasil, %
 O Brasil teria de mais que dobrar a margem para compensar. O antidumping ajuda, mas a tarifa ainda não havia sido publicada nas fontes lidas ({{ b.fonte('Investir e Coçar', u.ic) }}).
 
 **O que vem aí.** A mina de Miguel Burnier, em Minas Gerais, deve começar no 4T26 e reduzir a compra de minério de terceiros. Em Midlothian, no Texas, a parada para ampliação pesa no 4T26 e acrescenta cerca de 150 mil toneladas por ano.
+
+{{ b.tabela('Vendas de aço, em mil toneladas', ['Região','3T25','2T26','3T26','Em um ano'], [['Brasil','1.582','1.352','1.351','−14,6%'],['América do Norte','1.293','1.347','1.313','+1,5%'],['América do Sul','289','282','309','+6,9%'],['**Consolidado**','**3.087**','**2.908**','**2.914**','**−5,6%**']], 'Fonte: release do 3T26. A soma passa do total por causa das vendas entre regiões.') }}
+
+A tabela separa as duas histórias: nos Estados Unidos o volume quase não mudou e o preço fez o resultado; no Brasil faltou volume, e ele parou de cair só no último trimestre.
 
 ## 5. Resultado
 
@@ -121,7 +125,7 @@ A receita quase não mudou. O custo caiu {{ num((1-v('9M26','custos')/v('9M25','
 
 {{ b.caixa('') }}
 
-O caixa livre, operação menos investimento, saiu de R$ {{ num((v('9M25','fco')-v('9M25','capex'))/1000,1) }} bilhão em nove meses de 2025 para R$ {{ num((v('9M26','fco')-v('9M26','capex'))/1000,1) }} bilhões em 2026. Cerca de um terço da melhora veio de gerar mais, e o resto, de investir menos. Os dividendos usaram R$ {{ num(v('9M26','dividendos_pagos'),0) }} milhões, e a recompra, R$ 344 milhões até 9 de outubro.
+O caixa livre, operação menos investimento, saiu de R$ {{ num((v('9M25','fco')-v('9M25','capex'))/1000,1) }} bilhão em nove meses de 2025 para R$ {{ num((v('9M26','fco')-v('9M26','capex'))/1000,1) }} bilhões em 2026. Cerca de um terço da melhora veio de gerar mais, e o resto, de investir menos. Os dividendos usaram R$ {{ num(v('9M26','dividendos_pagos'),0) }} milhões, e a recompra, R$ 344 milhões até outubro. Pelo critério da empresa, o caixa livre foi de R$ 1,69 bilhão em nove meses, dos quais R$ 1,44 bilhão só no 3T26 ({{ b.fonte('release do 3T26', u.rel) }}).
 
 {{ b.divida('O critério da empresa, com EBITDA ajustado, dá 0,58x.') }}
 
@@ -156,7 +160,7 @@ No ritmo dos nove meses de 2026, o lucro anual seria de R$ {{ bi(an) }} bilhões
 
 ### Ficha para completar com o 4T26
 
-{{ b.ficha([['Margem EBITDA América do Norte','n.d.','27,7% (3T26)'],['Margem EBITDA Brasil','n.d.','10,7% (3T26)']], 'Margens: Plotos e O Petróleo.') }}
+{{ b.ficha([['Margem EBITDA América do Norte','n.d.','27,7% (3T26)'],['Margem EBITDA Brasil','n.d.','10,7% (3T26)']], 'Margens: release do 3T26.') }}
 
 **Perguntas para o fechamento:**
 
@@ -171,11 +175,11 @@ No ritmo dos nove meses de 2026, o lucro anual seria de R$ {{ bi(an) }} bilhões
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('PwC, sem ressalva', [
-['Resultados',[['Plotos',u.pl],['O Petróleo',u.op],['Análise de Ações',u.ad],['Quartr, 3T26',u.q3],['Ativo Virtual, visão da XP',u.av]]],
+['Resultados',[['Release do 3T26',u.rel],['Plotos',u.pl],['O Petróleo',u.op],['Análise de Ações',u.ad],['Quartr, 3T26',u.q3],['Ativo Virtual, visão da XP',u.av]]],
 ['Capital e dividendos',[['BPMoney',u.bp],['Money Times',u.mt],['Forbes',u.fb],['Brapi, dividendos',u.br],['Brapi, capex',u.br2]]],
 ['Contexto e riscos',[['Monitor Mercantil',u.mm],['Investidor10, Divinópolis',u.i10],['Investir e Coçar, antidumping',u.ic]]]],
 ['**Lucro do 3T26:** R$ 1,56 bilhão reportado e R$ 1,52 bilhão ajustado. O ajuste exclui R$ 60 milhões de recuperação de créditos.',
-'**Capex de nove meses:** R$ 3,46 bilhões na base da CVM e R$ 3,33 bilhões no resumo da Quartr.',
+'**Capex de nove meses:** R$ 3,46 bilhões na base da CVM, que soma imobilizado (3,33) e intangível (0,13). A Quartr cita só o imobilizado. O release traz R$ 3,1 bilhões, por competência.',
 '**Orientação de capex de 2026:** R$ 4,7 bilhões até novembro e R$ 4,4 bilhões depois.',
 '**Monitor Mercantil e Quartr:** textos produzidos com apoio de inteligência artificial. Usei os números que batem com outras fontes, e os demais com indicação.',
-'**Release:** não foi lido diretamente; os números por região vêm da imprensa.']) }}
+'**Release:** lido em 25/12/2026. Confirmou receita, EBITDA por região, lucro, dívida e dividendos.']) }}

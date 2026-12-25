@@ -2,7 +2,7 @@
 empresa: As melhores e as piores
 titulo: Relatório Comparativo 2026
 subsetor: 20 ações, 19 empresas
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
 {% set Q = dict() %}{% for x in quadro %}{% set _ = Q.update({x.tk: x}) %}{% endfor %}
@@ -86,13 +86,15 @@ Pontuação em % do máximo, com critérios retirados
 
 **O que é frágil.** A Copasa cai para o fim da tabela sem o preço da ação: em 2026 ela foi melhor papel do que resultado. A Sabesp entra no grupo da frente sem governança: o que a segura é a qualidade do serviço, não o balanço. A Ultrapar perde posição sem a ação e ganha sem a margem, porque distribuidora trabalha com margem baixa por natureza.
 
+**E com a dívida que cada empresa publica?** Troquei a dívida da base da CVM pela dos releases em 17 empresas; Cosan e Bradespar ficaram com a da base, porque não publicam medida consolidada comparável. Só duas notas mudam. A Petrobras passa de forte para regular nesse critério e cai de 79% para 71%, porque a medida dela inclui o aluguel das plataformas. **A PRIO ficaria sozinha em primeiro.** A Vale sobe de 36% para 43%, porque a empresa parte de um EBITDA ajustado, sem as baixas contábeis. As três últimas não mudam: o 4,23x que a CSN publica é bem melhor que os 7,6x da base, mas ainda é uma das piores dívidas do grupo. Mantive a base da CVM na classificação, porque ela mede todas do mesmo jeito.
+
 **Três limites da régua.** Ela compara negócios diferentes, então margem favorece petróleo e saneamento. É relativa: "forte" quer dizer melhor que as outras. E olha para trás: a CSN Mineração ainda recebe nota forte em retorno e dívida, embora o 3T26 tenha sido de prejuízo.
 
 ## 3. As melhores
 
 {{ b.tabela_txt('Por que lideram, e o que pode não durar', ['Empresa','O que fez bem','O que pode não durar'], [
 ['Petrobras','Produção recorde e dívida menor com mais lucro','Petróleo de guerra; política de preços e plano de investimento maior'],
-['PRIO','Dobrou a produção e cortou o custo por barril em mais da metade','Crescimento perto do platô até 2028; falta política de dividendos'],
+['PRIO','Dobrou a produção e cortou o custo por barril em mais da metade','Crescimento perto do platô até 2028; o primeiro dividendo relevante foi aprovado, mas falta uma política'],
 ['Gerdau e Metalúrgica','Lucro 49% maior sem vender mais aço; caixa e dividendos em alta','Margem americana de 27,7% protegida por tarifa'],
 ['Ultrapar','EBITDA recorrente dobrou; a ação foi a melhor do setor','Margem muito acima do histórico e R$ 1,55 bi em créditos fiscais'],
 ['PetroReconcavo','Caixa livre positivo, pouca dívida e governança sem ruído','Produção 10% menor e investimento cortado']],
@@ -117,7 +119,7 @@ A Ultrapar subiu {{ num(R.UGPA3,0) }}% e ficou empatada em quinto. A Vibra subiu
 {{ b.tabela_txt('O que deu errado, e o que mudaria a leitura', ['Empresa','O que deu errado','O que mudaria a leitura'], [
 ['CSN','Juros maiores que o resultado; dívida perto do limite do contrato','Dinheiro da venda dos cimentos em caixa'],
 ['Braskem','Deixou de pagar juros e negocia entregar ações aos credores','Plano homologado com diluição conhecida'],
-['Cosan','Dividendos recebidos cobrem 30% do serviço da dívida da holding','Cobertura de juros acima de uma vez, sem vender mais'],
+['Cosan','Dividendos recebidos em 12 meses pagaram 30% dos juros da holding','Cobertura de juros acima de uma vez, sem vender mais'],
 ['Klabin','Custo 12% maior, acidente grave e meta revista','Dois trimestres de custo em queda e fábrica religada'],
 ['Vale','Minério 10% mais barato e custo total 21% maior','Custo no piso da meta de 2027 e cobre crescendo']],
 'Síntese dos relatórios individuais.') }}

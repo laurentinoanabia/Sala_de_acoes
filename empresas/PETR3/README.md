@@ -45,7 +45,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - (registrar aqui: data — título (fonte), uma linha sobre o efeito)
 
 ## Fontes do boletim 3T26
-O release da Petrobras não foi lido; os números vêm de matérias que o citam (PETR3 e PETR4 usam a mesma base).
+O release da Petrobras não havia sido lido na primeira versão; os números vêm de matérias que o citam (PETR3 e PETR4 usam a mesma base).
 - InfoMoney (consenso LSEG, guidance, dívida, reação em 10/11): https://www.infomoney.com.br/mercados/petrobras-petr4-balanco-3t26/
 - Suno (eventos exclusivos, variações): https://www.suno.com.br/noticias/petrobras-registra-alta-no-lucro-liquido-de-215-no-3o-trimestre-2026-go/
 - BPMoney (refino, vendas de derivados): https://bpmoney.com.br/economia/petrobras-petr4-lucra-r-397-bilhoes-no-3t26-alta-de-215/
@@ -53,11 +53,16 @@ O release da Petrobras não foi lido; os números vêm de matérias que o citam 
 - O Petróleo (capex, parcelas e datas dos dividendos): https://opetroleo.com.br/petr4-petrobras-bate-recordes-de-producao-mas-um-detalhe-preocupa-quem-busca-dividendos/
 - Indicadores (27/11/2026): https://stockanalysis.com/quote/bvmf/PETR4/statistics/
 
-Pontos a conferir no release: resultado financeiro, custo de extração, dívida bruta e alavancagem, itens dos
+Pontos que estavam em aberto na primeira versão: resultado financeiro, custo de extração, dívida bruta e alavancagem, itens dos
 eventos exclusivos, produção total (3,10 x 3,51 milhões de boe/dia).
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
+
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://www.sec.gov/Archives/edgar/data/1119639/000129281426005252/pbrrmf3q26usd_6k.htm
+- Resolvido: Brent de US$ 97,00; custo de extração de US$ 6,12 (US$ 23,36 com arrendamentos e participação governamental); dívida bruta de US$ 70,0 bi; 1,00x; EBITDA por segmento (refino US$ 5,9 bi, exploração US$ 12,7 bi).
+- Ainda em aberto: efeito de estoques no resultado do refino e revisão da norma de preços (TCU).
 
 ## Relatório anual 2026
 Único para PETR3 e PETR4: [PDF](../../relatorios/anual/2026/PETR4_Relatorio_Anual_2026.pdf).

@@ -44,7 +44,7 @@ Na base desde 23/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/GGBR4_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
-O release da Gerdau não foi lido; os números vêm de matérias e relatórios que o citam.
+O release da Gerdau não havia sido lido na primeira versão; os números vêm de matérias e relatórios que o citam.
 - Análise de Ações (consolidado, Brasil, volumes): https://www.analisedeacoes.com/noticias/gerdau-ggbr4-registra-lucro-de-1-52-bilhao-no-3-trimestre-de-2026-alta-de-39-7/
 - O Petróleo (unidades, capex, dívida, dividendos): https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/
 - Ativo Virtual (visão da XP, FCL, Midlothian): https://www.ativovirtual.com.br/avnews/artigos/gerdau-76-do-ebitda-vem-dos-eua-e-redefine-o-risco-da-acao
@@ -53,8 +53,13 @@ O release da Gerdau não foi lido; os números vêm de matérias e relatórios q
 - BPMoney (dividendos GGBR4 e GOAU4): https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/
 - Indicadores (04/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/GGBR4/statistics/
 
-Pontos a conferir no release: lucro reportado e o que o ajuste exclui, resultado financeiro, volumes por unidade,
+Pontos que estavam em aberto na primeira versão: lucro reportado e o que o ajuste exclui, resultado financeiro, volumes por unidade,
 dados do 2T26, LPA e PL de 30/09.
 
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://filemanager-cdn.mziq.com/published/21e1d193-5cab-456d-8bb8-f00a49a43c1c/ad84e33d-7178-4ce5-9e2c-47e44d74261e
+- Resolvido: lucro reportado R$ 1.563 mi (ajuste exclui R$ 60 mi de créditos), resultado financeiro −R$ 431 mi, volumes por região, 2T26. Capex de 9M26: R$ 3,46 bi na CVM = imobilizado 3,33 + intangível 0,13.
+- Ainda em aberto: demissões e prazo em Divinópolis.
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/GGBR4_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: 76% do EBITDA na América do Norte; encerramento da aciaria de Divinópolis. Conferir: número de demissões e prazo.
+[PDF](../../relatorios/anual/2026/GGBR4_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: 76% do EBITDA na América do Norte; encerramento da aciaria de Divinópolis. Conferir: número de demissões e prazo.

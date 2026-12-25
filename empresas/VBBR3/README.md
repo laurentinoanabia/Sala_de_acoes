@@ -55,5 +55,8 @@ Pontos a conferir: EBITDA ajustado x recorrente, R$/m³ (381 x 427), capex, data
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
 
+Atualização de 25/12/2026:
+- Release do 3T26 não localizado. Proventos aprovados em dezembro: JCP de R$ 557 mi (pagamento em 15/12/2027) e dividendos de R$ 1,05 bi (15/03 e 15/06/2027), data-com 30/12/2026 (https://melhorinvestimento.net/noticias/dividendos-da-vibra-vbbr3-2027).
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/VBBR3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: margem de R$ 381/m³ e dívida em 1,0x. Conferir: desfecho do processo da Senacon e análise do Cade.
+[PDF](../../relatorios/anual/2026/VBBR3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: margem de R$ 381/m³ e dívida em 1,0x. Conferir: desfecho do processo da Senacon e análise do Cade.

@@ -2,10 +2,10 @@
 empresa: CSN
 titulo: Relatório Anual 2026
 subsetor: Siderurgia
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'im':'https://infomoney.com.br/mercados/csn-csna3-por-que-as-acoes-da-csn-nao-param-de-cair','ie':'https://istoedinheiro.com.br/csn-csna3-rebaixamento-notas-credito-sp-fitch','sf':'https://oespecialista.safra.com.br/csn-cimentos-csna3-analise/','sd':'https://www.seudinheiro.com/2026/empresas/csn-csna3-recebe-ofertas-firmes-pela-csn-cimentos-venda-pode-ser-o-primeiro-passo-para-colocar-a-divida-nos-trilhos-miql/','eb':'https://www.ebc.com/pt/forex/csna3-cai-70-em-2026-o-que-o-waiver-muda-para-a-csn','vi':'https://visnoinvest.com.br/news/17044/csn-csna3-nega-negociacao-com-credores-para-reestruturar-dividas','tb':'https://timesbrasil.com.br/empresas-e-negocios/minerio-e-siderurgia/csn-csna3-acoes-queda-divida-venda-cimentos/','mg':'https://www.maisgoias.com.br/brasil/economia/csn-prepara-plano-b-para-negociar-com-credores-empresa-nega-reestruturacao/','fb':'https://forbes.com.br/forbes-money/2026/08/csn-csna3-conclui-troca-de-divida-no-exterior-com-adesao-de-77-e-juros-de-11/','in':'https://investnews.com.br/negocios/csn-liquidez-2026-steinbruch-csna3/','av':'https://www.ativovirtual.com.br/avnews/artigos/csna3-vendas-de-ativos-nao-impedem-rebaixamento','bb':'https://investalk.bb.com.br/noticias/mercado/CSNA3-bb-analisa-o-resultado-do-3T26','ge':'https://analisa.genialinvestimentos.com.br/acoes/CSNA3/CSN-CSNA3--Resultado-3T26-EBITDA-em-Linha-Prejuizo-e-Alavancagem-Pioram/','im3':'https://www.infomoney.com.br/mercados/csn-e-csn-mineracao-caem-forte-apos-resultados-do-3t26-ficarem-abaixo-do-esperado/','cade':'https://timesbrasil.com.br/empresas-e-negocios/cade-multa-csn-usiminas-desinvestimento/'} %}
+{% set u = {'rel':'https://filemanager-cdn.mziq.com/published/29633c00-23f7-4765-9594-926012179477/9e99abb2-4d21-4963-97dc-763f40224e34','im':'https://infomoney.com.br/mercados/csn-csna3-por-que-as-acoes-da-csn-nao-param-de-cair','ie':'https://istoedinheiro.com.br/csn-csna3-rebaixamento-notas-credito-sp-fitch','sf':'https://oespecialista.safra.com.br/csn-cimentos-csna3-analise/','sd':'https://www.seudinheiro.com/2026/empresas/csn-csna3-recebe-ofertas-firmes-pela-csn-cimentos-venda-pode-ser-o-primeiro-passo-para-colocar-a-divida-nos-trilhos-miql/','eb':'https://www.ebc.com/pt/forex/csna3-cai-70-em-2026-o-que-o-waiver-muda-para-a-csn','vi':'https://visnoinvest.com.br/news/17044/csn-csna3-nega-negociacao-com-credores-para-reestruturar-dividas','tb':'https://timesbrasil.com.br/empresas-e-negocios/minerio-e-siderurgia/csn-csna3-acoes-queda-divida-venda-cimentos/','mg':'https://www.maisgoias.com.br/brasil/economia/csn-prepara-plano-b-para-negociar-com-credores-empresa-nega-reestruturacao/','fb':'https://forbes.com.br/forbes-money/2026/08/csn-csna3-conclui-troca-de-divida-no-exterior-com-adesao-de-77-e-juros-de-11/','in':'https://investnews.com.br/negocios/csn-liquidez-2026-steinbruch-csna3/','av':'https://www.ativovirtual.com.br/avnews/artigos/csna3-vendas-de-ativos-nao-impedem-rebaixamento','bb':'https://investalk.bb.com.br/noticias/mercado/CSNA3-bb-analisa-o-resultado-do-3T26','ge':'https://analisa.genialinvestimentos.com.br/acoes/CSNA3/CSN-CSNA3--Resultado-3T26-EBITDA-em-Linha-Prejuizo-e-Alavancagem-Pioram/','im3':'https://www.infomoney.com.br/mercados/csn-e-csn-mineracao-caem-forte-apos-resultados-do-3t26-ficarem-abaixo-do-esperado/','cade':'https://timesbrasil.com.br/empresas-e-negocios/cade-multa-csn-usiminas-desinvestimento/'} %}
 {% set P = preco('CSNA3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 {% set S26 = 'saldo:2026-09-30' %}
 
@@ -32,8 +32,8 @@ precos_ate: 2026-12-23
 ## 1. A empresa: cinco negócios e uma dívida
 
 {{ b.tabela('EBITDA ajustado por negócio no 3T26', ['Negócio','R$ milhões','Margem','O que está acontecendo'], [
-['Siderurgia','576','10,0%','Aço importado segura preço e volume'],['Logística','534','44%','Ferrovia e porto, o ativo mais estável'],['Cimentos','386','26,6%','Vendido à Huaxin; sai em 2027'],['Mineração (CMIN3)','381','n.d.','Frete e preço derrubaram a margem'],['**Consolidado**','**1.880**','**17,9%**','44% menor que no 3T25']],
-'Fontes: BB Investimentos e boletim executivo do 3T26. A diferença para o total inclui energia e ajustes. O EBITDA do aço exclui R$ 211 milhões de custos de uma linha parada; com eles, seria de R$ 365 milhões.') }}
+['Siderurgia','576','10,0%','Aço importado segura preço e volume'],['Logística','534','44%','Ferrovia e porto, o ativo mais estável'],['Cimentos','386','26,6%','Vendido à Huaxin; sai em 2027'],['Mineração (CMIN3)','381','16,0%','Frete e preço derrubaram a margem'],['**Consolidado**','**1.880**','**17,9%**','44% menor que no 3T25']],
+'Fonte: release do 3T26. O total inclui energia (R$ 45 milhões) e ajustes. O EBITDA do aço não desconta R$ 211 milhões de custos fixos da linha de decapagem, que volta a operar depois de um acidente em 2024; com eles, seria de R$ 365 milhões. A empresa publica margem consolidada de 17,0%, sobre uma receita gerencial maior; 17,9% usa a receita líquida contábil.') }}
 
 A CSN controla a CSN Mineração, listada como CMIN3, que tem relatório próprio nesta série. Os negócios se completam: a mina abastece a usina de Volta Redonda, e a ferrovia e o porto levam o minério. É também um conjunto caro de manter, e boa parte foi comprada com dívida.
 
@@ -97,6 +97,8 @@ O próximo passo esperado é a venda de participação na infraestrutura, que ai
 O lucro bruto caiu {{ num((1-v('9M26','lucro_bruto')/v('9M25','lucro_bruto'))*100,0) }}%, mas o EBIT caiu {{ num((1-v('9M26','ebit')/v('9M25','ebit'))*100,0) }}%. A diferença está nas despesas e outras receitas, que pioraram R$ {{ num((v('9M25','despesas_operacionais')-v('9M26','despesas_operacionais'))/1000,1) }} bilhões. Parte é a provisão da CSN Mineração, estimada pela XP em R$ 777 milhões.
 
 **O prejuízo seria maior sem o imposto.** Antes de impostos, a perda foi de R$ {{ num(-v('9M26','lair')/1000,1) }} bilhões. A empresa registrou R$ {{ num(v('9M26','ir_cs')/1000,1) }} bilhão de imposto positivo, o chamado **crédito fiscal diferido**. Ele supõe que haverá lucro no futuro para compensar. No balanço de 2025, o auditor tratou esse tema como principal assunto de auditoria: havia R$ 6,5 bilhões em créditos desse tipo. Se os lucros não vierem, esse ativo precisa ser baixado, como a Vale fez no 4T25.
+
+**Quanto o trimestre consumiu.** O caixa livre do 3T26 foi negativo em cerca de R$ 3,5 bilhões, com R$ 1,38 bilhão de investimento, e a despesa financeira líquida foi de R$ 1,36 bilhão ({{ b.fonte('release do 3T26', u.rel) }}). É mais de um quarto da venda dos cimentos gasto em três meses.
 
 ## 6. Balanço
 
@@ -166,13 +168,14 @@ De 11 analistas acompanhados pela LSEG, oito mantinham posição neutra e três 
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('Forvis Mazars, sem ressalva; créditos fiscais como principal assunto de auditoria na DFP 2025', [
-['Resultados',[['BB Investimentos',u.bb],['Genial',u.ge],['InfoMoney, 3T26',u.im3],['InvestNews, 2025',u['in']]]],
+['Resultados',[['Release do 3T26',u.rel],['BB Investimentos',u.bb],['Genial',u.ge],['InfoMoney, 3T26',u.im3],['InvestNews, 2025',u['in']]]],
 ['Dívida e notas de crédito',[['IstoÉ Dinheiro, 23/12',u.ie],['Ativo Virtual, 23/12',u.av],['EBC, limite de dívida',u.eb],['Forbes, troca de títulos',u.fb],['Mais Goiás',u.mg],['Visno Invest, negativa da CSN',u.vi]]],
 ['Vendas de ativos',[['Safra',u.sf],['Seu Dinheiro, 10/08',u.sd]]],
 ['Ação e controvérsias',[['InfoMoney, 15/12',u.im],['Times Brasil, 15/12',u.tb],['Times Brasil, Cade',u.cade]]]],
-['**EBITDA do 3T26:** R$ 1,88 bilhão ajustado; R$ 1,67 bilhão se incluídos R$ 211 milhões da linha parada; R$ 0,51 bilhão no critério contábil.',
+['**EBITDA do 3T26:** R$ 1,88 bilhão ajustado; R$ 1,67 bilhão se descontados R$ 211 milhões da linha de decapagem. O texto do release é confuso nesse ponto, mas a conta (576 − 211 = 365) mostra que o valor publicado não desconta o custo; R$ 0,51 bilhão no critério contábil.',
 '**Dívida líquida:** R$ 44,9 bilhões (empresa) e R$ 41,7 bilhões (base da CVM, só empréstimos e debêntures).',
 '**Venda da SWT:** R$ 3,1 ou R$ 3,4 bilhões, conforme a fonte e o câmbio.',
 '**Data da aprovação do Cade:** 7, 8 ou 10 de dezembro, conforme a fonte.',
 '**Nota da Moody’s:** B2 em fevereiro; a EBC cita Caa1 em dezembro, sem data. Não confirmei.',
-'**Limite de 4,5x:** lido na EBC; não consultei a escritura dos títulos.']) }}
+'**Limite de 4,5x:** lido na EBC; não consultei a escritura dos títulos, e o release não menciona o limite.',
+'**Release:** lido em 25/12/2026. Não explica a entrada de R$ 773 milhões do 1T26.']) }}

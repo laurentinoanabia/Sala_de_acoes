@@ -2,10 +2,10 @@
 empresa: Ultrapar
 titulo: Relatório Anual 2026
 subsetor: Distribuição de combustíveis
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'eq':'https://equibles.com/stocks/ugp/calls/2026-q3','vis':'https://visnoinvest.com.br/news/16431','bp':'https://bpmoney.com.br/mercado/acoes/ultra-ugpa3-lucro-2-7-bi-3t-dividendos/','b247':'https://www.brasil247.com/negocios/ultrapar-amplia-receita-em-20-e-tem-lucro-de-r-27-bilhoes-no-terceiro-trimestre-de-2026/','ce':'https://cenarioenergia.com.br/2026/11/12/ultrapar-lucra-2-7-bilhoes-3t26-ipiranga-ultragaz/','mi':'https://melhorinvestimento.net/noticias/dividendos-ultrapar-ugpa3-3t26','bl':'https://www.bloomberglinea.com.br/negocios/de-vibra-a-ultrapar-distribuidoras-ganham-mercado-apos-operacoes-contra-o-crime/','gp':'https://www.gazetadopovo.com.br/economia/governo-autua-vibra-ipiranga-raizen-aumento-combustiveis/','rt':'https://www.riotimesonline.com/brazil-fuel-distributors-price-investigation-2026/','mc':'https://mercadoeconsumo.com.br/26/03/2026/economia/promotoria-aponta-que-posto-ipiranga-carrefour-e-casas-bahia-pagaram-por-fura-fila-do-icms/amp/','icl':'https://iclnoticias.com.br/economia/ministerio-publico-cita-farma-conde/'} %}
+{% set u = {'r2':'https://api.mziq.com/mzfilemanager/v2/d/4282e939-a6dc-401d-a873-e3c28b7e48df/32716fc3-c271-6e10-cbaa-d4bfd0398160?origin=2','mf':'https://www.fool.com/earnings/call-transcripts/2026/11/13/ultrapar-ugp-q3-2026-earnings-call-transcript/','eq':'https://equibles.com/stocks/ugp/calls/2026-q3','vis':'https://visnoinvest.com.br/news/16431','bp':'https://bpmoney.com.br/mercado/acoes/ultra-ugpa3-lucro-2-7-bi-3t-dividendos/','b247':'https://www.brasil247.com/negocios/ultrapar-amplia-receita-em-20-e-tem-lucro-de-r-27-bilhoes-no-terceiro-trimestre-de-2026/','ce':'https://cenarioenergia.com.br/2026/11/12/ultrapar-lucra-2-7-bilhoes-3t26-ipiranga-ultragaz/','mi':'https://melhorinvestimento.net/noticias/dividendos-ultrapar-ugpa3-3t26','bl':'https://www.bloomberglinea.com.br/negocios/de-vibra-a-ultrapar-distribuidoras-ganham-mercado-apos-operacoes-contra-o-crime/','gp':'https://www.gazetadopovo.com.br/economia/governo-autua-vibra-ipiranga-raizen-aumento-combustiveis/','rt':'https://www.riotimesonline.com/brazil-fuel-distributors-price-investigation-2026/','mc':'https://mercadoeconsumo.com.br/26/03/2026/economia/promotoria-aponta-que-posto-ipiranga-carrefour-e-casas-bahia-pagaram-por-fura-fila-do-icms/amp/','icl':'https://iclnoticias.com.br/economia/ministerio-publico-cita-farma-conde/'} %}
 {% set P = preco('UGPA3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 {% set outros = (467+142+303)*4/1000 %}{% set ev = vmb + 11.002 + v('saldo:2026-09-30','nao_controladores')/1000 %}
 
@@ -87,7 +87,7 @@ A diferença entre a primeira e a última linha é toda a discussão sobre a aç
 
 A receita subiu {{ num((v('9M26','receita_liquida')/v('9M25','receita_liquida')-1)*100,0) }}% e o lucro bruto dobrou. Em distribuição, isso é margem.
 
-**Limpando o 3T26.** Os créditos fiscais de R$ 1,55 bilhão são valores que a Ipiranga reconheceu ter direito a recuperar. Não vieram de vender combustível em 2026. Retirando o valor cheio, o lucro de R$ 2,70 bilhões cairia para R$ 1,15 bilhão; retirando já líquido de 34% de imposto, para R$ 1,67 bilhão. O número verdadeiro fica nessa faixa, e o release não lido deve informar. Nos dois casos, é mais que os R$ 0,77 bilhão do 3T25.
+**Limpando o 3T26.** Os créditos fiscais de R$ 1,55 bilhão são valores que a Ipiranga reconheceu ter direito a recuperar. Não vieram de vender combustível em 2026. Retirando o valor cheio, o lucro de R$ 2,70 bilhões cairia para R$ 1,15 bilhão; retirando já líquido de 34% de imposto, para R$ 1,67 bilhão. O número verdadeiro fica nessa faixa, e o release do 3T26, que não localizei, deve informar. Nos dois casos, é mais que os R$ 0,77 bilhão do 3T25.
 
 ## 6. Balanço
 
@@ -106,6 +106,8 @@ O salto do imobilizado entre 2024 e 2025 foi a consolidação da Hidrovias, tema
 **Risco sacado** é quando um banco antecipa o pagamento ao fornecedor, e a empresa paga o banco depois. Funciona como empréstimo, mas aparece como conta a pagar. No 3T26 a Ultrapar liquidou cerca de R$ 1,98 bilhão dessas operações. O caixa operacional caiu a R$ 140 milhões, e os empréstimos subiram R$ {{ bi((v('saldo:2026-09-30','emprestimos_cp')+v('saldo:2026-09-30','emprestimos_lp'))-(v('saldo:2026-06-30','emprestimos_cp')+v('saldo:2026-06-30','emprestimos_lp'))) }} bilhão. Também havia R$ 661 milhões de subsídio ao diesel a receber do governo. Sem os dois itens, o caixa operacional seria de R$ 2,78 bilhões.
 
 **Como ler:** trocar risco sacado por dívida comum deixa o balanço mais transparente. O trimestre ficou feio, mas a empresa ficou mais fácil de entender.
+
+**A dívida não saltou; mudou de nome.** Em junho, a empresa publicava R$ 8,86 bilhões de dívida líquida e informava, à parte, R$ 1,98 bilhão de risco sacado. Com essa parcela e mais R$ 39 milhões de outros financiamentos de fornecedores, eram R$ 10,89 bilhões, ou 1,1 vez o EBITDA ({{ b.fonte('release do 2T26', u.r2) }}). Em setembro, a dívida publicada foi de cerca de R$ 11 bilhões, 1,0 vez. Na mesma base, praticamente não houve aumento.
 
 ## 8. Preço
 
@@ -149,10 +151,12 @@ O P/L de {{ num(hoje('p_l'),1) }}x usa o lucro com créditos. Sem R$ 1,0 bilhão
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('Deloitte, sem ressalva; controle da Hidrovias como principal assunto de auditoria de 2025', [
-['Resultado do 3T26',[['Brasil 247',u.b247],['Cenário Energia',u.ce],['BPMoney',u.bp],['Visno Invest',u.vis],['Melhor Investimento',u.mi],['transcrição da teleconferência',u.eq]]],
+['Resultado do 3T26',[['Brasil 247',u.b247],['Cenário Energia',u.ce],['BPMoney',u.bp],['Visno Invest',u.vis],['Melhor Investimento',u.mi],['transcrição da teleconferência',u.eq],['Motley Fool, transcrição completa',u.mf],['release do 2T26',u.r2]]],
 ['Mercado ilegal',[['Bloomberg Línea, 04/12/2025',u.bl]]],
 ['Apurações',[['Gazeta do Povo, 20/03',u.gp],['Rio Times, 21/09',u.rt],['Mercado&Consumo, 26/03',u.mc],['ICL Notícias, 04/09',u.icl]]]],
 ['**EBITDA do 3T26:** R$ 4,63 bilhões ajustado, com créditos fiscais; R$ 3,10 bilhões recorrente; R$ ' ~ bi(v('trimestre:3T26','ebitda'),2) ~ ' bilhões contábil (CVM).',
 '**ICMS.** O Rio Times lista a Ipiranga entre empresas que teriam se beneficiado; a ICL diz que o escritório contratado por ela não é acusado. Uso as duas como suspeita, não como fato.',
 '**EBITDA por m³** é divisão própria do EBITDA recorrente da Ipiranga pelo volume.',
-'**Teleconferência:** parte da transcrição foi lida em resumo automático; a previsão de margem do 4T26 vem dela.']) }}
+'**Teleconferência:** parte da transcrição foi lida em resumo automático; a previsão de margem do 4T26 vem dela. Uma segunda transcrição, lida em 25/12, confirma EBITDA recorrente, lucro, dívida e a previsão.',
+'**Hidrovias:** queda de 16% no total ou de 8% só nas operações que continuam, segundo a teleconferência.',
+'**Release do 3T26:** não localizado.']) }}

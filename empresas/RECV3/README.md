@@ -46,17 +46,22 @@ Na base desde 18/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - 24/11/2026 — PetroReconcavo pagará R$ 100 milhões em dividendos em dezembro (InfoMoney)
 
 ## Fontes do boletim 3T26
-O release não foi lido; os números vêm de matérias e relatórios que o citam.
+O release não havia sido lido na primeira versão; os números vêm de matérias e relatórios que o citam.
 - InfoMoney (lucro ajustado, dívida, caixa, eventos): https://www.infomoney.com.br/mercados/petroreconcavo-recv3-resultados-terceiro-trimestre-2026/
 - XP (produção por bacia, lifting, hedges): https://conteudos.xpi.com.br/acoes/relatorios/petroreconcavo-recv3-resultados-do-3t26-resultados-em-linha-fcf-solido/
 - Melhor Investimento (resultado financeiro, parada da Bahia): https://melhorinvestimento.net/noticias/lucro-da-petroreconcavo-recv3-3t26
 - Investidor10 (indicadores, proventos): https://investidor10.com.br/acoes/recv3/
 - Proventos de dezembro: InfoMoney via Monitor, https://www.infomoney.com.br/mercados/petroreconcavo-recv3-pagara-r-100-milhoes-em-dividendos-em-dezembro/
 
-Pontos a conferir: valor por ação e datas dos R$ 100 mi de dezembro, DPS de 12 meses (R$ 0,90 x 1,92).
+Pontos que estavam em aberto na primeira versão: valor por ação e datas dos R$ 100 mi de dezembro, DPS de 12 meses (R$ 0,90 x 1,92).
 
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
 
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://investidor10.com.br/acoes/link_comunicado/RECV3/52103/
+- Resolvido: produção do 3T25 de 26,5 mil boe/dia; custo de extração de US$ 16,52 (US$ 15,52 no 3T25); capex de R$ 149 mi; parcelas de R$ 100 mi em dez/2026, 2027 e 2028. DY de 6,6% pela CVM (antes, 16,4% do Investidor10).
+- Ainda em aberto: custo por região (XP e Safra invertidos; o release não separa) e se o anúncio de 24/11 é a primeira parcela.
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/RECV3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: receita menor com petróleo mais caro. Correção: os custos de extração do Potiguar e da Bahia estavam trocados no boletim 3T26.
+[PDF](../../relatorios/anual/2026/RECV3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: receita menor com petróleo mais caro. Correção: os custos de extração do Potiguar e da Bahia estavam trocados no boletim 3T26.

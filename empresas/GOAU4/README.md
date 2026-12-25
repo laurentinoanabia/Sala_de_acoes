@@ -44,18 +44,23 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/GOAU4_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
-Os números da holding não foram encontrados; o boletim usa o resultado da Gerdau (ver empresas/GGBR4/README.md).
+Na primeira versão, os números da holding não haviam sido encontrados; o boletim usa o resultado da Gerdau (ver empresas/GGBR4/README.md).
 - BPMoney (dividendos GOAU4): https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/
 - O Petróleo (dividendos, pagamento em 16/12): https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/
 - Visno Invest (manchete "lucro ajustado de R$ 1,5 bi", página não carregou): https://visnoinvest.com.br/news/15908/metalurgica-gerdau-goau4-registra-lucro-ajustado-de-r-15-bi-no-3t26
 - Indicadores (24/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/GOAU4/statistics/
 
-Pontos a conferir no ITR da Metalúrgica: lucro atribuído aos controladores, dívida da holding, participação na
+Pontos que estavam em aberto na primeira versão: lucro atribuído aos controladores, dívida da holding, participação na
 Gerdau (para o desconto de holding).
 
 Atualização de 07/12/2026:
 - Nova busca em 07/12/2026: o ITR da Metalúrgica Gerdau segue sem fonte acessível (Visno Invest não carrega; Investidor10 só traz os proventos de R$ 0,16/ação, data-com 10/11 e pagamento em 15/12 x 16/12 no O Petróleo).
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
 
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://financialfilings.com/filings/metalurgica-gerdau-sa/earnings-release/2026/74765913/
+- Resolvido: lucro atribuído de R$ 556 mi no 3T26 (R$ 0,42 por ação); holding sem empréstimos e com R$ 30,7 mi em caixa em 30/06 (ITR do 2T26: https://investidor10.com.br/acoes/link_comunicado/GOAU3/46700/).
+- Ainda em aberto: balanço individual de setembro.
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/GOAU4_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: mesmo balanço da Gerdau; o ganho extra de 2026 veio da PN, não de desconto menor. Conferir: caixa e dívida da holding em separado.
+[PDF](../../relatorios/anual/2026/GOAU4_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: mesmo balanço da Gerdau; o ganho extra de 2026 veio da PN, não de desconto menor.
