@@ -9,24 +9,24 @@ precos_ate: 2026-12-23
 {% macro x1(z) %}{{ 'n.d.' if z is none else num(z,1) ~ 'x' }}{% endmacro %}
 {% macro p1(z, s=True) %}{{ 'n.d.' if z is none else pct(z,1,s) }}{% endmacro %}
 
-# As cinco escolhas da carteira: o que fica e o que troca
+# As cinco escolhas da carteira: estudo e hipóteses de troca
 
-<p class="lide">Foram escolhas boas, mas não as melhores. A carteira ganhou do Ibovespa e da média do setor em 2026 e perdeu do CDI. PRIO e Sabesp ficam, e a PetroReconcavo fica sob condição. A Copasa é a primeira troca, por Gerdau. A Klabin é a segunda, por Ultrapar, com decisão no 4T26.</p>
+<p class="lide">Foram escolhas boas, mas não as melhores. A carteira ganhou do Ibovespa e da média do setor em 2026 e perdeu do CDI. <b>A carteira continua com as cinco: nenhuma troca foi decidida.</b> O estudo aponta PRIO e Sabesp como as mais fáceis de defender, a PetroReconcavo sob condição, e testa duas hipóteses: Gerdau no lugar da Copasa e Ultrapar no lugar da Klabin.</p>
 
 <div class="kpis"><div><b>{{ p1(x.carteira.total) }}</b><span>carteira em 2026, com proventos</span></div><div><b>{{ p1(x.setor.total) }}</b><span>média das 20 ações, com proventos</span></div><div><b>{{ p1(x.ibov) }}</b><span>Ibovespa</span></div><div><b>{{ pct(x.cdi,2) }}</b><span>CDI</span></div></div>
 
 <div class="tab" markdown="1">
-O veredito por ação
+A leitura do estudo, ação por ação
 
-| Escolha | Veredito | Retorno em 2026 | Por quê | O que mudaria a leitura |
+| Escolha | Leitura do estudo | Retorno em 2026 | Por quê | O que mudaria a leitura |
 |---|---|---|---|---|
-| PRIO (PRIO3) | **Fica** | {{ p1(x.total.PRIO3) }} | Dobrou a produção, cortou o custo por barril em mais da metade e custa {{ x1(x.hoje.PRIO3.ev_ebitda) }} o EBITDA | Parada longa em Peregrino ou Brent abaixo de US$ 60 |
-| Sabesp (SBSP3) | **Fica** | {{ p1(x.total.SBSP3) }} | Retorno de {{ pct(x.hoje.SBSP3.roic,0,False) }} sobre o capital; a tarifa reconhece a obra depois | Obra não reconhecida na tarifa ou crise de serviço |
-| PetroReconcavo (RECV3) | **Fica, sob condição** | {{ p1(x.total.RECV3) }} | Deve pouco e paga proventos, mas a produção cai | Mais dois trimestres de queda na produção |
-| Copasa (CSMG3) | **Troca por Gerdau** | {{ p1(x.total.CSMG3) }} | O preço correu na frente do lucro: {{ x1(x.hoje.CSMG3.p_l) }} o lucro de 12 meses | Margem acima de 43% já no 4T26 |
-| Klabin (KLBN11) | **Troca por Ultrapar, no 4T26** | {{ p1(x.total.KLBN11) }} | Retorno de {{ pct(x.hoje.KLBN11.roic,1,False) }} sobre o capital e dívida de {{ x1(x.hoje.KLBN11.dl_ebitda) }} o EBITDA | Meta de custo de 2027 abaixo de R$ 3,3 mil por tonelada |
+| PRIO (PRIO3) | **Manter** | {{ p1(x.total.PRIO3) }} | Dobrou a produção, cortou o custo por barril em mais da metade e custa {{ x1(x.hoje.PRIO3.ev_ebitda) }} o EBITDA | Parada longa em Peregrino ou Brent abaixo de US$ 60 |
+| Sabesp (SBSP3) | **Manter** | {{ p1(x.total.SBSP3) }} | Retorno de {{ pct(x.hoje.SBSP3.roic,0,False) }} sobre o capital; a tarifa reconhece a obra depois | Obra não reconhecida na tarifa ou crise de serviço |
+| PetroReconcavo (RECV3) | **Manter, sob condição** | {{ p1(x.total.RECV3) }} | Deve pouco e paga proventos, mas a produção cai | Mais dois trimestres de queda na produção |
+| Copasa (CSMG3) | **Hipótese em estudo: Gerdau** | {{ p1(x.total.CSMG3) }} | O preço correu na frente do lucro: {{ x1(x.hoje.CSMG3.p_l) }} o lucro de 12 meses | Margem acima de 43% já no 4T26 |
+| Klabin (KLBN11) | **Hipótese em estudo: Ultrapar, após o 4T26** | {{ p1(x.total.KLBN11) }} | Retorno de {{ pct(x.hoje.KLBN11.roic,1,False) }} sobre o capital e dívida de {{ x1(x.hoje.KLBN11.dl_ebitda) }} o EBITDA | Meta de custo de 2027 abaixo de R$ 3,3 mil por tonelada |
 
-<p class="nota">Retornos da entrada da carteira (02/01/2026) a 23/12/2026, com proventos. O veredito é uma proposta para o debate do grupo, feita a partir dos números deste relatório.</p>
+<p class="nota">Retornos da entrada da carteira (02/01/2026) a 23/12/2026, com proventos. A leitura é um exercício de estudo e não altera a carteira.</p>
 </div>
 
 ## 1. O resultado do ano
@@ -220,48 +220,48 @@ Retorno sobre o patrimônio: o que a empresa entregou e o que o preço exige, em
 - **O preço ainda conta com a volta.** Ele exige ROE perto de {{ pct(x.roe_exigido.KLBN11,0,False) }}. O de 2025 foi 23%, e o atual é {{ pct(x.hoje.KLBN11.roe,0,False) }}.
 - **Leitura.** Hoje ela se justifica como proteção, até o 4T26. A tese de geração de caixa ainda não apareceu.
 
-## 7. O que fica e o que troca
+## 7. As hipóteses de troca
 
-**Três ficam e duas saem, em momentos diferentes.** A troca da Copasa se apoia no preço de hoje. A da Klabin depende da meta de custo dela e da margem da Ipiranga no 4T26, que sai entre fevereiro e março de 2027.
+**São simulações, não decisões: a carteira segue com as cinco.** A hipótese sobre a Copasa se apoia no preço de hoje. A da Klabin depende da meta de custo dela e da margem da Ipiranga no 4T26, que sai entre fevereiro e março de 2027.
 
 {% set cand = [('PRIO3',LARANJA),('CSMG3',LARANJA),('SBSP3',LARANJA),('RECV3',LARANJA),('KLBN11',LARANJA),('GGBR4',AZUL),('UGPA3',AZUL),('PETR4',AZUL)] %}
 {% set dp = namespace(l=[]) %}{% for t, c_ in cand %}{% set dp.l = dp.l + [(t, x.hoje[t].ev_ebitda, x.hoje[t].roic*100, c_)] %}{% endfor %}
 <div class="fig" markdown="1">
-Preço e retorno: a carteira (laranja) e as substitutas (azul)
+Preço e retorno: a carteira (laranja) e as ações comparadas (azul)
 
 {{ dispersao(dp.l, 'EV/EBITDA (mais caro →)', 'ROIC, em %', h=230, ajuste={'CSMG3': (-7, 3, 'end')}) }}
-<p class="nota">Doze meses até o 3T26, preço de 23/12/2026. Quanto mais alto e mais à esquerda, mais retorno por menos preço. A Gerdau não ganha por retorno: entra por dívida baixa e receita fora do Brasil. Fonte: base fundamentalista (CVM).</p>
+<p class="nota">Doze meses até o 3T26, preço de 23/12/2026. Quanto mais alto e mais à esquerda, mais retorno por menos preço. A Gerdau não ganha por retorno: interessa por dívida baixa e receita fora do Brasil. Fonte: base fundamentalista (CVM).</p>
 </div>
 
-### Copasa por Gerdau
+### Hipótese 1: Gerdau no lugar da Copasa
 
-- **Por que sai a Copasa.** Ela e a Sabesp são quase a mesma aposta, e a Copasa é a mais cara das duas com o retorno menor.
-- **Por que entra a Gerdau.** Deve {{ x1(x.hoje.GGBR4.dl_ebitda) }} o EBITDA, custa {{ num(x.hoje.GGBR4.p_vp,2) }}x o patrimônio e ganha a maior parte do resultado na América do Norte. No choque de 26/10, subiu 0,9%.
+- **Por que questionar a Copasa.** Ela e a Sabesp são quase a mesma aposta, e a Copasa é a mais cara das duas com o retorno menor.
+- **Por que olhar a Gerdau.** Deve {{ x1(x.hoje.GGBR4.dl_ebitda) }} o EBITDA, custa {{ num(x.hoje.GGBR4.p_vp,2) }}x o patrimônio e ganha a maior parte do resultado na América do Norte. No choque de 26/10, subiu 0,9%.
 - **O contra.** A margem americana depende de tarifa. O ROIC, de {{ pct(x.hoje.GGBR4.roic,1,False) }}, é baixo. O P/L de {{ x1(x.hoje.GGBR4.p_l) }} inclui uma baixa contábil do 4T25; no ritmo de 2026, seria 8,6x.
 
-### Klabin por Ultrapar
+### Hipótese 2: Ultrapar no lugar da Klabin
 
-- **Por que esperar.** A Klabin é a proteção da carteira. Com a Ultrapar no lugar dela e sem a Gerdau, a queda de 26/10 teria sido de {{ pct(-x.risco.so_ultrapar.choque,1,False) }}, e não de {{ pct(-x.risco.atual.choque,1,False) }}.
-- **Por que entra a Ultrapar.** Tem ROIC de {{ pct(x.hoje.UGPA3.roic,1,False) }}, dívida de {{ x1(x.hoje.UGPA3.dl_ebitda) }} o EBITDA e caixa livre de {{ pct(x.hoje.UGPA3.fcfy,1,False) }} do preço.
+- **Por que não ter pressa.** A Klabin é a proteção da carteira. Com a Ultrapar no lugar dela e sem a Gerdau, a queda de 26/10 teria sido de {{ pct(-x.risco.so_ultrapar.choque,1,False) }}, e não de {{ pct(-x.risco.atual.choque,1,False) }}.
+- **Por que olhar a Ultrapar.** Tem ROIC de {{ pct(x.hoje.UGPA3.roic,1,False) }}, dívida de {{ x1(x.hoje.UGPA3.dl_ebitda) }} o EBITDA e caixa livre de {{ pct(x.hoje.UGPA3.fcfy,1,False) }} do preço.
 - **O contra.** Já subiu {{ pct(x.preco.UGPA3,0,False) }}, com margem da Ipiranga em cerca de R$ 338 por m³, contra R$ 144 um ano antes. Com R$ 235, o EV/EBITDA iria a 4,8x, ainda abaixo do da Klabin. Créditos de imposto inflaram o lucro, e há apurações abertas sobre preço e ICMS.
 
-### Se a PetroReconcavo falhar
+### E se a PetroReconcavo falhar?
 
-A substituta seria a Petrobras: mesma exposição ao petróleo, {{ x1(x.hoje.PETR4.ev_ebitda) }} o EBITDA e ROIC de {{ pct(x.hoje.PETR4.roic,1,False) }}. Ela entraria no lugar da PetroReconcavo, não ao lado, para não somar uma terceira aposta no barril. O risco a aceitar é o político.
+A alternativa a estudar seria a Petrobras: mesma exposição ao petróleo, {{ x1(x.hoje.PETR4.ev_ebitda) }} o EBITDA e ROIC de {{ pct(x.hoje.PETR4.roic,1,False) }}. Ela entraria no lugar da PetroReconcavo, não ao lado, para não somar uma terceira aposta no barril. O risco a aceitar é o político.
 
 <div class="tab n" markdown="1">
-O efeito das trocas no risco
+O efeito simulado no risco
 
 | Carteira | Oscilação anual em 2026 | Dia 26/10 | Oscilação em 2024 e 2025 |
 |---|---|---|---|
-{% for n, k in [('Atual','atual'),('Só Copasa por Gerdau','gerdau'),('As duas trocas','duas')] %}
+{% for n, k in [('Atual','atual'),('Simulação: Gerdau no lugar da Copasa','gerdau'),('Simulação: as duas hipóteses','duas')] %}
 | {{ n }} | {{ p1(x.risco[k].vol,False) }} | {{ p1(x.risco[k].choque) }} | {{ p1(x.risco[k].vol_ant,False) }} |
 {% endfor %}
 
 <p class="nota">Oscilação = desvio-padrão dos retornos diários, anualizado, com pesos iguais todos os dias.</p>
 </div>
 
-**A proteção apareceu em 2026, ano de choque eleitoral, e não nos dois anos anteriores.** Por isso o argumento principal das trocas é preço e balanço. As duas teriam rendido mais em 2026, mas isso não conta a favor delas: foram escolhidas já sabendo o resultado.
+**A proteção apareceu em 2026, ano de choque eleitoral, e não nos dois anos anteriores.** Por isso o argumento principal das hipóteses é preço e balanço. As duas teriam rendido mais em 2026, mas isso não conta a favor delas: foram escolhidas já sabendo o resultado.
 
 <div class="tab" markdown="1">
 O que olhar no 4T26
@@ -278,7 +278,7 @@ O que olhar no 4T26
 </div>
 
 <div class="leitura" markdown="1">
-**Indicação.** Manter PRIO e Sabesp, e a PetroReconcavo sob condição. Levar ao grupo a troca de Copasa por Gerdau e, no 4T26, a de Klabin por Ultrapar. Exercício acadêmico, sem recomendação de investimento.
+**Indicação.** Manter as cinco e seguir estudando. PRIO e Sabesp têm a defesa mais forte; PetroReconcavo, Copasa e Klabin voltam à análise com o 4T26. Nenhuma troca foi decidida. Exercício acadêmico, sem recomendação de investimento.
 </div>
 
 ## 8. Limites e fontes

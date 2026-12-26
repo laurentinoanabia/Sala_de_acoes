@@ -63,7 +63,7 @@ Atualização de 25/12/2026:
 - Release do 3T26 não localizado. A notícia oficial da empresa confirma EBITDA ajustado, margem, lucro ajustado, capex e perdas (https://news.copasa.com.br/com-r-23-bilhoes-investidos-em-nove-meses-copasa-registra-receita-trimestral-de-r-2-bi-e-consolida-robustez-operacional/).
 
 ## Carteira de cinco escolhas (26/12/2026)
-Proposta para debate do grupo: troca por GGBR4, pelo preço à frente do lucro. [Relatório](../../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf).
+Em estudo, sem troca decidida: hipótese de GGBR4 no lugar, pelo preço à frente do lucro. [Relatório](../../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf).
 
 ## Relatório anual 2026
 [PDF](../../relatorios/anual/2026/CSMG3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: privatizada em 16/06 a R$ 49,03; tarifa de 2027 +7,74%; Perfin com 19,82%. Conferir: composição do reajuste e se os R$ 300 mi da prefeitura e do acordo do asfalto são a mesma obrigação.

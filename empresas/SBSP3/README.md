@@ -65,7 +65,7 @@ Atualização de 25/12/2026 (release do 3T26 lido em 24/12/2026; boletim revisad
 - Ainda em aberto: data do JCP e saldo do Fausp.
 
 ## Carteira de cinco escolhas (26/12/2026)
-Proposta para debate do grupo: fica. [Relatório](../../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf).
+Em estudo, sem troca decidida: manter. [Relatório](../../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf).
 
 ## Relatório anual 2026
 [PDF](../../relatorios/anual/2026/SBSP3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: release do 3T26 lido: EBITDA ajustado +13,8% (não +15,2%) e ponte do lucro reportado (R$ 1.388 mi) ao ajustado (R$ 1.107 mi). Conferir: saldo do Fausp.
