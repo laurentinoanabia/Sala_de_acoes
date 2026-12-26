@@ -64,4 +64,4 @@ Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisad
 - Ainda em aberto: custo por região (XP e Safra invertidos; o release não separa) e se o anúncio de 24/11 é a primeira parcela.
 
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/RECV3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: receita menor com petróleo mais caro. Correção: os custos de extração do Potiguar e da Bahia estavam trocados no boletim 3T26.
+[PDF](../../relatorios/anual/2026/RECV3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: receita menor com petróleo mais caro. Correção: os custos de extração do Potiguar e da Bahia estavam trocados no boletim 3T26. Correção de 26/12/2026: a queda de 09/01 foi a data ex do dividendo de R$ 1,02 por ação; com os proventos, o ano até 23/12 fica em +5,9%, contra −9,6% só em preço.
