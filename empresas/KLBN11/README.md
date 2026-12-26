@@ -71,5 +71,8 @@ lucro ajustado (só há EBITDA ajustado e lucro reportado nas fontes usadas).
 Pontos a conferir no release: nº de ações e PL de 30/09/2026 (para P/L e P/VP próprios), receita do 2T26
 (R$ 5,15 bi x R$ 5,2 bi), custo caixa e capex do 2T26, fluxo de caixa livre ajustado.
 
+## Carteira de cinco escolhas (26/12/2026)
+Proposta para debate do grupo: troca por UGPA3, com decisão no 4T26 (fica se a meta de custo de 2027 vier abaixo de R$ 3,3 mil por tonelada). [Relatório](../../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf).
+
 ## Relatório anual 2026
 [PDF](../../relatorios/anual/2026/KLBN11_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: explosão em Otacílio Costa (18/11) e meta de custo revista para R$ 3,5 mil/t (09/12). Conferir: causa, seguro e contratos dos sócios florestais.

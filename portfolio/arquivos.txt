@@ -136,6 +136,7 @@ arquivos/materiais/monitor-renda-fixa/2026-10/Noticias_renda_fixa_outubro_2026.m
 arquivos/materiais/monitor-renda-fixa/2026-10/Roteiro_renda_fixa_slides_10_a_24.md
 arquivos/materiais/monitor-renda-fixa/2026-10/Sintese_Monitor_RF_e_Boletim_Set26.pdf
 arquivos/materiais/projeto/Roteiro_ENEX_2026_Sala_de_Acoes.md
+arquivos/materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf
 arquivos/materiais/setor-basico/notas/boletim-setorial-basico-2026-11-26.md
 arquivos/materiais/setor-basico/notas/repertorio-de-bolso-monitor-2026-11-09.md
 arquivos/materiais/setor-basico/notas/repertorio-de-bolso-monitor-2026-11-27.md

@@ -198,14 +198,14 @@ def paineis(rotulos, series, casas=0, w=520, h=120, colunas_=4):
 
 
 def barras_h(itens, destaque, casas=1, sufixo="%", w=520, passo=13, sinal=True):
-    """itens: [(rótulo, valor)] já ordenados; destaque: rótulo em laranja."""
+    """itens: [(rótulo, valor)] já ordenados; destaque: rótulo (ou lista de rótulos) em laranja."""
     vals = [v for _, v in itens]
     lo, hi = min(0, min(vals)), max(0, max(vals))
     esq, dirt = 100, w - 45
     X = lambda v: esq + (v - lo) / (hi - lo) * (dirt - esq)
     c = []
     for i, (r, v) in enumerate(itens):
-        y, alvo = i * passo, r == destaque
+        y, alvo = i * passo, r in destaque if isinstance(destaque, (list, tuple)) else r == destaque
         a, b = sorted((X(0), X(v)))
         c.append(f'<rect x="{a:.1f}" y="{y + 2}" width="{max(b - a, 1):.1f}" height="{passo - 4}" rx="2" fill="{LARANJA if alvo else CINZA}"/>')
         c.append(_t(0, y + passo - 4, r, 8.8, TINTA if alvo else TINTA2, "start", 700 if alvo else 400))
