@@ -1,0 +1,78 @@
+titulo: "As cinco escolhas da carteira: o que fica e o que troca"
+area: fundamentalista
+tipo: Relatório
+data: 2026-12-26
+destaque: true
+status: em revisão
+resumo: >-
+  Análise da carteira de cinco ações do Setor Básico em 2026, comparada com as 20 empresas acompanhadas:
+  desempenho com proventos, risco, preço e uma proposta do que manter e do que trocar.
+participacao:
+  modalidade: individual
+  papel: Definição da pergunta e do escopo da análise. Os números saem da base fundamentalista e do Monitor do setor.
+  nota: Cálculos, gráficos e primeira redação feitos com apoio do Claude (IA). O veredito é uma proposta para debate do grupo.
+secoes:
+  - titulo: A resposta curta
+    texto: |
+      Foram escolhas boas, mas não as melhores. Com proventos, a carteira rendeu **+11,5%** em 2026, até 23/12:
+      acima do Ibovespa (+4,0%) e da média das 20 ações (+0,9%), abaixo do CDI (+13,75%).
+
+      | Ação | Retorno | Veredito | Por quê |
+      |---|---|---|---|
+      | PRIO3 | +35,4% | Fica | Dobrou a produção e custa 3,8x o EBITDA |
+      | SBSP3 | +7,2% | Fica | Retorno de 14% sobre o capital; aposta de prazo longo |
+      | RECV3 | +5,9% | Fica, sob condição | Precisa sustentar cerca de 24 mil barris por dia |
+      | CSMG3 | +35,2% | Troca por GGBR4 | O preço correu na frente do lucro: 17,2x o de 12 meses |
+      | KLBN11 | −26,3% | Troca por UGPA3, no 4T26 | Retorno baixo e dívida de 3,5x o EBITDA, mas ainda protege a carteira |
+  - titulo: As cinco diante das 20
+    texto: |
+      Com uma só ação da Petrobras, as cinco melhores do ano teriam sido Ultrapar, Petrobras, PRIO, Copasa e Metalúrgica
+      Gerdau, com +42,3%. A carteira acertou duas. Ninguém podia conhecer essa lista em janeiro, mas Ultrapar e Petrobras
+      já apareciam em quatro de seis regras simples aplicadas aos dados disponíveis na época.
+  - titulo: Cinco ações, três apostas
+    texto: |
+      Sabesp e Copasa andam juntas, e PRIO e PetroReconcavo também. Saneamento responde por 51,5% do risco da carteira;
+      petróleo, por 42,0%; a Klabin, por 6,5%. Em 26/10, quando o juro longo disparou, a média das cinco caiu 11,6%, e só a
+      Klabin subiu.
+  - titulo: O que pode estar errado
+    texto: |
+      - A Gerdau depende da tarifa americana, e a Ultrapar já subiu 51% com margem acima do normal.
+      - Bradesco BBI, XP e JPMorgan têm alvos para a Copasa acima do preço de 23/12.
+      - A redução de risco com as trocas aparece em 2026, mas não em 2024 e 2025.
+      - Não há registro do motivo original das cinco escolhas, e um ano é amostra curta.
+
+      Exercício acadêmico, sem recomendação de investimento.
+graficos:
+  - titulo: Retorno em 2026 das 20 ações, com proventos
+    apos: As cinco diante das 20
+    casas: 1
+    nota: "Carteira: PRIO3, CSMG3, SBSP3, RECV3 e KLBN11. Da entrada (02/01) a 23/12/2026. Fontes: Monitor 2026 e Yahoo Finance; cálculo próprio."
+    itens:
+      - [UGPA3, 60.8]
+      - [PETR3, 59.3]
+      - [PETR4, 50.3]
+      - [PRIO3, 35.4]
+      - [CSMG3, 35.2]
+      - [GOAU4, 29.7]
+      - [VBBR3, 29.3]
+      - [GGBR4, 24.8]
+      - [SBSP3, 7.2]
+      - [RECV3, 5.9]
+      - [CMIN3, -4.5]
+      - [SUZB3, -5.0]
+      - [VALE3, -21.1]
+      - [BRAP4, -21.3]
+      - [USIM5, -23.6]
+      - [KLBN11, -26.3]
+      - [BRAV3, -34.8]
+      - [CSAN3, -40.8]
+      - [CSNA3, -65.9]
+      - [BRKM5, -76.0]
+documentos:
+  - materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf
+links:
+  - {rotulo: "Resultados numéricos (JSON)", url: "https://github.com/laurentinoanabia/Sala_de_acoes/blob/main/relatorios/carteira/2026/resultados.json"}
+fontes:
+  - "CVM: DFP e ITR, 12 meses até o 3T26, pela base fundamentalista do Setor Básico."
+  - "Yahoo Finance: preços e proventos até 23/12/2026. Monitor 2026: preço de entrada."
+  - "Portal de Finanças: CDI acumulado em 2026."

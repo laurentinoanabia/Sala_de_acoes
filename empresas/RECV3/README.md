@@ -63,5 +63,8 @@ Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisad
 - Resolvido: produção do 3T25 de 26,5 mil boe/dia; custo de extração de US$ 16,52 (US$ 15,52 no 3T25); capex de R$ 149 mi; parcelas de R$ 100 mi em dez/2026, 2027 e 2028. DY de 6,6% pela CVM (antes, 16,4% do Investidor10).
 - Ainda em aberto: custo por região (XP e Safra invertidos; o release não separa) e se o anúncio de 24/11 é a primeira parcela.
 
+## Carteira de cinco escolhas (26/12/2026)
+Proposta para debate do grupo: fica, sob condição (produção perto de 24 mil barris por dia); se falhar, a substituta seria PETR4. [Relatório](../../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf).
+
 ## Relatório anual 2026
 [PDF](../../relatorios/anual/2026/RECV3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: receita menor com petróleo mais caro. Correção: os custos de extração do Potiguar e da Bahia estavam trocados no boletim 3T26. Correção de 26/12/2026: a queda de 09/01 foi a data ex do dividendo de R$ 1,02 por ação; com os proventos, o ano até 23/12 fica em +5,9%, contra −9,6% só em preço.

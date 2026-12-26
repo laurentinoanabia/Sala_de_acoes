@@ -13,6 +13,7 @@ atividades/balanco-vertical-klabin/
 atividades/base-fundamentalista-cvm/
 atividades/boletins-executivos-3t26/
 atividades/boletins-setoriais-semanais/
+atividades/carteira-cinco-escolhas-2026/
 atividades/curso-analise-tecnica/
 atividades/enex-2026/
 atividades/klabin-x-suzano/
@@ -62,6 +63,7 @@ biblioteca/cap05-suportes-e-resistencias/
 biblioteca/cap06-linhas-de-tendencia/
 biblioteca/cap07-volume/
 biblioteca/cap11-medias-moveis/
+biblioteca/carteira-cinco-escolhas-2026/
 biblioteca/cmin3-3t26/
 biblioteca/como-a-klabin-produz/
 biblioteca/conceitos-de-renda-fixa/

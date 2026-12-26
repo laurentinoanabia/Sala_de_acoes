@@ -28,6 +28,9 @@ Atualize a cada semana. PDFs em `boletins/<PERÍODO>/`; os 3T26 com selo *EM REV
 ## Relatórios anuais
 Os 19 relatórios de 2026 (Petrobras conta uma vez) e o comparativo [Melhores e piores](../relatorios/anual/2026/Melhores_e_Piores_2026.pdf) estão em `relatorios/anual/`. Completar com o 4T26 (fev–mar/2027).
 
+## Carteira de cinco escolhas
+Análise de 26/12/2026 diante das 20 ações: [relatório](../materiais/setor-basico/Carteira_Cinco_Escolhas_2026.pdf). Proposta para debate: PRIO3 e SBSP3 ficam; RECV3 sob condição; CSMG3 por GGBR4; KLBN11 por UGPA3 no 4T26. Como gerar: `relatorios/carteira/README.md`.
+
 ## Base fundamentalista (CVM)
 Uma empresa por dia, carteira primeiro (decisão de 14/12/2026). Na base: SBSP3 (14/12), KLBN11 (15/12), CSMG3 (16/12), PRIO3 (17/12), RECV3 (18/12): carteira completa, com comparativo em fundamentalista/base/carteira/. Fora da carteira: VALE3 (19/12), BRAP4 (20/12), CMIN3 (21/12), CSNA3 (22/12), GGBR4 (23/12), GOAU4 e USIM5 (24/12, duas a pedido da líder) e, no mesmo dia, PETR3, PETR4, BRAV3, UGPA3, VBBR3, CSAN3, BRKM5 e SUZB3: **base completa, 20 de 20**. Dados em `dados/base/<TICKER>/`, metodologia em `docs/base-fundamentalista.md`. Atualização automática toda segunda-feira (GitHub Actions).
 
