@@ -57,5 +57,8 @@ EBITDA/m³ da Ipiranga.
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
 
+Atualização de 25/12/2026:
+- Release do 3T26 não localizado; lidos o do 2T26 e a transcrição da teleconferência (https://www.fool.com/earnings/call-transcripts/2026/11/13/ultrapar-ugp-q3-2026-earnings-call-transcript/). Com risco sacado, a dívida de junho era de R$ 10,89 bi; a de setembro, cerca de R$ 11 bi.
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/UGPA3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: R$ 1,55 bi de créditos fiscais no lucro do 3T26. Conferir: origem dos créditos na nota explicativa; processos sobre diesel e ICMS.
+[PDF](../../relatorios/anual/2026/UGPA3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: R$ 1,55 bi de créditos fiscais no lucro do 3T26. Conferir: origem dos créditos na nota explicativa; processos sobre diesel e ICMS.

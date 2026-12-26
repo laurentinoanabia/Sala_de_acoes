@@ -2,10 +2,10 @@
 empresa: Suzano
 titulo: Relatório Anual 2026
 subsetor: Papel e celulose
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'g1':'https://analisa.genialinvestimentos.com.br/acoes/suzb3/Suzano-SUZB3--Resultado-do-3T26-Em-Linha-O-Arbex-Compensa-o-Custo-Maior/','g2':'https://analisa.genialinvestimentos.com.br/acoes/SUZB3/Suzano-SUZB3---Tematica-Estimativas-Maiores-Elevam-o-Alvo-Compra-Segue/','bp':'https://bpmoney.com.br/negocios/empresas-na-bolsa/suzano-suzb3-lucro-2-08-bilhoes-3t26-custo-celulose/','ic':'https://investirecocaresocomecar.com.br/suzb3-3t26-arbex-margem/','mi':'https://melhorinvestimento.net/noticias/lucro-da-suzano-suzb3-3t26','mi2':'https://melhorinvestimento.net/noticias/acoes-exportadoras-caem-dolar-trabuco','mt':'https://www.moneytimes.com.br/suzano-suzb3-reporta-lucro-liquido-de-r-21-bilhoes-no-3t26-avanco-de-6-pads/','bb':'https://investalk.bb.com.br/noticias/mercado/SUZB3-bb-analisa-o-resultado-do-3T26','xp':'https://conteudos.xpi.com.br/acoes/relatorios/suzano-suzb3-todas-as-atencoes-voltadas-para-a-integracao-da-arbex-seguida-pela-desalavancagem-revisao-do-3t26/','rp':'https://ricoaospoucos.com.br/artigos/por-que-suzb3-cai-hoje-com-o-preco-da-celulose-mais-alto-dez-2026','r4':'https://s201.q4cdn.com/761980458/files/doc_news/2026/02/Release/Release-de-Resultados_4T25_PT.pdf'} %}
+{% set u = {'rel':'https://s201.q4cdn.com/761980458/files/doc_financials/2026/q3/2026-09-ITR_Suzano_PT.pdf','g1':'https://analisa.genialinvestimentos.com.br/acoes/suzb3/Suzano-SUZB3--Resultado-do-3T26-Em-Linha-O-Arbex-Compensa-o-Custo-Maior/','g2':'https://analisa.genialinvestimentos.com.br/acoes/SUZB3/Suzano-SUZB3---Tematica-Estimativas-Maiores-Elevam-o-Alvo-Compra-Segue/','bp':'https://bpmoney.com.br/negocios/empresas-na-bolsa/suzano-suzb3-lucro-2-08-bilhoes-3t26-custo-celulose/','ic':'https://investirecocaresocomecar.com.br/suzb3-3t26-arbex-margem/','mi':'https://melhorinvestimento.net/noticias/lucro-da-suzano-suzb3-3t26','mi2':'https://melhorinvestimento.net/noticias/acoes-exportadoras-caem-dolar-trabuco','mt':'https://www.moneytimes.com.br/suzano-suzb3-reporta-lucro-liquido-de-r-21-bilhoes-no-3t26-avanco-de-6-pads/','bb':'https://investalk.bb.com.br/noticias/mercado/SUZB3-bb-analisa-o-resultado-do-3T26','xp':'https://conteudos.xpi.com.br/acoes/relatorios/suzano-suzb3-todas-as-atencoes-voltadas-para-a-integracao-da-arbex-seguida-pela-desalavancagem-revisao-do-3t26/','rp':'https://ricoaospoucos.com.br/artigos/por-que-suzb3-cai-hoje-com-o-preco-da-celulose-mais-alto-dez-2026','r4':'https://s201.q4cdn.com/761980458/files/doc_news/2026/02/Release/Release-de-Resultados_4T25_PT.pdf'} %}
 {% set P = preco('SUZB3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 {% set S26 = 'saldo:2026-09-30' %}
 
@@ -34,8 +34,8 @@ precos_ate: 2026-12-23
 A Suzano planta eucalipto e o transforma em **celulose de fibra curta**, matéria-prima de papéis. Exporta quase tudo, em dólar. O eucalipto cresce rápido no Brasil, e por isso ela está entre as produtoras de menor custo do mundo.
 
 {{ b.tabela('De onde veio o EBITDA ajustado do 3T26', ['Negócio','EBITDA (R$ mi)','Em um ano','O que explica'], [
-['Celulose','4.800','n.d.','Preço 13% maior em dólar'],['Bens de consumo, com a Arbex','803','n.d.','R$ 694 milhões vêm da Arbex'],['Papel e embalagens','277','−48%','Problemas na fábrica de Pine Bluff, nos EUA'],['**Consolidado**','**5.670**','**+9%**','A Genial cita R$ 210 mi de vendas internas ainda eliminadas']],
-'Fontes: BPMoney; Genial. A soma dos negócios passa do consolidado por causa de eliminações entre eles.') }}
+['Celulose','4.805','+5%','Preço 13% maior em dólar'],['Bens de consumo, com a Arbex','803','R$ 83 mi no 3T25','R$ 694 milhões vêm da Arbex'],['Papel e embalagens','277','−48%','Problemas na fábrica de Pine Bluff, nos EUA'],['**Consolidado**','**5.674**','**+9%**','A Genial cita R$ 210 mi de vendas internas ainda eliminadas']],
+'Fontes: ITR e release do 3T26; Genial. A soma dos negócios passa do consolidado por causa de eliminações entre eles.') }}
 
 **Um cuidado com os 51%.** A Suzano soma 100% da receita, do EBITDA e da dívida da Arbex, mas só 51% do lucro é dela. A parte da sócia aparece como participação de não controladores, que passou de R$ {{ num(v('saldo:2026-06-30','nao_controladores'),0) }} milhões para R$ {{ num(v(S26,'nao_controladores'),0) }} milhões.
 
@@ -67,12 +67,12 @@ Compare os itens 4 e 5. Quando a bolsa subiu 7,7%, a Suzano caiu. Quando a bolsa
 ## 4. Operação: preço ajudou, custo e câmbio não
 
 {{ b.tabela('Indicadores operacionais', ['','3T25','2T26','3T26','Em um ano'], [
-['Vendas de celulose (milhões de t)','3,2','3,0','3,19','−1%'],
+['Vendas de celulose (milhões de t)','3,23','2,96','3,19','−1%'],
 ['Preço líquido de exportação (US$/t)','~523','~603','591','+13%'],
 ['Custo caixa sem paradas (R$/t)','801','843','825','+3%'],
 ['EBITDA ajustado (R$ bi)','5,20','4,70','5,67','+9%'],
-['Margem EBITDA ajustada','43%','n.d.','34%','−9 p.p.']],
-'Fontes: BPMoney; Genial; boletim executivo do 3T26. "~": cálculo próprio pelas variações informadas.') }}
+['Margem EBITDA ajustada','43%','41%','34%','−9 p.p.']],
+'Fontes: ITR e release do 3T26; BPMoney. "~": cálculo próprio pelas variações informadas.') }}
 
 {{ b.tabela('Exercício: o que R$ 0,10 a mais no dólar faz com a Suzano', ['Efeito','Conta','Resultado'], [
 ['Sobre a dívida, na hora','US$ 14,7 bi × R$ 0,10','R$ 1,47 bi a mais de dívida'],
@@ -152,7 +152,7 @@ A própria Genial mostra a fragilidade desses alvos. Com dólar de R$ 5,73 const
 
 ### Ficha para completar com o 4T26
 
-{{ b.ficha([['Dívida líquida (US$ bi)','n.d.','14,7'],['Custo caixa sem paradas (R$/t)','n.d.','825 (3T26)']], 'Dívida e custo: BPMoney.') }}
+{{ b.ficha([['Dívida líquida (US$ bi)','n.d.','14,7'],['Custo caixa sem paradas (R$/t)','n.d.','825 (3T26)']], 'Dívida e custo: ITR e release do 3T26.') }}
 
 **Perguntas para o fechamento:**
 
@@ -167,10 +167,11 @@ A própria Genial mostra a fragilidade desses alvos. Com dólar de R$ 5,73 const
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('PwC, sem ressalva', [
-['Resultados',[['BPMoney',u.bp],['Genial, 3T26',u.g1],['BB Investimentos',u.bb],['XP',u.xp],['Money Times',u.mt],['Melhor Investimento',u.mi],['Investir e Coçar',u.ic],['Release do 4T25',u.r4]]],
+['Resultados',[['ITR e release do 3T26',u.rel],['BPMoney',u.bp],['Genial, 3T26',u.g1],['BB Investimentos',u.bb],['XP',u.xp],['Money Times',u.mt],['Melhor Investimento',u.mi],['Investir e Coçar',u.ic],['Release do 4T25',u.r4]]],
 ['Câmbio, preço e alvos',[['Genial, 15/12',u.g2],['Melhor Investimento, 27/11',u.mi2],['Rico aos Poucos, 01/12',u.rp]]]],
-['**Preço da celulose no 3T26:** US$ 591 (BPMoney) ou US$ 588 por tonelada (Genial).',
+['**Preço da celulose no 3T26:** US$ 591 é o preço de exportação, e US$ 588, o de todas as vendas. As duas fontes estavam certas.',
 '**Dívida líquida:** R$ 76,3 bilhões (empresa) e R$ 76,7 bilhões (base da CVM).',
 '**Capex do 3T26:** R$ 7,3 bilhões com a compra da Arbex (BB) ou R$ 2,9 bilhões sem ela (XP). A base da CVM traz R$ 2,7 bilhões.',
-'**Caixa livre do 3T26:** R$ 2,6 bilhões (empresa) ou cerca de R$ 1,7 bilhão (XP).',
-'**1T26:** o lucro de R$ 4,3 bilhões vem da base da CVM; não localizei cobertura detalhada.']) }}
+'**Caixa livre do 3T26:** R$ 2,6 bilhões no critério ajustado da empresa, antes de expansão e dividendos, ou cerca de R$ 1,7 bilhão (XP). Com a compra da Arbex, foi negativo em R$ 3,0 bilhões.',
+'**1T26:** o lucro de R$ 4,3 bilhões vem da base da CVM; não localizei cobertura detalhada.',
+'**Release:** lido em 25/12/2026. Confirmou receita, EBITDA, custo, dívida e alavancagem. No 2T26, a alavancagem era de 3,3x em reais e 3,4x em dólar.']) }}

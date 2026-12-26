@@ -50,14 +50,19 @@ líquida conferem; capex difere por critério (DFC = caixa; release = competênc
 - 26/11/2026 — Falta de água, contaminação e calamidade: a crise da Sabesp após a privatização (ICL Notícias)
 
 ## Fontes do boletim 3T26
-O release não foi lido; os números vêm de matérias e relatórios que o citam. A coluna 2T26 vem do boletim SBSP3_2T26 (ITR).
+O release não havia sido lido na primeira versão; os números vêm de matérias e relatórios que o citam. A coluna 2T26 vem do boletim SBSP3_2T26 (ITR).
 - InfoMoney (receita, EBITDA, lucro ajustado, analistas): https://www.infomoney.com.br/mercados/sabesp-sbsp3-resultados-terceiro-trimestre-2026/
 - BPMoney (lucro reportado, reação da ação): https://bpmoney.com.br/mercado/acoes/sabesp-sbsp3-sobe-balanco-terceiro-trimestre/
 - Investir e Coçar (capex, JCP, meta de investimentos): https://investirecocaresocomecar.com.br/sabesp-sbsp3-sobe-7-capex-4t26/
 - Melhor Investimento (lucro, dívida): https://melhorinvestimento.net/noticias/lucro-da-sabesp-sbsp3-3t26
 - Indicadores (17/10/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/SBSP3/statistics/
 
-Pontos a conferir: EBITDA ajustado (+13,8% x +15,2%), capex de 2026, datas do JCP de R$ 2,64 bi, alavancagem do 3T26.
+Pontos que estavam em aberto na primeira versão: EBITDA ajustado (+13,8% x +15,2%), capex de 2026, datas do JCP de R$ 2,64 bi, alavancagem do 3T26.
+
+Atualização de 25/12/2026 (release do 3T26 lido em 24/12/2026; boletim revisado e sem o selo):
+- Release: https://filemanager-cdn.mziq.com/published/9e47ee51-f833-4a23-af98-2bac9e54e0b3/0893b718-acaa-4fb8-af6e-629cd24dd620
+- Resolvido: EBITDA ajustado +13,8%; ponte do lucro; alavancagem de 2,7x (teleconferência); capex de 2026 de R$ 18–20 bi, perto de R$ 18 bi.
+- Ainda em aberto: data do JCP e saldo do Fausp.
 
 ## Relatório anual 2026
 [PDF](../../relatorios/anual/2026/SBSP3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: release do 3T26 lido: EBITDA ajustado +13,8% (não +15,2%) e ponte do lucro reportado (R$ 1.388 mi) ao ajustado (R$ 1.107 mi). Conferir: saldo do Fausp.

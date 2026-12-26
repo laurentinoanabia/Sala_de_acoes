@@ -2,10 +2,10 @@
 empresa: PetroReconcavo
 titulo: Relatório Anual 2026
 subsetor: Petróleo, gás e biocombustíveis
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'sa':'https://oespecialista.safra.com.br/analise/petroreconcavo-resultados-terceiro-trimestre-2026/','im':'https://www.infomoney.com.br/mercados/petroreconcavo-recv3-resultados-terceiro-trimestre-2026/','mi':'https://melhorinvestimento.net/noticias/lucro-da-petroreconcavo-recv3-3t26','gm':'https://gazetamercantil.com/petroreconcavo-recv3-lucro-236-milhoes-3t26','av':'https://www.ativovirtual.com.br/avnews/artigos/recv3-ebitda-de-r-11-bi-sustenta-yield-de-7','div':'https://www.infomoney.com.br/mercados/petroreconcavo-recv3-pagara-r-100-milhoes-em-dividendos-em-dezembro/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/petroreconcavo-recv3-resultados-do-3t26-resultados-em-linha-fcf-solido/'} %}
+{% set u = {'rel':'https://investidor10.com.br/acoes/link_comunicado/RECV3/52103/','sa':'https://oespecialista.safra.com.br/analise/petroreconcavo-resultados-terceiro-trimestre-2026/','im':'https://www.infomoney.com.br/mercados/petroreconcavo-recv3-resultados-terceiro-trimestre-2026/','mi':'https://melhorinvestimento.net/noticias/lucro-da-petroreconcavo-recv3-3t26','gm':'https://gazetamercantil.com/petroreconcavo-recv3-lucro-236-milhoes-3t26','av':'https://www.ativovirtual.com.br/avnews/artigos/recv3-ebitda-de-r-11-bi-sustenta-yield-de-7','div':'https://www.infomoney.com.br/mercados/petroreconcavo-recv3-pagara-r-100-milhoes-em-dividendos-em-dezembro/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/petroreconcavo-recv3-resultados-do-3t26-resultados-em-linha-fcf-solido/'} %}
 {% set P = preco('RECV3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 {% set fcl9 = (v('9M26','fco')-v('9M26','capex'))/1000 %}
 
@@ -14,7 +14,7 @@ precos_ate: 2026-12-23
 <p class="lide">Num ano de barril acima de US$ 90, a PetroReconcavo faturou menos. Produziu menos, vendeu parte do óleo a preço travado e recebeu em um real mais forte. Compensou cortando investimento, e o caixa melhorou. É uma empresa bem administrada num ano que não era dela, com uma dúvida de fundo: os campos continuam a encolher.</p>
 
 {{ b.kpis([[pct(P/entrada-1,1),'RECV3 no ano, de R$ ' ~ num(entrada) ~ ' para R$ ' ~ num(P) ~ ', sem contar proventos'],
-['23,7 mil','barris equivalentes por dia no 3T26, 10% menos que um ano antes'],
+['23,7 mil','barris equivalentes por dia no 3T26, 11% menos que um ano antes'],
 ['R$ 288 mi','de caixa livre em nove meses, contra −R$ 114 mi em 2025'],
 ['0,90x','dívida líquida sobre EBITDA, no critério da empresa']]) }}
 
@@ -35,7 +35,7 @@ A PetroReconcavo opera campos **terrestres e maduros** na Bahia e na Bacia Potig
 
 Uma parte grande da produção é gás, vendido por contrato no mercado interno. Isso dá estabilidade, mas faz a empresa aproveitar menos um choque de petróleo do que a PRIO, que só produz óleo e exporta quase tudo.
 
-{{ b.tabela('Produção, em mil barris equivalentes por dia', ['','3T25','2T26','3T26'], [['Potiguar (RN)','n.d.','~12,4','11,8'],['Bahia','n.d.','~11,8','11,9'],['**Total**','~26,3','~24,1','**23,7**']], 'Fontes: XP e Gazeta Mercantil, sobre o release do 3T26. "~": cálculo próprio pelas variações informadas.') }}
+{{ b.tabela('Produção, em mil barris equivalentes por dia', ['','3T25','2T26','3T26'], [['Potiguar (RN)','n.d.','~12,4','11,8'],['Bahia','n.d.','~11,8','11,9'],['**Total**','26,5','24,1','**23,7**']], 'Fontes: release do 3T26 (total); XP e Gazeta Mercantil (regiões, que o release não separa). "~": cálculo próprio pelas variações informadas.') }}
 
 As reservas provadas e prováveis (2P) são de 182,2 milhões de barris equivalentes, cerca de 19 anos no ritmo de 2025 ({{ b.fonte('Ativo Virtual, 02/12', u.av) }}). Reserva, porém, não é produção: só vira barril com investimento.
 
@@ -52,7 +52,7 @@ As reservas provadas e prováveis (2P) são de 182,2 milhões de barris equivale
 ['Outubro','Ganha dois blocos exploratórios na oferta permanente da ANP','58 km² no Potiguar e no Recôncavo'],
 ['26/10','Começa parada de 25 dias do gás na Bahia, para manutenção','Perda de cerca de 60 mil barris no 4T26. No mesmo dia, a bolsa cai 13,9%'],
 ['05/11','3T26: lucro de R$ 236 mi (+94%), com ganho financeiro','Operação em linha; lucro acima do esperado'],
-['24/11','Anuncia R$ 100 mi em proventos para dezembro','Completa cerca de R$ 300 mi no ano'],
+['24/11','Anuncia R$ 100 mi em proventos para dezembro','Coincide com a primeira parcela aprovada em 18/12/2025. Completa cerca de R$ 300 mi no ano'],
 ]) }}
 
 ## 3. A ação
@@ -68,15 +68,17 @@ A ação chegou a R$ 14,30 em 10 de abril, no auge do petróleo, e a R$ 8,99 em 
 ## 4. Operação: por que o petróleo caro não virou receita
 
 {{ b.tabela('O que separou o preço do barril da receita', ['Fator','O que aconteceu','Efeito'], [
-['Volume','Produção 10% menor em um ano','Tira receita direto'],
+['Volume','Produção 11% menor em um ano','Tira receita direto'],
 ['Travas de preço','3,5 milhões de barris protegidos a US$ 63,20 em média, até o 1S28','R$ 107 mi a menos no 3T26'],
 ['Mix','Parte grande é gás, com preço contratual','Dilui a alta do óleo'],
 ['Câmbio','Real mais forte que em 2025','Cada barril rende menos reais'],
 ], 'Fontes: Safra, 09/11; Gazeta Mercantil, 06/11.', '') }}
 
-**A trava foi um erro?** Não necessariamente. A empresa protegeu preço para garantir caixa e pagar dívida, e isso reduz o risco nos dois sentidos. Com o Brent de volta à casa dos US$ 70 ou US$ 80, a mesma trava a US$ 63 pesa menos. O que se pode criticar é o tamanho e o prazo, não a existência.
+**A trava foi um erro?** Não necessariamente. A empresa protegeu preço para garantir caixa e pagar dívida, e isso reduz o risco nos dois sentidos. Com o Brent de volta à casa dos US$ 70 ou US$ 80, a mesma trava a US$ 63 pesa menos. O que se pode criticar é o tamanho e o prazo, não a existência. E o peso diminui: a trava cobre 65% do óleo da reserva provada previsto para 2026, 37% para 2027 e 9% para 2028.
 
 O custo de extração foi de US$ 16,5 por barril no 3T26, o dobro do da PRIO. Na Bahia custa US$ 12; no Potiguar, US$ 21 ({{ b.fonte('Safra, 09/11', u.sa) }}). Campo terrestre tem poço barato, mas produz pouco por poço, e o custo fixo se divide por menos barris.
+
+**O custo por barril subiu 6% em dólar em um ano,** de US$ 15,52 para US$ 16,52. Em reais, o gasto total caiu, de R$ 206 milhões para R$ 185 milhões ({{ b.fonte('release do 3T26', u.rel) }}). Não há descontrole de despesa. Há menos barris para dividir a conta e um real mais forte.
 
 ## 5. Resultado
 
@@ -142,7 +144,7 @@ O mercado paga poucos dólares por barril de reserva e menos do que o valor cont
 
 ### Ficha para completar com o 4T26
 
-{{ b.ficha([['Produção (mil boe/dia)','n.d.','24,0'],['Capex do release (R$ mi)','n.d.','537'],['Custo de extração (US$/boe)','n.d.','16,5 (3T26)']]) }}
+{{ b.ficha([['Produção (mil boe/dia)','n.d.','24,0'],['Capex do release (R$ mi)','n.d.','537'],['Custo de extração (US$/boe)','n.d.','16,52 (3T26)']], 'Release do 3T26 e, no capex, imprensa.') }}
 
 **Perguntas para o fechamento:**
 
@@ -157,10 +159,11 @@ O mercado paga poucos dólares por barril de reserva e menos do que o valor cont
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('EY, sem ressalva', [
-['Resultado do 3T26',[['Safra',u.sa],['InfoMoney',u.im],['Melhor Investimento',u.mi],['Gazeta Mercantil',u.gm],['XP',u.xp]]],
+['Resultado do 3T26',[['Release do 3T26',u.rel],['Safra',u.sa],['InfoMoney',u.im],['Melhor Investimento',u.mi],['Gazeta Mercantil',u.gm],['XP',u.xp]]],
 ['Proventos e estratégia',[['Ativo Virtual',u.av],['InfoMoney, dezembro',u.div]]]],
 ['**Dívida líquida:** R$ 1,22 bilhão (empresa) e R$ ' ~ bi(v('saldo:2026-09-30','divida_liquida'),2) ~ ' bilhão (CVM, sem descontar *swaps*).',
-'**Custo por região.** O boletim do 3T26 trazia Potiguar a US$ 12 e Bahia a US$ 21, invertido em relação ao Safra. Adotei o Safra; conferir no release.',
+'**Custo por região.** O boletim do 3T26 trazia Potiguar a US$ 12 e Bahia a US$ 21, invertido em relação ao Safra. Adotei o Safra. O release traz só o total, de US$ 16,52; por isso a dúvida entre XP e Safra continua.',
 '**Travas:** 3,5 milhões de barris (Safra) ou 3,7 milhões (XP), em torno de US$ 63.',
-'**Capex do 3T26:** R$ 147 milhões (release, conforme a imprensa) e R$ 172 milhões (fluxo de caixa da CVM).',
-'**Parcelas do dividendo de dezembro de 2025:** a fonte cita as de 2027 e 2028, sem confirmar o pagamento da primeira.']) }}
+'**Capex do 3T26:** R$ 149 milhões no release e R$ 172 milhões no fluxo de caixa da CVM. Em nove meses, os trimestres do release somam R$ 519 milhões; a imprensa publicou R$ 537 milhões.',
+'**Parcelas do dividendo de dezembro de 2025:** três de R$ 100 milhões, em dezembro de 2026, 2027 e 2028, segundo o release. O anúncio de 24/11 deve ser a primeira; não li o comunicado que confirma.',
+'**EBITDA do 3T26:** R$ 379 milhões ajustado e R$ 360 milhões reportado, segundo o release, lido em 25/12/2026.']) }}

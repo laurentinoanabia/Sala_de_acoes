@@ -2,10 +2,10 @@
 empresa: Metalúrgica Gerdau
 titulo: Relatório Anual 2026
 subsetor: Siderurgia (holding)
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'vi':'https://visnoinvest.com.br/news/15908/metalurgica-gerdau-goau4-registra-lucro-ajustado-de-r-15-bi-no-3t26','bp':'https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/','mt':'https://moneytimes.com.br/retorno-em-dose-dupla-gerdau-e-metalurgica-rnda/','fb':'https://forbes.com.br/forbes-money/2026/08/gerdau-cancela-milhoes-acoes/','q2':'https://quartr.com/events/metalurgica-gerdau-s-a-goau4-q2-2026_FVgHfsiK','mm':'https://monitormercantil.com.br/ianalise-gerdau-ggbr4/','op':'https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/','pl':'https://plotos.com.br/gerdau-ggbr4-resultados-3t26/','br2':'https://brapi.dev/news/gerdau-reduz-capex-de-2026-para-r-4-4-bilhoes-e-preve-2cc668d3'} %}
+{% set u = {'rel':'https://financialfilings.com/filings/metalurgica-gerdau-sa/earnings-release/2026/74765913/','itr':'https://investidor10.com.br/acoes/link_comunicado/GOAU3/46700/','vi':'https://visnoinvest.com.br/news/15908/metalurgica-gerdau-goau4-registra-lucro-ajustado-de-r-15-bi-no-3t26','bp':'https://bpmoney.com.br/mercado/acoes/gerdau-ggbr4-goau4-dividendos-valor-data-dezembro-2026/','mt':'https://moneytimes.com.br/retorno-em-dose-dupla-gerdau-e-metalurgica-rnda/','fb':'https://forbes.com.br/forbes-money/2026/08/gerdau-cancela-milhoes-acoes/','q2':'https://quartr.com/events/metalurgica-gerdau-s-a-goau4-q2-2026_FVgHfsiK','mm':'https://monitormercantil.com.br/ianalise-gerdau-ggbr4/','op':'https://opetroleo.com.br/gerdau-ggbr4-tem-lucro-de-r-152-bilhao-no-3o-trimestre-de-2026-mas-brasil-preocupa/','pl':'https://plotos.com.br/gerdau-ggbr4-resultados-3t26/','br2':'https://brapi.dev/news/gerdau-reduz-capex-de-2026-para-r-4-4-bilhoes-e-preve-2cc668d3'} %}
 {% set P = preco('GOAU4') %}{% set P3 = preco('GOAU3') %}{% set PG = preco('GGBR3') %}{% set PG4 = preco('GGBR4') %}{% set L = 'ltm:3T26' %}
 {% set nq = 716.8*0.98 %}{% set cxh = 7686-7617 %}{% set anav = nq*PG+cxh %}{% set desc = 1-vm()/anav %}
 
@@ -22,7 +22,7 @@ precos_ate: 2026-12-23
 
 1. **É o mesmo negócio.** Receita, EBITDA e dívida são os da Gerdau, consolidados.
 2. **O lucro não é o mesmo.** Dos R$ {{ num(v('trimestre:3T26','lucro_liquido'),0) }} milhões do 3T26, só R$ {{ num(v('trimestre:3T26','lucro_controladores'),0) }} milhões ficaram com os acionistas da Metalúrgica.
-3. **A holding praticamente não tem dívida própria.** A diferença entre os dois balanços indica pequena sobra de caixa.
+3. **A holding não tem empréstimos próprios.** O balanço individual de junho não traz nenhum, e mostra R$ 30,7 milhões em caixa.
 4. **O retorno superou o da controlada.** Foram {{ num((P/entrada-PG4/20.51)*100,1) }} pontos a mais que GGBR4.
 5. **Os dividendos cresceram.** De R$ 0,05 em março para R$ 0,16 em dezembro, por ação.
 6. **Os riscos são herdados.** Tarifa americana e mercado brasileiro decidem o resultado aqui também.
@@ -81,7 +81,7 @@ As duas ações andam quase sempre juntas. De onde veio, então, o ganho extra d
 **A escolha do preço muda a resposta.** Se eu usasse GGBR4, a R$ {{ num(PG4) }}, o desconto seria de {{ num((1-vm()/anav4)*100,0) }}%. Muitas análises fazem isso sem avisar. A holding tem ordinárias, que são negociadas mais barato, mas carregam o controle da Gerdau. Numa venda de controle, valeriam mais. Os dois números são defensáveis; o importante é dizer qual foi usado. Em ambos, a mesma conta feita com os preços de 2 de janeiro dá praticamente o mesmo resultado: 5% e 19%. O desconto não diminuiu no ano.
 
 {{ b.tabela('As duas holdings da carteira', ['','Metalúrgica Gerdau','Bradespar'], [
-['Ativo','Gerdau, com controle','Vale, 3,84%, sem controle'],['Dívida própria','praticamente zero','zero'],['Processos relevantes nas fontes lidas','não localizei','Litel e Carf, na casa de bilhões'],['Desconto em 23/12',num(desc*100,0)~'%','38%'],['Retorno no ano',pct(P/entrada-1,1),'−25,5%']],
+['Ativo','Gerdau, com controle','Vale, 3,84%, sem controle'],['Dívida própria','sem empréstimos','zero'],['Processos relevantes nas fontes lidas','não localizei','Litel e Carf, na casa de bilhões'],['Desconto em 23/12',num(desc*100,0)~'%','38%'],['Retorno no ano',pct(P/entrada-1,1),'−25,5%']],
 'Cálculos próprios. Detalhes no relatório da Bradespar.') }}
 
 ## 5. Resultado
@@ -115,6 +115,8 @@ Quase dois terços do patrimônio consolidado pertencem a outros. Ao calcular P/
 O caixa que interessa ao acionista da holding é outro: quanto a Gerdau paga e quanto é repassado. No 3T26, a Gerdau distribuiu R$ 0,34 por ação. Sobre {{ num(nq,0) }} milhões de ações, a Metalúrgica recebe cerca de R$ {{ num(nq*0.34,0) }} milhões e aprovou distribuir R$ 211,6 milhões. **Repassou {{ num(211.6/(nq*0.34)*100,0) }}%.** O restante cobre despesas, recompra e caixa.
 
 {{ b.tabela('Dividendos por ação', ['Resultado','Gerdau','Metalúrgica'], [['4T25','R$ 0,10','R$ 0,05'],['1T26','R$ 0,18','n.d.'],['2T26','R$ 0,23','R$ 0,11'],['3T26','R$ 0,34','R$ 0,16']], 'Fontes: Money Times; Monitor Mercantil; Quartr; BPMoney; Visno Invest.') }}
+
+O balanço individual confirma que a holding não deve a bancos. Em 30 de junho, não havia linha de empréstimos ({{ b.fonte('ITR do 2T26', u.itr) }}). A recompra de 2026 somou R$ 21,4 milhões, 22% do programa ({{ b.fonte('release do 3T26', u.rel) }}).
 
 ## 8. Preço
 
@@ -161,10 +163,10 @@ No ritmo de nove meses, o P/L é de {{ num(vm()/an,1) }}x. O da Gerdau, na mesma
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('PwC, sem ressalva', [
-['Holding',[['Visno Invest, 3T26',u.vi],['Quartr, 2T26',u.q2],['BPMoney, dividendos',u.bp],['Money Times',u.mt],['Forbes, cancelamento',u.fb]]],
+['Holding',[['Release do 3T26',u.rel],['ITR do 2T26, balanço individual',u.itr],['Visno Invest, 3T26',u.vi],['Quartr, 2T26',u.q2],['BPMoney, dividendos',u.bp],['Money Times',u.mt],['Forbes, cancelamento',u.fb]]],
 ['Gerdau',[['Monitor Mercantil',u.mm],['O Petróleo',u.op],['Plotos',u.pl],['Brapi, capex',u.br2]]]],
 ['**Lucro do 3T26:** imprensa cita R$ 1,5 bilhão, consolidado e ajustado. O atribuído aos acionistas, R$ 556 milhões, vem do ITR.',
 '**Dividend yield:** o da base usa pagamentos consolidados; o texto traz o cálculo com proventos da holding.',
-'**Caixa próprio da holding:** estimado pela diferença entre as dívidas líquidas consolidadas; conferir no balanço individual.',
-'**Pagamento do dividendo do 3T26:** 15 ou 16 de dezembro, conforme a fonte.',
+'**Caixa próprio da holding:** R$ 69 milhões em setembro, estimado pela diferença entre as dívidas líquidas consolidadas. O balanço individual de junho traz R$ 30,7 milhões em caixa e nenhum empréstimo. O de setembro não foi lido.',
+'**Pagamento do dividendo do 3T26:** 16 de dezembro, segundo o release. O da Gerdau foi pago em 15/12.',
 '**Dividendo do 1T26:** não localizei o valor da holding.']) }}

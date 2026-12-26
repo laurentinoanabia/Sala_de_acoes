@@ -45,7 +45,7 @@ Na base desde 22/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/CSNA3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
-O release da CSN não foi lido; os números vêm de relatórios e matérias que o citam.
+O release da CSN não havia sido lido na primeira versão; os números vêm de relatórios e matérias que o citam.
 - BB Investimentos (segmentos, dívida, caixa, capex, FCL): https://investalk.bb.com.br/noticias/mercado/CSNA3-bb-analisa-o-resultado-do-3T26
 - Genial (consenso, item de R$ 211 mi, crédito fiscal, meta de 3,0x): https://analisa.genialinvestimentos.com.br/acoes/CSNA3/CSN-CSNA3--Resultado-3T26-EBITDA-em-Linha-Prejuizo-e-Alavancagem-Pioram/
 - InfoMoney (reação em 13/11, visões de casas): https://www.infomoney.com.br/mercados/csn-e-csn-mineracao-caem-forte-apos-resultados-do-3t26-ficarem-abaixo-do-esperado/
@@ -53,8 +53,13 @@ O release da CSN não foi lido; os números vêm de relatórios e matérias que 
 - Indicadores (29/09/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/CSNA3/statistics/
 - XP (não carregou): https://conteudos.xpi.com.br/acoes/relatorios/csn-csna3-desempenho-operacional-fraco-aprofunda-preocupacoes-com-a-alavancagem-revisao-do-3t26/
 
-Pontos a conferir no release: EBITDA (R$ 1,67/1,88/1,9 bi) e tratamento dos R$ 211 mi, dívida líquida
+Pontos que estavam em aberto na primeira versão: EBITDA (R$ 1,67/1,88/1,9 bi) e tratamento dos R$ 211 mi, dívida líquida
 (R$ 42,2 x 44,9 bi), FCL, volume de aço em mil t, receita do 2T26, PL de 30/09 e prejuízo de 12 meses.
 
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://filemanager-cdn.mziq.com/published/29633c00-23f7-4765-9594-926012179477/9e99abb2-4d21-4963-97dc-763f40224e34
+- Resolvido: EBITDA ajustado de R$ 1.875,9 mi (margem de 17,0% sobre a receita gerencial) não desconta os R$ 211 mi da linha de decapagem; dívida líquida de R$ 44.920 mi; 4,23x; mineração com margem de 16,0%.
+- Ainda em aberto: escritura dos títulos (limite de 4,5x), valor da provisão de arbitragem e a "antecipação de dividendos" do 1T26.
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/CSNA3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: DL/EBITDA de 4,23x diante de limite de 4,5x em 31/12. Conferir: escritura dos títulos; "antecipação de dividendos" de R$ 773 mi no DFC do 1T26, que deixa negativo o provento pago na base.
+[PDF](../../relatorios/anual/2026/CSNA3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: DL/EBITDA de 4,23x diante de limite de 4,5x em 31/12. Conferir: escritura dos títulos; "antecipação de dividendos" de R$ 773 mi no DFC do 1T26, que deixa negativo o provento pago na base.

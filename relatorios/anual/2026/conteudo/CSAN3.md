@@ -2,10 +2,10 @@
 empresa: Cosan
 titulo: Relatório Anual 2026
 subsetor: Holding
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'nf':'https://neofeed.com.br/negocios/o-saldao-da-cosan-chega-a-rumo-e-ainda-nao-acabou/','nfe':'https://neofeed.com.br/negocios/na-cosan-duvidas-sobre-raizen-e-desinvestimentos-colocam-balanco-em-segundo-plano/en/','su':'https://www.suno.com.br/noticias/csan3-cosan-vende-10-da-rumo-cofco/','sd':'https://www.seudinheiro.com/2026/empresas/ometto-esta-desmontando-o-proprio-imperio-o-plano-da-cosan-csan3-para-finalmente-destravar-valor-para-a-acao-miql/','ci':'https://seudinheiro.com/2026/empresas/citi-eleva-cosan-csan3-para-compra-mas-deixou-um-pe-atras-o-que-ainda-pode-dar-trabalho-a-holding-de-rubens-ometto-miql','bp':'https://bpmoney.com.br/negocios/empresas-na-bolsa/cosan-csan3-lucra-190-milhoes-3t26-reduz-divida-troca-ceo-2027/','sm':'https://www.spacemoney.com.br/investimentos/cosan-resultado-troca-ceo-analistas','ac':'https://acionista.com.br/resultado-cosan-3t26-lucro-divida/','ac2':'https://acionista.com.br/csan3-perde-quase-metade-do-valor-e-agora/','op':'https://opetroleo.com.br/cosan-csan3-volta-a-lucrar-mas-divida-de-r-95-bilhoes-coloca-recuperacao-a-prova/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/cosan-csan3-resultados-do-4t25-aumento-de-capital-queda-da-divida-liquida/','cnn':'https://www.cnnbrasil.com.br/economia/money/mercado/acoes-recuam-mais-de-50-em-dia-de-circuit-breaker-veja-maiores-perdas/','icl':'https://iclnoticias.com.br/economia/ministerio-publico-cita-farma-conde/','bpi':'https://bpmoney.com.br/mercado/cosan-csan3-rumo-rail3-e-comgas-dizem-nao-ter-sido-notificadas-sobre-investigacao-do-mp-sp/','acg':'https://acionista.com.br/comgas-cgas5-se-pronuncia-sobre-apuracao-do-icms/'} %}
+{% set u = {'rel':'https://filemanager-cdn.mziq.com/published/6aa68515-2422-4cc4-bafa-8870ccdfedb0/05ad783c-0ca9-4263-ac70-42576f7bcc04','nf':'https://neofeed.com.br/negocios/o-saldao-da-cosan-chega-a-rumo-e-ainda-nao-acabou/','nfe':'https://neofeed.com.br/negocios/na-cosan-duvidas-sobre-raizen-e-desinvestimentos-colocam-balanco-em-segundo-plano/en/','su':'https://www.suno.com.br/noticias/csan3-cosan-vende-10-da-rumo-cofco/','sd':'https://www.seudinheiro.com/2026/empresas/ometto-esta-desmontando-o-proprio-imperio-o-plano-da-cosan-csan3-para-finalmente-destravar-valor-para-a-acao-miql/','ci':'https://seudinheiro.com/2026/empresas/citi-eleva-cosan-csan3-para-compra-mas-deixou-um-pe-atras-o-que-ainda-pode-dar-trabalho-a-holding-de-rubens-ometto-miql','bp':'https://bpmoney.com.br/negocios/empresas-na-bolsa/cosan-csan3-lucra-190-milhoes-3t26-reduz-divida-troca-ceo-2027/','sm':'https://www.spacemoney.com.br/investimentos/cosan-resultado-troca-ceo-analistas','ac':'https://acionista.com.br/resultado-cosan-3t26-lucro-divida/','ac2':'https://acionista.com.br/csan3-perde-quase-metade-do-valor-e-agora/','op':'https://opetroleo.com.br/cosan-csan3-volta-a-lucrar-mas-divida-de-r-95-bilhoes-coloca-recuperacao-a-prova/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/cosan-csan3-resultados-do-4t25-aumento-de-capital-queda-da-divida-liquida/','cnn':'https://www.cnnbrasil.com.br/economia/money/mercado/acoes-recuam-mais-de-50-em-dia-de-circuit-breaker-veja-maiores-perdas/','icl':'https://iclnoticias.com.br/economia/ministerio-publico-cita-farma-conde/','bpi':'https://bpmoney.com.br/mercado/cosan-csan3-rumo-rail3-e-comgas-dizem-nao-ter-sido-notificadas-sobre-investigacao-do-mp-sp/','acg':'https://acionista.com.br/comgas-cgas5-se-pronuncia-sobre-apuracao-do-icms/'} %}
 {% set P = preco('CSAN3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 
 # Cosan em 2026: vendendo o império para pagar o império
@@ -15,7 +15,7 @@ precos_ate: 2026-12-23
 {{ b.kpis([[pct(P/entrada-1,1),'CSAN3 no ano, de R$ ' ~ num(entrada) ~ ' para R$ ' ~ num(P)],
 ['−46,7%','em 26/10, a maior queda do setor no pregão seguinte ao segundo turno'],
 ['R$ 9,5 bi','dívida líquida da holding em setembro, contra R$ 18,2 bi um ano antes'],
-['0,3x','cobertura de juros: os dividendos recebidos pagam 30% do serviço da dívida']]) }}
+['0,3x','cobertura de juros: em 12 meses, os dividendos recebidos pagaram só 30% dos juros da holding']]) }}
 
 ### O ano em seis conclusões
 
@@ -73,7 +73,9 @@ A Cosan não vende nada diretamente. Tem participações em **Rumo** (ferrovias)
 ['Juros anuais a 15% (R$ bi)', num(12.6*0.15,1), num(9.2*0.15,1)],
 ['Dividendos esperados em 2026 (R$ bi)','1,3 a 1,8','menores, com menos Rumo'],
 ['Cobertura aproximada', num(1.3/(12.6*0.15),1)~'x a '~num(1.8/(12.6*0.15),1)~'x', num(1.3/(9.2*0.15),1)~'x a '~num(1.8/(9.2*0.15),1)~'x']],
-'Cálculo próprio. A taxa de 15% é hipótese, próxima do CDI mais um adicional. Dívida pela base da Suno, que inclui o financiamento ligado à Rumo. Dividendos: orientação da empresa, conforme Seu Dinheiro; no primeiro semestre entraram R$ 434 milhões.') }}
+'Cálculo próprio. A taxa de 15% é hipótese, próxima do CDI mais um adicional. Dívida pela base da Suno, que inclui o financiamento ligado à Rumo. Dividendos: orientação da empresa, conforme Seu Dinheiro; em nove meses entraram R$ 469 milhões, segundo o release.') }}
+
+**A cobertura publicada é pior que a da tabela.** No release, os dividendos de 12 meses somam R$ 507 milhões, e os juros líquidos pagos, R$ 1.706 milhões: 0,3x. A empresa mantém a previsão de 0,8x a 1,2x para dezembro. Como só R$ 34 milhões entraram no 3T26, a meta depende de dividendos grandes no 4T26 ({{ b.fonte('release do 3T26', u.rel) }}).
 
 A venda tira a holding da zona de perigo, mas não a deixa confortável. Para cobrir os juros com folga, falta reduzir mais a dívida ou o juro cair. Por isso a imprensa trata a liquidação como inacabada ({{ b.fonte('NeoFeed', u.nf) }}).
 
@@ -106,7 +108,7 @@ O valor patrimonial por ação caiu de R$ {{ num(ind('anual','2023','vpa'),2) }}
 
 {{ b.divida('Consolidado: inclui as dívidas de Compass, Moove e outras controladas.') }}
 
-O consolidado mostra R$ {{ bi(v('saldo:2026-09-30','divida_liquida')) }} bilhões de dívida líquida, dos quais só R$ 9,5 bilhões são da holding na medida publicada. As dívidas das controladas são pagas pelo caixa delas. Para o acionista, o risco maior está na menor das duas.
+O consolidado mostra R$ {{ bi(v('saldo:2026-09-30','divida_liquida')) }} bilhões de dívida líquida, dos quais só R$ 9,5 bilhões são da holding na medida publicada. As dívidas das controladas são pagas pelo caixa delas. Para o acionista, o risco maior está na menor das duas. O custo médio dela é de CDI mais 1,14%, com prazo de seis anos: o problema é o tamanho dos juros, não um vencimento próximo.
 
 ## 8. Preço
 
@@ -117,7 +119,7 @@ Os múltiplos tradicionais não funcionam aqui. O correto é a **soma das partes
 ## 9. Controvérsias
 
 - **ICMS em São Paulo.** Em 3 de setembro, o Ministério Público paulista cumpriu buscas contra 47 pessoas e empresas, em apuração sobre pagamento de propina para acelerar créditos de ICMS. Reportagens citam mensagens sobre créditos da Rumo e transferências à Comgás ({{ b.fonte('ICL Notícias, 04/09', u.icl) }}). Cosan, Rumo e Comgás disseram não ter sido notificadas. A Rumo abriu apuração interna com assessores externos ({{ b.fonte('BPMoney, 04/09', u.bpi) }}). **Não localizei denúncia nem decisão contra as empresas.**
-- **Raízen.** A Cosan não acompanhou o aporte, e os credores converteram dívida em ações numa recuperação de cerca de R$ 65 bilhões. Para o acionista da Cosan, o investimento foi praticamente perdido.
+- **Raízen.** A Cosan não acompanhou o aporte, e os credores converteram dívida em ações numa recuperação de cerca de R$ 65 bilhões. Para o acionista da Cosan, o investimento foi praticamente perdido. Ainda sobrou uma conta: em outubro, um acordo tributário encerrou contingências federais de cerca de R$ 3,2 bilhões, anteriores à sociedade com a Shell e de responsabilidade econômica da Cosan. A parte dela é de cerca de R$ 1,1 bilhão, paga quase toda com créditos e com perto de R$ 200 milhões em dinheiro. Falta a homologação ({{ b.fonte('release do 3T26', u.rel) }}).
 - **COFCO é cliente da Rumo e agora sócia.** Foi criado comitê independente para tratar de conflitos, com acordo de 20 anos ({{ b.fonte('Suno', u.su) }}).
 - **Troca simultânea** de presidente e de diretor financeiro em menos de seis meses, no meio do plano.
 
@@ -136,7 +138,7 @@ Os múltiplos tradicionais não funcionam aqui. O correto é a **soma das partes
 
 ### Ficha para completar com o 4T26
 
-{{ b.ficha([['Dívida líquida da holding (R$ bi)','9,7','9,5'],['Cobertura de juros da holding','0,9x','0,3x (3T26)']], 'Dívida e cobertura conforme NeoFeed e XP, critério da empresa.') }}
+{{ b.ficha([['Dívida líquida da holding (R$ bi)','9,7','9,5'],['Cobertura de juros da holding','0,9x','0,3x (3T26)']], '3T26: release. Dezembro de 2025: NeoFeed e XP, critério da empresa.') }}
 
 **Perguntas para o fechamento:**
 
@@ -151,7 +153,7 @@ Os múltiplos tradicionais não funcionam aqui. O correto é a **soma das partes
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('PwC, sem ressalva; ênfase no 3T26 sobre apurações de ICMS, nota 2.1.11', [
-['Resultados',[['BPMoney, 3T26',u.bp],['Acionista, 3T26',u.ac],['SpaceMoney',u.sm],['O Petróleo',u.op],['XP, 4T25',u.xp],['NeoFeed, 4T25',u.nfe]]],
+['Resultados',[['Release do 3T26',u.rel],['BPMoney, 3T26',u.bp],['Acionista, 3T26',u.ac],['SpaceMoney',u.sm],['O Petróleo',u.op],['XP, 4T25',u.xp],['NeoFeed, 4T25',u.nfe]]],
 ['Vendas e plano',[['NeoFeed',u.nf],['Suno',u.su],['Seu Dinheiro, agosto',u.sd],['Seu Dinheiro, Citi',u.ci]]],
 ['Queda de 26/10',[['CNN Brasil',u.cnn],['Acionista',u.ac2]]],
 ['ICMS',[['ICL Notícias',u.icl],['BPMoney',u.bpi],['Acionista, Comgás',u.acg]]]],
@@ -159,4 +161,5 @@ Os múltiplos tradicionais não funcionam aqui. O correto é a **soma das partes
 '**Dívida de dezembro de 2025:** R$ 9,7 bilhões (NeoFeed) ou R$ 16,3 bilhões (XP, com ações preferenciais resgatáveis).',
 '**Aumento de capital de 2025:** R$ 10,3 ou R$ 10,5 bilhões, conforme a fonte.',
 '**Raízen:** a conclusão da recuperação e o valor de R$ 65 bilhões foram lidos em manchetes.',
+'**EBITDA do 3T26:** R$ 4,20 bilhões reportado e R$ 4,36 bilhões ajustado, segundo o release, lido em 25/12/2026.',
 '**Exemplo de alavancagem da seção 3:** números ilustrativos, não são da Cosan.']) }}

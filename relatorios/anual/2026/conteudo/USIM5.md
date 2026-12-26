@@ -2,10 +2,10 @@
 empresa: Usiminas
 titulo: Relatório Anual 2026
 subsetor: Siderurgia
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'im':'https://www.infomoney.com.br/mercados/usiminas-usim5-analise-resultados-terceiro-trimestre-2026-desempenho-acoes/','i10':'https://investidor10.com.br/noticias/usiminas-usim5-reverte-prejuizo-e-lucra-r-243-milhoes-no-3t26-123612/','bp':'https://bpmoney.com.br/mercado/acoes/usiminas-usim5-cai-7-balanco-fraco-3t26/','ic':'https://investirecocaresocomecar.com.br/usim5-antidumping-aco-china-laminado-quente/','ic2':'https://investirecocaresocomecar.com.br/usim5-lucro-3-trimestre-2026/','mi':'https://melhorinvestimento.net/noticias/usiminas-usim5-resultados-terceiro-trimestre-2026','xp':'https://conteudos.xpi.com.br/acoes/relatorios/usiminas-usim5-trimestre-fraco-com-perspectiva-desafiadora-a-frente-revisao-do-3t26/','cl':'https://clickpetroleoegas.com.br/usiminas-cai-8-59-lucro-3t26-aco-importado-phsn84','tb':'https://timesbrasil.com.br/brasil/cade-aprova-acordo-que-muda-composicao-acionaria-da-usiminas/','dc':'https://diariodocomercio.com.br/negocios/cade-aprova-venda-participacoes-grupo-nsc-usiminas-ternium/'} %}
+{% set u = {'rel':'https://filemanager-cdn.mziq.com/published/5dcf459c-823d-4c02-ac4b-a2aa54a63486/315a34c3-b9e9-4f1f-b9ca-c065968a97c1','im':'https://www.infomoney.com.br/mercados/usiminas-usim5-analise-resultados-terceiro-trimestre-2026-desempenho-acoes/','i10':'https://investidor10.com.br/noticias/usiminas-usim5-reverte-prejuizo-e-lucra-r-243-milhoes-no-3t26-123612/','bp':'https://bpmoney.com.br/mercado/acoes/usiminas-usim5-cai-7-balanco-fraco-3t26/','ic':'https://investirecocaresocomecar.com.br/usim5-antidumping-aco-china-laminado-quente/','ic2':'https://investirecocaresocomecar.com.br/usim5-lucro-3-trimestre-2026/','mi':'https://melhorinvestimento.net/noticias/usiminas-usim5-resultados-terceiro-trimestre-2026','xp':'https://conteudos.xpi.com.br/acoes/relatorios/usiminas-usim5-trimestre-fraco-com-perspectiva-desafiadora-a-frente-revisao-do-3t26/','cl':'https://clickpetroleoegas.com.br/usiminas-cai-8-59-lucro-3t26-aco-importado-phsn84','tb':'https://timesbrasil.com.br/brasil/cade-aprova-acordo-que-muda-composicao-acionaria-da-usiminas/','dc':'https://diariodocomercio.com.br/negocios/cade-aprova-venda-participacoes-grupo-nsc-usiminas-ternium/'} %}
 {% set P = preco('USIM5') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 {% set S26 = 'saldo:2026-09-30' %}
 
@@ -33,7 +33,7 @@ precos_ate: 2026-12-23
 
 A Usiminas fabrica **aços planos**, como chapas e bobinas, nas usinas de Ipatinga (MG) e Cubatão (SP). O setor automotivo comprou 38% das vendas internas no 3T26. A empresa também vende minério de ferro por meio da **Mineração Usiminas**.
 
-{{ b.tabela('EBITDA ajustado por negócio, em R$ milhões', ['Negócio','2T26','3T26','Margem no 3T26'], [['Siderurgia','cerca de 690','538','9,6%'],['Mineração','71','19','3%'],['**Consolidado**','**761**','**558**','**9%**']], 'Fontes: XP; Investir e Coçar; Investidor10. O 2T26 da siderurgia teve cerca de R$ 70 milhões não recorrentes.') }}
+{{ b.tabela('EBITDA ajustado por negócio, em R$ milhões', ['Negócio','2T26','3T26','Margem no 3T26'], [['Siderurgia','688','538','10%'],['Mineração','71','19','3%'],['**Consolidado**','**761**','**558**','**9%**']], 'Fonte: release do 3T26. O 2T26 da siderurgia, segundo a XP, teve cerca de R$ 70 milhões não recorrentes.') }}
 
 **Por que a importação dói tanto aqui.** Aço plano é um produto padronizado. Se a chapa importada chega mais barata, o cliente troca de fornecedor. A Usiminas precisa baixar o preço ou perder volume, com o custo do forno quase igual nos dois casos.
 
@@ -65,24 +65,24 @@ A Usiminas fabrica **aços planos**, como chapas e bobinas, nas usinas de Ipatin
 ## 4. Operação: preço parado, custo andando
 
 {{ b.tabela('Indicadores operacionais', ['','3T25','2T26','3T26','Em um ano'], [
-['Vendas de aço (mil t)','1.100','989','1.030','−6%'],
-['Custo do produto por tonelada de aço (R$)','n.d.','~4.735','4.849','n.d.'],
+['Vendas de aço (mil t)','1.104','989','1.034','−6%'],
+['Custo do produto por tonelada de aço (R$)','n.d.','4.737','4.849','n.d.'],
 ['Vendas de minério (milhões de t)','2,50','2,47','2,01','−20%'],
 ['EBITDA ajustado (R$ mi)','434','761','558','+29%'],
 ['Margem EBITDA ajustada','7%','12%','9%','+2 p.p.']],
-'Fontes: XP; Investir e Coçar; Click Petróleo e Gás. "~": cálculo próprio pela variação informada.') }}
+'Fonte: release do 3T26.') }}
 
-{% set et = 538/1.030 %}
+{% set et = 538/1.034 %}
 {{ b.tabela('Exercício: quanto sobra por tonelada de aço', ['Conta','Resultado'], [
-['EBITDA da siderurgia no 3T26 ÷ toneladas vendidas','538 ÷ 1,030 = R$ '~num(et,0)~' por tonelada'],
-['No 2T26, sem os R$ 70 mi não recorrentes','620 ÷ 0,989 = R$ '~num(620/0.989,0)~' por tonelada'],
-['Efeito de R$ 100 a mais no preço por tonelada','+R$ '~num(1.030*100,0)~' milhões por trimestre'],
+['EBITDA da siderurgia no 3T26 ÷ toneladas vendidas','538 ÷ 1,034 = R$ '~num(et,0)~' por tonelada'],
+['No 2T26, sem os R$ 70 mi não recorrentes','618 ÷ 0,989 = R$ '~num(618/0.989,0)~' por tonelada'],
+['Efeito de R$ 100 a mais no preço por tonelada','+R$ '~num(1.034*100,0)~' milhões por trimestre'],
 ['Em relação ao EBITDA da siderurgia','+'~num(103/538*100,0)~'%'],
-['Custo por tonelada subiu no trimestre','R$ '~num(4849-4735,0)],
-['Peso dessa alta sobre o volume','−R$ '~num((4849-4735)*1.030,0)~' milhões']],
+['Custo por tonelada subiu no trimestre','R$ '~num(4849-4737,0)],
+['Peso dessa alta sobre o volume','−R$ '~num((4849-4737)*1.034,0)~' milhões']],
 'Cálculo próprio e aproximado, com volume constante.') }}
 
-Uma alta de R$ 100 por tonelada, cerca de 2% do preço, aumentaria o resultado do aço em quase um quinto. É por isso que o mercado reagiu tão forte à promessa de proteção. E é por isso que a queda também foi forte quando o custo subiu esses mesmos R$ 100.
+Uma alta de R$ 100 por tonelada, cerca de 2% do preço, aumentaria o resultado do aço em quase um quinto. É por isso que o mercado reagiu tão forte à promessa de proteção. E é por isso que a queda também foi forte quando o custo subiu pouco mais que esses R$ 100.
 
 **O aço muda de rota.** As importações brasileiras caíram 15% de janeiro a setembro, mas subiram 35% em setembro. A empresa citou Vietnã, Coreia do Sul e Egito. O presidente já havia alertado em abril para a triangulação, em que o aço chinês passa por outro país. Há ainda uma importação menos visível: a de carros e peças prontos, que tiram demanda sem aparecer na estatística do aço.
 
@@ -118,6 +118,8 @@ O caixa e a dívida têm tamanho parecido, perto de R$ {{ num(v(S26,'caixa_aplic
 {{ b.caixa('"Outros invest." é, na maior parte, dinheiro transferido para aplicações financeiras, que continua na empresa.') }}
 
 A operação gerou R$ {{ num(v('9M26','fco'),0) }} milhões, e o investimento usou R$ {{ num(v('9M26','capex'),0) }} milhões. Sobrou pouco, mas sobrou. A empresa reduziu o teto de investimento do ano para R$ 1,4 bilhão ({{ b.fonte('Investidor10', u.i10) }}).
+
+O release conta a mesma história por trimestre: o caixa livre foi de R$ 613 milhões no 3T25, R$ 35 milhões no 2T26 e cerca de −R$ 36 milhões no 3T26 ({{ b.fonte('release do 3T26', u.rel) }}). **A empresa não está queimando caixa, mas parou de acumular.**
 
 {{ b.divida('Os picos e valores negativos refletem o EBITDA contábil de 2025, com a baixa de ativos.') }}
 
@@ -156,7 +158,7 @@ A distância entre R$ 5,25 e R$ 10,50 mostra o tamanho da incerteza. São analis
 
 ### Ficha para completar com o 4T26
 
-{{ b.ficha([['EBITDA ajustado (R$ mi)','417',num(558+761,0)~' (2T e 3T26)'],['Vendas de aço (mil t)','n.d.','1.030 (3T26)']], 'EBITDA ajustado: Investidor10 e Investir e Coçar.') }}
+{{ b.ficha([['EBITDA ajustado (R$ mi)','417',num(558+761,0)~' (2T e 3T26)'],['Vendas de aço (mil t)','n.d.','1.034 (3T26)']], 'EBITDA ajustado: Investidor10 e Investir e Coçar.') }}
 
 **Perguntas para o fechamento:**
 
@@ -171,11 +173,11 @@ A distância entre R$ 5,25 e R$ 10,50 mostra o tamanho da incerteza. São analis
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('EY, sem ressalva', [
-['Resultados',[['InfoMoney',u.im],['Investidor10',u.i10],['BPMoney',u.bp],['Melhor Investimento',u.mi],['Investir e Coçar',u.ic2],['XP',u.xp],['Click Petróleo e Gás',u.cl]]],
+['Resultados',[['Release do 3T26',u.rel],['InfoMoney',u.im],['Investidor10',u.i10],['BPMoney',u.bp],['Melhor Investimento',u.mi],['Investir e Coçar',u.ic2],['XP',u.xp],['Click Petróleo e Gás',u.cl]]],
 ['Comércio exterior',[['Investir e Coçar, 26/11',u.ic]]],
 ['Controle',[['Times Brasil, 07/01',u.tb],['Diário do Comércio',u.dc]]]],
 ['**Caixa líquido:** R$ 471 milhões (empresa) e R$ 566 milhões (base da CVM). A diferença vem do critério de dívida.',
-'**Custo por tonelada no 3T26:** alta de 2,4% (XP) ou 3,3% (BPMoney).',
+'**Custo por tonelada no 3T26:** alta de 2,4%, de R$ 4.737 para R$ 4.849, segundo o release. A BPMoney publicou 3,3%.',
 '**Proteção à China:** a medida para laminado a quente foi aprovada em 26/11; a tarifa por tonelada não constava nas fontes.',
-'**Release:** não foi lido diretamente; os números operacionais vêm da imprensa e da XP.',
+'**Release:** lido em 25/12/2026. Corrigiu as vendas de aço para 1.034 mil toneladas (antes, 1.030 mil, da imprensa) e confirmou EBITDA, dívida e caixa.',
 '**Relatório do UBS BB:** citado por terceiros; não foi lido.']) }}

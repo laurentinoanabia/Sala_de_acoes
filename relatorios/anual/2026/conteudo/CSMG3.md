@@ -2,10 +2,10 @@
 empresa: Copasa
 titulo: Relatório Anual 2026
 subsetor: Saneamento
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'ge':'https://analisa.genialinvestimentos.com.br/acoes/CSMG3/Copasa-CSMG3--Resultado-3T26-O-inicio-de-uma-grande-historia/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/copasa-csmg3-resultado-3t26-sem-grandes-surpresas/','im':'https://www.infomoney.com.br/mercados/copasa-csmg3-resultados-terceiro-trimestre-2026/','dc':'https://diariodocomercio.com.br/negocios/investimentos-copasa-superam-r-2-bi/','dc2':'https://diariodocomercio.com.br/economia/copasa-reajuste-tarifario-2026-arsae-mg-anuncia/','dc3':'https://diariodocomercio.com.br/economia/privatizacao-copasa-equatorial/','of':'https://ofator.com.br/informacao/equatorial-oferece-r-4903-por-acao-e-vence-disputa-pela-privatizacao-da-copasa/','of2':'https://ofator.com.br/informacao/antes-da-lei-de-privatizacao-ser-sancionada-copasa-anunciou-revisao-tarifaria-com-efeito-medio-de-65/','mb':'https://moonbh.com.br/capital-m/2026/06/04/copasa-dispara-proposta-equatorial-privatizacao/','mb2':'https://moonbh.com.br/capital-m/2026/12/23/conta-de-agua-copasa-sobe-7-74-em-2027-outorga-300-milhoes-pbh/','me':'https://www.mercgroup.com.br/insights/copasa-privatizacao-equatorial-follow-on-b3-governanca','sa':'https://oespecialista.safra.com.br/privatizacao-copasa-equatorial-nova-fase/','is':'https://istoedinheiro.com.br/privatizacao-da-copasa-precifica-acao-a-r-49-e-movimenta-r-84-bilhoes','pf':'https://acionista.com.br/copasa-csmg3-perfin-chega-a-1982/','ac':'https://acionista.com.br/copasa-csmg3-manter-posicao-ou-realizar-lucro/'} %}
+{% set u = {'nw':'https://news.copasa.com.br/com-r-23-bilhoes-investidos-em-nove-meses-copasa-registra-receita-trimestral-de-r-2-bi-e-consolida-robustez-operacional/','ge':'https://analisa.genialinvestimentos.com.br/acoes/CSMG3/Copasa-CSMG3--Resultado-3T26-O-inicio-de-uma-grande-historia/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/copasa-csmg3-resultado-3t26-sem-grandes-surpresas/','im':'https://www.infomoney.com.br/mercados/copasa-csmg3-resultados-terceiro-trimestre-2026/','dc':'https://diariodocomercio.com.br/negocios/investimentos-copasa-superam-r-2-bi/','dc2':'https://diariodocomercio.com.br/economia/copasa-reajuste-tarifario-2026-arsae-mg-anuncia/','dc3':'https://diariodocomercio.com.br/economia/privatizacao-copasa-equatorial/','of':'https://ofator.com.br/informacao/equatorial-oferece-r-4903-por-acao-e-vence-disputa-pela-privatizacao-da-copasa/','of2':'https://ofator.com.br/informacao/antes-da-lei-de-privatizacao-ser-sancionada-copasa-anunciou-revisao-tarifaria-com-efeito-medio-de-65/','mb':'https://moonbh.com.br/capital-m/2026/06/04/copasa-dispara-proposta-equatorial-privatizacao/','mb2':'https://moonbh.com.br/capital-m/2026/12/23/conta-de-agua-copasa-sobe-7-74-em-2027-outorga-300-milhoes-pbh/','me':'https://www.mercgroup.com.br/insights/copasa-privatizacao-equatorial-follow-on-b3-governanca','sa':'https://oespecialista.safra.com.br/privatizacao-copasa-equatorial-nova-fase/','is':'https://istoedinheiro.com.br/privatizacao-da-copasa-precifica-acao-a-r-49-e-movimenta-r-84-bilhoes','pf':'https://acionista.com.br/copasa-csmg3-perfin-chega-a-1982/','ac':'https://acionista.com.br/copasa-csmg3-manter-posicao-ou-realizar-lucro/'} %}
 {% set P = preco('CSMG3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}
 
 # Copasa em 2026: privatizada antes de mudar
@@ -166,11 +166,12 @@ A distância entre R$ 32,30 e R$ 88,30 é a melhor medida da incerteza.
 ## 11. Fontes, critérios e divergências
 
 {{ b.fontes('Grant Thornton, sem ressalva; ênfase no 1T26 e no 2T26', [
-['Resultados',[['Genial, 3T26',u.ge],['XP',u.xp],['InfoMoney',u.im],['Diário do Comércio, 10/11',u.dc]]],
+['Resultados',[['Copasa, notícia do 3T26',u.nw],['Genial, 3T26',u.ge],['XP',u.xp],['InfoMoney',u.im],['Diário do Comércio, 10/11',u.dc]]],
 ['Privatização',[['O Fator, 03/06',u.of],['Moon BH, 04/06',u.mb],['MERC, 05/06',u.me],['IstoÉ Dinheiro',u['is']],['Safra, 15/06',u.sa],['Diário do Comércio',u.dc3]]],
 ['Tarifa e acionistas',[['Diário do Comércio, 26/12/2025',u.dc2],['O Fator, 23/12/2025',u.of2],['Moon BH, 23/12/2026',u.mb2],['Acionista, Perfin',u.pf],['Acionista, outubro',u.ac]]]],
 ['**Reajuste de 2027:** o detalhamento vem de uma única fonte, e as parcelas citadas não fecham exatamente os 7,74%.',
 '**R$ 300 milhões:** aparecem em dois contextos, o pagamento à prefeitura em abril e o acordo do asfalto em parcelas. Não confirmei se são a mesma obrigação.',
 '**Precificação da oferta:** 10/06 (O Fator) ou 11/06 (MERC e Safra).',
 '**Dívida líquida:** R$ 8,45 bilhões (empresa) e R$ 8,09 bilhões (base da CVM).',
-'**Investimento em nove meses:** R$ 2,33 bilhões (empresa) e R$ 2,47 bilhões (base da CVM).']) }}
+'**Investimento em nove meses:** R$ 2,33 bilhões (empresa) e R$ 2,47 bilhões (base da CVM).',
+'**Release do 3T26:** não localizado. A notícia oficial da empresa, lida em 25/12, confirma EBITDA de R$ 828 milhões, margem de 40,8%, lucro ajustado de R$ 339 milhões, investimento e perdas de água.']) }}

@@ -45,7 +45,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/SUZB3_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
-O release do 3T26 não foi lido diretamente; os números vêm do release do 4T25 (série 3T25 e 2025) e de
+O release do 3T26 não havia sido lido na primeira versão; os números vêm do release do 4T25 (série 3T25 e 2025) e de
 relatórios e matérias que citam o fato relevante de 05/11/2026. Conferir no release antes de enviar.
 - Release 4T25 (3T25, 2025): https://s201.q4cdn.com/761980458/files/doc_news/2026/02/Release/Release-de-Resultados_4T25_PT.pdf
 - BB Investimentos (resultado financeiro, dívida, caixa, capex): https://investalk.bb.com.br/noticias/mercado/SUZB3-bb-analisa-o-resultado-do-3T26
@@ -56,8 +56,13 @@ relatórios e matérias que citam o fato relevante de 05/11/2026. Conferir no re
 - Atlas Público (2T26 e 3T25 comparativos): https://atlaspublico.com.br/cvm/noticias/suzano-reporta-ebitda-ajustado-de-rs-5-7-bi-no-3t26-com-99558
 - Indicadores de mercado (ações, VPA, DPA): https://stockanalysis.com/quote/bvmf/SUZB3/statistics/
 
-Pontos a conferir no release: receita e margem do 2T26, lucro ajustado, capex total (R$ 7,3 bi BB x R$ 2,9 bi XP),
+Pontos que estavam em aberto na primeira versão: receita e margem do 2T26, lucro ajustado, capex total (R$ 7,3 bi BB x R$ 2,9 bi XP),
 nº de ações e PL de 30/09/2026, preço líquido da celulose (US$ 591 x US$ 588/t).
 
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://s201.q4cdn.com/761980458/files/doc_financials/2026/q3/2026-09-ITR_Suzano_PT.pdf
+- Resolvido: receita (R$ 11.590 mi) e margem (41%) do 2T26; celulose a US$ 591/t na exportação e US$ 588/t no total; alavancagem do 2T26 de 3,4x em dólar e 3,3x em reais; capex caixa de R$ 2,9 bi, e R$ 7,3 bi com a Arbex.
+- Ainda em aberto: FCL ajustado pela Arbex segundo a XP (R$ 1,7 bi) x empresa (R$ 2,6 bi).
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/SUZB3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: Arbex consolidada em 100% com 51% de participação; quase metade do lucro antes de impostos é financeira. Conferir: capex do 3T26 com e sem aquisição.
+[PDF](../../relatorios/anual/2026/SUZB3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: Arbex consolidada em 100% com 51% de participação; quase metade do lucro antes de impostos é financeira.

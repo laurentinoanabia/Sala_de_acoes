@@ -2,10 +2,10 @@
 empresa: Vibra Energia
 titulo: Relatório Anual 2026
 subsetor: Distribuição de combustíveis
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
-{% set u = {'sa':'https://oespecialista.safra.com.br/analise/vibra-energia-amplia-lucro-e-reduz-divida/','ac':'https://acionista.com.br/vibra-cresce-no-trimestre-hora-de-entrar-em-vbbr3/','ce':'https://cenarioenergia.com.br/2026/11/05/vibra-ebitda-3t26-alavancagem-postos-petrobras-divida-liquida/','inv':'https://investirecocaresocomecar.com.br/vibra-vbbr3-lucro-3t26-margem/','bp':'https://bpmoney.com.br/mercado/vibra-vbbr3-lucra-r-24-bilhoes-e-supera-projecoes-no-3t26/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/vibra-energia-vbbr3-resultados-do-3t26-pequena-surpresa-positiva-c-7-de-fcfe-yield-recorrente/','jb':'https://jornaldebrasilia.com.br/noticias/economia/fiscalizacao-aponta-que-vibra-elevou-preco-do-diesel-35-vezes-acima-do-custo/','gp':'https://www.gazetadopovo.com.br/economia/governo-autua-vibra-ipiranga-raizen-aumento-combustiveis/','rt':'https://www.riotimesonline.com/brazil-fuel-distributors-price-investigation-2026/','em':'https://www.em.com.br/economia/2026/03/7370973-briga-entre-vibra-e-rede-sol-chega-a-petrobras.html','bl':'https://www.bloomberglinea.com.br/negocios/de-vibra-a-ultrapar-distribuidoras-ganham-mercado-apos-operacoes-contra-o-crime/'} %}
+{% set u = {'dv':'https://melhorinvestimento.net/noticias/dividendos-da-vibra-vbbr3-2027','dv2':'https://investidor10.com.br/noticias/vibra-vbbr3-vai-pagar-r-1-05-bilhao-em-dividendos-veja-datas-124249/','jcp':'https://www.analisedeacoes.com/noticias/vibra-vbbr3-aprova-557-milhoes-em-jcp-e-pagamento-sera-em-2027/','sa':'https://oespecialista.safra.com.br/analise/vibra-energia-amplia-lucro-e-reduz-divida/','ac':'https://acionista.com.br/vibra-cresce-no-trimestre-hora-de-entrar-em-vbbr3/','ce':'https://cenarioenergia.com.br/2026/11/05/vibra-ebitda-3t26-alavancagem-postos-petrobras-divida-liquida/','inv':'https://investirecocaresocomecar.com.br/vibra-vbbr3-lucro-3t26-margem/','bp':'https://bpmoney.com.br/mercado/vibra-vbbr3-lucra-r-24-bilhoes-e-supera-projecoes-no-3t26/','xp':'https://conteudos.xpi.com.br/acoes/relatorios/vibra-energia-vbbr3-resultados-do-3t26-pequena-surpresa-positiva-c-7-de-fcfe-yield-recorrente/','jb':'https://jornaldebrasilia.com.br/noticias/economia/fiscalizacao-aponta-que-vibra-elevou-preco-do-diesel-35-vezes-acima-do-custo/','gp':'https://www.gazetadopovo.com.br/economia/governo-autua-vibra-ipiranga-raizen-aumento-combustiveis/','rt':'https://www.riotimesonline.com/brazil-fuel-distributors-price-investigation-2026/','em':'https://www.em.com.br/economia/2026/03/7370973-briga-entre-vibra-e-rede-sol-chega-a-petrobras.html','bl':'https://www.bloomberglinea.com.br/negocios/de-vibra-a-ultrapar-distribuidoras-ganham-mercado-apos-operacoes-contra-o-crime/'} %}
 {% set P = preco('VBBR3') %}{% set L = 'ltm:3T26' %}{% set vmb = vm()/1000 %}{% set vol = 9.612*4 %}{% set com = 0.184*4 %}{% set ev = vmb + 14.4 %}
 
 # Vibra em 2026: lucro triplicado, dívida menor e uma margem sob suspeita
@@ -47,6 +47,7 @@ A Vibra é a antiga BR Distribuidora. Não pertence mais à Petrobras, mas usa a
 ['26/10','Tombo da bolsa','VBBR3 −10,1%'],
 ['04/11','3T26: lucro de R$ 2,46 bi, acima dos R$ 1,8 bi esperados','Ação cai 2,2% no dia seguinte: a margem já recuava'],
 ['Novembro','BB Investimentos eleva recomendação; ação sobe 8,4% em 26/11','Mercado volta a olhar a dívida menor'],
+['01 e 02/12','Aprova R$ 557 mi em juros sobre capital próprio e R$ 1,05 bi em dividendos','Recebe quem tiver a ação em 30/12'],
 ]) }}
 
 ## 3. A ação
@@ -101,6 +102,8 @@ De cada R$ 100 de caixa operacional, menos de R$ {{ num(v('9M26','capex')/v('9M2
 
 Os juros sobre capital próprio de 2026 somam cerca de R$ 1,5 bilhão, R$ 1,21 por ação, com pagamento previsto para 2027.
 
+Em 2 de dezembro, a empresa aprovou também R$ 1,05 bilhão em dividendos, cerca de R$ 0,88 por ação ou {{ pct(0.8775/P,1,False) }} do preço de 23/12. São duas parcelas iguais, em 15 de março e 15 de junho de 2027. Um dia antes, havia aprovado R$ 557 milhões em juros sobre capital próprio, R$ 0,47 bruto por ação, que só serão pagos em 15 de dezembro de 2027 e sem correção ({{ b.fonte('Melhor Investimento', u.dv) }}; {{ b.fonte('Análise de Ações', u.jcp) }}). **Dinheiro que chega um ano depois vale menos:** a 13,75% ao ano, R$ 0,47 em dezembro de 2027 equivalem hoje a cerca de R$ {{ num(0.4655/1.1375,2) }}, antes do imposto.
+
 ## 8. Preço
 
 {{ b.multiplos() }}
@@ -142,7 +145,7 @@ O múltiplo de 2027 é cerca de 60% maior que o de 2026. Quem diz que a Vibra es
 1. Em quanto fechou a margem do 4T26? Abaixo de R$ 300 confirma a normalização.
 2. O que foi a receita extraordinária do 1T26?
 3. Houve ajuste de valor na Comerc?
-4. Que proventos foram anunciados para 2027?
+4. Que proventos virão além dos já aprovados em dezembro?
 5. Saiu decisão da Senacon?
 
 {{ b.indicacao('A Vibra aproveitou um ano excepcional para arrumar o balanço, e esse ganho permanece. O acompanhamento deve se concentrar na margem por metro cúbico, no crescimento da rede e na Comerc. A leitura melhoraria com margem estável acima de R$ 250 e dívida abaixo de uma vez o EBITDA; pioraria com perda de participação ou multa relevante.') }}
@@ -151,9 +154,11 @@ O múltiplo de 2027 é cerca de 60% maior que o de 2026. Quem diz que a Vibra es
 
 {{ b.fontes('KPMG, sem ressalva; compra da Comerc e derivativos de energia como principais assuntos de 2025', [
 ['Resultados',[['Safra, 2T26',u.sa],['Investir é Colocar e Só Começar, 3T26',u.inv],['BPMoney',u.bp],['Cenário Energia',u.ce],['Acionista',u.ac],['XP',u.xp]]],
+['Proventos',[['Melhor Investimento',u.dv],['Investidor10',u.dv2],['Análise de Ações',u.jcp]]],
 ['Preços e concorrência',[['Jornal de Brasília',u.jb],['Gazeta do Povo',u.gp],['Rio Times',u.rt],['Estado de Minas',u.em],['Bloomberg Línea',u.bl]]]],
 ['**Margem do 3T26:** R$ 381 por m³ (XP e tabela do release) ou R$ 427 (Cenário Energia). Uso a primeira.',
 '**EBITDA:** R$ 4,29 bilhões ajustado, R$ 3,84 bilhões recorrente (XP) e R$ ' ~ bi(v('trimestre:3T26','ebitda'),2) ~ ' bilhões contábil.',
 '**Dívida líquida:** R$ 14,4 bilhões com arrendamentos (empresa); R$ ' ~ bi(v('saldo:2026-09-30','divida_liquida')) ~ ' bilhões na base da CVM, só empréstimos.',
-'**Proventos.** O Investidor10 traz manchete de R$ 1,05 bilhão com data-base em 30/12, que não li; não entra na conta.',
+'**Proventos.** Os R$ 1,05 bilhão de dividendos não entram no total de cerca de R$ 1,5 bilhão de juros sobre capital próprio citado na seção 7. Li três veículos, não o fato relevante.',
+'**Release do 3T26:** não localizado; os números vêm de quem o reproduziu.',
 'O Rio Times informa que seu texto é produzido por sistema automatizado. Usei só o que tem número de despacho oficial.']) }}

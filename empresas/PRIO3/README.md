@@ -58,5 +58,8 @@ Pontos a conferir no release: lucro (US$ 521 x 516,6 mi), capex, caixa, FCL, luc
 Atualização de 07/12/2026:
 - Cotação do pregão seguinte ao resultado: https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026).
 
+Atualização de 25/12/2026:
+- Release do 3T26 não localizado. Dividendo confirmado por três veículos que reproduzem o fato relevante de 23/12: R$ 1,15 bi, R$ 1,4558 por ação, data-com 30/12/2026, pagamento em 21/01/2027 (https://www.suno.com.br/noticias/prio-prio3-dividendos-recompra-acoes-2027/). Peregrino: US$ 1.117 mi é o preço-base de jan/2024; o desembolso esperado é de cerca de US$ 500 mi (S&P, 02/12: https://investidor10.com.br/acoes/link_comunicado/PRIO3/53932/).
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/PRIO3_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: produção dobrou e custo de extração caiu a US$ 7,9/barril. Conferir: política de dividendos e 20% finais de Peregrino.
+[PDF](../../relatorios/anual/2026/PRIO3_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: produção dobrou e custo de extração caiu a US$ 7,9/barril. Conferir: política formal de dividendos e 20% finais de Peregrino.

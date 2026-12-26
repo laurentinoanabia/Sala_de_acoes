@@ -2,10 +2,11 @@
 empresa: PRIO
 titulo: Relatório Anual 2026
 subsetor: Petróleo, gás e biocombustíveis
-data: 24 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
+data: 25 de dezembro de 2026. Dados até o 3T26; preços até 23/12/2026
 precos_ate: 2026-12-23
 ---
 {% set u = {
+'dv':'https://www.suno.com.br/noticias/prio-prio3-dividendos-recompra-acoes-2027/','dv2':'https://visnoinvest.com.br/news/17350/prio-prio3-aprova-dividendos-de-r-14558-por-acao-data-com-em-30-12','dv3':'https://www.spacemoney.com.br/investimentos/acoes/prio-cancela-acoes-tesouraria-recompra-dividendos','sp':'https://investidor10.com.br/acoes/link_comunicado/PRIO3/53932/',
 'r4':'https://api.mziq.com/mzfilemanager/v2/d/cecb3d3e-6bd6-4edd-b9b3-3cacde780cac/dfdc92c8-df52-f944-821b-e87eada61de5?origin=2',
 'r2':'https://api.mziq.com/mzfilemanager/v2/d/cecb3d3e-6bd6-4edd-b9b3-3cacde780cac/92a74c23-4a5f-3a21-9da2-72a4fbc7982c?origin=2',
 'g2':'https://analisa.genialinvestimentos.com.br/acoes/PRIO3/prio-prio3-resultado-2t26-hat-trick-geracao-de-caixa-lifting-cost-e-recompra-de-acoes/',
@@ -33,7 +34,7 @@ precos_ate: 2026-12-23
 3. **O lucro de 2025 era enganoso, e o de 2026 também tem truques.** O 1T26 lucrou R$ {{ bi(v('trimestre:1T26','lucro_liquido')) }} bilhões com ajuda de R$ {{ bi(v('trimestre:1T26','ir_cs')) }} bilhão de imposto positivo. O EBIT conta melhor a história.
 4. **A dívida se paga rápido, mas ainda há uma conta.** Faltam os 20% finais de Peregrino, com desembolso perto de US$ 500 milhões.
 5. **O imposto de exportação virou custo fixo.** Foram US$ 114 milhões no 2T26 e cerca de US$ 101 milhões no 3T26.
-6. **O próximo teste é a disciplina.** A administração fala em produção acima de 200 mil barris em 2027 e estável até meados de 2028. Sem novo projeto, o valor virá de dividendo e recompra.
+6. **O próximo teste é a disciplina.** A administração fala em produção acima de 200 mil barris em 2027 e estável até meados de 2028. Sem novo projeto, o valor virá de dividendo e recompra, e o primeiro passo veio em 23 de dezembro: R$ 1,15 bilhão.
 
 {{ b.leitura('A PRIO entregou o que dependia dela, e isso é raro no setor. O mercado reconheceu, mas devolveu parte da alta quando o petróleo recuou. Com o crescimento perto do platô, a ação deixa de ser uma aposta em execução e passa a ser uma aposta em preço do barril e distribuição de caixa. São riscos diferentes, e o segundo não está nas mãos da empresa.') }}
 
@@ -61,7 +62,7 @@ São quatro polos: **Peregrino** (o maior), **cluster Valente** (Frade e Wahoo),
 ['Outubro','Vence os blocos Magnetita e Hematita em leilão da ANP','Começa a buscar o próximo ciclo'],
 ['04/11','3T26: produção e custo recordes; lucro de US$ 521 mi','Confirma a tese; a ação cai com o petróleo no dia'],
 ['07/12','Encontro com investidores: acima de 200 mil barris em 2027','Sem política de dividendos formal'],
-['Dezembro','Notícia de R$ 1,15 bi em dividendos (R$ 1,45 por ação, pagamento em 21/01/2027)','Seriam os primeiros relevantes. A conferir no fato relevante'],
+['23/12','Aprova R$ 1,15 bi em dividendos (R$ 1,4558 por ação), cancela 82,5 milhões de ações e abre nova recompra','Recebe quem tiver a ação em 30/12; pagamento em 21/01/2027'],
 ]) }}
 
 ## 3. A ação: subiu com o barril, sustentou com o volume
@@ -120,6 +121,8 @@ O imobilizado e o intangível somam {{ pct((v('saldo:2026-09-30','imobilizado')+
 
 A dívida líquida em dólar caiu de US$ 4,04 bilhões para US$ 3,46 bilhões em um trimestre. O custo médio é de 6,4% ao ano, e o prazo médio, de 2,7 anos. Se a compra final de Peregrino fechar, a companhia espera terminar o ano com cerca de US$ 3,8 bilhões. A meta é chegar a cerca de uma vez o EBITDA no fim de 2027, supondo Brent de US$ 60, e distribuir o excesso.
 
+**A distribuição começou.** Em 23 de dezembro, o conselho aprovou R$ 1,4558 por ação, {{ pct(1.4558/P,1,False) }} do preço daquele dia. A ação fica sem direito ao dividendo em 4 de janeiro, e o pagamento sai em 21 de janeiro de 2027. Também cancelou 82,5 milhões de ações que estavam em tesouraria e autorizou recomprar até 74,3 milhões ({{ b.fonte('Suno', u.dv) }}; {{ b.fonte('Visno Invest', u.dv2) }}). Cancelar ação que já estava em tesouraria não muda o lucro por ação, porque ela já não contava. O que muda é a garantia de que não volta ao mercado.
+
 ## 8. Preço: quanto caixa a ação entrega
 
 {{ b.multiplos() }}
@@ -130,7 +133,7 @@ A dívida líquida em dólar caiu de US$ 4,04 bilhões para US$ 3,46 bilhões em
 ['3T26 anualizado com Brent US$ 20 menor', num((v('trimestre:3T26','fco')-v('trimestre:3T26','capex'))*4/1000 - 17.2*4*20*5.18*0.75/1000,1), pct(((v('trimestre:3T26','fco')-v('trimestre:3T26','capex'))*4/1000 - 17.2*4*20*5.18*0.75/1000)/vmb,1,False)]],
 'Cálculo próprio. Valor de mercado de 23/12: R$ ' ~ num(vmb,1) ~ ' bilhões. O corte de Brent aplica US$ 20 a 17,2 milhões de barris por trimestre, câmbio de R$ 5,18, e supõe que 25% da perda seja compensada por menos imposto. Não desconta juros nem a compra final de Peregrino.') }}
 
-Mesmo com o barril US$ 20 abaixo dos US$ 94 do 3T26, sobraria caixa expressivo em relação ao preço. É por isso que a XP projeta cerca de US$ 2,3 bilhões de distribuições em 2027. **Projeção de corretora não é anúncio da empresa**: até o encontro de dezembro, não havia política formal ({{ b.fonte('Mix Vale, 21/12', u.mv) }}). Preços-alvo encontrados: XP, R$ 76 (cortado de R$ 78); Genial, R$ 73; Ativa, R$ 68.
+Mesmo com o barril US$ 20 abaixo dos US$ 94 do 3T26, sobraria caixa expressivo em relação ao preço. É por isso que a XP projeta cerca de US$ 2,3 bilhões de distribuições em 2027. **Projeção de corretora não é anúncio da empresa**: o que foi aprovado até agora é R$ 1,15 bilhão, e no encontro de dezembro ainda não havia política formal ({{ b.fonte('Mix Vale, 21/12', u.mv) }}). Preços-alvo encontrados: XP, R$ 76 (cortado de R$ 78); Genial, R$ 73; Ativa, R$ 68.
 
 ## 9. Controvérsias e pontos de cuidado
 
@@ -138,7 +141,7 @@ Mesmo com o barril US$ 20 abaixo dos US$ 94 do 3T26, sobraria caixa expressivo e
 - **Licenças.** Novos poços em Albacora Leste dependem do Ibama. O histórico de Wahoo mostra que isso pode levar anos.
 - **Interdição de Peregrino em 2025.** Já resolvida, mas prova que um único navio parado derruba o resultado da empresa inteira: Peregrino é 42% da produção.
 - **Falhas de equipamento.** O ano teve quatro ocorrências relevantes. A eficiência de Albacora Leste ficou em cerca de 89% no 3T26.
-- **Governança.** Não localizei processo sancionador ou escândalo em 2026 nas fontes lidas. A falta de política de dividendos clara é a principal cobrança.
+- **Governança.** Não localizei processo sancionador ou escândalo em 2026 nas fontes lidas. A falta de uma regra de dividendos é a principal cobrança: o pagamento de janeiro é um evento, não uma política.
 
 ## 10. Diagnóstico e o que falta para fechar 2026
 
@@ -160,7 +163,7 @@ Mesmo com o barril US$ 20 abaixo dos US$ 94 do 3T26, sobraria caixa expressivo e
 **Perguntas para o fechamento:**
 
 1. A compra dos 20% finais de Peregrino fechou em dezembro ou ficou para janeiro? Por quanto?
-2. O dividendo de R$ 1,15 bilhão foi confirmado? Há política formal?
+2. Depois do primeiro dividendo, a empresa adotou uma política formal?
 3. O desconto ao Brent chegou a dois dígitos?
 4. A provisão para abandono mudou com os novos ativos?
 5. As reservas certificadas repuseram o que foi produzido?
@@ -171,11 +174,12 @@ Mesmo com o barril US$ 20 abaixo dos US$ 94 do 3T26, sobraria caixa expressivo e
 
 {{ b.fontes('KPMG, sem ressalva; provisão para abandono como principal assunto de auditoria', [
 ['Resultados e operação',[['Genial, 2T26',u.g2],['Genial, teleconferência do 3T26',u.g3],['Melhor Investimento',u.mi],['Ativo Virtual',u.av],['InvestNews, 4T25',u['in']],['Suno, produção de novembro',u.su]]],
-['Encontro com investidores, dividendos e preços-alvo',[['Genial',u.gd],['Mix Vale',u.mv],['Investidor10',u.i10]]],
-['Petróleo',[['InfoMoney, 27/07',u.im27]]]],
+['Encontro com investidores, dividendos e preços-alvo',[['Suno, 23/12',u.dv],['Visno Invest, 23/12',u.dv2],['SpaceMoney, 23/12',u.dv3],['Genial',u.gd],['Mix Vale',u.mv],['Investidor10',u.i10]]],
+['Crédito e petróleo',[['S&P, 02/12',u.sp],['InfoMoney, 27/07',u.im27]]]],
 ['**Lucro do 3T26:** US$ 521 milhões ou US$ 516,6 milhões, conforme a fonte. Em reais, pela CVM, R$ ' ~ bi(v('trimestre:3T26','lucro_liquido')) ~ ' bilhões.',
 '**EBITDA ajustado do 3T26:** US$ 1,07 bilhão ou US$ 1,09 bilhão.',
-'**Dividendo de dezembro.** O Investidor10 noticia a aprovação; outra fonte da mesma semana diz que não havia política nem anúncio. O fato relevante não foi lido. Trate como não confirmado.',
-'**Parcela final de Peregrino:** cerca de US$ 500 milhões na teleconferência; US$ 1,1 bilhão em relatório anterior da Genial.',
+'**Dividendo de dezembro.** Confirmado em 25/12 por três veículos que reproduzem o fato relevante de 23/12, com os mesmos valores e datas. A primeira edição o tratava como não confirmado.',
+'**Parcela final de Peregrino:** cerca de US$ 500 milhões na teleconferência; US$ 1,1 bilhão em relatório anterior da Genial. O ITR do 2T26 explica: US$ 1.117 milhões é o preço-base de janeiro de 2024, do qual se desconta o caixa gerado desde então. A S&P também trabalha com cerca de US$ 500 milhões.',
+'**Release do 3T26:** não localizado; os números do trimestre vêm da Genial e da imprensa.',
 '**Custo de extração do 3T25:** US$ 17,4 no release do 4T25; US$ 17,6 pela variação informada no 3T26.'],
 ['PRIO: ' ~ b.fonte('release do 4T25', u.r4) ~ ' e ' ~ b.fonte('release do 2T26', u.r2) ~ '.']) }}

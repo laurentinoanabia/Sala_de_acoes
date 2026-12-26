@@ -45,7 +45,7 @@ Na base desde 24/12/2026: demonstrações 2023–3T26 e indicadores com trilha d
 - Linha do tempo de 2026, com fontes: [Relatório Anual 2026](../../relatorios/anual/2026/USIM5_Relatorio_Anual_2026.pdf), seções 2 e 11.
 
 ## Fontes do boletim 3T26
-O release da Usiminas não foi lido; os números vêm de matérias e relatórios que o citam.
+O release da Usiminas não havia sido lido na primeira versão; os números vêm de matérias e relatórios que o citam.
 - Investir e Coçar (tabela 3T25/2T26/3T26, caixa líquido, consenso): https://investirecocaresocomecar.com.br/usim5-lucro-3-trimestre-2026/
 - XP (segmentos, CPV/t, perspectiva): https://conteudos.xpi.com.br/acoes/relatorios/usiminas-usim5-trimestre-fraco-com-perspectiva-desafiadora-a-frente-revisao-do-3t26/
 - BPMoney (reação, casas): https://bpmoney.com.br/mercado/acoes/usiminas-usim5-cai-7-balanco-fraco-3t26/
@@ -53,11 +53,16 @@ O release da Usiminas não foi lido; os números vêm de matérias e relatórios
 - Click Petróleo e Gás (importações, queda de 8,59%): https://clickpetroleoegas.com.br/usiminas-cai-8-59-lucro-3t26-aco-importado-phsn84
 - Indicadores (11/09/2026, antes do resultado): https://stockanalysis.com/quote/bvmf/USIM5/statistics/
 
-Pontos a conferir no release: capex, FCL e dívida bruta do trimestre, CPV/t (+2,4% x +3,3%), lucro de 12 meses
+Pontos que estavam em aberto na primeira versão: capex, FCL e dívida bruta do trimestre, CPV/t (+2,4% x +3,3%), lucro de 12 meses
 e PL de 30/09 para P/L e P/VP próprios.
 
 Atualização de 07/12/2026:
 - Cotação do dia do resultado (30/10, R$ 5,00): https://finance.yahoo.com (cotações diárias, lidas em 07/12/2026). O "mês anterior" do Monitor (R$ 5,15) é o fechamento de 03/11.
 
+Atualização de 25/12/2026 (release do 3T26 lido em 25/12/2026; boletim revisado e sem o selo):
+- Release: https://filemanager-cdn.mziq.com/published/5dcf459c-823d-4c02-ac4b-a2aa54a63486/315a34c3-b9e9-4f1f-b9ca-c065968a97c1
+- Resolvido: vendas de aço de 1.034 mil t (não 1.030); CPV/t de R$ 4.737 para R$ 4.849 (+2,4%); capex de R$ 285 mi; dívida bruta de R$ 6.276,5 mi; caixa livre de cerca de −R$ 36 mi.
+- Ainda em aberto: conclusão da compra pela Ternium.
+
 ## Relatório anual 2026
-[PDF](../../relatorios/anual/2026/USIM5_Relatorio_Anual_2026.pdf) (24/12/2026, em revisão da líder). Destaque: caixa líquido e ROIC de 4%; controle passa à Ternium. Conferir: data de conclusão da venda das ações da Nippon Steel.
+[PDF](../../relatorios/anual/2026/USIM5_Relatorio_Anual_2026.pdf) (revisado em 25/12/2026). Destaque: caixa líquido e ROIC de 4%; controle passa à Ternium. Conferir: data de conclusão da venda das ações da Nippon Steel.
