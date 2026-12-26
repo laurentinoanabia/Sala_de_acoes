@@ -42,7 +42,7 @@ As reservas provadas e prováveis (2P) são de 182,2 milhões de barris equivale
 ## 2. Linha do tempo de 2026
 
 {{ b.linha_tempo([
-['18/12/2025','Aprova R$ 300 mi em dividendos, em três parcelas até 2028','Dá previsibilidade ao acionista'],
+['18/12/2025','Aprova R$ 300 mi em dividendos, em três parcelas até 2028','R$ 1,02 por ação, com direito até 08/01/2026. Dá previsibilidade ao acionista'],
 ['Março','Guerra no Oriente Médio leva o Brent acima de US$ 100','RECV3 sobe menos que Petrobras e PRIO no mês: gás e travas limitam o ganho'],
 ['27/05','R$ 100 mi em juros sobre capital próprio','Primeiro pagamento do ano'],
 ['15/06','Acordo inicial entre Estados Unidos e Irã','RECV3 cai 6,5%'],
@@ -59,9 +59,11 @@ As reservas provadas e prováveis (2P) são de 182,2 milhões de barris equivale
 
 {{ b.acao([('2026-01-09',1),('2026-03-20',2),('2026-05-19',3),('2026-06-15',4),('2026-10-26',5),('2026-11-26',6),('2026-12-21',7)]) }}
 
-{{ b.movimentos([['2026-01-09','Não localizei causa'],['2026-03-20','Não localizei causa; petróleo volátil com a guerra'],['2026-05-19','Não localizei causa'],['2026-06-15','Acordo inicial entre Estados Unidos e Irã; Brent recua'],['2026-10-26','Tombo geral da bolsa, no dia em que começou a parada na Bahia'],['2026-11-26','Alta geral da bolsa'],['2026-12-21','Não localizei causa']]) }}
+{{ b.movimentos([['2026-01-09','Data ex do dividendo de R$ 1,02 por ação (com direito até 08/01). Sem esse ajuste, a ação teria subido cerca de 2%'],['2026-03-20','Não localizei causa; petróleo volátil com a guerra'],['2026-05-19','Data ex do JCP de R$ 0,34 por ação, que explica cerca de metade da queda; o resto, sem causa localizada'],['2026-06-15','Acordo inicial entre Estados Unidos e Irã; Brent recua'],['2026-10-26','Tombo geral da bolsa, no dia em que começou a parada na Bahia'],['2026-11-26','Alta geral da bolsa'],['2026-12-21','Não localizei causa']]) }}
 
-A ação chegou a R$ 14,30 em 10 de abril, no auge do petróleo, e a R$ 8,99 em 14 de dezembro. Em 26/10 caiu quase tanto quanto o índice, ao contrário de PRIO e Petrobras. É uma empresa menor, menos negociada e com parte grande da produção em gás vendido no país: **não serviu de proteção cambial quando o mercado precisou de uma.** Somando os cerca de R$ 300 milhões de proventos do ano, que equivalem a perto de R$ 1 por ação, a perda quase desaparece. É conta própria, sem reinvestimento.
+A ação chegou a R$ 14,30 em 10 de abril, no auge do petróleo, e a R$ 8,99 em 14 de dezembro. Em 26/10 caiu quase tanto quanto o índice, ao contrário de PRIO e Petrobras. É uma empresa menor, menos negociada e com parte grande da produção em gás vendido no país: **não serviu de proteção cambial quando o mercado precisou de uma.** 
+
+**Com os proventos, o ano foi positivo.** Quem entrou em 02/01 ganhou direito a R$ 1,71 por ação: o dividendo de R$ 1,02, com direito até 08/01, e dois JCP de R$ 0,34. Somados ao preço, dão {{ pct((P+1.0240+0.3407+0.3407)/entrada-1,1) }} em vez de {{ pct(P/entrada-1,1) }}. Duas das três parcelas do dividendo, de R$ 0,34 cada, só serão pagas em dezembro de 2027 e de 2028. Sem elas, o retorno é de {{ pct((P+1.0240/3+0.3407+0.3407)/entrada-1,1) }}. É conta própria, bruta de imposto e sem reinvestimento.
 
 {{ b.setor() }}
 
@@ -131,7 +133,7 @@ O mercado paga poucos dólares por barril de reserva e menos do que o valor cont
 
 ## 10. Diagnóstico e o que falta para fechar 2026
 
-{{ b.regua({'cresc_receita':'Menos volume e travas de preço','margem_ebitda':'Alta por natureza do negócio','roic':'Em queda desde 2023','dl_ebitda':'Dívida baixa','liq_corrente':'Caixa folgado','retorno':'Perto de zero com os proventos'}, 'Forte', 'Sem controvérsia relevante localizada; proventos previsíveis') }}
+{{ b.regua({'cresc_receita':'Menos volume e travas de preço','margem_ebitda':'Alta por natureza do negócio','roic':'Em queda desde 2023','dl_ebitda':'Dívida baixa','liq_corrente':'Caixa folgado','retorno':'Só preço; positivo com os proventos'}, 'Forte', 'Sem controvérsia relevante localizada; proventos previsíveis') }}
 
 {{ b.lados(['Dívida baixa e longa, com caixa folgado.','Proventos regulares, perto de 10% do valor de mercado no ano.','Travas perdem peso com petróleo mais baixo.','Menos obra própria com o contrato na UTG Catu.'],
 ['Produção em queda.','Custo de extração alto no Potiguar.','Capex menor pode acelerar o declínio.','Parada na Bahia pesa no 4T26.']) }}
@@ -165,5 +167,5 @@ O mercado paga poucos dólares por barril de reserva e menos do que o valor cont
 '**Custo por região.** O boletim do 3T26 trazia Potiguar a US$ 12 e Bahia a US$ 21, invertido em relação ao Safra. Adotei o Safra. O release traz só o total, de US$ 16,52; por isso a dúvida entre XP e Safra continua.',
 '**Travas:** 3,5 milhões de barris (Safra) ou 3,7 milhões (XP), em torno de US$ 63.',
 '**Capex do 3T26:** R$ 149 milhões no release e R$ 172 milhões no fluxo de caixa da CVM. Em nove meses, os trimestres do release somam R$ 519 milhões; a imprensa publicou R$ 537 milhões.',
-'**Parcelas do dividendo de dezembro de 2025:** três de R$ 100 milhões, em dezembro de 2026, 2027 e 2028, segundo o release. O anúncio de 24/11 deve ser a primeira; não li o comunicado que confirma.',
+'**Parcelas do dividendo de dezembro de 2025:** três de R$ 100 milhões, em dezembro de 2026, 2027 e 2028, segundo o release. O anúncio de 24/11 é a primeira, paga em 10/12 a quem tinha a ação em 08/01/2026 ([Visno Invest, 18/12/2025](https://visnoinvest.com.br/news/11036/petroreconcavo-recv3-aprova-r-300-mi-em-dividendos-r-1023968-por-acao-com-pagamentos-em-dezembro-de-2026-2027-e-2028) e [aviso de novembro](https://visnoinvest.com.br/news/16687/petroreconcavo-recv3-paga-r-03413-por-acao-em-dividendos-em-10-12)). A edição anterior deixou a queda de 09/01 sem causa e subestimou os proventos; corrigido em 26/12/2026.',
 '**EBITDA do 3T26:** R$ 379 milhões ajustado e R$ 360 milhões reportado, segundo o release, lido em 25/12/2026.']) }}
