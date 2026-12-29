@@ -1,4 +1,4 @@
-titulo: "As cinco escolhas da carteira: o que fica e o que troca"
+titulo: "As cinco escolhas da carteira: estudo e hipóteses de troca"
 area: fundamentalista
 tipo: Relatório
 data: 2026-12-26
@@ -6,24 +6,26 @@ destaque: true
 status: em revisão
 resumo: >-
   Análise da carteira de cinco ações do Setor Básico em 2026, comparada com as 20 empresas acompanhadas:
-  desempenho com proventos, risco, preço e uma proposta do que manter e do que trocar.
+  desempenho com proventos, risco, preço e hipóteses de troca em estudo. A carteira continua com as cinco.
 participacao:
   modalidade: individual
   papel: Definição da pergunta e do escopo da análise. Os números saem da base fundamentalista e do Monitor do setor.
-  nota: Cálculos, gráficos e primeira redação feitos com apoio do Claude (IA). O veredito é uma proposta para debate do grupo.
+  nota: Cálculos, gráficos e primeira redação feitos com apoio do Claude (IA). As hipóteses de troca são exercício de estudo.
 secoes:
   - titulo: A resposta curta
     texto: |
       Foram escolhas boas, mas não as melhores. Com proventos, a carteira rendeu **+11,5%** em 2026, até 23/12:
       acima do Ibovespa (+4,0%) e da média das 20 ações (+0,9%), abaixo do CDI (+13,75%).
 
-      | Ação | Retorno | Veredito | Por quê |
+      **A carteira continua com as cinco.** As trocas abaixo são hipóteses de estudo, não decisões.
+
+      | Ação | Retorno | Leitura do estudo | Por quê |
       |---|---|---|---|
-      | PRIO3 | +35,4% | Fica | Dobrou a produção e custa 3,8x o EBITDA |
-      | SBSP3 | +7,2% | Fica | Retorno de 14% sobre o capital; aposta de prazo longo |
-      | RECV3 | +5,9% | Fica, sob condição | Precisa sustentar cerca de 24 mil barris por dia |
-      | CSMG3 | +35,2% | Troca por GGBR4 | O preço correu na frente do lucro: 17,2x o de 12 meses |
-      | KLBN11 | −26,3% | Troca por UGPA3, no 4T26 | Retorno baixo e dívida de 3,5x o EBITDA, mas ainda protege a carteira |
+      | PRIO3 | +35,4% | Manter | Dobrou a produção e custa 3,8x o EBITDA |
+      | SBSP3 | +7,2% | Manter | Retorno de 14% sobre o capital; aposta de prazo longo |
+      | RECV3 | +5,9% | Manter, sob condição | Precisa sustentar cerca de 24 mil barris por dia |
+      | CSMG3 | +35,2% | Hipótese em estudo: GGBR4 no lugar | O preço correu na frente do lucro: 17,2x o de 12 meses |
+      | KLBN11 | −26,3% | Hipótese em estudo: UGPA3 no lugar, após o 4T26 | Retorno baixo e dívida de 3,5x o EBITDA, mas ainda protege a carteira |
   - titulo: As cinco diante das 20
     texto: |
       Com uma só ação da Petrobras, as cinco melhores do ano teriam sido Ultrapar, Petrobras, PRIO, Copasa e Metalúrgica
@@ -38,7 +40,7 @@ secoes:
     texto: |
       - A Gerdau depende da tarifa americana, e a Ultrapar já subiu 51% com margem acima do normal.
       - Bradesco BBI, XP e JPMorgan têm alvos para a Copasa acima do preço de 23/12.
-      - A redução de risco com as trocas aparece em 2026, mas não em 2024 e 2025.
+      - A redução de risco nas simulações aparece em 2026, mas não em 2024 e 2025.
       - Não há registro do motivo original das cinco escolhas, e um ano é amostra curta.
 
       Exercício acadêmico, sem recomendação de investimento.
