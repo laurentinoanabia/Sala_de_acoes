@@ -1,0 +1,91 @@
+# Área "Análise Fundamentalista": organização do glossário, do comparativo e dos relatórios anuais.
+# Lido por ferramentas/pesquisa.py. Fórmulas e textos dos indicadores vêm de ferramentas/fundamentos/calcular.py.
+
+# Relatórios anuais já aprovados pela líder; os outros aparecem no site com o selo "em revisão".
+relatorios_aprovados: [BRKM5]
+# Ticker que usa o relatório de outro (mesma companhia)
+relatorio_de: {PETR3: PETR4}
+# Empresa usada primeiro nos exemplos do glossário
+exemplo: [PRIO3]
+
+categorias:
+  - {id: rentabilidade, nome: Rentabilidade, indicadores: [roe, roic, roa],
+     texto: "Quanto a empresa ganha sobre o capital que usa."}
+  - {id: margens, nome: Margens, indicadores: [margem_bruta, margem_ebitda, margem_ebit, margem_liquida],
+     texto: "Quanto sobra de cada real de receita em cada etapa do resultado."}
+  - {id: endividamento, nome: Endividamento, indicadores: [dl_ebitda, dl_pl, divida_bruta, divida_liquida, endiv_geral, part_terceiros, comp_endiv, perfil_divida, imob_pl, imob_rnc],
+     texto: "Tamanho da dívida, prazo e peso sobre a geração de resultado e o capital próprio."}
+  - {id: liquidez, nome: Liquidez, indicadores: [liq_corrente, liq_seca, liq_geral, liq_imediata],
+     texto: "Capacidade de pagar as obrigações com os recursos disponíveis."}
+  - {id: valuation, nome: Valuation, indicadores: [p_l, p_vp, ev_ebitda, ev_ebit, p_sr, lpa, vpa, valor_mercado, ev],
+     texto: "Preço de mercado em relação a resultado e patrimônio. Mostra expectativa, não qualidade da empresa."}
+  - {id: dividendos, nome: Dividendos, indicadores: [dy, dy_declarado, payout],
+     texto: "Quanto do resultado e do preço volta ao acionista em dinheiro."}
+  - {id: eficiencia, nome: Eficiência operacional, indicadores: [giro_ativo, giro_estoques, pme, pmr, pmp, ciclo_operacional, ciclo_financeiro],
+     texto: "Uso dos ativos e prazos do ciclo da operação."}
+  - {id: crescimento, nome: Crescimento, indicadores: [cresc_receita, cresc_ebitda, cresc_ebit, cresc_lucro, cresc_pl, cresc_ativo, cresc_dl],
+     texto: "Variação contra o mesmo período do ano anterior."}
+  - {id: mercado, nome: Preço e risco, indicadores: [preco, retorno_12m, beta],
+     texto: "Comportamento da ação na bolsa."}
+
+siglas:
+  roe: ROE
+  roic: ROIC
+  roa: ROA
+  dl_ebitda: DL/EBITDA
+  dl_pl: DL/PL
+  p_l: P/L
+  p_vp: P/VP
+  ev_ebitda: EV/EBITDA
+  ev_ebit: EV/EBIT
+  p_sr: PSR
+  lpa: LPA
+  vpa: VPA
+  ev: EV
+  dy: DY
+  dy_declarado: DY
+  pme: PME
+  pmr: PMR
+  pmp: PMP
+
+# Regras do comparativo. Todo indicador entra em exatamente uma.
+# destaque: true = pode apontar maior e menor valor mesmo entre setores diferentes.
+comparacao:
+  ampla:
+    titulo: Comparável entre setores, com cuidado
+    destaque: true
+    texto: >-
+      A medida tem o mesmo sentido em qualquer setor, mas o resultado depende do ciclo e do risco de cada negócio.
+      Maior ou menor não quer dizer melhor empresa.
+    indicadores: [roe, roic, cresc_receita, cresc_ebitda, cresc_ebit, cresc_lucro, cresc_pl, cresc_ativo, cresc_dl,
+                  dy, dy_declarado, payout, retorno_12m, beta]
+  setor:
+    titulo: Compare só dentro do mesmo setor
+    texto: >-
+      Saneamento tem tarifa regulada, receita previsível e receita de construção na DRE; petróleo depende do preço do barril;
+      papel e celulose tem ativos florestais e ciclo longo. Margens, prazos e dívida em níveis diferentes são esperados.
+      Por isso maior e menor só são apontados entre empresas do mesmo setor.
+    indicadores: [roa, margem_bruta, margem_ebitda, margem_ebit, margem_liquida, dl_ebitda, dl_pl, endiv_geral, part_terceiros,
+                  comp_endiv, perfil_divida, imob_pl, imob_rnc, liq_corrente, liq_seca, liq_geral, liq_imediata,
+                  giro_ativo, giro_estoques, pme, pmr, pmp, ciclo_operacional, ciclo_financeiro]
+  valuation:
+    titulo: Múltiplo de mercado, compare só dentro do mesmo setor
+    texto: >-
+      Múltiplos dependem do crescimento, do risco e do lucro do momento de cada setor. Um múltiplo baixo pode ser desconto ou
+      risco maior. É uma relação entre preço e resultado, não uma nota de qualidade da empresa.
+    indicadores: [p_l, p_vp, ev_ebitda, ev_ebit, p_sr]
+  tamanho:
+    titulo: Valor absoluto, não mede desempenho
+    texto: >-
+      Valores em reais mostram o porte da empresa. Uma empresa maior não é, por isso, mais eficiente nem mais rentável.
+    indicadores: [divida_bruta, divida_liquida, preco, valor_mercado, ev, lpa, vpa]
+
+# Dimensões do comparativo: ids de indicadores ou de linhas das demonstrações
+dimensoes:
+  - {id: rentabilidade, nome: Rentabilidade, itens: [roe, roic, roa, margem_bruta, margem_ebitda, margem_ebit, margem_liquida]}
+  - {id: endividamento, nome: Endividamento, itens: [dl_ebitda, dl_pl, endiv_geral, comp_endiv, perfil_divida, liq_corrente]}
+  - {id: crescimento, nome: Crescimento, itens: [cresc_receita, cresc_ebitda, cresc_lucro, cresc_pl, cresc_dl]}
+  - {id: valuation, nome: Valuation, itens: [p_l, p_vp, ev_ebitda, ev_ebit, p_sr]}
+  - {id: eficiencia, nome: Eficiência operacional, itens: [giro_ativo, giro_estoques, pmr, pmp, ciclo_financeiro]}
+  - {id: dividendos, nome: Dividendos, itens: [dy, dy_declarado, payout]}
+  - {id: contabil, nome: Dados contábeis, itens: [receita_liquida, ebitda, ebit, lucro_liquido, fco, fcl, divida_bruta, divida_liquida, ativo_total, patrimonio_liquido]}

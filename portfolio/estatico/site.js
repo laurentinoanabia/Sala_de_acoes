@@ -85,7 +85,8 @@
   /* filtros dinâmicos: <div class="filtros" data-filtro-alvo="seletor"> com [data-filtro=chave] */
   document.querySelectorAll(".filtros[data-filtro-alvo]").forEach(function (f) {
     var itens = document.querySelectorAll(f.getAttribute("data-filtro-alvo"));
-    var ctrls = f.querySelectorAll("[data-filtro]"), cont = f.querySelector(".filtro-cont");
+    var ctrls = f.querySelectorAll("[data-filtro]"), cont = f.querySelector(".filtro-cont"),
+        vazio = f.getAttribute("data-vazio") ? document.querySelector(f.getAttribute("data-vazio")) : null;
     var params = new URLSearchParams(location.search);
     var mais = f.querySelector(".mais-filtros");
     if (mais && window.matchMedia("(max-width: 899px)").matches &&
@@ -99,10 +100,11 @@
           var k = c.getAttribute("data-filtro"), v = c.value.trim();
           if (!v) return;
           if (k === "texto") { if (norm(it.getAttribute("data-texto") || it.textContent).indexOf(norm(v)) < 0) ok = false; }
-          else if ((it.getAttribute("data-" + k) || "") !== v) ok = false;
+          else if ((it.getAttribute("data-" + k) || "").split("|").indexOf(v) < 0) ok = false; /* "a|b" = mais de um valor */
         });
         it.hidden = !ok; if (ok) n++;
       });
+      if (vazio) vazio.hidden = n > 0;
       if (cont) cont.textContent = n + (n === 1 ? " item" : " itens");
       var ativo = Array.prototype.some.call(ctrls, function (c) { return c.value.trim(); });
       /* esconde grupos (área, projeto) que ficaram vazios */
@@ -112,9 +114,9 @@
         g.hidden = !algum;
         if (g.tagName === "DETAILS") g.open = ativo || g.getAttribute("data-aberto") === "1";
       });
-      var p = new URLSearchParams();
-      ctrls.forEach(function (c) { if (c.value.trim()) p.set(c.getAttribute("data-filtro"), c.value.trim()); });
-      history.replaceState(null, "", p.toString() ? "?" + p.toString() : location.pathname);
+      var p = new URLSearchParams(location.search); /* mantém parâmetros de outros controles da página */
+      ctrls.forEach(function (c) { var k = c.getAttribute("data-filtro"); if (c.value.trim()) p.set(k, c.value.trim()); else p.delete(k); });
+      history.replaceState(null, "", (p.toString() ? "?" + p.toString() : location.pathname) + location.hash);
     }
     ctrls.forEach(function (c) { c.addEventListener(c.tagName === "INPUT" ? "input" : "change", aplicar); });
     aplicar();

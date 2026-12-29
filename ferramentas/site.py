@@ -12,7 +12,9 @@ Fontes de conteúdo (nada é duplicado; o site só lê):
   portfolio/conteudo/setores/*.yaml         estudos setoriais
   portfolio/conteudo/educacao-financeira.yaml
   portfolio/conteudo/documentos.yaml        metadados extras da biblioteca
+  portfolio/conteudo/pesquisa.yaml          glossário, comparativo e relatórios da área fundamentalista
   boletins/executivo/dados/*.yaml           uma página por empresa (todos os períodos)
+  relatorios/anual/<ANO>/conteudo/*.md      visão executiva das páginas de empresa (ferramentas/pesquisa.py)
   dados/base/<TICKER>/empresa.json          base fundamentalista CVM (ferramentas/base_fundamentalista.py)
   carteira/basico.csv, carteira/painel.md   composição e status
   empresas/<TICKER>/README.md               fontes e pontos em aberto
@@ -323,6 +325,10 @@ def svg_macd(serie: list[dict], ticker: str, sinais: list[tuple[str, str, float]
 # --------------------------------------------------------------------------- carga de dados
 
 class Site:
+    # usados por ferramentas/pesquisa.py (este arquivo não pode ser importado: `site` é nome da biblioteca padrão)
+    sem_acento = staticmethod(sem_acento)
+    para_data = staticmethod(para_data)
+
     def __init__(self, destino: Path):
         self.destino = destino
         self.cfg = ler_yaml(PORT / "site.yaml")
@@ -681,26 +687,16 @@ class Site:
             for b in e["boletins"]:
                 b["_grafico"] = svg_barras_linha(b.get("grafico"))
                 b["_analistas"] = b.get("analistas") or []
-            self.escrever(f"fundamentalista/{t}/", "empresa.html", f"{e['nome']} ({t})", "fundamentalista",
-                          f"Análise fundamentalista de {e['nome']} ({t}): boletins executivos, dados financeiros, múltiplos e fontes.",
-                          e=e)
-            texto = " ".join(" ".join(b.get("texto", {}).get("esquerda", []) + b.get("texto", {}).get("direita", []))
-                             + " " + str(b.get("indicacao", "")) for b in e["boletins"])
-            self.indexar(f"{e['nome']} ({t})", f"fundamentalista/{t}/", "fundamentalista", "Empresa",
-                         f"{e['subsetor']} {e['segmento']} {texto}", e["boletins"][0]["_data"].year if e["boletins"] and e["boletins"][0]["_data"] else None)
-        n_bol = len(self.boletins)
-        self.escrever("fundamentalista/", "fundamentalista.html", "Análise Fundamentalista", "fundamentalista",
-                      "Boletins executivos trimestrais das 20 empresas do Setor Básico da B3.",
-                      grupos=self.subsetores(), n_bol=n_bol)
-        self.indexar("Análise Fundamentalista", "fundamentalista/", "fundamentalista", "Seção",
-                     "boletins executivos empresas setor básico")
+        import pesquisa
+        pesquisa.construir(self)
 
     def pag_base(self):
         """Base fundamentalista (dados abertos da CVM): ferramentas/fundamentos/site_base.py."""
         from fundamentos import site_base
-        from fundamentos.calcular import INDICADORES
-        self.n_indicadores = len(INDICADORES)
+        self.n_indicadores = self.pesq.n_indicadores
         site_base.construir(self)
+        # o endereço antigo do comparativo só encaminha para o novo; não aparece na busca
+        self.indice = [i for i in self.indice if i["u"] != "fundamentalista/base/carteira/"]
 
     def pag_setores(self):
         for sid, s in self.setores.items():

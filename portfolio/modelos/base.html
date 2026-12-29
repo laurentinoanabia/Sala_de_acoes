@@ -12,9 +12,11 @@
 <link rel="icon" href="{{ rel }}estatico/marca.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{{ rel }}estatico/site.css">
 <script defer src="{{ rel }}estatico/site.js"></script>
+{% block cabeca %}{% endblock %}
 </head>
-<body data-rel="{{ rel }}" class="sec-{{ secao or 'inicio' }}">
+<body data-rel="{{ rel }}" class="sec-{{ secao or 'inicio' }}{% block classe %}{% endblock %}">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+{% block topo %}
 <header class="topo">
   <div class="topo-in">
     <a class="marca" href="{{ rel }}" aria-label="Início: {{ cfg.perfil.nome }}">{{ cfg.perfil.nome }}</a>
@@ -35,9 +37,11 @@
     </button>
   </div>
 </header>
+{% endblock %}
 <main id="conteudo">
 {% block conteudo %}{% endblock %}
 </main>
+{% block rodape %}
 <footer class="rodape">
   <div class="rodape-in">
     <div>
@@ -50,6 +54,7 @@
     </div>
   </div>
 </footer>
+{% endblock %}
 <div class="busca" id="busca" role="dialog" aria-modal="true" aria-label="Busca" hidden>
   <div class="busca-caixa">
     <div class="busca-topo">

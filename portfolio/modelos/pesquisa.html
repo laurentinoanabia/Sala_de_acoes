@@ -1,0 +1,39 @@
+{# Moldura da área "Análise Fundamentalista": cabeçalho, navegação e rodapé próprios. Estilo em estatico/pesquisa.css. #}
+{% extends "base.html" %}
+{% block cabeca %}<link rel="stylesheet" href="{{ rel }}estatico/pesquisa.css">
+<script defer src="{{ rel }}estatico/pesquisa.js"></script>{% endblock %}
+{% block classe %} pq{% endblock %}
+{% block topo %}
+{% set F = rel ~ 'fundamentalista/' %}
+<div class="pq-faixa"><div class="pq-larg">
+  <a href="{{ rel }}">Página inicial da Sala de Ações</a>
+  <span>Universidade Federal da Paraíba<span class="so-largo">, Centro de Ciências Sociais Aplicadas (CCSA)</span></span>
+</div></div>
+<header class="pq-topo"><div class="pq-larg">
+  <a class="pq-marca" href="{{ F }}"><strong>Sala de Ações</strong> <span>Análise Fundamentalista</span></a>
+  <nav class="pq-nav" aria-label="Análise Fundamentalista">
+    <ul id="menu">
+    {% for href, nome, sid in [('', 'Visão geral', 'inicio'), ('#empresas', 'Empresas', 'empresas'), ('boletins/', 'Boletins', 'boletins'), ('comparativo/', 'Comparativo', 'comparativo'), ('base/', 'Base de dados', 'base'), ('base/dicionario/', 'Indicadores', 'dicionario'), ('metodologia/', 'Metodologia', 'metodologia')] %}
+      <li><a href="{{ F }}{{ href }}"{% if (area or ('dicionario' if 'dicionario' in rota else 'base')) == sid %} aria-current="{{ 'true' if sid in ('empresas', 'base') and rota != 'fundamentalista/base/' else 'page' }}"{% endif %}>{{ nome }}</a></li>
+    {% endfor %}
+    </ul>
+  </nav>
+  <button class="btn-busca" type="button" data-abrir-busca aria-label="Buscar em todo o site (atalho /)">
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <button class="btn-menu" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</div></header>
+{% endblock %}
+{% block rodape %}
+{% set F = rel ~ 'fundamentalista/' %}
+<footer class="pq-rodape"><div class="pq-larg">
+  <div>
+    <p class="pq-rodape-t">Sala de Ações, Setor Básico</p>
+    <p>Universidade Federal da Paraíba, Centro de Ciências Sociais Aplicadas. Análise: {{ cfg.perfil.nome }}, líder do Setor Básico.</p>
+  </div>
+  <div>
+    <p>{{ cfg.sala_de_acoes.aviso }}</p>
+    <p>Dados contábeis: CVM (DFP e ITR). Cotações: fonte complementar. <a href="{{ F }}metodologia/">Metodologia e limites</a>. Páginas geradas em {{ hoje|data }} a partir do <a href="{{ site.repo_url }}">repositório da Sala de Ações</a>.</p>
+  </div>
+</div></footer>
+{% endblock %}
