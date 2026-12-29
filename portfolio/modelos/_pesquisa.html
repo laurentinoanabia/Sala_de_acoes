@@ -1,0 +1,27 @@
+{# Componentes da área fundamentalista #}
+{% macro caminho(itens, rel) -%}
+<nav class="pq-caminho" aria-label="Você está em"><ol>
+  {% for href, nome in [('fundamentalista/', 'Análise Fundamentalista')] + itens %}<li>{% if href %}<a href="{{ rel }}{{ href }}">{{ nome }}</a>{% else %}<span aria-current="page">{{ nome }}</span>{% endif %}</li>{% endfor %}
+</ol></nav>
+{%- endmacro %}
+
+{% macro situacao(x) -%}<span class="sit sit-{{ x.situacao[0] }}">{{ x.situacao[1] }}</span>{%- endmacro %}
+
+{% macro colunas(a) -%}
+{% if a %}<svg class="assinatura-rec" viewBox="0 0 {{ a.w }} {{ a.h }}" preserveAspectRatio="none" role="img" aria-label="{{ a.rotulo }}">
+{% for c in a.cols %}<rect x="{{ c.x }}" y="{{ c.y }}" width="{{ c.w }}" height="{{ c.h }}"{% if c.a == a.ano %} class="at"{% endif %}/>{% endfor %}
+</svg>{% endif %}
+{%- endmacro %}
+
+{% macro boletim_item(b, rel, arq) -%}
+{% set pdf = arq(b._pdf) if b._pdf else None %}
+<article class="bol" data-empresa="{{ b.ticker }}" data-periodo="{{ b._periodo }}" data-situacao="{{ 'revisao' if b.revisao else 'concluido' }}" data-grupo-c="{{ 'sim' if b._prioritaria else 'nao' }}" data-texto="{{ b._nome }} {{ b.ticker }} {{ b._periodo }}">
+  <p class="bol-per"><strong>{{ b._periodo }}</strong>{% if b._data %}<time datetime="{{ b._data }}">{{ b._data|data }}</time>{% endif %}</p>
+  <div>
+    <h3><a href="{{ rel }}fundamentalista/{{ b.ticker }}/?boletim={{ b._periodo }}#boletim">{{ b._nome }}</a> <span class="tk">{{ b.ticker }}</span></h3>
+    <p>{{ b._resumo|mdi }}</p>
+    {% if b.revisao %}<p class="nota">Em revisão: feito com imprensa e corretoras, sem o release da empresa.</p>{% endif %}
+  </div>
+  <p class="bol-acoes"><a class="bt" href="{{ rel }}fundamentalista/{{ b.ticker }}/?boletim={{ b._periodo }}#boletim" aria-label="Ler o boletim {{ b._periodo }} de {{ b._nome }}">Ler boletim</a>{% if pdf %} <a href="{{ pdf }}" target="_blank" rel="noopener" aria-label="Abrir PDF: {{ b._nome }} {{ b._periodo }}">Abrir PDF</a> <a href="{{ pdf }}" download aria-label="Baixar PDF: {{ b._nome }} {{ b._periodo }}">Baixar</a>{% else %} <span class="nota">PDF indisponível</span>{% endif %}</p>
+</article>
+{%- endmacro %}

@@ -200,6 +200,9 @@ fundamentalista/base/VALE3/
 fundamentalista/base/VBBR3/
 fundamentalista/base/carteira/
 fundamentalista/base/dicionario/
+fundamentalista/boletins/
+fundamentalista/comparativo/
+fundamentalista/metodologia/
 metodologia/
 metodologia/base-fundamentalista/
 metodologia/boletim-executivo/

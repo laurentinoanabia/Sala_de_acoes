@@ -1,57 +1,95 @@
-{% extends "base.html" %}
-{% from "_macros.html" import migalhas %}
+{% extends "pesquisa.html" %}
+{% from "_pesquisa.html" import situacao, colunas, boletim_item %}
 {% block conteudo %}
-<div class="largura">
-{{ migalhas([(None, 'Análise Fundamentalista')], rel) }}
-<header class="pagina-cab">
-  <p class="sobretitulo">Análise Fundamentalista</p>
-  <h1>Boletins executivos do Setor Básico</h1>
-  <p class="lead">{{ n_bol }} boletins de orientação acadêmica sobre as 20 empresas acompanhadas no Monitor 2026. Cada página reúne o boletim em texto, os dados financeiros, o gráfico, os múltiplos, as fontes e o PDF original.</p>
+{% set F = rel ~ 'fundamentalista/' %}
+<div class="pq-larg">
+<header class="abre">
+  <div class="abre-t">
+    <h1>Análise Fundamentalista</h1>
+    <p class="abre-sub">Inteligência financeira, análise de desempenho e acompanhamento das companhias.</p>
+  </div>
+  <div class="abre-d">
+    <p>O Setor Básico da Sala de Ações acompanha empresas da B3 em petróleo, mineração, siderurgia, papel, química, energia e saneamento. Aqui estão os boletins, os indicadores calculados com dados oficiais e os documentos de cada análise.</p>
+    <p class="acoes"><a class="bt bt-cheio" href="#empresas">Ver empresas</a> <a class="bt" href="{{ F }}boletins/">Ler boletins</a></p>
+  </div>
 </header>
 
-<div class="aviso-base">
-  <p><strong>Novo: base fundamentalista com dados da CVM.</strong> Balanço, DRE, fluxo de caixa e indicadores de 2023 a 2026, extraídos dos arquivos oficiais (DFP e ITR), com a origem de cada número. <a href="{{ rel }}fundamentalista/base/">Abrir a base</a> · <a href="{{ rel }}fundamentalista/base/dicionario/">Dicionário de indicadores</a></p>
-</div>
+<dl class="numeros-inst">
+  {% for n in p.numeros %}<div><dt>{{ n.r }}</dt><dd><strong{% if n.n|length > 4 %} class="longo"{% endif %}>{{ n.n }}</strong><span>{{ n.d }}</span></dd></div>{% endfor %}
+</dl>
 
-<div class="filtros" data-filtro-alvo="#tabela-empresas tbody tr">
-  <label>Subsetor <select data-filtro="subsetor"><option value="">Todos</option>{% for nome, emps in grupos %}<option>{{ nome }}</option>{% endfor %}</select></label>
-  <label>Situação <select data-filtro="status"><option value="">Todas</option><option value="revisao">Em revisão</option><option value="release">Release lido</option></select></label>
-  <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Empresa ou ticker"></label>
-  <p class="filtro-cont" aria-live="polite"></p>
-</div>
+<nav class="acessos" aria-label="Áreas da pesquisa">
+  <a href="#empresas"><strong>Empresas analisadas</strong><span>{{ p.empresas|length }} ações, com carteira prioritária de {{ p.prioritarias|length }}.</span></a>
+  <a href="{{ F }}comparativo/"><strong>Comparativo da carteira</strong><span>As {{ p.prioritarias|length }} prioritárias lado a lado, por indicador e período.</span></a>
+  <a href="{{ F }}base/"><strong>Base fundamentalista</strong><span>Demonstrações da CVM, com a conta e o documento de cada número.</span></a>
+  <a href="{{ F }}base/dicionario/"><strong>Indicadores financeiros</strong><span>{{ p.n_indicadores }} indicadores com fórmula, leitura e exemplo.</span></a>
+  <a href="{{ F }}metodologia/"><strong>Metodologia e documentação</strong><span>Fontes, critérios, divergências conhecidas e limites.</span></a>
+</nav>
 
-<div class="tabela-rolagem">
-<table class="tabela tabela-empresas" id="tabela-empresas">
-  <caption class="vh">Empresas do Setor Básico e último boletim</caption>
-  <thead><tr><th scope="col">Empresa</th><th scope="col">Subsetor</th><th scope="col">Último boletim</th><th scope="col" class="n">Cotação de ref.</th><th scope="col" class="n">Desde 31/12/2025</th><th scope="col" class="n">P/L</th><th scope="col" class="n">P/VP</th><th scope="col" class="n">DY</th><th scope="col">Situação</th></tr></thead>
-  <tbody>
-  {% for nome, emps in grupos %}{% for e in emps %}{% set b = e.boletins[0] if e.boletins else None %}
-  <tr data-subsetor="{{ e.subsetor }}" data-status="{{ 'revisao' if b and b.revisao else 'release' }}" data-texto="{{ e.nome }} {{ e.ticker }}">
-    <th scope="row"><a href="{{ rel }}fundamentalista/{{ e.ticker }}/"><span class="ticker">{{ e.ticker }}</span> {{ e.nome }}</a></th>
-    <td>{{ e.subsetor }}</td>
-    <td>{% if b %}{{ b._periodo }}{% if e.boletins|length > 1 %} <small>(+{{ e.boletins|length - 1 }})</small>{% endif %}{% else %}—{% endif %}</td>
-    <td class="n">{% if e.cotacao %}R$ {{ e.cotacao|num(2) }} <small>{{ e.cotacao_data[:5] }}</small>{% else %}—{% endif %}</td>
-    <td class="n {{ 'pos' if e.var_entrada and e.var_entrada > 0 else 'neg' if e.var_entrada else '' }}">{% if e.var_entrada is not none %}{{ e.var_entrada|num(1, true) }}%{% else %}—{% endif %}</td>
-    <td class="n">{{ e.multiplos.pl if e.multiplos else '—' }}</td>
-    <td class="n">{{ e.multiplos.pvp if e.multiplos else '—' }}</td>
-    <td class="n">{{ e.multiplos.dy if e.multiplos else '—' }}</td>
-    <td>{% if b and b.revisao %}<span class="selo selo-em-revisão">Em revisão</span>{% elif b %}<span class="selo selo-concluída">Release lido</span>{% endif %}</td>
-  </tr>
-  {% endfor %}{% endfor %}
-  </tbody>
-</table>
-</div>
-<p class="nota">Cotação de referência: fechamento do pregão seguinte ao resultado. Variação desde a entrada na carteira (31/12/2025): cálculo próprio. P/L, P/VP e DY: estimativas próprias, com a base descrita na nota de cada boletim. "Em revisão": boletim feito com imprensa e corretoras, sem o release de RI. Exercício acadêmico, sem recomendação de investimento.</p>
+<section class="sec" id="empresas" aria-labelledby="t-prio">
+  <div class="sec-cab"><h2 id="t-prio">Carteira prioritária</h2>
+  <p>As cinco companhias com cobertura mais próxima. As colunas mostram a receita líquida de cada trimestre desde {{ p.prioritarias[0].assinatura.ini if p.prioritarias and p.prioritarias[0].assinatura else '2023' }}; as mais escuras são de {{ p.numeros[3].n[-2:]|int + 2000 }}.</p></div>
+  <div class="prioritarias">
+  {% for x in p.prioritarias %}
+    <article class="prio">
+      <p class="prio-id"><span class="tk">{{ x.ticker }}</span> <span>{{ x.subsetor }}</span></p>
+      <h3><a href="{{ F }}{{ x.ticker }}/">{{ x.nome }}</a></h3>
+      {{ colunas(x.assinatura) }}
+      {% if x.descricao %}<p class="prio-desc">{{ x.descricao }}</p>{% else %}<p class="prio-desc elab">Descrição em elaboração.</p>{% endif %}
+      <dl>
+        <div><dt>Situação</dt><dd>{{ situacao(x) }}</dd></div>
+        <div><dt>Boletim</dt><dd>{{ x.boletim._periodo ~ ' disponível' if x.boletim else 'Não disponível' }}</dd></div>
+        <div><dt>Atualização</dt><dd>{{ x.datas[0][0]|data if x.datas else '—' }}</dd></div>
+      </dl>
+      <p class="prio-ver" aria-hidden="true">Ver análise</p>
+    </article>
+  {% endfor %}
+  </div>
+</section>
 
-<section class="secao">
-  <h2>Estrutura de cada estudo</h2>
-  <ol class="etapas">
-    <li><strong>Apresentação da empresa</strong> — segmento, modelo de negócio, relações com investidores.</li>
-    <li><strong>Análise setorial</strong> — subsetor, métricas que movem o resultado, link para o estudo do setor.</li>
-    <li><strong>Análise financeira</strong> — receita, EBITDA, margens, lucro reportado e ajustado, dívida e caixa.</li>
-    <li><strong>Valuation</strong> — P/L, P/VP, dividend yield e LPA, com premissas.</li>
-    <li><strong>Conclusão</strong> — indicação acadêmica, riscos e o que acompanhar.</li>
-  </ol>
+<section class="sec" id="todas" aria-labelledby="t-todas">
+  <div class="sec-cab"><h2 id="t-todas">Todas as empresas</h2>
+  <p>{{ p.empresas|length }} ações acompanhadas no Monitor 2026, em {{ subs|length }} subsetores.</p></div>
+  <div class="filtros" data-filtro-alvo="#tabela-empresas tbody tr" data-vazio="#sem-empresas">
+    <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Nome ou ticker"></label>
+    <label>Setor <select data-filtro="subsetor"><option value="">Todos</option>{% for s in subs %}<option>{{ s }}</option>{% endfor %}</select></label>
+    <label>Análise <select data-filtro="status"><option value="">Todas</option><option value="concluida">Concluída</option><option value="revisao">Em revisão</option><option value="elaboracao">Em elaboração</option></select></label>
+    <label>Boletim <select data-filtro="boletim"><option value="">Todos</option>{% for q in p.periodos %}<option value="{{ q }}">Com boletim {{ q }}</option>{% endfor %}<option value="nenhum">Sem boletim</option></select></label>
+    <label>Grupo <select data-filtro="carteira"><option value="">Todas</option><option value="sim">Carteira prioritária</option><option value="nao">Demais empresas</option></select></label>
+    <label>Ordem <select data-ordenar="#tabela-empresas tbody"><option value="nome">Nome, de A a Z</option><option value="ticker">Ticker</option><option value="subsetor">Setor</option><option value="atualizado" data-desc>Atualização mais recente</option></select></label>
+    <p class="filtro-cont" aria-live="polite"></p>
+  </div>
+  <div class="tabela-rolagem">
+  <table class="tabela tabela-cartoes" id="tabela-empresas">
+    <caption class="vh">Empresas do Setor Básico, situação da análise e último boletim</caption>
+    <thead><tr><th scope="col">Empresa</th><th scope="col">Setor</th><th scope="col">Análise</th><th scope="col">Boletim</th><th scope="col" class="n">Cotação de ref.</th><th scope="col" class="n">Desde 31/12/2025</th><th scope="col" class="n">P/L</th><th scope="col" class="n">P/VP</th><th scope="col" class="n">DY</th><th scope="col" class="n">Atualização</th></tr></thead>
+    <tbody>
+    {% for x in (p.prioritarias + p.demais)|sort(attribute='nome') %}{% set e = x.e %}{% set b = x.boletim %}
+    <tr data-subsetor="{{ x.subsetor }}" data-status="{{ x.situacao[0] }}" data-boletim="{{ e.boletins|map(attribute='_periodo')|join('|') or 'nenhum' }}" data-carteira="{{ 'sim' if x.prioritaria else 'nao' }}" data-texto="{{ x.nome }} {{ x.ticker }}" data-nome="{{ site.sem_acento(x.nome) }} {{ x.ticker }}" data-ticker="{{ x.ticker }}" data-atualizado="{{ x.datas[0][0] if x.datas else '' }}">
+      <th scope="row"><a href="{{ F }}{{ x.ticker }}/">{{ x.nome }}</a> <span class="tk">{{ x.ticker }}</span></th>
+      <td data-r="Setor">{{ x.subsetor }}</td>
+      <td data-r="Análise">{{ situacao(x) }}</td>
+      <td data-r="Boletim">{{ e.boletins|map(attribute='_periodo')|join(' e ') or '—' }}</td>
+      <td class="n" data-r="Cotação de ref.">{% if e.cotacao %}R$ {{ e.cotacao|num(2) }} <small>{{ e.cotacao_data[:5] }}</small>{% else %}—{% endif %}</td>
+      <td class="n" data-r="Desde 31/12/2025">{% if e.var_entrada is not none and e.var_entrada is defined %}{{ e.var_entrada|num(1, true) }}%{% else %}—{% endif %}</td>
+      <td class="n" data-r="P/L">{{ e.multiplos.pl if e.multiplos else '—' }}</td>
+      <td class="n" data-r="P/VP">{{ e.multiplos.pvp if e.multiplos else '—' }}</td>
+      <td class="n" data-r="DY">{{ e.multiplos.dy if e.multiplos else '—' }}</td>
+      <td class="n" data-r="Atualização">{{ x.datas[0][0]|data if x.datas else '—' }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="vazio-filtro" id="sem-empresas" hidden>Nenhuma empresa com esses filtros. Limpe a busca ou escolha outro setor.</p>
+  <p class="nota">Cotação de referência: fechamento do pregão seguinte ao resultado do boletim. Variação desde a entrada na carteira (31/12/2025): cálculo próprio. P/L, P/VP e DY: estimativas do boletim, com a base descrita na nota de cada um; podem diferir dos múltiplos da base CVM, que usam 12 meses e cotação mais recente. A situação se refere ao último boletim: "em revisão" quando foi feito com imprensa e corretoras, sem o release da empresa; "concluída" quando o release foi lido. Atualização: data do material mais recente da empresa. Exercício acadêmico, sem recomendação de investimento.</p>
+</section>
+
+<section class="sec" aria-labelledby="t-bol">
+  <div class="sec-cab"><h2 id="t-bol">Boletins Executivos</h2>
+  <p>Uma página por empresa e trimestre, com resultado, múltiplos e conclusão. Os da carteira prioritária em {{ p.periodos[0] }}:</p></div>
+  <div class="bols">{% for x in p.prioritarias if x.boletim %}{{ boletim_item(x.boletim, rel, arq) }}{% endfor %}</div>
+  <p class="acoes"><a class="bt" href="{{ F }}boletins/">Ver os {{ p.boletins|length }} boletins</a></p>
 </section>
 </div>
 {% endblock %}

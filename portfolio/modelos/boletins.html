@@ -1,0 +1,33 @@
+{% extends "pesquisa.html" %}
+{% from "_pesquisa.html" import caminho, boletim_item %}
+{% block conteudo %}
+<div class="pq-larg">
+{{ caminho([(None, 'Boletins Executivos')], rel) }}
+<header class="cab">
+  <h1>Boletins Executivos</h1>
+  <p class="cab-sub">{{ p.boletins|length }} boletins de orientação acadêmica, uma página por empresa e trimestre. O texto está no site e o PDF original fica disponível para abrir ou baixar.</p>
+</header>
+<div class="filtros" data-filtro-alvo="#lista-boletins .bol" data-vazio="#sem-boletins">
+  <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Empresa ou ticker"></label>
+  <label>Empresa <select data-filtro="empresa"><option value="">Todas</option>{% for x in (p.prioritarias + p.demais)|sort(attribute='nome') if x.boletim %}<option value="{{ x.ticker }}">{{ x.nome }} ({{ x.ticker }})</option>{% endfor %}</select></label>
+  <label>Período <select data-filtro="periodo"><option value="">Todos</option>{% for q in p.periodos %}<option>{{ q }}</option>{% endfor %}</select></label>
+  <label>Situação <select data-filtro="situacao"><option value="">Todas</option><option value="concluido">Concluído</option><option value="revisao">Em revisão</option></select></label>
+  <label>Grupo <select data-filtro="grupo-c"><option value="">Todos</option><option value="sim">Carteira prioritária</option><option value="nao">Demais empresas</option></select></label>
+  <p class="filtro-cont" aria-live="polite"></p>
+</div>
+<div class="bols" id="lista-boletins">{% for b in p.boletins %}{{ boletim_item(b, rel, arq) }}{% endfor %}</div>
+<p class="vazio-filtro" id="sem-boletins" hidden>Nenhum boletim com esses filtros. Escolha outro período ou empresa.</p>
+
+<section class="sec" id="anuais" aria-labelledby="t-anuais">
+  <div class="sec-cab"><h2 id="t-anuais">Relatórios anuais</h2>
+  <p>Estudo mais longo de cada companhia: o ano, a operação, o caixa, as controvérsias e o diagnóstico. A visão executiva das páginas de empresa vem deles.</p></div>
+  <ul class="lista-anuais">
+  {% for x in p.prioritarias + p.demais if x.rel and x.rel.pdf and x.rel.de == x.ticker %}
+    <li><span><strong>{{ x.nome }}</strong> <span class="tk">{{ x.ticker }}</span> <small>{{ x.rel.ano }}, {{ 'aprovado' if x.rel.aprovado else 'em revisão' }}</small></span> <span><a href="{{ arq(x.rel.pdf) }}" target="_blank" rel="noopener" aria-label="Abrir relatório anual de {{ x.nome }} (PDF)">Abrir PDF</a> <a href="{{ arq(x.rel.pdf) }}" download aria-label="Baixar relatório anual de {{ x.nome }} (PDF)">Baixar</a></span></li>
+  {% endfor %}
+  </ul>
+  <p class="nota">O relatório da Petrobras vale para PETR3 e PETR4, que são da mesma companhia.</p>
+</section>
+<p class="nota">Exercício acadêmico, sem recomendação de investimento.</p>
+</div>
+{% endblock %}

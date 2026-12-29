@@ -2,8 +2,8 @@
 
 Base de dados padronizada, histórica e auditável das 20 ações do Setor Básico, construída a partir dos
 dados abertos da CVM (DFP e ITR). Este documento descreve **de onde vem cada número, como ele é
-calculado e o que ainda falta decidir**. A metodologia está em fase de **piloto com a Sabesp (SBSP3)**:
-nenhuma outra empresa é processada antes da validação do piloto pela líder do setor.
+calculado e o que ainda falta decidir**. O piloto foi a Sabesp (SBSP3, seção 8);
+as 20 ações já estão na base.
 
 > Regra de ouro: nenhum valor é inventado, estimado ou preenchido à mão. Se a CVM não traz o dado, a
 > célula fica vazia e o motivo aparece na trilha.
@@ -199,7 +199,7 @@ ticker (ex.: PN, units), registre as classes em `config/empresas.yaml`; rode `pr
 
 ## 7. Indicadores
 
-São 49 indicadores em seis grupos (liquidez; endividamento e estrutura de capital; rentabilidade;
+São 49 indicadores calculados pela base (o site soma a dívida líquida/PL, feita em `ferramentas/pesquisa.py`) em seis grupos (liquidez; endividamento e estrutura de capital; rentabilidade;
 eficiência operacional; crescimento; mercado), cada um com nome, fórmula, insumos, resultado, período,
 interpretação e observações. O [dicionário](https://laurentinoanabia.github.io/Sala_de_acoes/fundamentalista/base/dicionario/) é gerado a partir do
 mesmo código que calcula os números. Clicar num indicador na página da empresa mostra os insumos usados.
@@ -253,9 +253,9 @@ dos valores.
 
 ## 10. Próximos passos
 
-Uma empresa por dia (seção 9): acrescentar o ticker em `_processar` de `config/empresas.yaml`,
-revisar os alertas e ajustar as regras de busca onde o CAPEX ou os dividendos não forem
-identificados. O comparativo das cinco empresas da carteira está em `fundamentalista/base/carteira/`
-(gerado por `ferramentas/fundamentos/site_base.py` quando as cinco estão na base).
+As 20 ações já entraram. A cada atualização: revisar os alertas e ajustar as regras de busca onde o
+CAPEX ou os dividendos não forem identificados. O comparativo das cinco empresas da carteira está em
+`fundamentalista/comparativo/` (gerado por `ferramentas/pesquisa.py`); o endereço antigo,
+`fundamentalista/base/carteira/`, só encaminha para ele.
 
 *Exercício acadêmico, sem recomendação de investimento.*

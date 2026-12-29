@@ -1,35 +1,52 @@
-{% extends "base.html" %}
-{% from "_macros.html" import migalhas %}
+{% extends "pesquisa.html" %}
+{% from "_pesquisa.html" import caminho %}
 {% block conteudo %}
-<div class="largura">
-{{ migalhas([('fundamentalista/', 'Fundamentalista'), ('fundamentalista/base/', 'Base CVM'), (None, 'Dicionário')], rel) }}
-<header class="pagina-cab">
-  <p class="sobretitulo">Base fundamentalista · Metodologia</p>
-  <h1>Dicionário de indicadores</h1>
-  <p class="lead">Fórmula, leitura, interpretação econômica e observações de cada indicador. Esta página é gerada a partir do mesmo código que calcula os números, então nunca fica desatualizada em relação à base.</p>
+{% set p = site.pesq %}{% set glossario = p.glossario() %}{% set F = rel ~ 'fundamentalista/' %}
+<div class="pq-larg">
+{{ caminho([(None, 'Indicadores financeiros')], rel) }}
+<header class="cab">
+  <h1>Indicadores financeiros</h1>
+  <p class="cab-sub">{{ p.n_indicadores }} indicadores com fórmula, interpretação, exemplo e limites. As fórmulas desta página são as mesmas que calculam os números do site.</p>
 </header>
-<nav class="sumario" aria-label="Grupos">{% for g, itens in grupos %}<a href="#g{{ loop.index }}">{{ g }}</a>{% endfor %}<a href="#contas">Contas padronizadas</a></nav>
-{% for g, itens in grupos %}
-<section class="bloco" id="g{{ loop.index }}">
-  <h2>{{ g }}</h2>
-  <dl class="dicionario">
-  {% for i in itens %}
-    <div id="ind-{{ i.id }}">
-      <dt>{{ i.nome }} <span class="selo">{{ i.un }}</span> <span class="selo">{{ i.leitura }}</span></dt>
-      <dd><p class="formula">{{ i.formula }}</p><p>{{ i.interpretacao }}</p>{% if i.obs %}<p class="nota">{{ i.obs }}</p>{% endif %}
-      <p class="nota">Calculado em: {{ i.aplica|sort|join(', ')|replace('ltm', '12 meses (LTM)')|replace('trimestre', 'trimestre isolado') }}.</p></dd>
+<div class="filtros" data-filtro-alvo="#glossario .glos" data-vazio="#sem-ind">
+  <label class="filtro-texto">Buscar <input type="search" data-filtro="texto" placeholder="Nome, sigla ou fórmula"></label>
+  <label>Categoria <select data-filtro="categoria"><option value="">Todas</option>{% for c in glossario %}<option value="{{ c.id }}">{{ c.nome }}</option>{% endfor %}</select></label>
+  <p class="filtro-cont" aria-live="polite"></p>
+</div>
+<div id="glossario">
+{% for c in glossario %}
+<section class="glos-cat" data-grupo aria-labelledby="cat-{{ c.id }}">
+  <div class="sec-cab"><h2 id="cat-{{ c.id }}">{{ c.nome }}</h2><p>{{ c.texto }}</p></div>
+  {% for i in c.itens %}
+  <details class="glos" id="ind-{{ i.d.id }}" data-categoria="{{ c.id }}" data-texto="{{ i.d.nome }} {{ i.sigla }} {{ i.d.formula }} {{ c.nome }}">
+    <summary><h3>{{ i.d.nome }}{% if i.sigla and i.sigla not in i.d.nome %} <small>{{ i.sigla }}</small>{% endif %}</h3><span>{{ i.d.interpretacao }}</span></summary>
+    <div class="glos-corpo">
+      <dl>
+        <div><dt>Fórmula</dt><dd class="formula">{{ i.d.formula }}</dd></div>
+        <div><dt>Interpretação</dt><dd>{{ i.d.interpretacao }} {% if i.d.leitura.startswith(('maior', 'menor')) %}Leitura usual: {{ i.d.leitura }}, mantido o resto igual.{% else %}Leitura: {{ i.d.leitura }}.{% endif %}</dd></div>
+        {% if i.exemplo %}<div><dt>Exemplo real</dt><dd><a href="{{ F }}{{ i.exemplo.ticker }}/#indicadores">{{ i.exemplo.nome }}</a>, {{ i.exemplo.ref }}: <strong>{{ i.exemplo.valor }}</strong>.
+          <table class="insumos"><caption class="vh">Insumos do cálculo</caption><tbody>{% for n, v in i.exemplo.ins %}<tr><th scope="row">{{ n }}</th><td class="n">{{ v }}</td></tr>{% endfor %}</tbody></table>
+          <span class="nota">Valores em dinheiro em R$ mil.</span></dd></div>{% endif %}
+        <div><dt>Limites</dt><dd>{% if i.d.obs %}{{ i.d.obs }} {% endif %}<strong>{{ i.comparacao.titulo }}.</strong> {{ i.comparacao.texto }}</dd></div>
+        <div><dt>Calculado em</dt><dd>{{ i.d.aplica|sort|join(', ')|replace('ltm', '12 meses')|replace('trimestre', 'trimestre isolado')|replace('anual', 'exercício')|replace('atual', 'data atual') }}. Unidade: {{ i.d.un }}.</dd></div>
+        {% if i.vals %}<div><dt>Nas empresas</dt><dd class="glos-emp">{% for v in i.vals|sort(attribute='prio', reverse=true) %}<a href="{{ F }}{{ v.ticker }}/#indicadores"{% if v.prio %} class="pr"{% endif %}>{{ v.ticker }} <span>{{ v.t }}</span></a>{% endfor %}</dd></div>{% endif %}
+      </dl>
     </div>
+  </details>
   {% endfor %}
-  </dl>
 </section>
 {% endfor %}
-<section class="bloco" id="contas">
-  <h2>Contas padronizadas</h2>
-  <p>Como cada linha das demonstrações é montada a partir do plano de contas da CVM. "Conta" = código fixo da CVM; "busca" = soma de subcontas livres identificadas pela descrição (as contas encontradas ficam registradas na trilha de cada período).</p>
+</div>
+<p class="vazio-filtro" id="sem-ind" hidden>Nenhum indicador com esse termo. Tente a sigla (ROE, DY) ou outra categoria.</p>
+
+<section class="sec" id="contas" aria-labelledby="t-contas">
+  <div class="sec-cab"><h2 id="t-contas">Contas padronizadas</h2>
+  <p>Como cada linha das demonstrações é montada a partir do plano de contas da CVM. "Conta" é o código fixo da CVM; "busca" é a soma de subcontas livres identificadas pela descrição.</p></div>
+  <details class="dobra"><summary>Ver as {{ contas|length }} contas e regras</summary>
   <div class="tabela-rolagem"><table class="tabela">
     <thead><tr><th scope="col">Linha</th><th scope="col">Demonstração</th><th scope="col">Natureza</th><th scope="col">Regra</th></tr></thead>
     <tbody>{% for c in contas %}<tr><th scope="row">{{ c.nome }}</th><td>{{ c.demonstracao }}</td><td>{{ c.natureza }}</td><td class="regra">{{ c.regra }}</td></tr>{% endfor %}</tbody>
-  </table></div>
+  </table></div></details>
 </section>
 </div>
 {% endblock %}

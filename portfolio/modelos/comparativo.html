@@ -1,0 +1,64 @@
+{% extends "pesquisa.html" %}
+{% from "_pesquisa.html" import caminho %}
+{% block conteudo %}
+{% set F = rel ~ 'fundamentalista/' %}
+<div class="pq-larg" id="comparativo">
+{{ caminho([(None, 'Comparativo da Carteira')], rel) }}
+<header class="cab">
+  <h1>Comparativo da Carteira</h1>
+  <p class="cab-sub">As cinco empresas prioritárias pelos mesmos critérios de cálculo. Escolha as empresas, o indicador e o período.</p>
+</header>
+
+<form class="painel-ctrl" data-cmp hidden>
+  <fieldset class="cmp-emp"><legend>Empresas</legend>
+    {% for tk in dados.ordem %}<label class="cor-{{ loop.index }}"><input type="checkbox" name="e" value="{{ tk }}" checked> <span>{{ dados.empresas[tk].nome }} <small>{{ tk }}</small></span></label>{% endfor %}
+  </fieldset>
+  <div class="cmp-sel">
+    <label>Dimensão <select name="d">{% for d in dados.dimensoes %}<option value="{{ d.id }}">{{ d.nome }}</option>{% endfor %}</select></label>
+    <label>Indicador <select name="i"></select></label>
+    <label>Tipo de período <select name="t"><option value="ltm">12 meses</option><option value="anual">Exercício (anual)</option><option value="trimestre">Trimestre isolado</option></select></label>
+    <label>Período <select name="p"></select></label>
+  </div>
+</form>
+
+<div data-cmp-saida hidden>
+  <section class="sec cmp-topo" aria-labelledby="cmp-t">
+    <div class="sec-cab"><h2 id="cmp-t" data-cmp-titulo></h2><p data-cmp-desc></p></div>
+    <p class="cmp-regra" data-cmp-regra></p>
+    <div data-cmp-barras aria-live="polite"></div>
+  </section>
+  <section class="sec" aria-labelledby="cmp-h"><div class="sec-cab"><h2 id="cmp-h">Histórico</h2><p data-cmp-hist-desc></p></div><div data-cmp-hist></div></section>
+  <section class="sec" aria-labelledby="cmp-b"><div class="sec-cab"><h2 id="cmp-b" data-cmp-tab-t></h2><p data-cmp-tab-desc></p></div><div data-cmp-tabela></div>
+  <p class="acoes"><button type="button" class="bt" data-cmp-csv>Baixar tabela (CSV)</button></p></section>
+</div>
+<div class="erro" data-cmp-erro hidden></div>
+
+<noscript><p class="nota">A seleção interativa precisa de JavaScript. Abaixo, todos os indicadores nos últimos 12 meses.</p></noscript>
+<div data-cmp-estatica>
+{% for d in estatica %}
+<section class="sec"><h2>{{ d.nome }}</h2>
+<div class="tabela-rolagem"><table class="tabela tabela-num fixa"><thead><tr><th scope="col">12 meses até o {{ dados.referencia }}</th>{% for tk in dados.ordem %}<th scope="col" class="n">{{ tk }}</th>{% endfor %}</tr></thead>
+<tbody>{% for l in d.rows %}<tr><th scope="row">{{ l.n }}</th>{% for v in l.cel %}<td class="n">{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div></section>
+{% endfor %}
+</div>
+
+<section class="sec" id="como-ler" aria-labelledby="t-ler">
+  <div class="sec-cab"><h2 id="t-ler">Como ler este comparativo</h2></div>
+  <div class="visao">
+    <div class="prosa"><h3>O que pode ser comparado</h3>
+    {% for k, v in dados.regras.items() %}<p><strong>{{ v.titulo }}.</strong> {{ v.texto }}</p>{% endfor %}</div>
+    <div class="prosa"><h3>Natureza de cada número</h3>
+    <ul>
+      <li><strong>Dado contábil:</strong> linha publicada na demonstração enviada à CVM.</li>
+      <li><strong>Indicador calculado:</strong> conta feita pela base com linhas da CVM, com fórmula no <a href="{{ F }}base/dicionario/">glossário</a>.</li>
+      <li><strong>Indicador de mercado:</strong> combina dados da CVM com a cotação, que vem de fonte complementar.</li>
+      <li><strong>Interpretação do analista:</strong> não entra nesta página. Está nos <a href="{{ F }}boletins/">boletins</a> e na conclusão de cada empresa.</li>
+    </ul>
+    <h3>Particularidades das empresas</h3>
+    <ul>{% for tk in dados.ordem %}{% if dados.empresas[tk].nota %}<li><strong>{{ dados.empresas[tk].nome }}:</strong> {{ dados.empresas[tk].nota }}</li>{% endif %}{% endfor %}</ul></div>
+  </div>
+  <p class="nota">"Maior" e "menor" descrevem o valor, não a qualidade da empresa. ‡ = prejuízo, patrimônio ou base negativa: a leitura usual não vale e o valor fica fora do destaque. Exercício acadêmico, sem recomendação de investimento.</p>
+</section>
+</div>
+<script type="application/json" id="dados-cmp">{{ dados|jsonseg }}</script>
+{% endblock %}

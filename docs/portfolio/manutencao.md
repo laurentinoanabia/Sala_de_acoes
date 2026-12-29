@@ -10,7 +10,9 @@ CSV ou adiciona PDFs, e o site se refaz sozinho a cada push no `main`.
 | Novo boletim em `boletins/executivo/dados/<TICKER>_<PERÍODO>.yaml` + PDF em `boletins/<PERÍODO>/` | Nova aba de período na página da empresa, PDF na biblioteca, contadores da página inicial, tabela de múltiplos |
 | PDF, PPTX, DOCX, `.md` ou `.html` novo em `materiais/` | Entrada na biblioteca (tipo deduzido pela pasta) e página de visualização; páginas `.html` abrem numa janela isolada, sem alteração |
 | Mudança em `carteira/basico.csv` | Composição do setor e subsetores |
-| Texto em `empresas/<TICKER>/README.md` (Modelo de negócio, Tese, Riscos, Fontes do boletim) | Seções 1 e "Documentos e fontes" da página da empresa |
+| Texto em `empresas/<TICKER>/README.md` (Modelo de negócio, Tese, Riscos, Fontes do boletim) | Visão executiva, riscos e documentos da página da empresa |
+| Relatório anual em `relatorios/anual/<ANO>/conteudo/<TICKER>.md` + PDF | Visão executiva, riscos e cenários da página da empresa; PDF em Boletins. Selo "em revisão" até o ticker entrar em `relatorios_aprovados` de `portfolio/conteudo/pesquisa.yaml` |
+| Atualização da base CVM em `dados/base/` | Tabelas, gráficos, indicadores, comparativo, exemplos do glossário e números da página principal |
 | Mudança em `docs/*.md` | Página correspondente em Metodologia |
 
 ## O que se cadastra (um arquivo por item)
@@ -88,3 +90,21 @@ _site/                    saída gerada (não vai para o Git)
 - O nome aparece uma vez, no topo, como texto. `marca.svg` é só o ícone da aba do navegador.
 - A biblioteca agrupa os documentos por área e por projeto. Para mudar o grupo de um documento, preencha `projeto:` em `portfolio/conteudo/documentos.yaml`. Projetos com até 6 documentos abrem já expandidos.
 - A faixa de cotações da capa usa o retorno desde 31/12/2025 (`var_entrada`) das 20 empresas, tirado dos boletins.
+
+## Área "Análise Fundamentalista"
+
+Tem moldura, navegação e cores próprias, separadas do resto do portfólio.
+
+| Arquivo | Papel |
+|---|---|
+| `ferramentas/pesquisa.py` | junta relatório anual, boletins e base; calcula só o acumulado do ano e a dívida líquida/PL |
+| `portfolio/conteudo/pesquisa.yaml` | categorias do glossário, regras de comparação, dimensões do comparativo, relatórios aprovados |
+| `portfolio/modelos/pesquisa.html`, `_pesquisa.html` | moldura (cabeçalho, menu, rodapé) e componentes |
+| `portfolio/modelos/{fundamentalista,empresa,boletins,comparativo,pesquisa_metodologia,base_*}.html` | páginas |
+| `portfolio/estatico/pesquisa.css`, `pesquisa.js` | visual e interação (gráficos, comparativo, explorador, origem dos valores) |
+
+- **Aprovar um relatório anual:** acrescente o ticker em `relatorios_aprovados`. O selo some.
+- **Carteira prioritária:** `_carteira` em `ferramentas/fundamentos/config/empresas.yaml` (fonte única).
+- **Indicador novo na base:** inclua o id em uma categoria e em uma regra de `comparacao` de `pesquisa.yaml`; a geração para com erro se faltar.
+- **Oportunidades** aparece como "em elaboração" porque os relatórios não têm essa seção.
+- Texto que não existe na fonte aparece como "em elaboração"; não preencha no modelo.

@@ -1,0 +1,78 @@
+{% extends "pesquisa.html" %}
+{% from "_pesquisa.html" import caminho %}
+{% block conteudo %}
+{% set F = rel ~ 'fundamentalista/' %}
+<div class="pq-larg">
+{{ caminho([(None, 'Metodologia e documentação')], rel) }}
+<header class="cab">
+  <h1>Metodologia e documentação</h1>
+  <p class="cab-sub">De onde vêm os números, como são calculados e o que eles não respondem.</p>
+</header>
+<nav class="indice" aria-label="Nesta página"><a href="#fontes">Fontes</a><a href="#natureza">Natureza dos dados</a><a href="#periodos">Períodos</a><a href="#calculo">Critérios de cálculo</a><a href="#comparacao">Comparação</a><a href="#conferencia">Conferência</a><a href="#limites">Limites</a><a href="#documentos">Documentos</a></nav>
+
+<section class="sec" id="fontes"><h2>Fontes</h2>
+<dl class="defs">
+  <div><dt>Demonstrações financeiras</dt><dd>Dados abertos da CVM: <a href="https://dados.cvm.gov.br/dataset/cia_aberta-doc-dfp" rel="noopener">DFP</a> (anual) e <a href="https://dados.cvm.gov.br/dataset/cia_aberta-doc-itr" rel="noopener">ITR</a> (trimestral). A coleta roda toda segunda-feira e registra o código de verificação (SHA-256) de cada arquivo.</dd></div>
+  <div><dt>Identificação das companhias</dt><dd>Cadastro de companhias abertas e Formulário Cadastral da CVM (CNPJ, código e valor mobiliário).</dd></div>
+  <div><dt>Cotações e eventos</dt><dd>Yahoo Finance, fechamento diário. É fonte complementar, não oficial, usada só nos indicadores de mercado.</dd></div>
+  <div><dt>Boletins e relatórios</dt><dd>Release e teleconferência da companhia, ITR e DFP; quando o release não foi lido, imprensa e corretoras, com o selo "Em revisão". As fontes de cada boletim estão na página da empresa.</dd></div>
+</dl></section>
+
+<section class="sec" id="natureza"><h2>Natureza dos dados</h2>
+<dl class="defs">
+  <div><dt>Dado contábil</dt><dd>Linha publicada na demonstração: receita líquida, EBIT, lucro, ativo, patrimônio, fluxo de caixa operacional.</dd></div>
+  <div><dt>Indicador calculado</dt><dd>Conta da base com linhas da CVM: EBITDA, dívida líquida, margens, ROE, prazos. A fórmula está no <a href="{{ F }}base/dicionario/">glossário</a>.</dd></div>
+  <div><dt>Indicador de mercado</dt><dd>Usa também a cotação: P/L, EV/EBITDA, dividend yield. Muda todo dia e traz a data da cotação.</dd></div>
+  <div><dt>Interpretação do analista</dt><dd>Texto dos boletins e relatórios: visão executiva, riscos, cenários e conclusão.</dd></div>
+</dl></section>
+
+<section class="sec" id="periodos"><h2>Períodos</h2>
+<dl class="defs">
+  <div><dt>Exercício (anual)</dt><dd>Janeiro a dezembro, da DFP. Só existe depois que o ano fecha.</dd></div>
+  <div><dt>Trimestre isolado</dt><dd>De 1T a 3T, do ITR. O 4T é a DFP menos o acumulado de nove meses.</dd></div>
+  <div><dt>Acumulado do ano</dt><dd>Soma dos trimestres isolados, como 9M26. Não deve ser comparado com um exercício completo.</dd></div>
+  <div><dt>12 meses (LTM)</dt><dd>Soma dos quatro últimos trimestres. Permite comparar com um ano sem esperar o exercício fechar.</dd></div>
+  <div><dt>Saldo</dt><dd>Ativo, patrimônio e dívida são a posição em uma data, não a soma do período.</dd></div>
+</dl></section>
+
+<section class="sec" id="calculo"><h2>Critérios de cálculo</h2>
+<div class="prosa"><ul>
+  <li>As demonstrações são as <strong>consolidadas</strong>. Quando uma linha só existe na individual, o valor é marcado.</li>
+  <li><strong>EBITDA</strong> é EBIT mais depreciação, amortização e exaustão da DVA. Não exclui itens não recorrentes, por isso difere do EBITDA ajustado dos releases.</li>
+  <li><strong>Dívida bruta</strong> são empréstimos, financiamentos e debêntures. Obrigações fora dessas contas, como PPP, não entram.</li>
+  <li><strong>ROE, ROA e ROIC</strong> usam o saldo médio do período.</li>
+  <li><strong>Dívida líquida / patrimônio líquido</strong> é a única conta feita pelo site fora da base: divide duas linhas dela, com o patrimônio total.</li>
+  <li>Quando a companhia reapresenta um exercício, a base usa o valor novo no ano; os trimestres isolados podem ficar com o original e a soma não fechar. Acontece no lucro de 2024 da PRIO e da Braskem. Os casos aparecem em "Alertas" na base de cada empresa.</li>
+  <li>Prejuízo ou patrimônio negativo recebe ‡, porque "maior" ou "menor" perde o sentido usual.</li>
+</ul></div></section>
+
+<section class="sec" id="comparacao"><h2>Comparação entre empresas</h2>
+<dl class="defs">{% for k, v in p.conf.comparacao.items() %}<div><dt>{{ v.titulo }}</dt><dd>{{ v.texto }}</dd></div>{% endfor %}</dl></section>
+
+<section class="sec" id="conferencia"><div class="sec-cab"><h2>Conferência e inconsistências conhecidas</h2>
+<p>A base não corrige divergências em silêncio: registra e mostra. "Avisos" pedem atenção na leitura; "informações" explicam mudanças de versão e de critério.</p></div>
+<div class="tabela-rolagem" tabindex="0" role="region" aria-label="Alertas por empresa"><table class="tabela tabela-num">
+<thead><tr><th scope="col">Empresa</th><th scope="col" class="n">Erros</th><th scope="col" class="n">Avisos</th><th scope="col" class="n">Informações</th><th scope="col" class="n">Valores reapresentados</th><th scope="col" class="n">Documentos da CVM</th><th scope="col">Detalhe</th></tr></thead>
+<tbody>{% for a in p.alertas_por_empresa() %}<tr><th scope="row">{{ a.x.nome }} <span class="tk">{{ a.x.ticker }}</span></th><td class="n">{{ a.erro }}</td><td class="n">{{ a.aviso }}</td><td class="n">{{ a.info }}</td><td class="n">{{ a.reap }}</td><td class="n">{{ a.docs }}</td><td><a href="{{ F }}base/{{ a.x.ticker }}/#alertas" aria-label="Ver alertas de {{ a.x.nome }} ({{ a.x.ticker }})">Ver alertas</a></td></tr>{% endfor %}</tbody>
+</table></div></section>
+
+<section class="sec" id="limites"><h2>Limites</h2>
+<div class="prosa"><ul>
+  <li>Cobertura de juros não é calculada: a despesa bruta de juros não é uma conta padronizada na CVM.</li>
+  <li>Receita bruta também não é padronizada; as demonstrações começam na receita líquida.</li>
+  <li>Os múltiplos dos boletins e os da base usam datas e premissas diferentes. Cada página informa a sua.</li>
+  <li>Os relatórios anuais ainda estão em revisão, exceto {% for t in p.conf.relatorios_aprovados %}{{ p.empresas[t].nome }}{% if not loop.last %}, {% endif %}{% endfor %}.</li>
+  <li>O material é acadêmico. Não é recomendação de investimento.</li>
+</ul></div></section>
+
+<section class="sec" id="documentos"><h2>Documentos</h2>
+<ul class="lista-anuais">
+  <li><span><strong>Base fundamentalista</strong> <small>arquitetura, regras de padronização e indicadores</small></span> <span><a href="{{ rel }}metodologia/base-fundamentalista/">Ler</a></span></li>
+  <li><span><strong>Boletim executivo</strong> <small>padrão de texto, números e fontes</small></span> <span><a href="{{ rel }}metodologia/boletim-executivo/">Ler</a></span></li>
+  <li><span><strong>Indicadores de balanço e de mercado</strong> <small>convenções do guia do setor</small></span> <span><a href="{{ rel }}metodologia/indicadores/">Ler</a></span></li>
+  <li><span><strong>Contas padronizadas</strong> <small>da conta da CVM à linha da base</small></span> <span><a href="{{ F }}base/dicionario/#contas">Ver</a></span></li>
+  <li><span><strong>Dados brutos e processados</strong> <small>arquivos, histórico de coletas e código</small></span> <span><a href="{{ gh('dados/') }}">GitHub</a></span></li>
+  <li><span><strong>Metodologia geral da Sala de Ações</strong></span> <span><a href="{{ rel }}metodologia/">Ver</a></span></li>
+</ul></section>
+</div>
+{% endblock %}

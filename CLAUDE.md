@@ -30,6 +30,7 @@ Vírgula decimal, ponto de milhar, "−" tipográfico, "p.p.", "2,5x", datas dd/
 
 ## Portfólio digital (site)
 Gerado por `ferramentas/site.py` a partir do repositório (manual: `docs/portfolio/manutencao.md`).
+A área Análise Fundamentalista é montada por `ferramentas/pesquisa.py` + `portfolio/conteudo/pesquisa.yaml`.
 Atividade nova = YAML em `portfolio/conteudo/atividades/`; não edite HTML. Rode
 `python ferramentas/site.py --checar` antes do PR. Material de terceiros: `publicar: false` em
 `portfolio/conteudo/documentos.yaml`.

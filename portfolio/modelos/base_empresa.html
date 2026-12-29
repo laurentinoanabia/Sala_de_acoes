@@ -1,35 +1,35 @@
-{% extends "base.html" %}
-{% from "_macros.html" import migalhas %}
+{% extends "pesquisa.html" %}
+{% from "_pesquisa.html" import caminho %}
 {% block conteudo %}
 {% set c = js.cadastro %}
-<div class="largura base-empresa" data-json="{{ rel }}dados/base/{{ e.ticker }}.json">
-{{ migalhas([('fundamentalista/', 'Fundamentalista'), ('fundamentalista/base/', 'Base CVM'), (None, e.ticker)], rel) }}
-<header class="pagina-cab empresa-cab">
+<div class="pq-larg base-empresa" data-json="{{ rel }}dados/base/{{ e.ticker }}.json">
+{{ caminho([('fundamentalista/base/', 'Base de dados'), (None, e.ticker)], rel) }}
+<header class="cab cab-emp">
   <div>
-    <p class="sobretitulo">{{ e.subsetor }} · {{ e.segmento }} · base fundamentalista</p>
-    <h1>{{ e.nome }} <span class="ticker ticker-g">{{ e.ticker }}</span></h1>
-    <p class="lead">Demonstrações e indicadores de {{ js.anos[0] }} a {{ js.trimestres[-1] }}, extraídos dos arquivos da CVM. Clique em qualquer número para ver de onde ele veio.</p>
-    <p class="selos">{% if carteira %}<span class="selo selo-carteira">Carteira do setor</span>{% endif %}<span class="selo selo-em-andamento">Piloto da metodologia</span></p>
+    <h1>{{ e.nome }}</h1>
+    <p class="cab-id"><span class="tk tk-g ticker-g">{{ e.ticker }}</span> <span>Base fundamentalista</span>{% if carteira %} <span class="etq">Carteira prioritária</span>{% endif %}</p>
+    <p class="cab-sub">Demonstrações e indicadores de {{ js.anos[0] }} a {{ js.trimestres[-1] }}, extraídos dos arquivos da CVM. Clique em qualquer número para ver de onde ele veio.</p>
+    <p class="acoes"><a class="bt bt-cheio" href="{{ rel }}fundamentalista/{{ e.ticker }}/">Análise da empresa</a> <a class="bt" href="{{ rel }}fundamentalista/base/?e={{ e.ticker }}">Abrir no explorador</a></p>
   </div>
-  <dl class="ficha-rapida">
+  <dl class="fatos">
     {% for k in kpis %}<div><dt>{{ k.r }}</dt><dd><button type="button" class="valor-trilha" data-k="{{ k.k }}">{{ k.t }}</button></dd></div>{% endfor %}
   </dl>
 </header>
 
-<nav class="sumario" aria-label="Nesta página">
+<nav class="indice" aria-label="Nesta página">
   <a href="#identificacao">Identificação</a><a href="#leitura">Leitura automática</a><a href="#demonstracoes">Demonstrações</a><a href="#indicadores">Indicadores</a><a href="#graficos">Gráficos</a><a href="#alertas">Alertas ({{ alertas|length }})</a><a href="#fontes">Fontes</a>
 </nav>
 
-<section class="bloco" id="identificacao">
-  <h2><span class="num">1</span> Identificação</h2>
+<section class="sec" id="identificacao">
+  <h2>Identificação</h2>
   <dl class="ficha">
     <div><dt>Denominação social (CVM)</dt><dd>{{ c.denominacao_social }}</dd></div>
     <div><dt>CNPJ</dt><dd class="mono">{{ c.cnpj }}</dd></div>
     <div><dt>Código CVM</dt><dd>{{ c.cd_cvm }}</dd></div>
-    <div><dt>Situação do registro</dt><dd>{{ c.situacao|capitalize }} · {{ c.categoria_registro }}</dd></div>
+    <div><dt>Situação do registro</dt><dd>{{ c.situacao|capitalize }}, {{ c.categoria_registro }}</dd></div>
     <div><dt>Setor (classificação CVM)</dt><dd>{{ c.setor_cvm }}</dd></div>
     <div><dt>Valor mobiliário</dt><dd>{{ c.valor_mobiliario }}{% if c.composicao_unit %} ({{ c.composicao_unit }}){% endif %}</dd></div>
-    <div><dt>Boletins executivos</dt><dd><a href="{{ rel }}fundamentalista/{{ e.ticker }}/">{{ e.boletins|length }} boletim(ns) · último {{ e.boletins[0]._periodo if e.boletins else '—' }}</a></dd></div>
+    <div><dt>Boletins executivos</dt><dd><a href="{{ rel }}fundamentalista/{{ e.ticker }}/">{{ e.boletins|length }} boletim(ns), último {{ e.boletins[0]._periodo if e.boletins else '—' }}</a></dd></div>
     <div><dt>Fonte da identificação</dt><dd>{{ c.fonte }}</dd></div>
   </dl>
   {% if cfg_e.observacoes_setor %}
@@ -37,9 +37,9 @@
   {% endif %}
 </section>
 
-<section class="bloco" id="leitura">
-  <h2><span class="num">2</span> Leitura automática <small>· {{ leitura.ref }}</small></h2>
-  <p>Comparação objetiva do último período de 12 meses com {% if leitura.ant %}o mesmo período um ano antes ({{ leitura.ant }}){% endif %}{% if leitura.ant and leitura.base %} e com {% endif %}{% if leitura.base %}o exercício de {{ leitura.base }}{% endif %}, por regras fixas descritas na metodologia. Sinais de <strong class="pos">melhora</strong>: {{ leitura.melhoras }} · de <strong class="neg">piora</strong>: {{ leitura.pioras }}. Não substitui a análise: leia junto com o boletim e as particularidades do setor.</p>
+<section class="sec" id="leitura">
+  <h2>Leitura automática <small>{{ leitura.ref }}</small></h2>
+  <p>Comparação objetiva do último período de 12 meses com {% if leitura.ant %}o mesmo período um ano antes ({{ leitura.ant }}){% endif %}{% if leitura.ant and leitura.base %} e com {% endif %}{% if leitura.base %}o exercício de {{ leitura.base }}{% endif %}, por regras fixas descritas na metodologia. Sinais de <strong class="pos">melhora</strong>: {{ leitura.melhoras }}, de <strong class="neg">piora</strong>: {{ leitura.pioras }}. Não substitui a análise: leia junto com o boletim e as particularidades do setor.</p>
   <div class="tabela-rolagem"><table class="tabela leitura">
     <thead><tr><th scope="col">Indicador</th><th scope="col" class="n">{{ leitura.ref }}</th><th scope="col">Comparação</th><th scope="col">Sinal</th></tr></thead>
     <tbody>
@@ -50,21 +50,21 @@
 </section>
 
 <div class="controles-base" role="group" aria-label="Filtros das tabelas">
-  <div class="periodos" role="tablist" aria-label="Tipo de período">
-    <button type="button" role="tab" data-visao="anual" aria-selected="true">Anual</button>
-    <button type="button" role="tab" data-visao="trimestral" aria-selected="false">Trimestral</button>
-    <button type="button" role="tab" data-visao="ltm" aria-selected="false">12 meses (LTM)</button>
+  <div class="abas" role="group" aria-label="Tipo de período">
+    <button type="button" data-visao="anual" aria-pressed="true">Anual</button>
+    <button type="button" data-visao="trimestral" aria-pressed="false">Trimestral</button>
+    <button type="button" data-visao="ltm" aria-pressed="false">12 meses (LTM)</button>
   </div>
   <label>Ano <select data-filtro-ano><option value="">Todos</option>{% for a in [2023, 2024, 2025, 2026] %}<option>{{ a }}</option>{% endfor %}</select></label>
-  <a class="botao" href="{{ rel }}arquivos/base/{{ e.ticker }}_base_fundamentalista.xlsx" download>Baixar tudo em Excel</a>
+  <a class="bt" href="{{ rel }}arquivos/base/{{ e.ticker }}_base_fundamentalista.xlsx" download>Baixar tudo em Excel</a>
 </div>
 
-<section class="bloco" id="demonstracoes">
-  <h2><span class="num">3</span> Demonstrações financeiras <small>· R$ milhões</small></h2>
+<section class="sec" id="demonstracoes">
+  <h2>Demonstrações financeiras <small>R$ milhões</small></h2>
   <p class="nota">Valores da CVM em R$ mil, exibidos em R$ milhões. Trimestre isolado: 1T a 3T vêm do ITR; o 4T é a DFP menos o acumulado de 9 meses. LTM = soma dos 4 últimos trimestres. Linhas em itálico são calculadas pela base (ver regra ao clicar). "⚠" = valor que mistura demonstração individual e consolidada.</p>
   {% for t in dem %}
   <figure class="figura tabela-base" data-grupo-dem="{{ loop.index }}">
-    <figcaption>{{ t.grupo }}{% if t.grupo == 'Balanço Patrimonial' %} <small>· saldos no fim de cada período</small>{% endif %} <button type="button" class="btn-csv" data-csv>CSV</button></figcaption>
+    <figcaption>{{ t.grupo }}{% if t.grupo == 'Balanço Patrimonial' %} <small>saldos no fim de cada período</small>{% endif %} <button type="button" class="btn-csv" data-csv>CSV</button></figcaption>
     {% for v in t.visoes %}
     <div class="tabela-rolagem" data-visao-painel="{{ v.id }}"{% if v.id != 'anual' %} hidden{% endif %}>
       <table class="tabela tabela-fin tabela-num">
@@ -78,12 +78,12 @@
   <p class="nota">Receita bruta: a DRE padronizada da CVM começa na receita líquida; a receita bruta está nas notas explicativas e não é padronizada. A linha "Receitas (DVA)" é só referência. Dívida bruta = empréstimos, financiamentos e debêntures (2.01.04 + 2.02.01); obrigações de PPP e arrendamentos fora dessas contas não entram.</p>
 </section>
 
-<section class="bloco" id="indicadores">
-  <h2><span class="num">4</span> Indicadores</h2>
+<section class="sec" id="indicadores">
+  <h2>Indicadores</h2>
   <p class="nota">Clique no valor para ver fórmula, insumos e observações. ‡ = prejuízo, PL negativo ou base negativa: a leitura "maior/menor, melhor" não vale. Em trimestre isolado só aparecem margens, índices de balanço e crescimento contra o mesmo trimestre do ano anterior. "Atual" combina os últimos 12 meses contábeis com a cotação mais recente. Definições no <a href="{{ rel }}fundamentalista/base/dicionario/">dicionário</a>.</p>
   {% for g in ind %}{% if g.visoes %}
   <figure class="figura tabela-base">
-    <figcaption>{{ g.grupo }}{% if g.grupo == 'Mercado' %} <small>· cotação: fonte complementar, não CVM</small>{% endif %} <button type="button" class="btn-csv" data-csv>CSV</button></figcaption>
+    <figcaption>{{ g.grupo }}{% if g.grupo == 'Mercado' %} <small>cotação: fonte complementar, não CVM</small>{% endif %} <button type="button" class="btn-csv" data-csv>CSV</button></figcaption>
     {% for v in g.visoes %}
     <div class="tabela-rolagem" data-visao-painel="{{ v.id }}"{% if v.id != 'anual' %} hidden{% endif %}>
       <table class="tabela tabela-fin tabela-num">
@@ -96,8 +96,8 @@
   {% endif %}{% endfor %}
 </section>
 
-<section class="bloco" id="graficos">
-  <h2><span class="num">5</span> Gráficos de evolução</h2>
+<section class="sec" id="graficos">
+  <h2>Gráficos de evolução</h2>
   <div class="filtros grafico-ctrl">
     <label>Indicador ou linha <select data-graf-serie>
       <optgroup label="Indicadores">{% for d in indicadores_def %}{% if d.un != 'R$' and d.grupo != 'Mercado' or d.id in ('p_l', 'p_vp', 'ev_ebitda', 'dy', 'payout') %}<option value="i:{{ d.id }}"{% if d.id == 'margem_ebitda' %} selected{% endif %}>{{ d.nome }}</option>{% endif %}{% endfor %}</optgroup>
@@ -109,8 +109,8 @@
   <figure class="figura"><figcaption data-graf-titulo>Evolução</figcaption><div class="grafico-base" data-grafico aria-live="polite"><p class="nota">O gráfico precisa de JavaScript; os mesmos números estão nas tabelas acima.</p></div><p class="nota" data-graf-nota></p></figure>
 </section>
 
-<section class="bloco" id="alertas">
-  <h2><span class="num">6</span> Alertas, reapresentações e conferências</h2>
+<section class="sec" id="alertas">
+  <h2>Alertas, reapresentações e conferências</h2>
   <p>Gerados automaticamente a cada atualização: dados ausentes, inconsistências entre demonstrações, versões reentregues à CVM, mudanças no número de ações e diferenças entre a base e outras fontes da própria demonstração.</p>
   <div class="tabela-rolagem"><table class="tabela">
     <thead><tr><th scope="col">Nível</th><th scope="col">Período</th><th scope="col">Tema</th><th scope="col">Mensagem</th></tr></thead>
@@ -127,8 +127,8 @@
   <tbody>{% for r in js.individual_x_consolidado %}<tr><td>{{ r.exercicio }}</td><td>{{ r.linha }}</td><td class="n">{{ (r.consolidado/1000)|num(1) }}</td><td class="n">{{ (r.individual/1000)|num(1) }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
 </section>
 
-<section class="bloco" id="fontes">
-  <h2><span class="num">7</span> Fontes e documentos originais</h2>
+<section class="sec" id="fontes">
+  <h2>Fontes e documentos originais</h2>
   <div class="tabela-rolagem"><table class="tabela tabela-docs">
     <thead><tr><th scope="col">Documento</th><th scope="col">Referência</th><th scope="col" class="n">Versão</th><th scope="col">Entregue à CVM</th><th scope="col">Na base</th><th scope="col">Original</th></tr></thead>
     <tbody>{% for d in js.documentos|reverse %}<tr><th scope="row">{{ d.documento }}</th><td>{{ d.data_referencia[8:10] }}/{{ d.data_referencia[5:7] }}/{{ d.data_referencia[:4] }}</td><td class="n">{{ d.versao }}</td><td>{{ d.data_entrega_cvm[8:10] }}/{{ d.data_entrega_cvm[5:7] }}/{{ d.data_entrega_cvm[:4] }}</td><td>{{ 'sim' if d.usada_na_base == 'sim' else 'substituída' }}</td><td><a href="{{ d.link|replace('http://', 'https://') }}" rel="noopener">RAD/CVM (nº {{ d.id_doc }})</a></td></tr>{% endfor %}</tbody>
